@@ -4,8 +4,8 @@
   "label": "Core update and spam",
   "lines": [
    "The November 2026 core update finished on Nov. 24, and Google already preannounced a December core update.",
-   "Lily Ray shows folders that repeat one template thousands of times dropping fast, and Sistrix shows another big drop for Reddit.",
-   "Compare GSC data before and after Nov. 24, and audit templated, scaled AI and thin location pages before December."
+   "Nathan Gotch found that 'alternatives' and 'X vs Y' pages with no information gain lost most, and Lily Ray shows a B2B SaaS blog down about 30% after it scaled AI content.",
+   "Compare GSC data before and after Nov. 24, and audit templated, scaled AI and thin comparison pages before December."
   ]
  },
  {
@@ -21,9 +21,9 @@
   "id": "tracking",
   "label": "AI visibility tracking",
   "lines": [
-   "New studies show that AI citations change fast, differ by platform and do not always bring traffic.",
-   "Kevin Indig found negative links between citations and referral traffic per model, and Semrush saw UGC citations grow 52% in Google's AI tools while they fell in ChatGPT.",
-   "Report citation trends over two or three weeks, and judge AI visibility by traffic and leads, not citations alone."
+   "New studies show that AI citations change fast, differ by platform, favor YouTube and Reddit, and do not always bring traffic.",
+   "Profound found YouTube in 37% of AIO answers that cite a source, and Ahrefs shows Reddit as the top source in Gemini (28.5%) and Perplexity (21.6%).",
+   "Report citation trends over two or three weeks, judge AI visibility by traffic and leads, and add YouTube to client plans."
   ]
  },
  {
@@ -57,8 +57,8 @@
   "id": "aimode",
   "label": "AI Mode inside Search",
   "lines": [
-   "Google keeps adding to AI Mode: a sidebar for past chats, Dive Deeper links, Connected Apps, Shopify checkout and an 'Ask anything' button in Google Images collections.",
-   "Google published a doc on attribution and factuality in AIOs and AI Mode, and still tests removing AI Mode from the top navigation.",
+   "Google plans to turn Search into a 'personal knowledge agent' in 2027, and AI Mode now asks multiple-choice follow-ups and takes several images at once.",
+   "Business Insider reported the plan from an internal Liz Reid document, and Google still tests removing AI Mode from the top navigation.",
    "Do not opt client sites out of AI features, since organic clicks dropped in Cyrus Shepard's opt-out test."
   ]
  },
@@ -66,9 +66,9 @@
   "id": "traffic",
   "label": "AI traffic and attribution",
   "lines": [
-   "Analytics undercount AI visits, but AI visitors often convert better than organic visitors.",
-   "Botpresso found that AI search brought about 1% of sessions but 2.5% of eCommerce revenue across 49 sites, and Tally gets 43% of new users from AI search.",
-   "Add a 'How did you hear about us?' field to client forms, report AI leads and revenue, and do not use Business Hub numbers as benchmarks yet."
+   "Organic CTR keeps falling and AI answers send few clicks, but AI visitors often convert better than organic visitors.",
+   "SE Ranking says CTR for the #1 organic result fell 44% in 2026, and a Bocconi paper found ChatGPT sends a click on 5.4% of sessions vs. 31.1% for Google.",
+   "Update CTR benchmarks in forecasts, add a 'How did you hear about us?' field to client forms, and report AI leads and revenue."
   ]
  },
  {
@@ -94,7 +94,7 @@
   "label": "AI agents and crawlers",
   "lines": [
    "Google, Microsoft and publishers now set new rules for AI agents and crawlers.",
-   "Google documented Google-Agent and 12 more fetchers and wants a Chrome permission system for agents, while Dow Jones now blocks all bots by default on WSJ.",
+   "Google documented 12 more fetchers, Dow Jones now blocks all bots on WSJ, and AirOps data shows that 1 in 10 of the biggest sites block GPTBot.",
    "Check robots.txt, firewall rules and logs for the new agents, and make sure bot protection never blocks Googlebot."
   ]
  },
@@ -102,9 +102,9 @@
   "id": "gsc",
   "label": "Search Console and Google tags",
   "lines": [
-   "GSC now takes feedback on big ranking changes, the API labels branded queries, and Google Tags are now Tag Manager containers.",
-   "Gaetano DiNardi and Alex Birkett found that non-branded clicks fell 35% YoY across 34 B2B sites, and branded clicks fell 19%.",
-   "Pull non-branded clicks from the API, and flag bot spikes before you report growth."
+   "Click data for AIOs and AI Mode is coming to the Generative AI report in GSC, and Google updated its 404 and sitemap docs.",
+   "Barry Schwartz reported the click data from an anonymous source, and a UK CMA ruling requires Google to share AI click data by Dec. 3 (Lily Ray).",
+   "Save each client's AI impressions now as a baseline, so we can report AI clicks when the data lands."
   ]
  },
  {
