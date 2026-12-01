@@ -1,10 +1,28 @@
 {
- "items": [
-  {"theme": "gsc-ai", "text": "GSC now shows clicks and CTR from AIOs and AI Mode, plus AI query groups. Report AI clicks as a share of total clicks, not new traffic, since GSC already counted them."},
-  {"theme": "core", "text": "The November core update hit AI-scaled and templated pages, such as 'alternatives' and 'X vs Y' pages with no information gain. Audit those pages on client sites before the December update."},
-  {"theme": "security", "text": "Hackers mass-exploit a critical WP Rocket flaw, and WordPress 7.2 ships Dec. 8 with /random/ on by default. Patch client sites now, and decide which ones need code to turn /random/ off."},
-  {"theme": "tracking", "text": "More AI citations do not mean more referral traffic, Kevin Indig found with HubSpot data. Report citation trends over weeks, and judge AI visibility by traffic and leads."},
-  {"theme": "aimode", "text": "Google plans to make Search a 'personal knowledge agent' in 2027 that knows each user's interests and acts for them. Expect results to differ per user, and track brand demand, not only rankings."},
-  {"theme": "creators", "text": "Google launched Search Profiles worldwide and merged Preferred Sources and Discover Follow into Favorites. Claim profiles for client authors and brands, and ask readers to add clients as a Favorite."}
- ]
+  "items": [
+    {
+      "theme": "gsc-ai",
+      "text": "GSC now shows clicks and CTR from AIOs and AI Mode, plus AI query groups. Kevin Indig notes these clicks were already in Search totals, and Harpreet Chatha expects AI CTR to look worse than it is."
+    },
+    {
+      "theme": "core",
+      "text": "The November core update hit scaled AI and templated pages, such as 'alternatives' and 'X vs Y' pages with no information gain, Nathan Gotch found. Glenn Gabe says visibility tools struggle with this update and uses GSC to judge it."
+    },
+    {
+      "theme": "security",
+      "text": "Hackers mass-exploit a critical WP Rocket flaw, and WordPress 7.2 ships Dec. 8 with a /random/ URL that is on by default. The Hacker News says patching alone may not be enough."
+    },
+    {
+      "theme": "tracking",
+      "text": "More AI citations do not mean more referral traffic, Kevin Indig found with HubSpot data. Neil Patel says citations, brand shortlists and leads are three separate outcomes."
+    },
+    {
+      "theme": "aimode",
+      "text": "Google plans to make Search a 'personal knowledge agent' in 2027 that knows each user's interests, Business Insider reports. Darren Shaw advises against opting out of AI features, since organic clicks fell in Cyrus Shepard's opt-out test."
+    },
+    {
+      "theme": "creators",
+      "text": "Google launched Search Profiles worldwide and merged Preferred Sources and Discover Follow into Favorites. Andell Dam has found about 4,000 claimed profiles so far, and Lily Ray says real, named experts are the SEO investment that lasted."
+    }
+  ]
 }

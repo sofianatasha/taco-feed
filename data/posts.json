@@ -609,7 +609,7 @@
   "replies": 0,
   "ts": "2026-12-01T07:30:10+00:00",
   "col": "s",
-  "sum": "PHP 8.2 stops getting security fixes on Dec. 31, 2026. Check the PHP version in Site Health, test 8.3+ on staging, then switch.",
+  "sum": "PHP 8.2 stops getting security fixes on Dec. 31, 2026. Varun Dubey suggests checking the PHP version in Site Health and testing 8.3+ on staging before the switch.",
   "themes": [
    "security"
   ]
@@ -1752,7 +1752,7 @@
   "img": null,
   "ts": "2026-11-25T13:04:32.614000+00:00",
   "col": "s",
-  "sum": "Neil Patel says being cited and being chosen are different wins. Track AI citations, brand shortlists and leads as three separate outcomes.",
+  "sum": "Neil Patel says being cited and being chosen are different wins. He treats AI citations, brand shortlists and leads as three separate outcomes.",
   "themes": [
    "tracking"
   ]
@@ -2470,7 +2470,7 @@
   "replies": 9,
   "ts": "2026-11-23T16:00:15+00:00",
   "col": "s",
-  "sum": "Ross Simmonds points to an Ahrefs study of 75K brands: YouTube mentions had the strongest link to brand visibility in ChatGPT, AI Mode and AIOs. Test YouTube for clients that invest in AI search.",
+  "sum": "Ross Simmonds points to an Ahrefs study of 75K brands: YouTube mentions had the strongest link to brand visibility in ChatGPT, AI Mode and AIOs.",
   "themes": [
    "tracking"
   ]
@@ -2844,7 +2844,7 @@
   "replies": 24,
   "ts": "2026-11-22T23:00:17+00:00",
   "col": "s",
-  "sum": "Neil Patel says 'Did AI mention us?' is the wrong question. Check which buyer prompts AI recommends you for, and where it leaves you out.",
+  "sum": "Neil Patel says 'Did AI mention us?' is the wrong question. The better question is which buyer prompts AI recommends a brand for, and where it leaves the brand out.",
   "themes": [
    "tracking"
   ]
@@ -2942,7 +2942,7 @@
   "img": "https://media.licdn.com/dms/image/v2/D5622AQE-6-JZHHhedA/feedshare-shrink_800/B56aIDq6GbIEAg-/0/1795357909726?e=2147483647&v=beta&t=5uDNM0aqxh6nz38xWXZuvq6EA6I8Bw2MiuSDo9gsx7M",
   "ts": "2026-11-22T14:31:50.835000+00:00",
   "col": "s",
-  "sum": "Jon Clark maps which index sits behind each AI search tool. Bing feeds ChatGPT search, Copilot, DuckDuckGo AI and Yahoo, and Claude uses Brave, so check client pages in Bing and Brave too.",
+  "sum": "Jon Clark maps which index sits behind each AI search tool. Bing feeds ChatGPT search, Copilot, DuckDuckGo AI and Yahoo, and Claude uses Brave.",
   "themes": [
    "tracking"
   ]
@@ -3044,7 +3044,7 @@
   "replies": 20,
   "ts": "2026-11-21T14:26:57+00:00",
   "col": "g",
-  "sum": "An AIO gave Andrew Shotland a phone number when he searched for Vanguard's support line, and he warns AIOs are not safe for YMYL searches. Check what AIOs show for client phone numbers.",
+  "sum": "An AIO gave Andrew Shotland a phone number when he searched for Vanguard's support line, and he warns AIOs are not safe for YMYL searches.",
   "themes": [
    "hydrogen"
   ]
@@ -3145,7 +3145,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-20T20:20:52+00:00",
   "col": "b",
-  "sum": "Salesforce CEO Marc Benioff posted \"Goodbye SEO\" on X to promote Palmata, its AI visibility tool. But a Salesforce guide linked from the Palmata page says SEO \"is still the foundation,\" and Aleyda Solis says AI search uses the same fundamentals. Show clients this guide when they ask if SEO still matters.",
+  "sum": "Salesforce CEO Marc Benioff posted \"Goodbye SEO\" on X to promote Palmata, its AI visibility tool. But a Salesforce guide linked from the Palmata page says SEO \"is still the foundation,\" and Aleyda Solis says AI search uses the same fundamentals.",
   "themes": [
    "debate"
   ]
@@ -3159,7 +3159,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-20T20:00:34+00:00",
   "col": "b",
-  "sum": "Lily Ray says real, named experts are the one SEO investment that lasted through every shortcut, from bought links to scaled AI listicles. In October 2026, Google added fake creator profiles with AI headshots or false credentials to its helpful content docs as a form of deception. Put real authors with full profiles on client content.",
+  "sum": "Lily Ray says real, named experts are the one SEO investment that lasted through every shortcut, from bought links to scaled AI listicles. In October 2026, Google added fake creator profiles with AI headshots or false credentials to its helpful content docs as a form of deception.",
   "themes": [
    "creators",
    "content"
@@ -3174,7 +3174,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
   "ts": "2026-11-20T18:00:00+00:00",
   "col": "g",
-  "sum": "Google is rolling out new Connected Apps in Search and the Gemini app in the US. Users can order groceries from Albertsons, Safeway and Target, check credit with Experian and estimate taxes with H&R Block without leaving Search. Angi and Thumbtack follow in the coming weeks, so watch this for home service clients.",
+  "sum": "Google is rolling out new Connected Apps in Search and the Gemini app in the US. Users can order groceries from Albertsons, Safeway and Target, check credit with Experian and estimate taxes with H&R Block without leaving Search. Angi and Thumbtack follow in the coming weeks.",
   "themes": [
    "aimode",
    "agents"
@@ -3207,7 +3207,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-20T16:17:43+00:00",
   "col": "b",
-  "sum": "Google's Think with Google account told CMOs: \"AI didn't make your brand invisible in Search. Your content did.\" The example it wants brands to stop is a generic \"Top 10 Things to Consider\" post, not every listicle. Check each planned tips post for first-hand knowledge before we write it.",
+  "sum": "Google's Think with Google account told CMOs: \"AI didn't make your brand invisible in Search. Your content did.\" The example it wants brands to stop is a generic \"Top 10 Things to Consider\" post, not every listicle.",
   "themes": [
    "content",
    "debate"
@@ -3289,7 +3289,7 @@
   "replies": 3,
   "ts": "2026-11-20T13:57:21+00:00",
   "col": "g",
-  "sum": "On Nov. 18, Nozzle's SERP data fell by up to 98% for about ten hours across several providers, while Google tested a login wall on search. Check Nov. 18 rank data before you blame the core update.",
+  "sum": "On Nov. 18, Nozzle's SERP data fell by up to 98% for about ten hours across several providers, while Google tested a login wall on search. Derek Perkins warns that this gap can look like a core update drop.",
   "themes": [
    "core"
   ]
@@ -3337,7 +3337,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-20T13:00:00+00:00",
   "col": "b",
-  "sum": "Ahrefs tracked about 37,500 citations in AIOs, AI Mode, ChatGPT, Gemini and Copilot for 20 days. About three in four lost citations were temporary, and half came back within three days. Do not change a page for one lost citation. Review it if the citation is still gone after two or three weeks.",
+  "sum": "Ahrefs tracked about 37,500 citations in AIOs, AI Mode, ChatGPT, Gemini and Copilot for 20 days. About three in four lost citations were temporary, and half came back within three days.",
   "themes": [
    "tracking"
   ]
@@ -3527,7 +3527,7 @@
   "img": null,
   "ts": "2026-11-19T16:02:18.881000+00:00",
   "col": "s",
-  "sum": "Profound's Josh Blyskal says a global citation share change of 1% or 2% tells you little. Check what moved in your own vertical before you report a shift to a client.",
+  "sum": "Profound's Josh Blyskal says a global citation share change of 1% or 2% tells you little. What moved in the brand's own vertical tells you more.",
   "themes": [
    "tracking"
   ]
@@ -3588,7 +3588,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-19T15:00:06+00:00",
   "col": "b",
-  "sum": "Chrome 158 dropped XSLT, so WordPress sitemaps now show as raw XML in the browser. Crawlers do not use XSLT, so nothing is broken. Check the sitemap in Search Console before you change anything.",
+  "sum": "Chrome 158 dropped XSLT, so WordPress sitemaps now show as raw XML in the browser. Crawlers do not use XSLT, so nothing is broken.",
   "themes": [
    "security"
   ]
@@ -3617,7 +3617,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-19T14:40:05+00:00",
   "col": "b",
-  "sum": "WordPress 7.1.5 fixes 18 vulnerabilities. One is an unauthenticated flaw that can lead to remote code execution and a site takeover, so update client sites now.",
+  "sum": "WordPress 7.1.5 fixes 18 vulnerabilities. One is an unauthenticated flaw that can lead to remote code execution and a site takeover.",
   "themes": [
    "security"
   ]
@@ -3680,7 +3680,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-19T13:00:50+00:00",
   "col": "b",
-  "sum": "WordPress 7.2 ships Dec. 8 with a new /random/ URL that redirects to a random post. It is on by default with no settings toggle, so decide before the update if client sites need code to turn it off.",
+  "sum": "WordPress 7.2 ships Dec. 8 with a new /random/ URL that redirects to a random post. It is on by default with no settings toggle.",
   "themes": [
    "security"
   ]
@@ -3835,7 +3835,7 @@
   "replies": 8,
   "ts": "2026-11-19T03:04:06+00:00",
   "col": "g",
-  "sum": "Gemini on the web now shows its thinking steps and the web sources it used at each step. Use it to see why a page gets cited.",
+  "sum": "Gemini on the web now shows its thinking steps and the web sources it used at each step, so you can see why a page gets cited.",
   "themes": [
    "tracking"
   ]
@@ -3865,7 +3865,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
   "ts": "2026-11-18T22:26:21+00:00",
   "col": "b",
-  "sum": "OpenAI's GPT-6.2 guide says Astra writes shorter, more direct answers by default. Recheck \"be concise\" lines in your prompts. Apps that edit earlier turns can lose the model's saved reasoning.",
+  "sum": "OpenAI's GPT-6.2 guide says Astra writes shorter, more direct answers by default. Apps that edit earlier turns can lose the model's saved reasoning.",
   "themes": [
    "models"
   ]
@@ -4033,7 +4033,7 @@
   "name": "SearchEngineJournal®",
   "sub": "sejournal",
   "col": "s",
-  "sum": "Rank Math had 16 vulnerabilities in 2026. Update the plugin.",
+  "sum": "Rank Math had 16 vulnerabilities in 2026.",
   "themes": [
    "security"
   ],
@@ -4116,7 +4116,7 @@
   "name": "SearchEngineJournal®",
   "sub": "sejournal",
   "col": "g",
-  "sum": "Over 25% of exact match impressions in AI Max campaigns came through AI Max matching. Audit your search terms.",
+  "sum": "Over 25% of exact match impressions in AI Max campaigns came through AI Max matching.",
   "themes": [
    "ads"
   ],
@@ -4216,7 +4216,7 @@
   "name": "Search Engine Journal",
   "sub": "searchenginejournal.com",
   "col": "b",
-  "sum": "Turn sales calls, support tickets and forum threads into a content plan built on the questions customers ask AI.",
+  "sum": "Search Engine Journal suggests building a content plan from sales calls, support tickets and forum threads, based on the questions customers ask AI.",
   "themes": [
    "content"
   ],
@@ -4714,7 +4714,7 @@
   "name": "Search Engine Journal",
   "sub": "searchenginejournal.com",
   "col": "b",
-  "sum": "An attacker put harmful code into a trusted Optimizely script, and it reached 178 organizations. Check your code, account access and security headers.",
+  "sum": "An attacker put harmful code into a trusted Optimizely script, and it reached 178 organizations.",
   "themes": [
    "security"
   ],
@@ -4861,7 +4861,7 @@
   "name": "Search Engine Journal",
   "sub": "searchenginejournal.com",
   "col": "b",
-  "sum": "Ask Maps now finds open appointments and calls local businesses for users. Check what Business Profile says about Google's automated calls.",
+  "sum": "Ask Maps now finds open appointments and calls local businesses for users. A Business Profile setting controls Google's automated calls.",
   "themes": [
    "local",
    "agents"

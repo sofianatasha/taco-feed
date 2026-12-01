@@ -43,7 +43,6 @@ button{font:inherit;color:inherit}
 .overview ol{margin:6px 0 0;padding-left:22px}
 .overview li{margin:3px 0}
 .brief{max-width:980px}
-.brief li:last-child{font-weight:600}
 .take{max-width:1500px}
 .take li{margin:5px 0;break-inside:avoid}
 .take li::marker{color:var(--muted);font-weight:700}
@@ -83,10 +82,15 @@ button{font:inherit;color:inherit}
 .img{display:block;width:100%;max-height:230px;object-fit:cover;border-radius:14px;border:1px solid var(--line);margin-top:8px}
 .ft{display:flex;gap:16px;margin-top:8px;color:var(--muted);font-size:12.5px;align-items:center}
 .ft a{color:var(--accent);text-decoration:none;margin-left:auto}
+.grid{padding:12px 16px 24px}
+.gwk{display:flex;align-items:baseline;gap:8px;font-weight:700;font-size:13px;margin:6px 2px 10px}
+.gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:12px;align-items:start;margin-bottom:20px}
+.gcards .card{background:var(--card);border:1px solid var(--line);border-radius:14px}
 .hide{display:none!important}
 @media (max-width:1100px){.brand{flex-basis:100%}.themes{order:3;flex-basis:100%}}
 @media (max-width:700px){
   .top{padding:12px 12px 10px}
+  .grid{padding:10px 12px 14px}
   .deck{height:auto!important;min-height:0;flex-direction:column;overflow-x:visible;padding:10px 12px 14px}
   .col{flex:none;min-width:0}
   .feed{max-height:70vh}
@@ -113,6 +117,7 @@ button{font:inherit;color:inherit}
   <section class="overview hide" id="overview"></section>
 </div>
 <div class="deck" id="deck"></div>
+<div class="grid hide" id="grid"></div>
 <script>
 /*DATA*/
 const PAL=["#1d9bf0","#f91880","#00ba7c","#7856ff","#ff7a00","#e0245e","#0a66c2","#17bf63"];
@@ -134,8 +139,9 @@ function avatar(p){
   if(!src) return `<div class="avf" style="background:${hue(p.name)}">${ini(p.name)}</div>`;
   return `<img class="av${sq}" src="${esc(src)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;avf&quot; style=&quot;background:${hue(p.name)}&quot;>${ini(p.name)}</div>'">`;
 }
-function card(p,i){
+function card(p,i,withDay){
   const meta=p.kind==="x"?"@"+p.sub:p.sub;
+  const when=withDay?p.day+", "+p.time:p.time;
   const badge=p.kind==="x"?"𝕏":p.kind==="li"?"LinkedIn":"Blog";
   const long=(p.text||"").length>320;
   const tags=p.themes.length?`<div class="tags">${p.themes.filter(id=>TM[id]).map(id=>tag(id,TM[id].label)).join("")}</div>`:"";
@@ -146,11 +152,12 @@ function card(p,i){
   const stats=p.kind==="x"?`<span>♡ ${fmt(p.likes||0)}</span><span>💬 ${fmt(p.replies||0)}</span>`:"";
   const link=p.kind==="x"?"View on X":p.kind==="li"?"View on LinkedIn":"Read article";
   return `<article class="card src-${p.kind}" data-src="${p.kind}" data-themes="${esc(p.themes.join(" "))}">${avatar(p)}<div style="min-width:0">
-    <div class="hd"><span class="nm">${esc(p.name)}</span><span class="mt">${meta&&meta!=="@"?esc(meta)+" · ":""}${p.time}</span><span class="badge">${badge}</span></div>
+    <div class="hd"><span class="nm">${esc(p.name)}</span><span class="mt">${meta&&meta!=="@"?esc(meta)+" · ":""}${esc(when)}</span><span class="badge">${badge}</span></div>
     ${body}${img}<div class="ft">${stats}<a href="${esc(p.url)}" target="_blank" rel="noopener">${link} ↗</a></div></div></article>`;
 }
 const topBar=document.getElementById("top");
 const deck=document.getElementById("deck");
+const grid=document.getElementById("grid");
 let idx=0;
 COLS.forEach(c=>{
   const items=P.filter(p=>p.col===c.id);
@@ -193,13 +200,33 @@ function fit(){
   if(mq.matches){deck.style.height=""; return;}
   deck.style.height=Math.max(560,window.innerHeight-topBar.offsetHeight)+"px";
 }
+function renderGrid(){
+  const items=P.filter(p=>p.themes.includes(state.theme)&&(!state.src||p.kind===state.src));
+  if(!items.length){grid.innerHTML=`<div class="deckempty">No posts</div>`; return;}
+  let h="", wk=null, j=0;
+  items.forEach(p=>{
+    if(p.wk!==wk){
+      if(wk!==null) h+="</div>";
+      wk=p.wk;
+      const w=WK[wk]||{label:"",range:""};
+      h+=`<div class="gwk"><span>${esc(w.label)}</span><span class="wkr">${esc(w.range)}</span></div><div class="gcards">`;
+    }
+    h+=card(p,"g"+(j++),true);
+  });
+  grid.innerHTML=h+"</div>";
+}
 function apply(){
   const refocus=document.activeElement&&document.activeElement.classList.contains("fold");
   slot();
   if(refocus){const f=ov.querySelector(".fold"); if(f) f.focus();}
+  const topic=!!state.theme;
+  deck.classList.toggle("hide",topic);
+  grid.classList.toggle("hide",!topic);
+  if(topic) renderGrid(); else grid.innerHTML="";
   document.querySelectorAll("[data-theme]").forEach(b=>{const on=b.dataset.theme===state.theme; b.classList.toggle("on",on); b.setAttribute("aria-pressed",on?"true":"false");});
   document.querySelectorAll("#filters button").forEach(b=>{const on=b.dataset.f===state.src; b.classList.toggle("on",on); b.setAttribute("aria-pressed",on?"true":"false");});
-  const filtered=!!(state.theme||state.src);
+  if(topic) return;
+  const filtered=!!state.src;
   let open=0;
   document.querySelectorAll(".col").forEach(col=>{
     let shown=0;
