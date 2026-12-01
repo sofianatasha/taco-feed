@@ -1,6 +1,89 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/rustybrick/status/2127815280713773544",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Added the Favorites Google button and it says \"Add to Favorites\" with a Google logo - it also for some reason added a second @seroundtable  URL when I clicked it - hmm",
+  "img": "https://pbs.twimg.com/media/HYeEtyMW4AAxkIJ.jpg",
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-01T17:21:10+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz added the new Favorites button to his site. It reads 'Add to Favorites' with a Google logo, and in his test it added a second Search Engine Roundtable URL.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-long-marketing_60-second-seo-google-finally-released-ai-ugcPost-7533575923762114560-z6Mg/",
+  "name": "Chris Long",
+  "sub": "Co-founder, Nectiv",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEf7iyuuMOsyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1696859606064?e=2147483647&v=beta&t=aXra4UyUJSs6shwTwE7K4nEnsm7T2lck5omg5hAy4FE",
+  "text": "60-Second SEO: Google FINALLY released AI click, CTR and query group data directly in Search Console. Here's what you need to know about Generative AI data in GSC: \n\nSo I'm finally seeing that this information is now live in Search Console properties. Barry Schwartz and Kevin Indig flagged how they're seeing it as well. As a result wanted to do a quick walkthrough of what we're seeing. \n\n- Click data is live. Just go to Performance > Generative AI and you'll be able to see the timeline trends for clicks and CTR directly in the report. \n\n- The data does backfill. So if you filter to 16 months, you'll see the data populate in Search Console\n\n- In the Performance table, there is no \"Query\" column. You'll be able to see the URLs + the click metrics but you can't see queries in the table view\n\n- You also cannot filter by queries by clicking the \"Add Filter\" button at the top. You can filter by Page, Device and Country only. \n\n- There is a \"Search type\" filter that allows you to see \"Multimodel\" queries. So you can see your pages associated with multi-model means of searching (when someone uses an image to sesarch)\n\n- Right now, I'm not seeing the Query Groups report. This would be in the Insights section. In the future there should be a card that displays \"Generative AI\" queries and groups them together\n\nSo some interesting things here for sure. I think there's enough data to actually be useful to some degree for marketers and provide insights they wouldn't have gotten otherwise.",
+  "img": null,
+  "ts": "2026-12-01T17:01:07.297000+00:00",
+  "col": "g",
+  "sum": "Chris Long walks through the new GSC data. Clicks and CTR are under Performance > Generative AI and backfill to 16 months. The table shows URLs with clicks, but it has no Query column and no query filter.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127804509011218653",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Hopefully Google does more to help its users filter out all of this bot activity in GSC 🙏🏽🙏🏽😇😇\n\n@danielwaisberg",
+  "img": null,
+  "likes": 5,
+  "replies": 1,
+  "ts": "2026-12-01T16:38:22+00:00",
+  "col": "g",
+  "sum": "Lily Ray asks Google's Daniel Waisberg for more help to filter bot activity out of GSC data.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127803281762095391",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Over 11% CTR for this startup on ChatGPT so far… let’s see how this compares to GSC data 😅😅\n\nTbh I kind of like how ChatGPT defines a brand mention because you already know the visitor is qualified",
+  "img": "https://pbs.twimg.com/media/HYd5zsBXAAEK3uH.jpg",
+  "likes": 7,
+  "replies": 1,
+  "ts": "2026-12-01T16:33:29+00:00",
+  "col": "c",
+  "sum": "Lily Ray sees over 11% CTR from ChatGPT for one startup so far and wants to compare it with the new GSC data. She likes that a ChatGPT brand mention brings a visitor who is already qualified.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/__mikareyes/status/2127801358874976312",
+  "name": "Mika Reyes ⚡️",
+  "sub": "__mikareyes",
+  "avatar": "https://pbs.twimg.com/profile_images/2089699229614686208/8lTAeYaI_bigger.jpg",
+  "text": "Huge for AEO: Google now shows founders, creators & startups how they show up in AI search console:\n\n- Clicks from AI! You can now see clicks and CTR from Google AI Overviews and AI Mode. \n\n- Similar AI searches are grouped into topics, flagged as top, trending up, or trending",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-01T16:25:51+00:00",
+  "col": "g",
+  "sum": "Mika Reyes notes that the new GSC query groups put similar AI searches into topics, flagged as top, trending up or trending down.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/RyanJones/status/2127799782345417184",
   "name": "Ryan Jones",
   "sub": "RyanJones",
@@ -35,6 +118,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/hodsonated/status/2127798307808264678",
+  "name": "Matt",
+  "sub": "hodsonated",
+  "avatar": "https://pbs.twimg.com/profile_images/1895762692595494912/m7gBEugq_bigger.jpg",
+  "text": "Google Search Central docs change: Add a Search profile badge to your website\n\nPreferred Sources badge is now Favorites, and Search profile content can appear across Google Search, not just Discover.\n\nlincolndigital.co.uk/tools/search-c…",
+  "img": "https://pbs.twimg.com/media/HYd1SFDWUAAfzfR.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-01T16:13:43+00:00",
+  "col": "g",
+  "sum": "Google changed its Search profile badge docs: the Preferred Sources badge is now Favorites, and Search profile content can appear across Google Search, not only Discover.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/sengineland/status/2127797249442791826",
   "name": "Search Engine Land",
   "sub": "sengineland",
@@ -63,6 +163,40 @@
   "ts": "2026-12-01T16:04:03+00:00",
   "col": "g",
   "sum": "Andell Dam found that the Follow button in Discover adds the linked Search Profile, with its entity ID and domain, to the user's Google Favorites and interests.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/singulierweb/status/2127795142266610172",
+  "name": "Antoine G",
+  "sub": "singulierweb",
+  "avatar": "https://pbs.twimg.com/profile_images/2103618135534559232/OZTucCdD_bigger.jpg",
+  "text": "I think the new AI impression share in Google's Search Console is a band to watch, not a target. Google shows it as a 20-point range for groups of queries, not single ones. I'd note each key topic's band monthly beside its impressions. developers.google.com/search/blog/20…",
+  "img": "https://pbs.twimg.com/media/HYdyZ-ebkAAqn0_.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-01T16:01:09+00:00",
+  "col": "g",
+  "sum": "Antoine G says AI impression share is a band to watch, not a target. Google shows it as a 20-point range for query groups, not for single queries.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AndellDam/status/2127793003091685521",
+  "name": "Damien Andell",
+  "sub": "AndellDam",
+  "avatar": "https://pbs.twimg.com/profile_images/1786292725005873152/GuGN2FmX_bigger.jpg",
+  "text": "Here's some additional information about the Favorites documentation: developers.google.com/search/docs/ap…\n\nThis combines the \"Follow\" badge for \"Search Profile\" and the \"Preferred Source\" badge for Top Stories.\n\nThe issue I'm seeing is that the two are on two different types of Favorites",
+  "img": null,
+  "likes": 2,
+  "replies": 0,
+  "ts": "2026-12-01T15:52:39+00:00",
+  "col": "g",
+  "sum": "Andell Dam reads the new Favorites docs: Favorites combines the Follow badge for Search Profiles and the Preferred Source badge for Top Stories. He sees an issue, since the two are different types of Favorites.",
   "themes": [
    "creators"
   ]
@@ -119,6 +253,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/CKergaravat/status/2127785706256826715",
+  "name": "Charles Kergaravat",
+  "sub": "CKergaravat",
+  "avatar": "https://pbs.twimg.com/profile_images/1534875909362155521/z1S4bpn__bigger.jpg",
+  "text": ".@Google now shows clicks and click-through rates from Search AI features, including AI Overviews and AI Mode, in Search Console. Among sites with daily impressions there, half see a higher CTR than from Search overall.\nblog.google/products-and-p…",
+  "img": null,
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-01T15:23:39+00:00",
+  "col": "g",
+  "sum": "Google says that among sites with daily impressions in its AI features, half see a higher CTR there than from Search overall, Charles Kergaravat notes.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/harpreetchatha_/status/2127785405126996294",
   "name": "Harpreet",
   "sub": "harpreetchatha_",
@@ -132,6 +283,23 @@
   "sum": "Harpreet Chatha warns that AI CTR in GSC will look worse than it is. For many brands, LLM prompt trackers that scrape Google inflate the AI impressions.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/DKemeridou/status/2127784619416166577",
+  "name": "Despoina | Book Marketing Designer",
+  "sub": "DKemeridou",
+  "avatar": "https://pbs.twimg.com/profile_images/1253826532503621632/-6-RfRyN_bigger.jpg",
+  "text": "I set up a Google Search profile a few hours ago, and searching my name now brings up a knowledge panel with my photo, a description of what I write and what I design, and all my books laid out with their covers. I claimed it the moment I saw it, and I'm waiting on the",
+  "img": "https://pbs.twimg.com/media/HYdo0ZVXIAArLIS.jpg",
+  "likes": 5,
+  "replies": 1,
+  "ts": "2026-12-01T15:19:20+00:00",
+  "col": "g",
+  "sum": "Despoina Kemeridou claimed a Google Search profile. A few hours later, a search for her name showed a knowledge panel with her photo, a description and her books.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -153,6 +321,72 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/daniel-foley-assertive_google-search-console-is-rolling-out-data-share-7533548522386702336-zvQ5/",
+  "name": "Daniel Foley Carter",
+  "sub": "SEO Specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHL2hzT1ZhL2Q/profile-displayphoto-scale_400_400/B4EaHxp6.8IkAg-/0/1795055662302?e=2147483647&v=beta&t=Aux7-zMiX3Rr8J1qrqfa5vwUFNTRnLiAHpx-Ht2lIxw",
+  "text": "Google Search Console is rolling out data for AI query groups and impression share, AI Clicks and CTR, Generative AI reporting for platform properties, and Unified overview with property groups.\n\nThis means SEOs will get a clearer view of what queries in generative results are actually generating clicks to your properties be it website or social profiles.\n\nHopefully they make this data available over their API.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHX5AYwu0pZsg/feedshare-shrink_800/B4EaIyKda1IkAk-/0/1796137932746?e=2147483647&v=beta&t=R6J-Q6VO16aN3ygWc-E24LI3c6yjFIHY8uBaPbQXvWw",
+  "ts": "2026-12-01T15:12:14.300000+00:00",
+  "col": "g",
+  "sum": "Daniel Foley Carter says the new GSC reports show which AI queries bring clicks to a website or a social profile. He hopes Google adds the data to the API.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/nico_lrx/status/2127781285452013762",
+  "name": "Nicolas Le Roux",
+  "sub": "nico_lrx",
+  "avatar": "https://pbs.twimg.com/profile_images/1616077019120558083/aR9V7OPL_bigger.jpg",
+  "text": "Google @googlesearchc just added AI clicks and CTR to Search Console + the query groups that put you in AI Overviews & AI Mode.\n\nThat's a bottom-of-funnel content playbook you can finally measure! \n\nAI queries are long and unique, so Google bundles them into query groups. You'll",
+  "img": "https://pbs.twimg.com/media/HYdlicOWEAAQtm4.jpg",
+  "likes": 2,
+  "replies": 0,
+  "ts": "2026-12-01T15:06:05+00:00",
+  "col": "g",
+  "sum": "Nicolas Le Roux notes that AI queries are long and unique, so Google bundles them into query groups. He sees this as a way to measure bottom-of-funnel content.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/ZDNET/status/2127779851134288146",
+  "name": "ZDNET",
+  "sub": "ZDNET",
+  "avatar": "https://pbs.twimg.com/profile_images/1559907818353868811/aipjSKiD_bigger.jpg",
+  "text": "Google's new 'Favorites' lets you control your Search, News, and Discover sources - ZDNET zdnet.com/innovation/goo…",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-01T15:00:23+00:00",
+  "col": "g",
+  "sum": "ZDNET explains Google's new Favorites, which lets users pick the sources they want to see more of in Search, News and Discover.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AndellDam/status/2127779557545566640",
+  "name": "Damien Andell",
+  "sub": "AndellDam",
+  "avatar": "https://pbs.twimg.com/profile_images/1786292725005873152/GuGN2FmX_bigger.jpg",
+  "text": "Google has changed its \"Badge Search Profile\" page:\n\n\"Follow your Search profile\" is now \"Add your Search Profile to their favorites.\"\n\nIt has also changed the sentence: Linked content (Instagram, TikTok, YouTube, X, Facebook, website) is more likely to appear on Discover and in",
+  "img": "https://pbs.twimg.com/media/HYdjjR1W0AAkHgq.png",
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-01T14:59:13+00:00",
+  "col": "g",
+  "sum": "Google changed its Search Profile badge page: 'Follow your Search profile' now reads 'Add your Search Profile to their favorites,' Andell Dam found.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7533542496010883072-JbiD/",
   "name": "Adriaan Dekker",
   "sub": "Google Ads specialist, Dertien11",
@@ -164,6 +398,36 @@
   "sum": "Google Ads featured actions put a Call or Request demo bar on your landing page after a click on a Search ad in the Google app. Google picks the action for each visitor.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marie-haynes_new-from-google-favorites-they-are-combining-share-7533541341272682498-q0Sr/",
+  "name": "Marie Haynes",
+  "sub": "Marie Haynes Consulting",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHq6Ewa6-N8Uw/profile-displayphoto-scale_400_400/B4EZi6dOIwHoAg-/0/1755474880414?e=2147483647&v=beta&t=5KxMc537diJjCbU3BWcOKXHQUVW-b2Iq4WxTR8bKANY",
+  "text": "New from Google: Favorites.\n\nThey are combining Preferred Sources and Follows in Discover into a new feature called Favorites.\n\n\"A Favorite button for your website allows your visitors to indicate they want to see more of your content in Google Search. Within AI Mode and AI Overviews, this means your site's content is more likely to appear as a supporting link and be highlighted with a \"Favorite\" badge, for those who have favorited you.\"\n\nFavorites can appear in Top Stories, AI Mode and AI Overviews in all languages and locales. \nHere are instructions on how to implement it:\n\nhttps://lnkd.in/gRe5G_hD\n\nThey suggest you add a JavaScript code that's on that page - same as we did for Preferred Sources but there are other methods as well.\n\nActually - it looks to me like this is the same javascript as the preferred source button so you may not need to make any changes if you've already implemented preferred sources. (I'll report back if I find differently - or if you know, please leave a comment.)",
+  "img": null,
+  "ts": "2026-12-01T14:43:42.189000+00:00",
+  "col": "g",
+  "sum": "Marie Haynes explains Favorites. Google says favorited sites are more likely to show as a supporting link in AI Mode and AIOs, with a 'Favorite' badge. She thinks the JavaScript is the same as the Preferred Sources button.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simonlesser_yesterdays-leak-that-google-search-is-transforming-share-7533540781328961537-hAiO/",
+  "name": "Simon Lesser",
+  "sub": "Chief Product Officer, Semify",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQEHMEw8RpcOJA/profile-displayphoto-scale_400_400/B56ZqnM1cGJYAk-/0/1763741752136?e=2147483647&v=beta&t=-V-Ht8Xc0eAXX-r9UmD693HX1frTIs-GhVkhnokr8Zk",
+  "text": "Yesterday's leak that Google Search is transforming into a \"personal knowledge agent\" is a potential bombshell. I've got questions.\n\nGoogle has been personalizing search results for ~15 years. Each time Google talks about increasing personalization in SERPs, SEOs freak out, but upon release we discover the effects of personalization are typically muted.\n\nWhy? If Google wanted to personalize SERPs more than they do currently, they wouldn't need LLMs to do so. They already have volumes of data on all of us. I often wonder if they've declined to personalize SERPs more for quality reasons.\n\nSo what makes this time different? In Google Search Chief Liz Reid's leaked document, we can see their plans go far beyond simply personalizing the SERP:\n\n\"We will fundamentally shift the perception of Google Search as something that now can help you with your more personal questions about life. Search will get better the more you use it... Knowing isn't enough, ...we will save you time and effort by taking action for you.\"\n\nIf implemented, this would fundamentally change SERPs and the concept of search. \n\nSEOs face a reporting problem. You tell a client or stakeholder they're ranking fourth for a keyword. They search for it themselves and see something completely different.\n\nThat already happens, of course, but deeper personalization would make those mismatches far more common. The position your tool reports could become less and less representative of what your client's prospective customers actually see.\n\nMeanwhile, the UK's Competition and Markets Authority (CMA) requires Google to use objective, non-discriminatory ranking criteria and provide greater transparency. How will Google demonstrate fair ranking as results become more personalized?\n\nWe've already seen the effects of the CMA, with Google now starting to include clicks in Google Search Console's Generative AI Report.\n\nI don't see how Google implements this in a CMA-compliant way. But as with all regulation, we have to wonder: will it actually have teeth?",
+  "img": null,
+  "ts": "2026-12-01T14:41:28.688000+00:00",
+  "col": "s",
+  "sum": "Simon Lesser questions the leaked plan to make Google Search a 'personal knowledge agent.' Past personalization in Google had muted effects, he says, but Liz Reid's document goes much further than personalized results.",
+  "themes": [
+   "aimode"
   ]
  },
  {
@@ -184,6 +448,24 @@
   ]
  },
  {
+  "kind": "x",
+  "url": "https://x.com/mbermawy/status/2127773039550980339",
+  "name": "Mostafa ElBermawy",
+  "sub": "mbermawy",
+  "avatar": "https://pbs.twimg.com/profile_images/1532642951247147009/In6WDs9Y_bigger.jpg",
+  "text": "Finally! Google just added AI search clicks to Search Console. This is a major ship from @googlesearchc  team - actively closing the gap between probabilistic AEO visibility data and deterministic click and impressions data, at least for Google surfaces; AI Mode, AOV  and Gemini",
+  "img": "https://pbs.twimg.com/media/HYdeTYpXYAIhcnU.jpg",
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-01T14:33:19+00:00",
+  "col": "g",
+  "sum": "Mostafa ElBermawy says the new GSC data closes part of the gap between estimated AI visibility data and real click and impression data, at least for Google's own AI surfaces.",
+  "themes": [
+   "gsc-ai",
+   "tracking"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/marie-haynes_google-published-a-new-blog-post-by-danny-share-7533538390785294336-2I-_/",
   "name": "Marie Haynes",
@@ -197,6 +479,21 @@
   "themes": [
    "content",
    "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/swilsonbeales_and-another-update-from-google-this-time-share-7533537949401980928-LTsV/",
+  "name": "Steven Wilson-Beales",
+  "sub": "SEO and AI visibility consultant for publishers",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGZg9uVJ2tNjA/profile-displayphoto-scale_400_400/B4EaE_7FVPGUAo-/0/1792073816305?e=2147483647&v=beta&t=MixET2M9kL9IB99AKVFK9ti3j9ON5wYw2LIWE4hkewc",
+  "text": "And another update from Google. This time Google's new 'Favorites' feature could make audience retention an increasingly important part of SEO and AI visibility strategies.\n\nFor publishers and brands, encouraging audiences to favourite their website could help secure greater visibility across Search, Discover and Google's AI experiences.\n\nhttps://lnkd.in/eJm5igmq",
+  "img": null,
+  "ts": "2026-12-01T14:30:13.504000+00:00",
+  "col": "g",
+  "sum": "Steven Wilson-Beales thinks Favorites could make audience retention a bigger part of SEO and AI visibility for publishers and brands.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -261,6 +558,23 @@
   "ts": "2026-12-01T14:13:11+00:00",
   "col": "g",
   "sum": "Google changed its guide to optimizing for generative AI features. It replaced a warning about third-party tools with step-by-step GSC instructions for AIOs and AI Mode.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/pedrodias/status/2127767908533117124",
+  "name": "Pedro Dias",
+  "sub": "pedrodias",
+  "avatar": "https://pbs.twimg.com/profile_images/2072336884513026048/Kd55S2ob_bigger.jpg",
+  "text": "New GSC video:\nSearch Console generative AI performance reports and insights",
+  "img": "https://pbs.twimg.com/media/HYdZi_tWkAALI7I.jpg",
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-01T14:12:56+00:00",
+  "col": "g",
+  "sum": "Pedro Dias shares a new video on the Search Console generative AI performance reports and insights.",
   "themes": [
    "gsc-ai"
   ]
@@ -347,6 +661,54 @@
   "themes": [
    "gsc-ai",
    "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127761140549812321",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "It’s live! \n\nAI search clicks, CTR, query groups and more in GSC!",
+  "img": "https://pbs.twimg.com/media/HYdTeuLW8AApdnx.jpg",
+  "likes": 104,
+  "replies": 14,
+  "ts": "2026-12-01T13:46:02+00:00",
+  "col": "g",
+  "sum": "Lily Ray confirms that AI search clicks, CTR and query groups are now live in GSC, with a screenshot.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2127761001449750689",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Property groups to combine web, social, and video properties. Coming soon to a GSC near you :)",
+  "img": "https://pbs.twimg.com/media/HYdTUgkWQAAEKAD.png",
+  "likes": 5,
+  "replies": 3,
+  "ts": "2026-12-01T13:45:29+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe shows property groups in GSC, which combine web, social and video properties. They are coming soon.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google Merges Preferred Sources & Discover Follows Into Favorites",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-01T13:45:25+00:00",
+  "col": "b",
+  "sum": "Matt G. Southern reports that Google merged Preferred Sources in Search and Follows in Discover into one feature, Favorites.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -469,6 +831,49 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/google-search-console-ai-overviews-ai-mode-clicks/599547/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google Search Console Now Shows Clicks From AI Overviews & AI Mode",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-01T13:30:18+00:00",
+  "col": "b",
+  "sum": "Matt G. Southern reports that Search Console now breaks out clicks and CTR from AIOs and AI Mode, with AI query groups and an AI impression share figure coming.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+  "name": "Google Search Central",
+  "sub": "developers.google.com",
+  "title": "Deeper insights into your Search generative AI and property group performance in Search Console",
+  "logo": "https://www.google.com/s2/favicons?domain=developers.google.com&sz=128",
+  "ts": "2026-12-01T13:30:00+00:00",
+  "col": "g",
+  "sum": "Google announced four Search Console updates: AI query groups with impression share, clicks and CTR in the generative AI reports, AI reports for platform properties, and property groups. It does not show single AI queries, for privacy reasons.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Build your audience and measure performance with new Search updates",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-01T13:30:00+00:00",
+  "col": "g",
+  "sum": "Google launched Favorites across Top Stories, AI features in Search and Discover, plus new Search Console data on how sites appear in AI features. Past Preferred Sources and Discover follows become Favorites by themselves.",
+  "themes": [
+   "gsc-ai",
+   "creators"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/davidkonitzny_your-reputation-is-part-of-the-ai-answer-share-7533521694439677952-ZllP/",
   "name": "David Konitzny",
@@ -481,6 +886,23 @@
   "sum": "David Konitzny measured how often ChatGPT, AIOs and AI Mode cite review platforms from September to November 2026. Bad reviews and employee complaints are content that AI answers can pull in.",
   "themes": [
    "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/MattClark220/status/2127751293834047628",
+  "name": "Matt Clark",
+  "sub": "MattClark220",
+  "avatar": "https://pbs.twimg.com/profile_images/2080669184996806656/yQPF6_Id_bigger.jpg",
+  "text": "@Google Clark shared no click numbers, dates or chart, so it's one anecdote. The switch lives in Search Console > Settings > Search generative AI, and it doesn't touch AI training. I'm keeping clients on Include for now. ppc.land/site-exits-goo…",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-01T13:06:54+00:00",
+  "col": "g",
+  "sum": "Matt Clark notes that Cyrus Shepard's AI opt-out test is one anecdote with no shared numbers. The switch is in Search Console > Settings > Search generative AI, and it does not affect AI training.",
+  "themes": [
+   "aimode"
   ]
  },
  {
@@ -549,6 +971,24 @@
   ]
  },
  {
+  "kind": "x",
+  "url": "https://x.com/varopsco/status/2127732598801846620",
+  "name": "VarOps",
+  "sub": "varopsco",
+  "avatar": "https://pbs.twimg.com/profile_images/2080601406382202881/PRN6ITOB_bigger.jpg",
+  "text": "Google says AI Overviews send better clicks. A randomized trial found 40% fewer outside clicks when one showed, and no better ones. But that 40% is per search, not per site. The per-site number is one we can work out in Search Console.\n\nvarops.com/googles-ai-ove…",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-01T11:52:37+00:00",
+  "col": "s",
+  "sum": "VarOps points to a randomized trial that found 40% fewer outside clicks when an AIO showed. That number is per search, not per site, and VarOps notes that GSC can now give the per-site number.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/amy-lynch-24669712_google-has-until-3-december-to-show-us-our-share-7533495915643334656-qKP3/",
   "name": "Amy Lynch",
@@ -595,6 +1035,62 @@
   "sum": "The gap between a model's training data cutoff and its release has about halved in 4 years, Kevin Indig says. He compares model releases to Google's old index updates, so AEO moves in steps.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-favorites-combines-preferred-sources-and-follow-42647.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Favorites Combines Preferred Sources & Follow Features",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-01T08:33:00-05:00",
+  "col": "b",
+  "sum": "Favorites replaces Preferred Sources in Search and Follow in Discover. It does not replace the 'tailor your feed' option in Discover, Barry Schwartz notes.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-profiles-goes-global-with-insights-42648.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Profiles Goes Global With Insights",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-01T08:32:00-05:00",
+  "col": "b",
+  "sum": "Google officially announced Search Profiles worldwide. Creators with over 10,000 followers on TikTok, Instagram, YouTube or X can claim one, and new profile insights come in the next weeks.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-console-cross-property-dashboard-42649.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Console Cross Property Dashboard For Web, Social & Video",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-01T08:31:00-05:00",
+  "col": "b",
+  "sum": "Google is rolling out a GSC dashboard that shows web, social and video performance in Search in one report. Search Console builds the property groups by itself, and you cannot set how it groups them.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-console-generative-ai-data-42650.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Console Generative AI Click, Query & Impression Share Data",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-01T08:30:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz covers the new click data, query groups and AI impression share in the GSC generative AI features reports, with screenshots.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -1066,6 +1562,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/webjuice_ie/status/2127399707630547141",
+  "name": "Michal Barus",
+  "sub": "webjuice_ie",
+  "avatar": "https://pbs.twimg.com/profile_images/2091850994090934272/191WwJdu_bigger.jpg",
+  "text": "AI clicks in search console coming...\n\ngoogle might finally show clicks from ai overviews in search console\n\nnot confirmed yet\n\nuntil then do this\n\n1) filter queries where impressions went up and clicks didnt\n- those are your ai overview suspects\n\n2) google those queries yourself",
+  "img": "https://pbs.twimg.com/media/HYYKuU8WsAEzMKD.jpg",
+  "likes": 3,
+  "replies": 4,
+  "ts": "2026-11-30T13:49:50+00:00",
+  "col": "g",
+  "sum": "Before the launch, Michal Barus suggested a way to spot likely AIO queries in GSC: queries where impressions went up and clicks did not.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/jakezward/status/2127393962201886740",
   "name": "Jake Ward",
   "sub": "jakezward",
@@ -1216,6 +1729,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/seo-specialist-lois_google-finally-explained-how-ai-overviews-share-7533092836607709184-D1B3/",
+  "name": "Loïs Guillermond",
+  "sub": "GEO and AI search visibility",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHWno2sHiuOkQ/profile-displayphoto-scale_400_400/B4EaF8pXkqJsAk-/0/1793092583986?e=2147483647&v=beta&t=iP852M3MKBIjyiwfjJUnIa7myRxp639VpQlfs8jyDbs",
+  "text": "Google finally explained how AI Overviews and AI Mode pick the links they show. It's the first official playbook for getting cited in Google's AI answers. \n\nHere's what I took from it:\n- AI features run on the same core ranking and quality systems as Search. There's no separate \"GEO algorithm\" to game.\n- Your page has to be eligible for a snippet. Tight snippet controls can quietly keep you out of AI answers.\n- Don't change a page's date without substantial edits. A new date on old content isn't a refresh.\n\nThe same week, Google said AI Overviews and AI Mode will tailor answers to each user's recent searches.\n\nSo two people asking the same question can now see different sources.\n\nWhat I'd do this week:\n- Audit snippet controls on the pages you want cited\n- Check the Generative AI report in Search Console\n- Refresh content for real, not just the date\n- Track more prompts, not fewer. With personalization, one answer tells you less than ever\n\nGoogle's guide is in the first comment. | 21 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQH1miwq1gR5zw/feedshare-shrink_800/B4EaIrsBFWHoAk-/0/1796029289150?e=2147483647&v=beta&t=tjwQknLc9doG6L9YhIySAwZQa6PmDKr76qBDOCXAet4",
+  "ts": "2026-11-30T09:01:30.344000+00:00",
+  "col": "g",
+  "sum": "Loïs Guillermond sums up Google's guide on how AIOs and AI Mode pick links: they run on core ranking systems, a page must be eligible for a snippet, and a new date without real edits is not a refresh.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/stephansoroka_metas-muse-placed-53-of-ai-agent-orders-share-7533090049912074240-ESTM/",
   "name": "Stephan Soroka",
   "sub": "How to AI, On Demand Commerce",
@@ -1263,6 +1791,23 @@
   "sum": "Neil Patel's team looked at 50 companies that run Google and Meta ads. Creative changes lifted conversion rates 41%, and bidding changes lifted them 9%.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/brodieseo/status/2127152733014949898",
+  "name": "Brodie Clark",
+  "sub": "brodieseo",
+  "avatar": "https://pbs.twimg.com/profile_images/2037129177095430150/YIQ9kp1q_bigger.jpg",
+  "text": "Christmas might be coming early for SEOs this year. Click data for AI features in GSC could be weeks away.\n\nRight now, the generative AI features report in Search Console only shows impressions. Clicks are reportedly next.\n\n@rustybrick just broke the news based on an anonymous",
+  "img": "https://pbs.twimg.com/media/HYUppPIaQAAH4Yf.jpg",
+  "likes": 40,
+  "replies": 31,
+  "ts": "2026-11-29T21:28:26+00:00",
+  "col": "g",
+  "sum": "Brodie Clark reacted to the first report on Nov. 29: click data for AI features in GSC could be weeks away. Until then, the generative AI report showed only impressions.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -1414,6 +1959,21 @@
   "sum": "Simone De Palma compares how often LLM bots fetch a site with how many human visits those platforms send. He calls it the Crawl-to-Referral Ratio and builds it from CDN or server logs and utm_source referrals.",
   "themes": [
    "agents",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/dcarlbom_in-march-i-put-a-niche-affiliate-site-on-share-7532399488406065152-hJfV/",
+  "name": "Daniel Carlbom",
+  "sub": "Technical SEO and GA/GTM Specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQEWXYDtfuzJjA/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516312535260?e=2147483647&v=beta&t=VR4gQDgJ4SwBTbeVhxL6RX97TeZyTjGZCE_l5Tiw44M",
+  "text": "In March I put a niche affiliate site on a brand new domain. No budget, no bought links, no ads.\n\n12 months in Search Console: 17.7k clicks, 857k impressions. Slow for months, then it bent upwards in November.\n\nBut GSC only tells half the story.\n\nLast 30 days in PostHog:\n- DuckDuckGo: 6,554 visitors\n- Google: 6,097\n- Bing: 2,579\n- Brave: 716\n- Yahoo: 594\n\nDuckDuckGo sends more traffic than Google. Add up everything running on Bing's index (DDG, Bing, Yahoo, Ecosia, duck.ai) and it's about 9.8k visitors vs 6.1k from Google.\n\nMy guess is that Bing trusts new domains a lot faster than Google does. It doesn't seem to need years of history before it ranks you. And niche buyers probably use DDG and Brave more than we give them credit for.\n\nMost of us only look at GSC. If I'd done that here, I'd have missed more than half my search traffic.\n\nI just kept building, week after week, even when the graph was flat. Zero budget is slow, but it adds up. | 87 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGxoBy6blIubg/feedshare-shrink_800/B4EaIh1a8vI0Ak-/0/1795863982184?e=2147483647&v=beta&t=n2FNEzvsSZ7cA4mwWnc1Huaa4rBcrFRTEaIse8mfaTM",
+  "ts": "2026-11-28T11:06:23.251000+00:00",
+  "col": "s",
+  "sum": "Daniel Carlbom's new affiliate site got 6,097 Google visitors in 30 days and 6,554 from DuckDuckGo. Sites on Bing's index sent about 9.8k, so he says GSC alone would have hidden more than half of his search traffic.",
+  "themes": [
    "traffic"
   ]
  },
