@@ -1508,7 +1508,9 @@
   "ts": "2026-11-30T15:00:00+00:00",
   "col": "g",
   "sum": "Users can now keep Search Services History on and still opt out of AI model training on their future Search, Maps and Shopping activity. The setting rolls out worldwide over the coming months.",
-  "themes": []
+  "themes": [
+   "aimode"
+  ]
  },
  {
   "kind": "x",
