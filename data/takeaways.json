@@ -1,10 +1,10 @@
 {
  "items": [
+  {"theme": "gsc-ai", "text": "GSC now shows clicks and CTR from AIOs and AI Mode, plus AI query groups. Report AI clicks as a share of total clicks, not new traffic, since GSC already counted them."},
   {"theme": "core", "text": "The November core update hit AI-scaled and templated pages, such as 'alternatives' and 'X vs Y' pages with no information gain. Audit those pages on client sites before the December update."},
-  {"theme": "gsc", "text": "Click data for AIOs and AI Mode is coming to GSC, and a UK ruling sets a Dec. 3 deadline. Save each client's AI impressions now as a baseline for AI click reports."},
-  {"theme": "security", "text": "WordPress 7.1.5 fixes 18 flaws, and 7.2 ships Dec. 8 with a /random/ URL on by default. Update client sites now, and decide which ones need code to turn /random/ off."},
+  {"theme": "security", "text": "Hackers mass-exploit a critical WP Rocket flaw, and WordPress 7.2 ships Dec. 8 with /random/ on by default. Patch client sites now, and decide which ones need code to turn /random/ off."},
   {"theme": "tracking", "text": "More AI citations do not mean more referral traffic, Kevin Indig found with HubSpot data. Report citation trends over weeks, and judge AI visibility by traffic and leads."},
   {"theme": "aimode", "text": "Google plans to make Search a 'personal knowledge agent' in 2027 that knows each user's interests and acts for them. Expect results to differ per user, and track brand demand, not only rankings."},
-  {"theme": "local", "text": "Since Nov. 16, Ask Maps can call local businesses to check open times and prices. Check each local client's GBP call setting, and tell staff that their answers go back to the customer."}
+  {"theme": "creators", "text": "Google launched Search Profiles worldwide and merged Preferred Sources and Discover Follow into Favorites. Claim profiles for client authors and brands, and ask readers to add clients as a Favorite."}
  ]
 }

@@ -1,5 +1,14 @@
 [
  {
+  "id": "gsc-ai",
+  "label": "GSC AI clicks report",
+  "lines": [
+   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, plus AI query groups with impression share.",
+   "Kevin Indig notes these clicks were already in Search totals, and Search Engine Land notes that AIO and AI Mode clicks come combined.",
+   "Report each partner's AI clicks as a share of total clicks, not as new traffic, and track AI query groups by topic."
+  ]
+ },
+ {
   "id": "core",
   "label": "Core update and spam",
   "lines": [
@@ -22,7 +31,7 @@
   "label": "AI visibility tracking",
   "lines": [
    "New studies show that AI citations change fast, differ by platform, favor YouTube and Reddit, and do not always bring traffic.",
-   "Profound found YouTube in 37% of AIO answers that cite a source, and Ahrefs shows Reddit as the top source in Gemini (28.5%) and Perplexity (21.6%).",
+   "Profound found YouTube in 37% of AIO answers that cite a source, and AirOps found that ChatGPT sends about 22% of its citations to comparison pages.",
    "Report citation trends over two or three weeks, judge AI visibility by traffic and leads, and add YouTube to client plans."
   ]
  },
@@ -30,7 +39,7 @@
   "id": "content",
   "label": "Content that earns visibility",
   "lines": [
-   "Google and SEO experts say generic and templated content loses, while real expertise and original data win.",
+   "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems and reward unique, non-commodity content.",
    "In the November core update, Victoria Kurichenko's review posts gained 34% more daily clicks while her listicles lost 13%, and Lily Ray shows AI-scaled listicle sites hit hard.",
    "Check each planned post for first-hand knowledge, original data and a named expert before we write it."
   ]
@@ -39,8 +48,8 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "Ask Maps now calls local businesses for users, and a Google bug shows 'No reviews' in the local pack for some businesses that have reviews.",
-   "Whitespark found the business website in 86% of Maps Web Results across 21,000+ businesses.",
+   "Ask Maps now calls local businesses for users, and Google gives rank trackers fake results to fight AI scrapers.",
+   "Whitespark found the business website in 86% of Maps Web Results across 21,000+ businesses, and Darren Shaw says Whitespark now filters the fake results.",
    "Check each client's GBP call setting, keep websites and citations complete, and get reviews beyond Google."
   ]
  },
@@ -48,17 +57,17 @@
   "id": "security",
   "label": "WordPress and site health",
   "lines": [
-   "WordPress 7.1.5 fixes 18 flaws, and WordPress 7.2 ships Dec. 8 with a new /random/ URL that is on by default.",
-   "Rank Math had 16 flaws in 2026, and a hacked Optimizely script reached 178 organizations (Search Engine Journal).",
-   "Update core and Rank Math now, and decide before Dec. 8 which client sites need code to turn off /random/."
+   "Hackers mass-exploit a critical WP Rocket flaw, and WordPress 7.2 ships Dec. 8 with a new /random/ URL that is on by default.",
+   "The WP Rocket flaw scores CVSS 9.8 (The Hacker News), and PHP 8.2 stops getting security fixes on Dec. 31.",
+   "Patch WP Rocket and Rank Math now, move sites off PHP 8.2, and decide before Dec. 8 which sites need code to turn off /random/."
   ]
  },
  {
   "id": "aimode",
   "label": "AI Mode inside Search",
   "lines": [
-   "Google plans to turn Search into a 'personal knowledge agent' in 2027, and AI Mode now asks multiple-choice follow-ups and takes several images at once.",
-   "Business Insider reported the plan from an internal Liz Reid document, and Google still tests removing AI Mode from the top navigation.",
+   "Google plans to turn Search into a 'personal knowledge agent' in 2027, and AI Mode checkout now works in Australia and India.",
+   "Business Insider reported the plan from an internal Liz Reid document, and Google tests a Discover feature that opens AI Mode from AI Summary cards.",
    "Do not opt client sites out of AI features, since organic clicks dropped in Cyrus Shepard's opt-out test."
   ]
  },
@@ -67,26 +76,26 @@
   "label": "AI traffic and attribution",
   "lines": [
    "Organic CTR keeps falling and AI answers send few clicks, but AI visitors often convert better than organic visitors.",
-   "SE Ranking says CTR for the #1 organic result fell 44% in 2026, and a Bocconi paper found ChatGPT sends a click on 5.4% of sessions vs. 31.1% for Google.",
+   "SE Ranking says CTR for the #1 organic result fell 44% in 2026, and Wix found that ChatGPT sends 93% of the AI referral traffic that online stores get.",
    "Update CTR benchmarks in forecasts, add a 'How did you hear about us?' field to client forms, and report AI leads and revenue."
   ]
  },
  {
   "id": "creators",
-  "label": "Google Search Profiles",
+  "label": "Search Profiles and Favorites",
   "lines": [
-   "Google Search Profiles are now live worldwide.",
-   "Barry Schwartz confirmed the rollout, and Lily Ray reports that Google flagged her Substack link with no way to dispute it.",
-   "Claim and complete Search Profiles for client authors, and check which links Google flags."
+   "Google officially launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button.",
+   "Barry Schwartz reported both on Dec. 1, and Andell Dam has found about 4,000 claimed profiles across some 40 million entities.",
+   "Claim and complete Search Profiles for client authors and brands, and ask readers to add clients as a Favorite."
   ]
  },
  {
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Ads, shopping results and coupon codes now show inside AI answers, and ChatGPT Business Agents now work outside the US.",
-   "Writesonic found ads in 18.94% of ChatGPT answers on Nov. 16, and ChatGPT adds 'Black Friday' to its searches only when the shopper asks (Metehan Yeşilyurt).",
-   "Audit AI Max search terms, and put Black Friday deals on the best-of and review pages that AI already finds."
+   "Ads, shopping results and checkout now show inside AI answers, and Meta's Muse placed 53% of AI agent orders in Black Friday week (Forter).",
+   "Writesonic found ads in 18.94% of ChatGPT answers on Nov. 16, and Google now labels ads that were made or edited with AI.",
+   "Audit AI Max search terms, and fix product feeds, since AI Shopping reads them (Brodie Clark)."
   ]
  },
  {
@@ -94,7 +103,7 @@
   "label": "AI agents and crawlers",
   "lines": [
    "Google, Microsoft and publishers now set new rules for AI agents and crawlers.",
-   "Google documented 12 more fetchers, Dow Jones now blocks all bots on WSJ, and AirOps data shows that 1 in 10 of the biggest sites block GPTBot.",
+   "Google documented 12 more fetchers, Dow Jones now blocks all bots on WSJ, and Jake Ward says 63.4% of web traffic now comes from bots.",
    "Check robots.txt, firewall rules and logs for the new agents, and make sure bot protection never blocks Googlebot."
   ]
  },
@@ -102,17 +111,17 @@
   "id": "gsc",
   "label": "Search Console and Google tags",
   "lines": [
-   "Click data for AIOs and AI Mode is coming to the Generative AI report in GSC, and Google updated its 404 and sitemap docs.",
-   "Barry Schwartz reported the click data from an anonymous source, and a UK CMA ruling requires Google to share AI click data by Dec. 3 (Lily Ray).",
-   "Save each client's AI impressions now as a baseline, so we can report AI clicks when the data lands."
+   "Google updated its 404 docs, added Search Status Dashboard alerts in GSC, and sent a Publisher Pulse survey through GSC.",
+   "Glenn Gabe and Barry Schwartz reported the changes, and Jonas Sickler notes that GSC reports every AIO citation as position 1.",
+   "Read average position with care on AIO queries, and treat 404s in GSC as normal."
   ]
  },
  {
   "id": "debate",
   "label": "SEO vs GEO debate",
   "lines": [
-   "Big brands say SEO is dead, but SEO experts show that AI search still runs on SEO basics.",
-   "Salesforce's CEO posted 'Goodbye SEO', while OpenAI hires a B2B SEO and AEO lead at $239k to $265k.",
+   "Big brands say SEO is dead, but SEO experts and marketing VPs now see GEO as a mix of SEO, PR, brand and product.",
+   "Salesforce's CEO posted 'Goodbye SEO', while Rankability found that 60% of 1,387 SEO job listings now mention AI search.",
    "Keep client budgets on SEO fundamentals, and skip AI schema and llms.txt add-ons that Neil Patel says Google Search ignores."
   ]
  },
@@ -120,8 +129,8 @@
   "id": "models",
   "label": "AI model and app launches",
   "lines": [
-   "Google released Gemini 4 Neon, and OpenAI is rolling out GPT-6.2 Sol in the ChatGPT Chat tab.",
-   "Neon set a day-1 usage record on Google's paid APIs (Sundar Pichai), and Claude now bundles connectors and skills as plugins.",
+   "Google released Gemini 4 Neon, OpenAI is rolling out GPT-6.2 Sol, and Claude Projects now run large jobs in parallel threads.",
+   "Neon set a day-1 usage record on Google's paid APIs (Sundar Pichai), and Vercel says 61% of Carbon's first-week spend was new to its AI Gateway.",
    "Retest saved prompts on the new models, since answers and sources change."
   ]
  }
