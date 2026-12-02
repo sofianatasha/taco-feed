@@ -1,6 +1,573 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/OpenAI/status/2128136924430991456",
+  "name": "OpenAI",
+  "sub": "OpenAI",
+  "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+  "text": "Dots are now included in Plus, Pro, Business, and Enterprise plans worldwide.\n\nYes, even for the EU, the UK, Iceland, Norway, Switzerland, and Liechtenstein.\n\nRolling out now in ChatGPT.\n\nopenai.com/index/bringing…",
+  "img": "https://pbs.twimg.com/media/HYipmHoawAAqYaN.jpg",
+  "likes": 1051,
+  "replies": 117,
+  "ts": "2026-12-02T14:39:16+00:00",
+  "col": "c",
+  "sum": "OpenAI now includes dots in Plus, Pro, Business and Enterprise plans worldwide, also in the EU and the UK. The rollout in ChatGPT starts now.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/iPullRank/status/2128134166302564551",
+  "name": "iPullRank Digital Marketing Agency",
+  "sub": "iPullRank",
+  "avatar": "https://pbs.twimg.com/profile_images/1131186632328134656/eoDXBqmV_bigger.png",
+  "text": "Google Search Console now reports clicks and click-through rate for AI Overviews and AI Mode.\n\nMike King's new article explains how those numbers are counted and why AI click-through rate will look low. A good read before the chart reaches your CMO: ipullrank.com/search-console…",
+  "img": "https://pbs.twimg.com/media/HYil6RRWoAAT6g_.jpg",
+  "likes": 0,
+  "replies": 1,
+  "ts": "2026-12-02T14:28:18+00:00",
+  "col": "s",
+  "sum": "Mike King explains how GSC counts the new AI clicks and CTR for AIOs and AI Mode. He says AI CTR will look low because of how Google counts it.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128119113855734195",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Yep, this will be different based on the type of content, the type of site, etc. E.g. If users have to get to the site to do something, CTRs will obviously be much higher... If you provide content where an AIO can answer the question, then CTRs will obviously be much lower. Also,",
+  "img": null,
+  "likes": 10,
+  "replies": 9,
+  "ts": "2026-12-02T13:28:29+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe says AI CTR depends on the type of content and site. Pages where users must act on the site get much higher CTR than content an AIO can answer.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/timsoulo/status/2128116167206146311",
+  "name": "Tim Soulo 🇺🇦",
+  "sub": "timsoulo",
+  "avatar": "https://pbs.twimg.com/profile_images/1757758819134836736/LJevsZAx_bigger.jpg",
+  "text": "AEO can't be a responsibility of a single person. It's the job of your entire marketing team.\n\nGetting your brand into AI answers requires content marketing, PR, reputation management, influencer marketing, Reddit, YouTube, and many other things (SEO included). \n\nNo single person",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128115769292558336/pu/img/OMMsVzDPj47L0O0s.jpg",
+  "likes": 8,
+  "replies": 11,
+  "ts": "2026-12-02T13:16:47+00:00",
+  "col": "s",
+  "sum": "Tim Soulo says AEO cannot sit with one person. He says AI answers depend on content, PR, reputation, influencers, Reddit, YouTube and SEO together.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128115842365763923",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Saw this earlier -> ChatGPT adds live event search, movie showtimes, and (ChatGPT) gift cards - not gift cards for other companies...\n\n\"Live event search covers concerts, sports, comedy, and theater. Users ask for events in a city or at a venue, open an event's details, and",
+  "img": null,
+  "likes": 2,
+  "replies": 5,
+  "ts": "2026-12-02T13:15:29+00:00",
+  "col": "c",
+  "sum": "ChatGPT added live event search, movie showtimes and ChatGPT gift cards. Event search covers concerts, sports, comedy and theater, Glenn Gabe notes.",
+  "themes": [
+   "models",
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128110620578881729",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Focus on ecommerce? Wondering about agent purchases? Again, USERS will dictate what's successful or not -> Stripe: AI agent orders via Link totaled just ~$20M from Black Friday to Cyber Monday (out of $40B processed)\n\n\"From Black Friday to Cyber Monday, orders placed by agents",
+  "img": "https://pbs.twimg.com/media/HYiRN7CWUAAv1cu.jpg",
+  "likes": 7,
+  "replies": 18,
+  "ts": "2026-12-02T12:54:44+00:00",
+  "col": "s",
+  "sum": "Stripe says AI agent orders through Link reached only about $20M from Black Friday to Cyber Monday, out of $40B processed. Glenn Gabe says users will decide if agent shopping works.",
+  "themes": [
+   "agents",
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-long-marketing_new-seo-data-google-is-pushing-ai-mode-hard-share-7533876025626136578-57VR/",
+  "name": "Chris Long",
+  "sub": "Co-founder, Nectiv",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEf7iyuuMOsyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1696859606064?e=2147483647&v=beta&t=aXra4UyUJSs6shwTwE7K4nEnsm7T2lck5omg5hAy4FE",
+  "text": "New SEO data: Google is pushing AI Mode hard...and it's working. AI Mode usage is up 478% and AI Overviews are the primary entry point: https://lnkd.in/erkPBdqj\n\nSo finally excited to release this data study with Similarweb. Before going into it, need to thank Sam Sheridan, Rice Tong and the whole Similarweb team. They were fantastic to work with. Also also be doing a webinar with them on December 10th at 11AM EST: https://lnkd.in/e3SyFj3W\n\nSo let's get into the data. I've long been talking about how AI Mode is going to be the default search experience. In the past 3 months, Google has made a BUNCH of changes to the point where I wondered if it isn't already the case. \n\nI approached the Similarweb team to tap their dataset to find out. Here are the findings:\n\n- AI Mode has seen strong growth in the last year. Since October 2025, it's up +478%\n- In October 2025, AI Mode accounted for about 1.8% of total Google Search. Now that's up to 6.8% of all search sessions\n- AI Overviews are by far the biggest entry point to AI Mode. 56% of AI Mode usage starts with an AI Overview. Back in January 2026, that was only 25%. \n- The growth in the past 3 months has been the strongest. AI Mode usage is up +116% since August 2026. So Google auto-expanding the AI Overviews back in August certainly seems to have had an impact on usage\n- Users are learning how to use AI Mode more. In January 2026, the average number of follow up prompts was 3.3, now it's up to 8.1\n\nSo where's this leave us? AI Mode isn't the default right now (6.8% of total search), but it's a search experience that's growing rapidly. At it's current growth rate, even conservative forecasts put it at 10% of total search by February 2027. That's assuming that Google doesn't push any new changes. \n\nOnce again, thanks to the whole Similarweb team for their awesome data + working with me. You can sign up for the webinar next week here: https://lnkd.in/e3SyFj3W",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFLlJO3nRtysg/feedshare-shrink_800/B4EaI20UWyGkAg-/0/1796216015664?e=2147483647&v=beta&t=vXHviXVOB3-QWwMMR3Co9g1s_8orW24snFBOZX0NHes",
+  "ts": "2026-12-02T12:53:37.157000+00:00",
+  "col": "g",
+  "sum": "Chris Long and Similarweb found that AI Mode use is up 478% since October 2025. AIOs are the main way users enter AI Mode.",
+  "themes": [
+   "aimode",
+   "hydrogen"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128109428515676414",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "$45B -> Sources: OpenAI is on track to burn $45B in cash in 2026, up ~80% from projections, and $40B in 2027, and expects $35B in 2026 revenue, up 16% from projection\n\n\"This projected cash burn for 2026 is roughly 80% higher than what the company projected earlier this year,",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-02T12:50:00+00:00",
+  "col": "c",
+  "sum": "OpenAI is on track to burn $45B in cash in 2026, about 80% more than it projected, Glenn Gabe shares from a report. It expects $35B in 2026 revenue.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128108813693620677",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "The new Google Favorites change is still rolling out and may be a bit buggy right now... Google confirmed it is not done rolling out - story updated at seroundtable.com/google-favorit…",
+  "img": null,
+  "likes": 5,
+  "replies": 4,
+  "ts": "2026-12-02T12:47:34+00:00",
+  "col": "g",
+  "sum": "Google confirmed that Favorites is still rolling out and may be buggy for now, Barry Schwartz reports.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128102198668075113",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google AI Mode and AI Overview click-through rates aren't bad for all - it depends on the query and content\n\nseroundtable.com/google-ai-mode…",
+  "img": null,
+  "likes": 18,
+  "replies": 4,
+  "ts": "2026-12-02T12:21:17+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz rounds up early GSC data: AI Mode and AIO CTR is not bad for every site. It depends on the query and the content.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7533867114986627072-D-C9/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads Freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Search Console now shows click data for AI Mode and AI Overviews.\n\nUntil now you only got impression data for these AI results. Now you can see the clicks too.\n\nIt covers two types:\nAI web text-based search\nAI web multimodal search, like Google Lens, Circle to Search, image uploads and Chrome's Search this image\n\nThe data goes back 16 months in the account Thomas checked.\n\nSpotted by Thomas Eccel.\n#news",
+  "img": null,
+  "ts": "2026-12-02T12:18:12.695000+00:00",
+  "col": "g",
+  "sum": "GSC AI click data covers text search and multimodal search, such as Google Lens and Circle to Search, Adriaan Dekker notes. Thomas Eccel saw data back 16 months.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2128098441309884519",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google’s AI Distillation Reports Add New Context To SERP Poisoning. via @martinibuster: hubs.li/Q04GNKyX0\n\n#seonews  #Google #SEO",
+  "img": "https://pbs.twimg.com/media/HYiGQUnW0AAfXjO.jpg",
+  "likes": 1,
+  "replies": 2,
+  "ts": "2026-12-02T12:06:21+00:00",
+  "col": "g",
+  "sum": "Roger Montti reports that Google's AI distillation reports add new context to the SERP poisoning that rank trackers see.",
+  "themes": [
+   "tracking",
+   "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/peterrota_i-thought-googles-ai-search-would-account-share-7533862086439845889-AyZM/",
+  "name": "Peter Rota",
+  "sub": "Senior Technical SEO Manager",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGohlkWHt-A3Q/profile-displayphoto-scale_400_400/B4EaGHWO.JJEAg-/0/1793272120253?e=2147483647&v=beta&t=pGcZqR-M5HX09bz9rddeGakhddjdgcgXRZLXqA61OsQ",
+  "text": "I thought Google's AI search would account for 1% or less of our organic search clicks.\n\nTurns out, it's 14%.\n\nYesterday, I finally got access to our AI Overviews and AI Mode data in GSC.\n\nFor the longest time, I thought Google was full of s*it when they said AI search sends traffic.\n\nI was expecting to see barely any traffic and super low CTRs.\n\nBut here's what our data actually showed:\n\n→ 1.2% CTR, the same as our overall Google Search CTR\n→ 14% of our total Google Search clicks\n→ 14% of our total Google Search impressions\n\nIt's worth noting that our overall Google Search CTR includes AI search, so we can't directly compare traditional search CTR to AI search CTR.\n\nRegardless, I was genuinely shocked by the data.\n\nAnd I'm not afraid to admit I was wrong.\n\nI still believe 100% that Google doesn't care about sending traffic to websites or publishers.\n\nBut I can't ignore the data just because it doesn't fit my narrative.\n\nAnyone else surprised by what they're seeing in their AI search data? | 62 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQENm48vd-VKMA/feedshare-shrink_1280/B56aI2npZTIsAI-/0/1796212692920?e=2147483647&v=beta&t=agDk6Qs4PpuAqwAufhFd6eyElOhCzj5z82vO2AARFAQ",
+  "ts": "2026-12-02T11:58:13.796000+00:00",
+  "col": "g",
+  "sum": "Peter Rota found that AIOs and AI Mode bring 14% of his site's Google clicks, at a 1.2% CTR. He expected 1% or less.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/guillermoflor_breaking-anthropics-claude-is-going-on-premises-share-7533850632521392128-pjJf/",
+  "name": "Guillermo Flor",
+  "sub": "Cofounder and Partner, GR Angel",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHpIFD5sKv9lw/profile-displayphoto-scale_400_400/B4DZyrxBQGJoAg-/0/1772408280997?e=2147483647&v=beta&t=IIxAlQS0WCwO_iVKqifaMp9UXItlKaX2zAgdJLOd4BU",
+  "text": "BREAKING: Anthropic's Claude is going on-premises for the first time.\n\nAWS will install and run Claude inside companies' own data centers. Customers supply the power and the space. Amazon runs the rest.\n\nAnnounced today at AWS re:Invent:\n- Available through AWS AI Factories and Amazon Bedrock\n- Runs on Amazon's Trainium chips or Nvidia GPUs\n- New Nitro v7 hardware isolates prompts, outputs and files, so neither AWS nor Anthropic can access them\n- Plus Claude Managed Agents for Amazon Bedrock, to run Claude agents inside a company's own AWS setup\n\nAmazon says Nitro v7 is one reason Anthropic agreed to on-prem deployment for the first time.\n\nUntil now, banks, hospitals and other regulated companies had to choose between a frontier closed model and keeping their data in-house. That trade-off just got a lot smaller.\n\nWould your company run Claude on its own servers if it could?",
+  "img": null,
+  "ts": "2026-12-02T11:12:42.969000+00:00",
+  "col": "t",
+  "sum": "Anthropic's Claude can now run on-premises for the first time through AWS AI Factories and Amazon Bedrock, Guillermo Flor reports. AWS also added Claude Managed Agents for Bedrock.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/screamingfrog/status/2128078954070507644",
+  "name": "Screaming Frog",
+  "sub": "screamingfrog",
+  "avatar": "https://pbs.twimg.com/profile_images/2008109626286350336/rJYgkcsR_bigger.jpg",
+  "text": "How To Connect The @screamingfrog SEO Spider MCP To Claude & ChatGPT Web using Cloudflare Tunnel - screamingfrog.co.uk/seo-spider/tut…",
+  "img": "https://pbs.twimg.com/media/HYh0cGWXcAAobQU.jpg",
+  "likes": 29,
+  "replies": 3,
+  "ts": "2026-12-02T10:48:55+00:00",
+  "col": "t",
+  "sum": "Screaming Frog published a guide to connect the SEO Spider MCP to the web versions of Claude and ChatGPT through a Cloudflare Tunnel.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jdguerrerovasquez_since-yesterday-google-search-console-shows-share-7533842414151688192-nLXs/",
+  "name": "Jairo Guerrero",
+  "sub": "Technical SEO, Co-founder of Organic Hackers",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHZ7lCcC784HA/profile-displayphoto-shrink_400_400/B4EZTgdBGVGgAg-/0/1738932491057?e=2147483647&v=beta&t=Yn92VkI5qS2hKjr7ibvlOOa7qGlVpX3N10ty9FmwRAU",
+  "text": "Since yesterday, Google Search Console shows click data from AI responses. Many cases I manage were on a 2%CTR, in some cases the regular search CTR was even lower 😅 \n\nWhat is your experience so far, is your click data higher or lower than expected?",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHI-u9JuJ4p7g/feedshare-shrink_800/B4EaI2VwHFJwAg-/0/1796208002788?e=2147483647&v=beta&t=K0xQgs4MvXSqmPqEefZOc1I_xn4lZ_p1-omjACrxUS4",
+  "ts": "2026-12-02T10:40:03.557000+00:00",
+  "col": "g",
+  "sum": "Jairo Guerrero sees about 2% CTR from AI features on many sites he manages in GSC. On some sites, regular search CTR is even lower.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kevinindig_where-ai-agents-get-stuck-on-your-site-ugcPost-7533782961146691584-4T94/",
+  "name": "Kevin Indig",
+  "sub": "Growth Advisor",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQH0W3jJfrJmjg/profile-displayphoto-shrink_400_400/B4EZOTOTj8HkAk-/0/1733341823286?e=2147483647&v=beta&t=IDdleMo-nAqe1J2FVY2Xa5NdoiL7zfPvugowmlLIj1M",
+  "text": "A public price doesn’t guarantee AI will use it. We measured how often it looked elsewhere. | 14 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E1FAQGHno1jfwsctw/feedshare-document-cover-images_480/B4EaI1fdLFIIBA-/0/1796193772484?e=2147483647&v=beta&t=WjPm0st2a2hiMdClN2HPV942eqkjOoyILGr_fWM884I\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQGHno1jfwsctw/feedshare-document-cover-images_480/B4EaI1fdLFIIBA-/1/1796193772484?e=2147483647&v=beta&t=uAzr_8e9_4ebjWKPAdY3aCGlI1GXpIlmzT-EdhIc9bA\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQGHno1jfwsctw/feedshare-document-cover-images_480/B4EaI1fdLFIIBA-/2/1796193772484?e=2147483647&v=beta&t=6V457zhNBGDZv_HeGBWeYoDBFRxoNgomkxO_JAhVpog\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7533782961146691584\",\"height\":492,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-02T06:43:48.856000+00:00",
+  "col": "s",
+  "sum": "Kevin Indig measured how often AI agents look elsewhere for a price that a site already shows in public. A public price does not guarantee that AI uses it.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kiko-luque-analitica_googleads-ga4-analiticadigital-share-7533761912996716544-VPEF/",
+  "name": "Kiko Luque",
+  "sub": "Analytics, Measurement, CRO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQG-gXRCdItaaQ/profile-displayphoto-scale_400_400/B4DaIxS_uxGQAk-/0/1796123393730?e=2147483647&v=beta&t=iA9KftMtzxxoqSZ-eOp_I9tS_7-L_Uht-KRc3QeJIM8",
+  "text": "Ojo a este correo que acaba de enviar Google Analytics, porque a los que trabajen con Google Ads les interesa bastante.\n\nA partir del 1 de febrero de 2027, Google Ads podrá utilizar las direcciones IP que recoge GA4 para mejorar la medición y la personalización de anuncios, siempre que ambas plataformas estén vinculadas y se respeten los ajustes de consentimiento. Diría que es un dato mas para las conversiones mejoradas...\n\nHasta ahora, Analytics utilizaba la IP para saber desde dónde nos visitaba un usuario y después la descartaba.\n\nAhora Google Ads podrá aprovechar también esa señal.\n\n¿Y esto cómo puede afectar a las campañas?\n\nImagina que tienes un ecommerce y parte de las ventas que generan tus campañas no se están atribuyendo correctamente. Con el match de ip esto podría cambiar.\n\nPues bien se ve que ahora Google tendrá una señal adicional para intentar mejorar esa medición.\n\nY si medimos mejor, tendremos potencialmente más opciones de optimizar mejor.\n\nNo esperemos que el 1 de febrero bajen los CPA y se disparen los ROAS. Pero habrá que estar pendientes de cómo evoluciona esto.\n\nDesde el punto de vista de la medición, yo aprovecharía para revisar tres cosas:\n\n✔️ La implementación de Consent Mode v2.\n\n✔️ La información sobre privacidad que estamos ofreciendo a los usuarios. La IP en España al menos es considerada dato personal.\n\n✔️ El tratamiento de las direcciones IP si trabajamos con GTM Server Side.\n\nSobre este último punto, Google confirma que podremos seguir ocultando o truncando las IP desde nuestras implementaciones server-side.\n\nPersonalmente, tengo bastante curiosidad por ver el impacto real que tendrá este cambio.\n\nLo que está claro es que, por muy bien que se gestionen unas campañas, si los datos con los que trabajan no son buenos, estamos limitando su potencial desde el principio.\n\n#googleads #ga4 #analiticadigital #ppc #serverside #consentmode",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQEzZTEq5lH1xw/feedshare-shrink_800/B4DaI1MiXCHcAg-/0/1796188809171?e=2147483647&v=beta&t=HRCxCDGSSNgNdbD2w_KJteBmBZRJ0KvWfeLP1k9tKG0",
+  "ts": "2026-12-02T05:20:10.586000+00:00",
+  "col": "g",
+  "sum": "From Feb. 1, 2027, Google Ads can use the IP addresses that GA4 collects to improve measurement and ad personalization when the accounts are linked and consent allows, Kiko Luque reports.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127931248639185337",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "I've now found two full blown \"GEO spam\" subdomains on b2b SaaS sites. The next frontier.",
+  "img": null,
+  "likes": 32,
+  "replies": 24,
+  "ts": "2026-12-02T01:01:59+00:00",
+  "col": "s",
+  "sum": "Lily Ray has now found two full 'GEO spam' subdomains on B2B SaaS sites. She calls it the next frontier of spam.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/OpenAI/status/2127922309256388620",
+  "name": "OpenAI",
+  "sub": "OpenAI",
+  "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+  "text": "GPT-6.2 Cyber is our new model with unprecedented cybersecurity capabilities and more efficient token use. \n\nTo help security teams put those capabilities to work, we're funding up to $25 million in AWS credits for cyber use cases in essential-services sectors, as part of our",
+  "img": null,
+  "likes": 2358,
+  "replies": 155,
+  "ts": "2026-12-02T00:26:28+00:00",
+  "col": "c",
+  "sum": "OpenAI released GPT-6.2 Cyber, a model for cybersecurity work with more efficient token use. It funds up to $25M in AWS credits for cyber work in essential services.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2127874692610449691",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google AI CTR Was Less Than Half Of Web CTR In 10-Site Check. via @MattGSouthern: hubs.li/Q04GKzRP0\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HYe6wbLX0AAxqKE.jpg",
+  "likes": 9,
+  "replies": 3,
+  "ts": "2026-12-01T21:17:15+00:00",
+  "col": "g",
+  "sum": "Matt G. Southern reports that Google AI CTR was less than half of web CTR in a check of 10 sites.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/timsoulo/status/2127874390859686258",
+  "name": "Tim Soulo 🇺🇦",
+  "sub": "timsoulo",
+  "avatar": "https://pbs.twimg.com/profile_images/1757758819134836736/LJevsZAx_bigger.jpg",
+  "text": "Still think SEO and AEO have nothing in common? \n\nThen explain this amusing correlation between a website's organic traffic drop and the downfall of their citations in ChatGPT (as seen in @Ahrefs Brand Radar).\n\nh/t @lilyraynyc for the screenshots. \n\n(I have no idea what the",
+  "img": "https://pbs.twimg.com/media/HYe6evAXQAERNct.jpg",
+  "likes": 39,
+  "replies": 18,
+  "ts": "2026-12-01T21:16:03+00:00",
+  "col": "s",
+  "sum": "Tim Soulo shows a site whose organic traffic drop matches a drop in its ChatGPT citations in Ahrefs Brand Radar. He uses it to argue that SEO and AEO are linked.",
+  "themes": [
+   "tracking",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/larslofgren_well-hot-damn-we-have-clicks-in-gsc-now-share-7533637433402372097-Fom8/",
+  "name": "Lars Lofgren",
+  "sub": "Fractional B2B CMO and Enterprise SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQHhnHOdc2BRrQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1716317795674?e=2147483647&v=beta&t=8SRXIw3SHZBF2r9nbdOIoW5pqBuNpRrfDs1vAd7pQtA",
+  "text": "Well hot damn, we have clicks in GSC now. NEVER thought that Google would actually release this. But here we are. So what's the volume look like on some major sites?\n\nClient 1: About 10% of Google clicks are Google's \"Generative AI\". A lot higher than I expected to be honest. Biggest surprise is that this client has on okay brand with a huge SEO blog. I thought the GEO clicks would be terrible since it's so informational heavy. Less clicks than classic SEO but still a good amount. Lower CTR too but the SEO click volume is material to this company.\n\nClient 2: 2.5% are Google GEO clicks. Massive brand and site, SEO has been underinvested here. And it shows. Much smaller footprint even though it's a bigger site and in a bigger category. Much better CTR but the small footprint really holds the site back for SEO/GEO.\n\nSeems like my assumptions were backwards. SaaS sites with built out blogs (even informational posts) can still grab a solid amount of traffic.\n\nLooks like SEO still matters.",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHzgDiAUqANhg/feedshare-shrink_800/B56aIzbUtDHMAk-/0/1796159131229?e=2147483647&v=beta&t=tvxARgkCAThlHKxeC4rnlyLPbeo0gahFnNeP6fMdr5E",
+  "ts": "2026-12-01T21:05:32.338000+00:00",
+  "col": "g",
+  "sum": "Lars Lofgren sees about 10% of Google clicks from AI features on one SaaS site with a large blog, and 2.5% on a big brand with less SEO work.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/MordyOberstein/status/2127868073105334613",
+  "name": "Mordy Oberstein",
+  "sub": "MordyOberstein",
+  "avatar": "https://pbs.twimg.com/profile_images/1823356809962233856/ZSedLx-q_bigger.jpg",
+  "text": "Prediction. We’re gonna find that certain sites get some amazing clicks from AI and others not - there is a lot that goes into that. Sites that deal with deep medical issues are gonna get the click regardless vs a sports site - that’s not new (also my case is just a categorical",
+  "img": null,
+  "likes": 6,
+  "replies": 6,
+  "ts": "2026-12-01T20:50:57+00:00",
+  "col": "g",
+  "sum": "Mordy Oberstein predicts that some sites will get strong clicks from AI features and others will not. He expects deep medical content to keep the click more than sports content.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2127863556154786207",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "Click data is there now. (The query groups data is not coming today.)\n\nHonestly I thought the CTR would be worse.",
+  "img": "https://pbs.twimg.com/media/HYeHcIGW4AAKVF4.jpg",
+  "likes": 16,
+  "replies": 7,
+  "ts": "2026-12-01T20:33:00+00:00",
+  "col": "g",
+  "sum": "Marie Haynes confirms the AI click data is live in GSC, but the query groups data did not come on day one. She expected the CTR to be worse.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127852210906333683",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Some of these Generative AI CTRs are so exciting until you look at the clicks 🤣",
+  "img": "https://pbs.twimg.com/media/HYemOrXXgAAZcHY.png",
+  "likes": 34,
+  "replies": 11,
+  "ts": "2026-12-01T19:47:55+00:00",
+  "col": "g",
+  "sum": "Lily Ray notes that some Generative AI CTRs in GSC look high until you see how few clicks sit behind them.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2127849480821022781",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search Console AI vs Web CTR - which is higher?",
+  "img": null,
+  "likes": 15,
+  "replies": 22,
+  "ts": "2026-12-01T19:37:04+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz collects screenshots from SEOs to compare AI CTR with web CTR in GSC.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/CyrusShepard/status/2127842664238235894",
+  "name": "Cyrus SEO",
+  "sub": "CyrusShepard",
+  "avatar": "https://pbs.twimg.com/profile_images/2107302110866063360/UmdziLzu_bigger.jpg",
+  "text": "We opted a small website *out* of Google's AI Features for 4 weeks\n\nWe estimated clicks from Google AI answers generated a 0.9% CTR\n\nActual results, based on new AI click data in Search Console = 0.7%. Your individual mileage will vary.",
+  "img": "https://pbs.twimg.com/media/HYec9deWsAA4hUT.jpg",
+  "likes": 25,
+  "replies": 22,
+  "ts": "2026-12-01T19:09:59+00:00",
+  "col": "g",
+  "sum": "Cyrus Shepard opted a small site out of Google's AI features for 4 weeks. He estimated a 0.9% CTR from AI answers, and the new GSC data shows 0.7%.",
+  "themes": [
+   "gsc-ai",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schwartze_google-launched-clicks-in-gsc-for-generative-share-7533605214033960960-pnHk/",
+  "name": "Eli Schwartz",
+  "sub": "Author of Product-Led SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQETrv47KB328w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516270641283?e=2147483647&v=beta&t=vzX1o8GuZBaqCE8VEu7lgWw_jAV6T2cO2mxZylobYbY",
+  "text": "Google launched clicks in GSC for generative AI and backfilled to May.\n\nFirst insights:\n👉 Homepages have lower CTR, which makes sense considering that users potentially had their questions answered without clicking\n\n👉 Some internal non-brand pages have substantial CTR, which aligns with Google saying that AI Overviews sends more clicks\n\n👉 For some of the sites I track, mobile had higher CTR, which is the opposite of traditional search\n\n👉 Clicks trend with impressions without any alligators \n\nWhat are you seeing so far?\n\nThank you, Daniel Waisberg and John Mueller, for shipping this!\n\nWhile seeing the clicks are great, don't forget that SEO still matters EVEN when no one clicks. https://lnkd.in/eVdPNHjF | 88 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHX_fR7bUaXpg/feedshare-shrink_800/B4DaIy.BSlJ8Ag-/0/1796151449498?e=2147483647&v=beta&t=79PF5v8GW7XOJ3u9EG6ASjnhbDgr3t_UVGcqDqnzu74",
+  "ts": "2026-12-01T18:57:30.642000+00:00",
+  "col": "g",
+  "sum": "Eli Schwartz shares first GSC AI click insights: homepages get lower CTR, some non-brand pages get strong CTR, and mobile CTR is higher on some sites. The data goes back to May.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127830038213005768",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "I went through the new Generative AI features report in Search Console across 30+ sites so far. \n\nHere are some early CTR patterns based on page type:\n\nHighest CTR from AI features:\n(Typically, the things that still require action to be taken on the website)\n- Giveaways &",
+  "img": null,
+  "likes": 131,
+  "replies": 23,
+  "ts": "2026-12-01T18:19:48+00:00",
+  "col": "g",
+  "sum": "Lily Ray checked the new GSC AI report on 30+ sites. Pages that need an action on the site, such as giveaways, get the highest CTR from AI features.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127823066835427745",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "In addition to providing click and CTR data for AI features in GSC, Google's @dannysullivan wrote a new blog post about how to earn visibility in AI Search. \n\n(Looks like Google is starting to do a lot more to better communicate and provide transparency around the impact of its",
+  "img": null,
+  "likes": 120,
+  "replies": 6,
+  "ts": "2026-12-01T17:52:06+00:00",
+  "col": "g",
+  "sum": "Lily Ray notes that Google shipped AI click data in GSC and a Danny Sullivan post on AI search visibility on the same day. She sees Google sharing more about the impact of its AI features.",
+  "themes": [
+   "content",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/thomaspeham_i-didnt-think-id-write-this-in-2026-in-share-7533588280534069248-hxSo/",
+  "name": "Thomas Peham",
+  "sub": "CEO and Co-Founder, OtterlyAI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQESUiAYPKT_TQ/profile-displayphoto-scale_400_400/B4DZy1jKGuHEAg-/0/1772572419028?e=2147483647&v=beta&t=AhLGEMd-DYaLsPttJQeVrTFR-9tuvfvGhvsMFcWxhB0",
+  "text": "I didn't think I'd write this in 2026.\n\nIn November, ChatGPT brought us more paying customers than Google Organic.\n \nNot traffic. Customers.\n\n👉 We got more paid customers from ChatGPT (24%) than Google Organic (18%) (self-reported attribution)\n\nTwo more numbers from the same month:\n\n1️⃣ We got more referral clicks from ChatGPT (1,3k) than from AI Overviews and AI Mode (1,1k)\n\n2️⃣ ChatGPT also has a higher CTR (0.68%) than Google AI Mode/AI Overviews (0.2%).\n\nTo be fair: we sell AI search analytics, so our buyers live in ChatGPT more than most.\nBut tbh, I was surprise how rapidly ChatGPT (and Claude) are growing.\n\nWant to check your own numbers?\n\nStep 1: Implement self-reported attribution\nStep 2: Measure referral traffic\nStep 3: Optimize with OtterlyAI :)\n\nWhen does ChatGPT overtake Google Organic for your business: already happened, 2027, or never? | 75 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHQfXYf4YimjQ/feedshare-image-high-res/B4DaIyunfMJ0AQ-/0/1796147411279?e=2147483647&v=beta&t=fr76O6BE8W0uTSkzoDq1e88wGj0tB89iwedABFu9M0k",
+  "ts": "2026-12-01T17:50:13.381000+00:00",
+  "col": "c",
+  "sum": "OtterlyAI got more paying customers from ChatGPT (24%) than from Google organic (18%) in November, Thomas Peham says. ChatGPT also sent more referral clicks than AIOs and AI Mode.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2127817266804756861",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "Heads up! If your GSC data is showing a huge drop in average ranking position starting Nov 28, this is likely due to automated scrapers and not an actual ranking change.\n\nI am seeing this across most (but not all) of the properties I monitor.\n\nIt goes away if you filter for US",
+  "img": "https://pbs.twimg.com/media/HYeGWpAWEAAkeeh.jpg",
+  "likes": 87,
+  "replies": 18,
+  "ts": "2026-12-01T17:29:03+00:00",
+  "col": "g",
+  "sum": "Marie Haynes sees a big drop in average position in GSC from Nov. 28 on most sites she monitors. She says automated scrapers likely cause it, not real ranking changes, and it goes away with a US filter.",
+  "themes": [
+   "core",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2127817040711094364",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "So far seeing one publisher site with some pages earning between 14-20% CTR in AI Overviews/AI Mode - the pages contain sweepstakes, giveaways, and even some breaking news\n\n(I assume the breaking news with high CTR showed up as a Top Story within AI Overviews)",
+  "img": null,
+  "likes": 25,
+  "replies": 6,
+  "ts": "2026-12-01T17:28:10+00:00",
+  "col": "g",
+  "sum": "Lily Ray sees some pages on one publisher site earn 14% to 20% CTR in AIOs and AI Mode. The pages hold sweepstakes, giveaways and breaking news.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/rustybrick/status/2127815280713773544",
   "name": "Barry Schwartz",
   "sub": "rustybrick",
@@ -14,6 +581,23 @@
   "sum": "Barry Schwartz added the new Favorites button to his site. It reads 'Add to Favorites' with a Google logo, and in his test it added a second Search Engine Roundtable URL.",
   "themes": [
    "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2127811717711253814",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "When comparing Gen-AI CTR to Web Search CTR (which combines everything), you can sure see the difference. The site below still requires users to click through for the most part, but look at the drop in CTR. First screenshot is web search, second is Gen-AI. Yikes. A few of those",
+  "img": "https://pbs.twimg.com/media/HYeBem7WIAA8m9X.png",
+  "likes": 43,
+  "replies": 19,
+  "ts": "2026-12-01T17:07:00+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe compares Gen-AI CTR with Web Search CTR for one site where users still need to click through. The AI CTR is much lower.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -874,6 +1458,21 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://developers.google.com/search/blog/2026/12/the-ai-search-conversation",
+  "name": "Google Search Central",
+  "sub": "developers.google.com",
+  "title": "How to be heard within the AI search conversation",
+  "logo": "https://www.google.com/s2/favicons?domain=developers.google.com&sz=128",
+  "ts": "2026-12-01T13:30:00+00:00",
+  "col": "g",
+  "sum": "Danny Sullivan explains how sites can earn visibility in AI search. He says AIOs and AI Mode run on Google's core ranking systems and suggests 'AI SEO' as the name.",
+  "themes": [
+   "content",
+   "debate"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/davidkonitzny_your-reputation-is-part-of-the-ai-answer-share-7533521694439677952-ZllP/",
   "name": "David Konitzny",
@@ -1112,6 +1711,22 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/ricardasmontvila_i-spent-a-couple-of-days-shopping-with-meta-share-7533431903337639938-B3F7/",
+  "name": "Ricardas Montvila",
+  "sub": "VP, Global GTM Strategy, Bazaarvoice",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEyDx9goyPwzw/profile-displayphoto-scale_400_400/B4EZ9hEqcqKIAg-/0/1784040043228?e=2147483647&v=beta&t=Pz6agtrLQ3S31jK7hU02Dt9VENOUbAff4_OA7-YtYIU",
+  "text": "I spent a couple of days shopping with Meta Muse, then asked it to show me the instructions it follows. A few things surprised me.\n\n💸 It's built to save you money\nThe first line of its shopping instructions is \"find high-quality, low-priced products.\" So if it can't see what makes your product different, it falls back on price.\n\n👀 It reads PDPs in two ways\nIt has a quick mode that just grabs the page text, and a full browser that sees the page the way you do. When it checks its top picks, it's told to use the quick mode only, because the full browser is too slow. Anything that loads in afterwards might never reach it.\n\n🖱️ It clicked on ads\nIn one run, its browser searched Bing, opened two sponsored products, and both ended up on my shortlist. Afterwards it told me it hadn't used Bing at all. That was only one run, but it raises a real question for brands: are you happy to pay for a click no person made?\n\n🔎 Bing matters more than you'd think\nWhen Muse hunts for a better deal, its instructions tell it to start on Bing Shopping.\n\n📋 Your product feed decides who gets shortlisted\nMuse searches Meta's catalogue, which is built from retailer feeds. If your feed doesn't say what the product is for or how it fits, Muse has nothing to match it on.\n\n🏷️ Brand websites get a head start\nBy default, its catalogue search favours the brand's own site.\n\n🚫 Amazon is out, unless you ask for it\n\n⭐ Ratings are wide open\nEvery product in the catalogue has a rating field, but in 225 results Muse found none filled in. That's a huge white space for whoever fills it first.\n\n🎁 Gifts flip the rules\nFor a gift, Muse is told to pick \"the version that feels special over the cheapest one.\"\n\nAll of this comes from Muse describing itself, on one account, and Meta can change the rules any time.\n\n🔗👇 | 40 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQE_q2yFYG5flg/feedshare-shrink_800/B4EaIwgZZcG8Ao-/0/1796110128974?e=2147483647&v=beta&t=HGhrOcn7sJBkgHIKaVS9NH0a-iNbbtFZTBMoit-TFJ4",
+  "ts": "2026-12-01T07:28:50.152000+00:00",
+  "col": "s",
+  "sum": "Ricardas Montvila shopped with Meta Muse and read its instructions. It looks for low-priced products, reads product pages in a quick text mode and clicked sponsored products in one test.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/TheHackersNews/status/2127650231559074022",
   "name": "The Hacker News",
@@ -1230,6 +1845,21 @@
   "themes": [
    "ads",
    "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/eslam-saker_it-took-google-one-month-to-start-trusting-share-7533266894930374657-cGVe/",
+  "name": "Eslam Saker",
+  "sub": "SEO Team Lead, Property Finder",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQEKt0PwaM8ttg/profile-displayphoto-scale_400_400/B56ZwJpccaKsAk-/0/1769688390091?e=2147483647&v=beta&t=83AYX62gPiFWe8jrFq_By_N374fWeGcX4P5Mgr-rEuw",
+  "text": "It took Google one month to start trusting a domain that spent nine years as spam \n\nOn October 30, 2026 I bought  an aged domain with real backlinks and a very dirty past.\n\nWhat the domain had been through:\n\n2016: The real site: a project by Italian indie VR studios with four games.\n\n2016–2017 Hacked: German casino pages planted inside its WordPress.\n\n2019: A spam blog (app downloads, \"Grammarly premium free\")\n\n2023: An unrelated industrial site \n\n2024: A Chinese gambling site: 53,836 backlinks from 15 domains with gambling anchor text\n\n2025: A Thai slots site\n\n2026 : I bought it\n\nSo it carried spam or gambling four separate times, twice in the last two years. The only things left worth keeping were the 2016 links: about 60–70 real referring domains each pointing at the home page and the original game pages (DR 28).\n\nWhat I did\n\n1-I rebuilt the Wayback Machine's list of every old spam and gambling URL. All 185 of them now answer 410 Gone: permanently removed.\n\n2. Brought back the one legitimate part. The four original 2016 game pages are live again at their exact old URLs, so the real backlinks land on real content about those games.\n\n3. Trust pages before any commercial page. For the first week the site had only about, methodology, contact, privacy and terms. No affiliate links and no product pages yet.\n\n4. deliberately small launch:\nDay 7: 28 URLs.\n Day 16: 50 URLs\n\n and that's the cap for now. \n\n\nWhat happened\n\nWeeks 1–3: almost nothing. A few impressions a day, mostly branded searches and the old game pages.\n\nWeek 4: the product pages started appearing for the first time.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEwxsyVcjkG9A/feedshare-shrink_800/B4EaIuKUlQJAAg-/0/1796070787657?e=2147483647&v=beta&t=_N9LhjjnV9fanx7LrjkZS3ScEum7nSKz9CSJWkrfcAs",
+  "ts": "2026-11-30T20:33:09.082000+00:00",
+  "col": "s",
+  "sum": "Eslam Saker bought an aged domain with nine years of spam and gambling history. After a cleanup, Google started to trust it within one month.",
+  "themes": [
+   "core"
   ]
  },
  {

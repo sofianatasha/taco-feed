@@ -2,7 +2,7 @@
   "items": [
     {
       "theme": "gsc-ai",
-      "text": "GSC now splits out clicks and CTR from AIOs and AI Mode, but Kevin Indig notes they were already in Search totals. Harpreet Chatha expects AI CTR to look worse than it is."
+      "text": "GSC splits AI clicks and CTR, and early reads vary: Peter Rota sees 14% of Google clicks from AI features, Cyrus Shepard a 0.7% CTR. Kevin Indig notes these clicks were already in Search totals."
     },
     {
       "theme": "core",
