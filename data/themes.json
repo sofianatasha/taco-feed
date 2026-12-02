@@ -3,9 +3,9 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, plus AI query groups with an AI impression share.",
-   "Peter Rota found that AI features bring 14% of his site's Google clicks, while Cyrus Shepard sees a 0.7% AI CTR and Lily Ray sees the highest CTR on pages that need an action on the site.",
-   "Kevin Indig notes these clicks were already in Search totals, and Harpreet Chatha expects AI CTR to look worse than it is, since prompt trackers inflate AI impressions."
+   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, plus AI query groups with an AI impression share, ahead of the UK CMA's Dec. 3 deadline.",
+   "Early reads vary widely: AI features bring 6% to 41% of Google clicks across 11 projects (Emilio Miguel López), and across 250,000 URLs AI CTR is 0.63% against 0.71% for organic (Daniel Foley Carter).",
+   "Krešimir Ćorluka finds that an AIO citation earns about the CTR of a position 6 link, Kevin Indig notes these clicks were already in Search totals, and Simone De Palma still asks for query-level and API data."
   ]
  },
  {
@@ -13,8 +13,8 @@
   "label": "Core update and spam",
   "lines": [
    "The November 2026 core update finished on Nov. 24, and Google preannounced a December core update the same day it launched a Search Ranking hub.",
-   "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and Marie Haynes saw YMYL topics hit hard.",
-   "Glenn Gabe thinks Gemini activity in AI Mode could be part of the December update, and Lily Ray links the biggest drops to sections built with scaled AI or templated pages."
+   "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and across 70 sites TJ Robertson saw blog posts lose 13% of clicks while category pages gained 21%.",
+   "Joy Hawkins saw the first recoveries of small business sites hit by past core updates, and Glenn Gabe thinks Gemini activity in AI Mode could be part of the December update."
   ]
  },
  {
@@ -67,8 +67,8 @@
   "label": "AI traffic and attribution",
   "lines": [
    "Organic CTR keeps falling and AI answers send few clicks, but AI visitors often convert better than organic visitors.",
-   "SE Ranking says CTR for the #1 organic result fell 44% in 2026, and Wix found that ChatGPT sends 93% of the AI referral traffic that online stores get.",
-   "Kevin Indig found that more AI citations do not bring more referral traffic, while Lily Ray sees over 11% CTR from ChatGPT for one startup."
+   "SE Ranking found that CTR for the #1 result fell from 15.9% to 9.0%, almost all of it on desktop, and Rand Fishkin finds only 7% of ChatGPT prompts have purchase intent against 15% of Google searches.",
+   "Kevin Indig found that more AI citations do not bring more referral traffic, while Steven Schneider reports AI visits turned into leads at 11.43% against 3.79% for search."
   ]
  },
  {

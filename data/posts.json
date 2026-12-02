@@ -1,5 +1,20 @@
 [
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_only-7-of-americans-have-purchase-intent-share-7533908194339893249-ns3K",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "Only 7% of Americans have purchase intent when using ChatGPT. 93% of queries on ChatGPT are for things like “draft this post”, “how old is Paul Rudd?”, “make no mistakes”\nThis is just one of the data points Rand Fishkin presents in his analysis of 118,000 ChatGPT prompts.\n\nBut when it comes to Google, 15% of searches have purchase intent. That’s more than twice as many as ChatGPT.\n\nAnd Google still has 90%+ market share of all queries, so the ChatGPT search opportunity is a tiny drop in the bucket compared to Google.\n\nSo, why are we working so hard on optimizing for ChatGPT? The real money is still at Google. At least for now.\n \nClaire and I got together IN PERSON (yay!) to talk about this in the new episode of the Whitespark Local Update podcast, and:\n \n- AI never names 6 in 7 local businesses (Seeably)\n- You should be looking at the LLM’s REASONING (Wil Reynolds)\n- Why Doesn’t Your Brand Appear in ChatGPT Responses? Check Its Reasoning (Nick Haigler)\n- ChatGPT's New Business Profiles, Google's Silent Review Bans & the War on Scrapers (Near Media)\n- How to write for AI (Andrew Holland)\n- Businesses in ChatGPT: what multi-location brands should know (SOCi.ai)\n \nFind the full episode on YouTube, Apple Podcasts, and Spotify!",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQG7WjloHCnAGA/feedshare-shrink_1280/B56aI3RlKcIEAI-/0/1796223685551?e=2147483647&v=beta&t=EMk40FNMABdscbtMDa8UuO9re1jHoM1jdDcQ52oMqTs",
+  "ts": "2026-12-02T15:01:26.776000+00:00",
+  "col": "c",
+  "sum": "Rand Fishkin's analysis of 118,000 ChatGPT prompts finds that only 7% have purchase intent, against 15% of Google searches, Darren Shaw shares.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/OpenAI/status/2128136924430991456",
   "name": "OpenAI",
@@ -31,6 +46,53 @@
   "sum": "Mike King explains how GSC counts the new AI clicks and CTR for AIOs and AI Mode. He says AI CTR will look low because of how Google counts it.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128128132582371407",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "@Marie_Haynes yea, it seems like the JS is unchanged in the documentation, which makes sense - Google can change it on its end.  although the backup button, if JS does not load, needs to be updated",
+  "img": null,
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-02T14:04:20+00:00",
+  "col": "g",
+  "sum": "Replying to Marie Haynes, Barry Schwartz notes that the button JavaScript in Google's docs did not change from Preferred Sources to Favorites, so Google can switch it on its end. The fallback button for when JavaScript does not load still needs an update.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/nik-vujic_okay-this-is-so-cool-so-just-wow-12k-per-share-7533893032694222848-MsPG",
+  "name": "Nik Vujic",
+  "sub": "Founder and CEO, Get Stuff Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGh02aS-7GkFw/profile-displayphoto-scale_400_400/B4DaFj66UjGUAk-/0/1792677755259?e=2147483647&v=beta&t=LbPxrciRxeD3NKJBAIba-L2zbsMilUfrcch-jrPUEGk",
+  "text": "oKaY ThIs Is So Cool\n\nSo just WoW\n\n12k per month - 2.5k from AI features\n\nFor this website, CTR is lower than in Search, but we need to understand the concept behind CTR on AI features.\n\nIt is expected to be high, and it should be much higher than your regular CTR.\n\nThe concept of AI features as conversational tools is based on satisfying the intent most precisely.\n\nThen in that equation we need to add an X, and that is queries (which we still do not have), which is down the line = to prompts.\n\nThen, based on prompts, you can distinguish between mentions - for which you will get an impression but not a click OR recommendation, for which you will get both.\n\nSo I feel like the proportion can be crazy here, as I saw CTRs from 0.1% all the way up to 10%.\n\nThis website from our portfolio is doing similarly on both, with search still being the better one CTR wise.\n\nWe also have one project where total traffic from AI features is almost half of the traffic from search, which is crazy for me to think about.\n\nClearly we need to be satisfied with what we got, but I think queries/prompts would help a lot in understanding these metrics further down.\n\nAnyway, Get Stuff Digital clearly knows some magic around GEO and AI search, so if you want to improve, hit us up! \n\nPeace out!",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQEdDNf6KFyJ6A/feedshare-shrink_800/B4DaI3Dym4J0Ag-/0/1796220070657?e=2147483647&v=beta&t=w0Qd7N7-BxSAbddCcIOVi9XGQtclSxZnp2M4lXoIHrI",
+  "ts": "2026-12-02T14:01:11.958000+00:00",
+  "col": "g",
+  "sum": "One site gets about 2.5K of its 12K monthly Google clicks from AI features, Nik Vujic shares. Its AI CTR is lower than its Search CTR.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_i-wouldnt-judge-ai-search-by-its-traffic-share-7533892989446807552-B7xQ",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "I wouldn't judge AI search by its traffic.\n\nOur client's AI visits became leads at 11.43% in 90 days, vs 3.79% for traditional search.\n\nThat's one of our clients, a healthcare tech company. AI sent them only 2.1% of their sessions (a small channel, and that's fine).\n\nThe catch: AI visitors land on whatever page got cited, so that page has to give them a next step.\n\nThese are the 3 moves I'd make first:\n\n→ Link every cited post to the page that sells\n→ Publish a cost page and a comparison page\n→ Put one button and a risk reducer at the top\n\nMost AI citations land on editorial content (72% for one client, 99.6% for another). Without a link to a service page, those visitors have nowhere to go.\n\nBuyers also ask AI what things cost and how options compare. Ahrefs found 84% of ChatGPT's answers to pricing and feature questions cite an official site.\n\nWhen they land, show one button with a reason it's safe to click (a free consult, for example).\n\nCarbon, our agentic SEO software, builds that link into every blog post it writes.\n\nSave this for your next site review.\n\nP.S. Want to know if ChatGPT and Google's AI mention your business? DM me and our team will run an AI visibility audit for you.",
+  "img": null,
+  "ts": "2026-12-02T14:01:01.647000+00:00",
+  "col": "s",
+  "sum": "For one healthcare tech company, AI visits became leads at 11.43% over 90 days, against 3.79% for traditional search, Steven Schneider reports. AI sent only 2.1% of its sessions.",
+  "themes": [
+   "traffic"
   ]
  },
  {
@@ -83,6 +145,23 @@
   "themes": [
    "models",
    "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2128111959736508560",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "I'm not a betting man, but if I were, I would bet agents would struggle to purchase from your company.\n\nJust look at how companies perform when it comes to agents buying, booking, or signing up on a customer's behalf.\n\nIt's terrible.\n\nUntil you fix it, you won't generate much",
+  "img": "https://pbs.twimg.com/media/HYVCUHWbwAAWt1R.jpg",
+  "likes": 18,
+  "replies": 18,
+  "ts": "2026-12-02T13:00:04+00:00",
+  "col": "s",
+  "sum": "Neil Patel says AI agents do badly when they try to buy, book or sign up on a customer's behalf on most company sites, and expects little revenue from agents until sites fix this.",
+  "themes": [
+   "agents"
   ]
  },
  {
@@ -155,6 +234,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/amelen/status/2128103075575378423",
+  "name": "Alex Melen",
+  "sub": "amelen",
+  "avatar": "https://pbs.twimg.com/profile_images/2027770052074672128/Kwh5tM5l_bigger.jpg",
+  "text": "Google Search Console now shows clicks from AI Overviews and AI Mode, not just impressions.\n\nEarly read across our accounts: the gap between sites doing active SEO/GEO and sites that aren't is far bigger in clicks than impressions ever showed.\n\nGo check yours.",
+  "img": "https://pbs.twimg.com/media/HYiKacuWwAAxge3.jpg",
+  "likes": 3,
+  "replies": 5,
+  "ts": "2026-12-02T12:24:46+00:00",
+  "col": "g",
+  "sum": "Alex Melen's early read across agency accounts shows a much bigger gap in AI clicks than in AI impressions between sites with active SEO and GEO work and sites without it.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/rustybrick/status/2128102198668075113",
   "name": "Barry Schwartz",
   "sub": "rustybrick",
@@ -181,6 +277,36 @@
   "ts": "2026-12-02T12:18:12.695000+00:00",
   "col": "g",
   "sum": "GSC AI click data covers text search and multimodal search, such as Google Lens and Circle to Search, Adriaan Dekker notes. Thomas Eccel saw data back 16 months.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kresimir-corluka_so-getting-cited-in-ai-overviews-is-worth-share-7533866553151426562-fjd2",
+  "name": "Krešimir Ćorluka",
+  "sub": "CEO, Ovisy",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHfcXn7t4FPYg/profile-displayphoto-scale_400_400/B4DZ7WSjcKHQAg-/0/1781711651361?e=2147483647&v=beta&t=s2OL06b_9VJ_AmPqT_VMXmfzaJX4BJkGcr5U890hGEs",
+  "text": "SO, getting cited in AI Overviews is worth about as much as ranking at position 6. 🤷‍♂️\n \nI used Search Console's super cool new generative AI report to compare 1,351 pages on 13 sites we work on. I checked each page's CTR as an AI citation versus as a regular blue link for non-branded pages in the last 3 months.\n \nObviously, a blue link's CTR drops the lower you rank. Duh. Interestingly though, a citation sits at about 4% whether the page ranks 2nd or 12th.\n \nThe two meet at about position 6.\n \nAt positions 1-4 we get 7.1% as a blue link and 3.7% as a citation. At positions 10+ we get 2.8% as a blue link and 4.1% as a citation.\n \nSo if your page ranks at position 8 and gets cited, that's a nice bonus.\n \nBut if it ranks numero uno, the citation won't do much for you. Again, duh.\n \nAlso, of course, the position here is each page's average across all its queries, so this isn't the same search side by side.\n\nLooks like positions 6-10 are suddenly a good thing now lol",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGsdUEJCIZ0Iw/feedshare-shrink_1280/B4DaI2rtbeKEAI-/0/1796213757933?e=2147483647&v=beta&t=5vAXYn2JwxALGOogoxZXdxNPAM3ukBQFGY3quPOFgT4",
+  "ts": "2026-12-02T12:15:58.743000+00:00",
+  "col": "g",
+  "sum": "Krešimir Ćorluka compared 1,351 non-branded pages on 13 sites in the new GSC report. A citation in an AIO gets about the same CTR as a blue link at position 6.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/antonioaraya_seo-aeo-geo-share-7533865639174893568-VzjU",
+  "name": "Antonio Araya",
+  "sub": "Independent SEO and AEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFkfazy_Rj67g/profile-displayphoto-scale_400_400/B4DZ7WiowOI0Ao-/0/1781715867522?e=2147483647&v=beta&t=YF9ewhheKt2Xm8jocv6iSTh49r0i92dNHhvipDYR9AI",
+  "text": "Google ya muestra en Search Console los clics, impresiones y CTR de AI Overviews y AI Mode. Bajé los datos de los sitios que acompaño, todos de retail y consumo, y encontré cosas que no esperaba.\n\n 💯 1 de cada 10 clics que llegan desde Google ya viene de la IA generativa. Y sube mes a mes.\n\n📈 El CTR en IA no se desplomó. En la gran mayoría de los sitios fue igual o mayor que en la búsqueda clásica del mismo período.\n\n📱 En IA, el CTR en móvil fue entre 1,6 y 2,4 veces el de desktop, en todos los casos. En la búsqueda clásica esa brecha casi no aparece.\n\n📃 Los artículos informativos tienen un CTR mucho más alto en IA que en la búsqueda clásica. Con la home y las búsquedas de marca pasa al revés.\n\n👀 En algunos casos las impresiones en IA se duplicaron y el CTR bajó. Google muestra cada vez más respuestas con IA, pero los clics no crecen al mismo ritmo.\n\nPara mí, la IA ya hay que reportarla como un canal aparte. Y si el reporte solo muestra impresiones de IA, se va a ver mejor de lo que es.\n\nSon seis meses de datos, así que esto es una primera lectura. ¿Ustedes qué están viendo?\n\n#SEO #AEO #GEO #SearchConsole",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGcUXYDqwb9qg/feedshare-shrink_800/B4DaI2q4J7JkAg-/0/1796213540248?e=2147483647&v=beta&t=TtYvi6aWWUVCRD4hz6jYvNziauNHK7SdUK01Cp9cIc8",
+  "ts": "2026-12-02T12:12:20.834000+00:00",
+  "col": "g",
+  "sum": "On the retail and consumer sites Antonio Araya works on, 1 in 10 Google clicks now comes from generative AI, and the share grows each month. On most of them, AI CTR was the same as or higher than classic search CTR.",
   "themes": [
    "gsc-ai"
   ]
@@ -220,6 +346,36 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/jakezward_easy-seo-hack-to-get-more-leads-1-open-share-7533855957009940480-eO4T",
+  "name": "Jake Ward",
+  "sub": "Founder, Kleo",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHgauTQiCYGMA/profile-displayphoto-scale_400_400/B4EZgOJOSuGwAk-/0/1752583961710?e=2147483647&v=beta&t=1xGTfwP8xuDl7ebnuHe4-xJ1ipRH1yi7a5gnuGQ1KoU",
+  "text": "Easy SEO hack to get more leads:\n\n1. Open Google Search Console\n2. Performance > Search results\n3. Add filter > Query > Custom (regex)\n4. Paste this regex: `\\b(vs|versus|compare|compared|comparing|comparisons?|alternatives?|competitors?|instead of|replacements?|better than|difference between|switch from|switching from)\\b`\n\nYou'll now see searches from people comparing products, looking for alternatives and deciding which option to switch to.\n\nBasically some of the highest buyer-intent keywords hidden inside your Search Console.\n\nNow just do this:\n\n1. Sort by impressions to find the comparisons people are searching most for.\n\n2. Look for keywords where you're ranking in positions 4-20 or getting lots of impressions but very few clicks.\n\n3. If you've already got a relevant page, update it with more useful information, side-by-side comparisons, pricing and honest pros and cons.\n\n4. If you're ranking with a generic page, consider creating a dedicated comparison instead like:\n\n- Your product vs competitor\n- Competitor alternatives\n- Competitor A vs competitor B (vs you)\n\nThese are people actively comparing their options and Google is already showing them your website, so don't miss the opportunity!\n\nPS. here's another 4 buyer-intent filters I use, they're in my post from the other day: https://lnkd.in/eWknMTKt",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHY18j07vttVQ/feedshare-image-high-res/B4EaI2iD7jK8AQ-/0/1796211228699?e=2147483647&v=beta&t=T-pImMUwe8xy10gMkiFKYAOQbgZmJ4XQB4AJl497nKk",
+  "ts": "2026-12-02T11:33:52.426000+00:00",
+  "col": "g",
+  "sum": "Jake Ward shares a GSC regex filter for queries with words such as 'vs', 'alternatives' and 'switch from'. Jake Ward says it shows searches from people who compare products and are close to a decision.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/anastasia-kotsiubynska_ai-overviews-and-ai-mode-now-account-for-share-7533851127050702848-hC8a",
+  "name": "Anastasia Kotsiubynska",
+  "sub": "SEO, SE Ranking",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQGsHsB3XlLOCg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1523438221341?e=2147483647&v=beta&t=Iqt9tSyERWz5EKYrjGpgwM9aw-iisOgNL5s3FzJJQMM",
+  "text": "AI Overviews and AI Mode now account for about 9% of all our Google clicks, according to the AI click data GSC finally shows. \n\n👉 Our CTR is lower in AI answers: 0.3% vs 0.5% overall.\n\nHere are the first insights on which pages and countries get those clicks, compared with all our Google clicks (for one of our websites):\n\n📌 The homepage gets a much smaller share: 9% of AI clicks vs 17% in regular search. It gets more AI impressions than any other page, but its AI CTR is less than half its regular CTR. But if people see our brand in AI answers, it's already a win for AEO.\n\n📌 The blog still gets clicks from AI answers, and (surprisingly) its share is even bigger than in the main search report: 15% of AI clicks vs 11% of all clicks. People still need good content with fresh data and real expertise, so the job is still to write posts worth clicking & reading even after reading the AI answer.\n\n📌 Product pages bring almost half of our AI clicks, close to their share of all clicks. I've long believed product pages & tools are the most stable SEO investment in the AI era (after brand, of course), and this data backs that up.\n\n📌 India's share drops from 22% to 13%, while European countries grow.\n\n👉 Our other websites get a smaller share of clicks from AI features than this one. I think this is because so much of its traffic goes to product pages and free tools.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFAEd7S8x1xpw/feedshare-shrink_800/B4EaI2drXqHoAg-/0/1796210079586?e=2147483647&v=beta&t=9Zi8T8ZSBbpmG8W_fC2hHFannB2m5O-gCyDPD82CT38",
+  "ts": "2026-12-02T11:14:40.874000+00:00",
+  "col": "g",
+  "sum": "On one SE Ranking site, AIOs and AI Mode bring about 9% of all Google clicks, Anastasia Kotsiubynska reports. AI CTR is lower (0.3% against 0.5% overall), and the homepage gets 9% of AI clicks against 17% of regular clicks.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/guillermoflor_breaking-anthropics-claude-is-going-on-premises-share-7533850632521392128-pjJf/",
   "name": "Guillermo Flor",
   "sub": "Cofounder and Partner, GR Angel",
@@ -231,6 +387,21 @@
   "sum": "Anthropic's Claude can now run on-premises for the first time through AWS AI Factories and Amazon Bedrock, Guillermo Flor reports. AWS also added Claude Managed Agents for Bedrock.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_google-finally-added-clicks-and-ctr-to-the-share-7533847853539094530-MFWP",
+  "name": "Simone Parodi",
+  "sub": "SEO and GEO Consultant for eCommerce",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGSiso6wAF5Gw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1728237344723?e=2147483647&v=beta&t=AgPzmRERCCUJMVeLnoBG94_yy7mxoQ4Z-pnX2qeiEuI",
+  "text": "Google finally added clicks and CTR to the generative AI performance reports in Search Console\n \nWhich pages get the clicks from Google's AI answers? I checked 11 ecommerce stores across 10 markets, and the answer changes with what you sell.\n\nYesterday I shared that Search Console now shows clicks in the generative AI report. I exported it for a few of my current and past clients (a small sample, so don't read it as a market study) and sorted the top 1,000 pages of each store by page type. \n\nI exported 16 months, but the data starts on 18 May and ends on 30 November.\n\nThe stores differ a lot in size. Measured by AI clicks over those 6.5 months:\n\n→ Large, 100k+ clicks (3 stores): luxury fashion, mass-market fashion, luxury casualwear\n→ Medium, 20k to 40k (3 stores): designer lighting, made-to-measure suits, one menswear store\n→ Small, 4k to 15k (5 stores): furniture, luxury tableware, specialty food, motorsport parts, one menswear store\n\nThis is the size of their AI traffic. It says nothing about catalogue size, and I didn't compare total Google traffic.\n\nThe page type with the most AI clicks in each market:\n\n→ Furniture: product pages (64%)\n→ Motorsport parts: product pages (60%)\n→ Designer lighting: product pages (53%)\n→ Specialty food: product pages (50%)\n→ Luxury tableware: category pages (40%)\n→ Menswear: category pages (37%)\n→ Luxury fashion: category pages (30%), just ahead of homepages (27%)\n→ Mass-market fashion: homepages (45%)\n→ Luxury casualwear: help, store and brand info pages (44%)\n→ Made-to-measure suits: blog guides (85%)\n\nBlog guides came first in 1 market, but most of these stores have few or no blog pages in the export, so this can't tell us whether guides work better or worse than product pages.\n\nObviously, you should look at each market separately: many ecommerce and DTC brands, for example, don't need blog guides.\n\nBut having a similar overview for your ecommerce or your clients can also help you manage your link building and PR.\n\nTwo things to keep in mind:\n\n→ It's a small sample: 11 stores, and most markets here are one store, so read them as examples\n\n→ The export stops at 1,000 pages, which hides clicks on the long tail of product pages (the gap is largest in luxury fashion, where the export covers about 54% of clicks)\n\nTo repeat it on your store, export the report, group the pages by type and compare each group's share of clicks with its CTR. \n\n📩 I share ecommerce SEO/GEO strategies at searchind(.)com/newsletter/",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQEWzYUjYwN1rQ/feedshare-shrink_800/B4DaI2as5wJcAg-/0/1796209299395?e=2147483647&v=beta&t=PnIRSTkrQ0qG1G7JI36sgAjFy-mYl7dr1MP9wr81ogI",
+  "ts": "2026-12-02T11:01:40.408000+00:00",
+  "col": "g",
+  "sum": "Simone Parodi exported the new GSC AI click data for 11 ecommerce stores in 10 markets. Which pages get AI clicks changes with what each store sells, and Simone Parodi calls the sample small.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -252,6 +423,39 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7533844487706505218-ASZ5",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads Freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google is testing AI Mode ads with website citation cards.\n\nThe ad links to two websites and shows two follow-up questions about them. Clicking a follow-up turns it into a new AI Mode query. At the bottom of the answer, two citation cards from those same two sites appear, matching the ones in the ad.\n\nSeen on mobile only, for the search \"ergonomic lumbar support cushions\". It did not show up in other browsers, so this looks like a limited test.\n\nIt looks like the same test as the earlier AI Mode bottom ad format, with citation cards added. No word yet on controls or a wider rollout.\n\nVia Search Engine Watch.\n\n#news",
+  "img": null,
+  "ts": "2026-12-02T10:48:17.931000+00:00",
+  "col": "g",
+  "sum": "Google is testing AI Mode ads with website citation cards, Adriaan Dekker reports via Search Engine Watch. The ad links to two sites and shows two follow-up questions, and matching citation cards appear at the end of the answer. It was seen on mobile only.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/adriagf/status/2128078603350872559",
+  "name": "Adrià GF",
+  "sub": "adriagf",
+  "avatar": "https://pbs.twimg.com/profile_images/2093420332241629184/dNrQ8q2c_bigger.jpg",
+  "text": "google now shows clicks from AI overviews in search console.\n\ni checked my museum guide site.\n\nmy top page: 74,743 AI impressions. 9 clicks.\nanother one: 38,579 impressions. 1,210 clicks.\n\nsame site. same topic. 130x more clicks.\n\nthe difference? the second one answers something",
+  "img": "https://pbs.twimg.com/media/HYh0NcLX0AALK_K.jpg",
+  "likes": 0,
+  "replies": 2,
+  "ts": "2026-12-02T10:47:31+00:00",
+  "col": "g",
+  "sum": "On Adrià GF's museum guide site, the top page got 74,743 AI impressions and 9 clicks in GSC. Another page on the same topic got 38,579 AI impressions and 1,210 clicks.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/jdguerrerovasquez_since-yesterday-google-search-console-shows-share-7533842414151688192-nLXs/",
   "name": "Jairo Guerrero",
   "sub": "Technical SEO, Co-founder of Organic Hackers",
@@ -261,6 +465,151 @@
   "ts": "2026-12-02T10:40:03.557000+00:00",
   "col": "g",
   "sum": "Jairo Guerrero sees about 2% CTR from AI features on many sites he manages in GSC. On some sites, regular search CTR is even lower.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aj-seecharran-4750731b7_google-search-consoles-new-generative-ai-ugcPost-7533835808441761792-Lzy3",
+  "name": "Aj Seecharran",
+  "sub": "SEO Consultant",
+  "avatar": null,
+  "text": "Google Search Console's new Generative AI features report is now live.\n\nYou can now see clicks, impressions and click-through rate from Google's AI features, alongside your standard search performance data. \n\nThe screenshots below are from one site over the last 3 months:\nOverall web search: 11.4K clicks, 297K impressions, 3.8% CTR\nGenerative AI features: 1.09K clicks, 42.9K impressions, 2.5% CTR\n\nIt's still early days, so I'm looking at the data across different industries before drawing any big conclusions. \n\nAs a baseline, though, it's really interesting to finally see which landing pages are getting clicks from AI features.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHr2kmIEESwQA/feedshare-shrink_800/B4EaI2PvIEG8Ag-/0/1796206426323?e=2147483647&v=beta&t=Hqfvidcrl_z7XAvL3p_3rA8_tx3dn37p4fpDDc1rE84",
+  "ts": "2026-12-02T10:13:48.633000+00:00",
+  "col": "g",
+  "sum": "On one site over 3 months, web search brought 11.4K clicks from 297K impressions (3.8% CTR), Aj Seecharran shares. AI features brought 1.09K clicks from 42.9K impressions (2.5% CTR).",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/andrew-holland-seo_search-results-seo-generative-ai-geo-share-7533833082332712960-yPN6",
+  "name": "Andrew Holland",
+  "sub": "Director of SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEF_2AoB6dIjA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1681203593476?e=2147483647&v=beta&t=lScTTbF0lXhxY9xH10DPifqhMhYxFYp-b_leS1d6O5s",
+  "text": "Search Results = SEO\nGenerative AI = GEO\n\nLook, I know Danny Sullivan at Google has had it in for the term GEO for a while.\nEven standing on stage telling everyone that good GEO, AEO, etc is just good SEO\n\nBut look at 2 things.\n\n1) Search Console calls it generative.\n2) They have separate dashboards for search traffic and generative traffic.\n\nNext, look at what 'Google' want you to do...their words.\n\na) Create content highlighting unique expertise or experiences.\n\nb) Tap into multimodal searches\n\nc) Participate on platforms\n\nd) Take part in conversations\n\ne) Build connections to allow users to easily find your content\n\nNone of the above has anything to do with SEO; it's all about PR and comms.\n\nBecause, like it or not, creating content about your business and the outcomes it delivers is a communications and public relations/publicity role.\n\nThis is why SEOs really need to alter their approaches.\n\nFirstly, SEO and GEO are outcomes.\n\nSEO is all about search engines.\nGEO is all about generative engines (AI).\n\nAnd when I say AI, I mean things like being recommended by AI, agentic shopping, and even surviving an AI-driven regulatory audit.\n\nAnd yes, I'm involved in helping brands deal with all 3 right now.\n\nThis doesn't mean the role of an SEO vanishes right now...it adapts.\n\nContent writers, PRs, social media specialists... their role is to create content that promotes a brand and builds a better relationship between the business and the public.\n\nSEO/GEOs...their role is to ensure websites are optimised for commercial traffic and that new links and mentions are being built. \n\nThey need to know how AI is discovering and recommending a brand through various AI agents/ platforms.\n\nAnd they need to plan to increase both the brand's positive sentiment from AI and the recommendations it receives.\n\nThey need to strategically reduce the brand's dependency on paid search and increase organic revenue to improve profit.\n\nThey also need to ensure the website's technical health and provide the marketing team with intelligence on opportunities identified in SEO and GEO tools. They need to organise and optimise core product and service pages.\n\nThey also need to report organic revenue to the stakeholders.\n\nAll of the above is not 'traditional SEO' agency work. Sure, I'll buy into the 'client-side' SEOs, and marketing teams have been doing work like this for a long time.\n\nBut agencies and consultants used to churning out reports, writing content briefs to chase keywords, or fixing schema and internal links will have to adapt, because much of what Google wants you to do is output-based brand marketing\n\nAI will make traditional SEO work faster.\nAI will speed up content creation and allow people to ship better work...faster.\n\nFor agencies, the challenge is how you package, deliver and price this work now.\nThose who figure this out fast will win BIG.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGNOM_oIs3MOA/feedshare-shrink_800/B4EaI2NRKZHUAk-/0/1796205777877?e=2147483647&v=beta&t=JO1uz0PW7qHyki84OB1JymEzKRABdIcIn2eDH5FpKgQ",
+  "ts": "2026-12-02T10:02:58.678000+00:00",
+  "col": "s",
+  "sum": "Andrew Holland argues that search results are SEO and generative AI is GEO, since Search Console calls the AI features 'generative' and gives them a separate report.",
+  "themes": [
+   "debate",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/emilio-miguel_he-revisado-los-clics-en-ia-generativa-de-share-7533821577411506176-V5pb",
+  "name": "Emilio Miguel López",
+  "sub": "SEO Director, Orgánika",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEUh_PhAY1-yw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1684258496124?e=2147483647&v=beta&t=KNwPMgJX85ASPbxauPnzdr-Dqqw2l2RVrHZA1jnDLHg",
+  "text": "He revisado los clics en IA generativa de once proyectos en Search Console y he descubierto algunos datos interesantes que os comparto, por si os resultan de utilidad:\n\nDe media, la IA aporta en torno al 20% de los clics orgánicos de Google\n- El proyecto que más depende de ella recibe un 41% de sus clics\n- El que menos, un 6%\n🫣 Admito que me parece una cifra bastante alta y la esperaba menor  \n\nEl CTR medio ponderado para impresiones en IA es de 1,7%\n\nEl CTR más bajo, en una web que depende mucho de tráfico informacional es del 0,9%\nEl mas alto (y para este proyecto en concreto me sorprendió) es del 4,2%\n\nCuantas más impresiones en IA tiene un proyecto, el CTR tiende a ser menor\n- Proyectos con menos de 200k impresiones en 3 meses reciben un CTR medio del 3,2%\n- Proyectos >200k impresiones, su CTR medio es del 1,6%\n\nLos proyectos con más marca dependen menos de la IA\n- Cuando la marca supera el 20% de los clics (en rendimiento general) la IA aporta un 9% de los clics orgánico\n- Proyectos con un menor peso de marca, la IA aporta un 32%\n\nNo veo relación significativa en el CTR según el tipo de negocio.\n\nEstoy analizando aspectos con más detalle. Si este post genera interés seguiré compartiendo datos y haré un estudio real con más proyectos y analizado en más detalle. Comenta o interactúa para que pueda saberlo.\n\n🤔 ¿Ya has podido revisar datos? ¿Qué has encontrado?",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGvxRQ80HxoyA/feedshare-shrink_800/B4EaI2CzXvGoAg-/0/1796203034370?e=2147483647&v=beta&t=hrT5HNPAPckOjz1-UIFnbBZn_bcpHfpkYHH5N2eHU_4",
+  "ts": "2026-12-02T09:17:15.691000+00:00",
+  "col": "g",
+  "sum": "Across 11 projects, AI features bring about 20% of Google organic clicks on average, Emilio Miguel López finds. The share ranges from 6% to 41% by project.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/MatMccorry/status/2128048886954537330",
+  "name": "Mathew McCorry",
+  "sub": "MatMccorry",
+  "avatar": "https://pbs.twimg.com/profile_images/2125547719276089344/yJP5ifhX_bigger.jpg",
+  "text": "AI clicks are finally in Search Console. The data's pretty basic so far, and the AI CTR we're seeing is well below what others report. Worth testing. For lead gen, tying an AI click to an enquiry still runs through the landing page. #SEO x.com/rustybrick/sta…",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-02T08:49:26+00:00",
+  "col": "g",
+  "sum": "Mathew McCorry calls the new GSC AI data basic so far, with an AI CTR well below what others report. For lead gen, the path from an AI click to an inquiry still runs through the landing page.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/imharikumaran/status/2128034583178572181",
+  "name": "Hari Kumaran",
+  "sub": "imharikumaran",
+  "avatar": "https://pbs.twimg.com/profile_images/1984299952559046661/CTmyPMkr_bigger.jpg",
+  "text": "Finally, Google's Generative AI report is rolling out to almost everyone in Search Console.\n\nMore visibility into AI search performance. But API access is still missing.\n\nImagine connecting this data to agency dashboards and AI agents.\n\nLess manual reporting. More insights and",
+  "img": "https://pbs.twimg.com/media/HYhMFjuaoAAj3hZ.jpg",
+  "likes": 4,
+  "replies": 2,
+  "ts": "2026-12-02T07:52:36+00:00",
+  "col": "g",
+  "sum": "Hari Kumaran notes that the GSC generative AI report is rolling out to almost every property, but API access is still missing.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/adgully/status/2128030964551184573",
+  "name": "Adgully",
+  "sub": "adgully",
+  "avatar": "https://pbs.twimg.com/profile_images/1574268494664720385/TVphzfD__bigger.jpg",
+  "text": "Google expands global reporting of clicks and CTR for AI Overviews and AI Mode in Search Console.\n\nRead more on Adgully: adgully.com/post/24578/goo…\n\n#GoogleAI #SEO #DigitalPublishing",
+  "img": null,
+  "likes": 0,
+  "replies": 1,
+  "ts": "2026-12-02T07:38:13+00:00",
+  "col": "g",
+  "sum": "Adgully reports that Google opened global AI click and CTR reporting in GSC ahead of the UK regulatory deadline.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/basvts/status/2128028887443746851",
+  "name": "Bas VTS",
+  "sub": "basvts",
+  "avatar": "https://pbs.twimg.com/profile_images/2128049543530811392/Y-4PMFAy_bigger.jpg",
+  "text": "Search Console now shows clicks and CTR for AI overviews and AI mode. One catch before you compare it to your normal CTR: your normal numbers already include those AI clicks. So compare per page and skip pages with under a few hundred impressions\n\ngreat update!",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-02T07:29:58+00:00",
+  "col": "g",
+  "sum": "Bas VTS notes that regular GSC numbers already include the new AI clicks. Bas VTS suggests comparing CTR per page and skipping pages with fewer than a few hundred impressions.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ai-mode-ai-overview-ctr-42658.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google AI Mode & AI Overview Click Through Rates Aren't Bad For All",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-02T07:21:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz rounds up the first AI CTR numbers that SEOs shared from GSC. Some sites see a worse CTR in AI Mode and AIOs than in web search, some the same and some better.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JaneBoutiqueseo/status/2128021945362886916",
+  "name": "Jane - Boutique SEO",
+  "sub": "JaneBoutiqueseo",
+  "avatar": "https://pbs.twimg.com/profile_images/1922242977969184768/dE9Z8xYs_bigger.jpg",
+  "text": "How cool is the group report in GSC?\n\nI can see my YouTube, instagram and Twitter organic performance alongside my website clicks now.\n\nAnd with the addition of generative AI clicks yesterday GSC has become a one stop shop for organic data.\n\nThe geek in me is quite happy with",
+  "img": null,
+  "likes": 2,
+  "replies": 0,
+  "ts": "2026-12-02T07:02:23+00:00",
+  "col": "g",
+  "sum": "Property groups are already live for some accounts. Jane of Boutique SEO now sees YouTube, Instagram and X performance next to website clicks and AI clicks in GSC.",
   "themes": [
    "gsc-ai"
   ]
@@ -278,6 +627,24 @@
   "sum": "Kevin Indig measured how often AI agents look elsewhere for a price that a site already shows in public. A public price does not guarantee that AI uses it.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/gaganghotra_/status/2128004110070825358",
+  "name": "Gagan Ghotra",
+  "sub": "gaganghotra_",
+  "avatar": "https://pbs.twimg.com/profile_images/2023426880469368832/9OJcRM0x_bigger.jpg",
+  "text": "Gen AI clicks data in Search Console!\n\nfor some sites usual search results sending like 20 times more clicks to the site than Gen AI \n\n😅 RIP to all the non-SEO marketing executives who signed on to spend 2x the usual rates on GEO than SEO\n\nGood luck for next executives meeting",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HYgwcxIb0AIFHsT.jpg",
+  "likes": 3,
+  "replies": 0,
+  "ts": "2026-12-02T05:51:30+00:00",
+  "col": "g",
+  "sum": "Gagan Ghotra sees some sites get about 20 times more clicks from regular search results than from AI features in GSC, and questions paying twice the SEO rate for GEO work.",
+  "themes": [
+   "gsc-ai",
+   "debate"
   ]
  },
  {
@@ -328,6 +695,90 @@
   "sum": "OpenAI released GPT-6.2 Cyber, a model for cybersecurity work with more efficient token use. It funds up to $25M in AWS credits for cyber work in essential services.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/foley_seo/status/2127918171604533452",
+  "name": "Daniel Foley Carter",
+  "sub": "foley_seo",
+  "avatar": "https://pbs.twimg.com/profile_images/2039760569243422720/qXhvdcs3_bigger.jpg",
+  "text": "OMFG - Wow. I've got so much goldmine data and here's what I am seeing from Google's inclusion of clicks / CTR in generative AI.\n\nAre you ready?\n\nAcross 250,000 URLS across 5 different large sites here is what I can see.\n\n➡️ 5,690 URLS out of 250,000 URLS showed MORE clicks from",
+  "img": "https://pbs.twimg.com/media/HYfiQ6NWMAI3t8M.jpg",
+  "likes": 16,
+  "replies": 9,
+  "ts": "2026-12-02T00:10:01+00:00",
+  "col": "g",
+  "sum": "Across 250,000 URLs on 5 large sites, Daniel Foley Carter found 5,690 URLs with more clicks from generative AI than from regular results. Average AI CTR was 0.63% on 4 million clicks, against 0.71% for organic search on 76 million clicks.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/KorayGubur/status/2127913526568054985",
+  "name": "Koray Tuğberk GÜBÜR · Topical Authority",
+  "sub": "KorayGubur",
+  "avatar": "https://pbs.twimg.com/profile_images/1740422795962580992/WaR6FeI-_bigger.jpg",
+  "text": "Web Entities are taking a concrete form!\n\nGoogle Search Console now shows which query groups trigger your brand inside AI Overviews and AI Mode, and how often you are cited in them.\n\nGoogle Search Central announced 4 Search Console updates on 1 December 2026. Together they move",
+  "img": "https://pbs.twimg.com/media/HYfd9_nXQAAeypY.jpg",
+  "likes": 30,
+  "replies": 12,
+  "ts": "2026-12-01T23:51:34+00:00",
+  "col": "s",
+  "sum": "Koray Tuğberk Gübür sees the new GSC query groups as web entities taking concrete form. They show which query groups bring a brand into AIOs and AI Mode, and how often it is cited there.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_anthropic-has-kicked-openais-butt-but-share-7533667289208942592-vOsC",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Anthropic has kicked OpenAI's butt... but not in every area.\n\nCheck out where marketing dollars are going for AI assistants and agents. Specifically, where companies want their products and services found.\n\nPeople are optimizing for ChatGPT and Muse over Claude.\n\nClaude wasn't even in the top 5.",
+  "img": null,
+  "ts": "2026-12-01T23:04:10.517000+00:00",
+  "col": "s",
+  "sum": "Neil Patel shares data on where companies spend marketing money to be found in AI assistants and agents. Most optimize for ChatGPT and Muse, and Claude is not in the top 5.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/SeoRobertson/status/2127877190620442814",
+  "name": "TJRobertsonSEO",
+  "sub": "SeoRobertson",
+  "avatar": "https://pbs.twimg.com/profile_images/1934282080269328384/SehKw1Zc_bigger.jpg",
+  "text": "Google November 2026 core update, 70 of our clients' sites:\n\nBlog posts: -13% of clicks\nProduct pages: +6%\nCategory pages: +21%\n\nWhat held up: content about what you sell, with your own data. AI Mode also cites Reddit, YouTube and Facebook far more.\n\ntjrobertson.com/google-novembe…",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2127876729268002817/pu/img/27tycO3ynmxeTF9C.jpg",
+  "likes": 6,
+  "replies": 2,
+  "ts": "2026-12-01T21:27:10+00:00",
+  "col": "s",
+  "sum": "TJ Robertson's team checked 70 sites after the November 2026 core update. Blog posts lost 13% of clicks, product pages gained 6% and category pages gained 21%, and content about what a site sells, with its own data, held up.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AndellDam/status/2127875340282499275",
+  "name": "Damien Andell",
+  "sub": "AndellDam",
+  "avatar": "https://pbs.twimg.com/profile_images/1786292725005873152/GuGN2FmX_bigger.jpg",
+  "text": "A quick update on Google search profiles that have claimed their profile page since the launch of the page claim feature via profile.google.com/claim/verifica…, which was publicly announced by Google at blog.google/products-and-p…\n\nMany French search profiles remain:\n\n- BDM (166,857 Followers)",
+  "img": "https://pbs.twimg.com/media/HYe7TftWsAAR1ra.jpg",
+  "likes": 4,
+  "replies": 0,
+  "ts": "2026-12-01T21:19:49+00:00",
+  "col": "g",
+  "sum": "Andell Dam lists publishers in France, Italy, Turkey, the Czech Republic and Kazakhstan that claimed Google Search Profiles since the claim page launched, with up to about 25 million followers.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -416,6 +867,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/noelcetaSEO/status/2127862804598112372",
+  "name": "Noel Ceta",
+  "sub": "noelcetaSEO",
+  "avatar": "https://pbs.twimg.com/profile_images/1953116407282991104/jmig9X2R_bigger.jpg",
+  "text": "Google just added AI clicks to Search Console.\n\nSo I checked one of our test sites. Last 3 months:\n\n• 10.6K clicks from AI Overviews and AI Mode\n• 767K impressions\n• 1.4% CTR, the same as the site's normal Google CTR\n• AI clicks went from ~20 a day to 200+ a day\n\nThat's 1 in",
+  "img": "https://pbs.twimg.com/media/HYeSd9CX0AATVLe.jpg",
+  "likes": 22,
+  "replies": 8,
+  "ts": "2026-12-01T20:30:01+00:00",
+  "col": "g",
+  "sum": "Noel Ceta checked a test site: 10.6K AI clicks from 767K AI impressions in 3 months, a 1.4% CTR that matches the site's normal Google CTR. AI clicks grew from about 20 to 200+ a day.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/lilyraynyc/status/2127852210906333683",
   "name": "Lily Ray 😏",
   "sub": "lilyraynyc",
@@ -446,6 +914,36 @@
   "sum": "Barry Schwartz collects screenshots from SEOs to compare AI CTR with web CTR in GSC.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/juliane-bettinga-seo-expertin_endlich-seit-gestern-zeigt-die-google-search-share-7533614649167155200-ote5",
+  "name": "Juliane Bettinga",
+  "sub": "SEO Expert and Co-Founder, SEOSOON",
+  "avatar": null,
+  "text": "Endlich! Seit gestern zeigt die Google Search Console im AI Performance Bericht auch Klicks und CTR an. Und die ersten Auswertungen sind doch anders ausgefallen als ich erwartet habe.\n\nBisher bin ich ziemlich safe davon ausgegangen, dass die CTR in den AI Features irgendwo unter 1 % dümpelt. Wer klickt schon noch, wenn die AIOs die Antwort direkt liefern?\nTatsächlich liegt sie über unsere rund 60 Properties im Schnitt bei etwa 3 %. In einigen Branchen sogar über der klassischen Suche 🤨 Jedenfalls in den Daten, die wir sehen …\n\n𝗪𝗮𝘀 𝘄𝗶𝗿 𝗮𝘂𝘀𝗴𝗲𝘄𝗲𝗿𝘁𝗲𝘁 𝗵𝗮𝗯𝗲𝗻\n- 65 Websites aus unseren GSC-Zugängen im Zeitraum 01. bis 28.11.2026 \n- alle URLs aus dem AI-Features-Bericht (max. 1.000 pro Property)\n\n𝗘𝗿𝘀𝘁𝗲 𝗘𝗿𝗸𝗲𝗻𝗻𝘁𝗻𝗶𝘀𝘀𝗲 (AI-CTR vs. klassische CTR)\n↘️ Publisher verlieren am deutlichsten: −1,6 % (rund ein Drittel weniger). 11 von 16 Publishern sind betroffen.\n↘️ B2B verliert leicht: −0,3 %. 10 von 21 Websites liegen im Minus.\n✅ Lokale Dienstleister gewinnen leicht: +0,5 %. Nur 2 von 9 haben eine schlechtere CTR.\n✅ Onlineshops profitieren deutlich: +1,2 %. Auch hier nur 3 von 12 im Minus.\n✅ Portale, Tourismus & Events sind mit +2,3 % die absoluten Gewinner. Keine einzige Website hat eine schlechtere CTR.\n\nAI Features scheinen je nach Branche ganz unterschiedlich zu wirken. Beantwortet der AIO bzw. AI Mode die Frage direkt? Oder liefert er eine Vorauswahl und Empfehlung, die dann erst recht zum Klick führt? AI Features scheinen nicht gleichermaßen Klicks zu kosten. \n\nUm das genauer zu analysieren, wären die Query Groups sicherlich hilfreich. Die sehe ich allerdings noch in keiner Property. \n\nAber die Daten kratzen natürlich erst an der Oberfläche. Denn …\n\n… es gibt noch keine API-Daten zu den AI Features. Wir sind also auf 1.000 URLs limitiert. (Daniel Waisberg, will AI performance data be included in the API? That would be awesome!) \n\n… bei großen Websites sind das die 1.000 URLs mit den meisten Klicks, d.h. wir sehen vor allem die High-Performance-URLs. Das dürfte die AI-CTR nach oben ziehen (zumindest wenn wir auf URL Ebene auswerten, die aggregierten Werte dürften ja trotzdem stimmen)\n\n… die normale CTR im Leistungsbericht enthält auch Impressionen und Klicks aus den AI Features. Performen die dort schlecht, drücken sie auch die „klassische“ CTR.\n\nWie sehen eure CTR-Werte aus? Seid ihr auch überrascht oder hat es euch eher bestätigt?",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFxkJP7egVorg/feedshare-shrink_800/B4DaIzGmoiJcAg-/0/1796153699346?e=2147483647&v=beta&t=5FOZIy2WRqYrTfibaH4cWOz38QglZDMMTq0iZcOv8sc",
+  "ts": "2026-12-01T19:35:00.153000+00:00",
+  "col": "g",
+  "sum": "Across 65 sites in GSC from Nov. 1 to 28, AI CTR averages about 3%, far above the under 1% that Juliane Bettinga expected. In some industries it beats classic search CTR.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/michaelkingphilly_one-of-the-difficult-problems-with-getting-share-7533611790199345154-w36G",
+  "name": "Michael King",
+  "sub": "Founder, iPullRank",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEyxUxnpynujg/profile-displayphoto-scale_400_400/B4EZ6Ak9OzGQAg-/0/1780273636187?e=2147483647&v=beta&t=xL9SccV6uRM5fincI-9NFwZMYOUdhNDfx85yEmsEvGw",
+  "text": "One of the difficult problems with getting buy-in for AI Search is that there's no way to project how much demand is available. \n\nThere are no search volume numbers, but there are prompt volumes. As things mature, we need a precise way to measure total addressable market (TAM) to continue to get executive buy-in.\n\nI came up with a method using prompt volumes and search volume together (reducing prompts to entities) to get a sense of where opportunities lie in the combination of channels.\n\nRead about it here and get the Profound agent to generate it👉🏾 https://lnkd.in/gkT-mdqJ",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQEUqOUlPAMQ3w/feedshare-shrink_800/B56aIzEAVoHwAg-/0/1796153017979?e=2147483647&v=beta&t=gzlCjxNDwHWXueWnQdeL-6up2QJ1ddvXmOxI-EiVuAI",
+  "ts": "2026-12-01T19:23:38.522000+00:00",
+  "col": "s",
+  "sum": "Mike King notes that AI search has no search volume to project demand, only prompt volumes. Mike King proposes a method that combines both, reduced to entities, to size the total addressable market.",
+  "themes": [
+   "tracking"
   ]
  },
  {
@@ -499,6 +997,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simodepth96_updated-the-gsc-ai-overlayer-with-ai-clicks-ugcPost-7533591966778068994-GQtc",
+  "name": "Simone De Palma",
+  "sub": "Technical SEO Manager, seodepth.com",
+  "avatar": null,
+  "text": "🔔 Updated the GSC AI Overlayer with AI Clicks, CTR and Impressions\n\nUnder the CMA regulatory influence, we finally have page-level clicks and CTR from AI Overview and AI Mode.\nStill, \n- Where is the query-level data?\n- Is there a difference between AI Mode and AI Overview in the scale of metrics?\n- Where is AI search in the GSC API and the BigQuery export?\n\nEither way, the bookmarklet now overlays the search results line chart with AI search metrics to give you an overview of both worlds in one single view.\n\n> https://github(.)com/simodepth96/GSC-AI-Impressions-Overlayer\n",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEWZFqitjkXbA/feedshare-shrink_800/B4EaIyx.LlHEAg-/0/1796148290583?e=2147483647&v=beta&t=1_B-_-iCf1Cwl-ZkPluUHmHI_FIFcHuEA8Kd5k4bpc0",
+  "ts": "2026-12-01T18:04:52.250000+00:00",
+  "col": "t",
+  "sum": "Simone De Palma updated the free GSC AI Overlayer bookmarklet to show AI clicks, CTR and impressions over the Search results chart. Simone De Palma still asks for query-level data, an AI Mode and AIO split, and AI data in the GSC API and BigQuery export.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/lilyraynyc/status/2127823066835427745",
   "name": "Lily Ray 😏",
@@ -529,6 +1042,23 @@
   "sum": "OtterlyAI got more paying customers from ChatGPT (24%) than from Google organic (18%) in November, Thomas Peham says. ChatGPT also sent more referral clicks than AIOs and AI Mode.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/priteshpatel9/status/2127818494041280826",
+  "name": "Pritesh Patel",
+  "sub": "priteshpatel9",
+  "avatar": "https://pbs.twimg.com/profile_images/1950944494091694082/COtv2E_o_bigger.jpg",
+  "text": "So Google Search Console now shows click stats for Ai Overviews.\n\nFor my niche and clients - CTR's range from 1.6 (low end) to 2.6% (high end).\n\nWhat are you seeing? Anything over 3%?",
+  "img": "https://pbs.twimg.com/media/HYeHemUWsAEUdFw.png",
+  "likes": 2,
+  "replies": 2,
+  "ts": "2026-12-01T17:33:56+00:00",
+  "col": "g",
+  "sum": "Pritesh Patel sees AIO CTRs between 1.6% and 2.6% in GSC across the sites checked so far.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -611,6 +1141,23 @@
   "ts": "2026-12-01T17:01:07.297000+00:00",
   "col": "g",
   "sum": "Chris Long walks through the new GSC data. Clicks and CTR are under Performance > Generative AI and backfill to 16 months. The table shows URLs with clicks, but it has no Query column and no query filter.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/MordyOberstein/status/2127805854720155895",
+  "name": "Mordy Oberstein",
+  "sub": "MordyOberstein",
+  "avatar": "https://pbs.twimg.com/profile_images/1823356809962233856/ZSedLx-q_bigger.jpg",
+  "text": "Want to see how AI is affecting your clicks? Find your top-performing page in the regular Search Console performance report and figure its click-to-impression ratio. Then look at that same page in the AI-generated results, or the top page there if it's different. Compare the two",
+  "img": "https://pbs.twimg.com/media/HYd7_3FWMAEzkgK.jpg",
+  "likes": 14,
+  "replies": 8,
+  "ts": "2026-12-01T16:43:43+00:00",
+  "col": "g",
+  "sum": "Mordy Oberstein suggests a simple check: take a top page's click-to-impression ratio in the regular GSC Performance report and compare it with the same page in the generative AI report.",
   "themes": [
    "gsc-ai"
   ]
@@ -732,6 +1279,21 @@
   "sum": "Search Engine Land shows screenshots of every new GSC AI report. One catch: you cannot split AIO clicks from AI Mode clicks.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/seo-aioverviews-share-7533562012359032832-WCTG",
+  "name": "AI Search Weekly",
+  "sub": "Newsletter",
+  "avatar": null,
+  "text": "Ranking #1 on Google got 44% fewer clicks.\nBut almost all of that loss is on desktop.\n\nSE Ranking pulled Search Console data from 33,553 sites in 5 countries. Non-branded queries only. (vendor study)\n\nMedian click rate for the #1 result:\n> Early 2025: 15.9%\n> Mid 2026: 9.0%\n\nThen they split it by device. That's the part I keep thinking about.\n\n> Desktop: 16.7% to 2.1%\n> Mobile: 15.6% to 15.2%\n\nSo on desktop, the top spot went from ~1 click in 6 to ~1 in 50. (my math)\n\nMobile barely moved.\n\nWhy? The study doesn't pick 1 cause.\n\nIts guesses:\n> AI Overviews, on 84% of the queries it tracked by Sep 2026\n> Ads inside AI answers, now on US desktop\n> Search Console counting AI Overview citations as position 1\n\nThat last one matters. Some of this drop might be in the report, not in what people do.\n\nAnd the 2 windows sit on either side of a Search Console reporting bug. So it's not a clean year-over-year. (grain of salt)\n\nStill, if your forecast assumes ~16% CTR at #1, it's out of date. Especially in B2B, where people search at a desk.\n\nGood work by Yulia Deda at SE Ranking on this one.\n\nAre you seeing this desktop vs mobile gap in your own Search Console?\n\n#SEO #AIOverviews",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQEOnPLergPF6Q/feedshare-shrink_800/B56aIyWuxUHsAg-/0/1796141149613?e=2147483647&v=beta&t=o3FE9X6AMpWCJprttz5l2VxCAl9_So9H3u4CYnZRB5k",
+  "ts": "2026-12-01T16:05:50.560000+00:00",
+  "col": "s",
+  "sum": "In SE Ranking's study of 33,553 sites, the median CTR of the #1 result fell from 15.9% to 9.0% between early 2025 and mid 2026. Almost all of the loss is on desktop (16.7% to 2.1%), while mobile barely moved (15.6% to 15.2%).",
+  "themes": [
+   "traffic"
   ]
  },
  {
@@ -1534,6 +2096,24 @@
   "sum": "Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds, not their content. Product feeds now feed AI search as well as Google Shopping.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2127747016621002756",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "This year I've been tracking around 50+ small business websites that got hit by core updates in 2025-2026. About half my list are sites that got hit domain-wide. The November 2026 core update is the first time I have seen any type of recovery for a small business site that was",
+  "img": "https://pbs.twimg.com/media/HYdGhQjWcAAscJM.jpg",
+  "likes": 17,
+  "replies": 9,
+  "ts": "2026-12-01T12:49:55+00:00",
+  "col": "s",
+  "sum": "Joy Hawkins tracks 50+ small business sites that core updates hit in 2025 and 2026, about half of them domain-wide. The November 2026 core update is the first time Joy Hawkins has seen any of them recover.",
+  "themes": [
+   "core",
+   "local"
   ]
  },
  {
@@ -2529,6 +3109,23 @@
   ]
  },
  {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2127040456848445865",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search ranking volatility calm before the storm - between the November and December core updates - this might be big and it is causing anxiety in the SEO industry...\n\nseroundtable.com/google-search-…",
+  "img": null,
+  "likes": 80,
+  "replies": 16,
+  "ts": "2026-11-29T14:02:18+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz reports calm ranking volatility between the November and December core updates, and says the December update might be big. It worries many SEOs.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/simodepth96_techseo-ugcPost-7532772302703427584-TnQI/",
   "name": "Simone De Palma",
@@ -2575,6 +3172,24 @@
   "sum": "ChatGPT ads get clicked about 0.7% of the time, Neil Patel says. Google and Microsoft search ads average about 6.7%, so track cost per qualified customer before you move budget.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2126695694031282464",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "First time seeing ads in AI Mode when using Personal Intelligence. Google announced in October this was rolling out, but I have never seen an ad there... until today. And again, we are going to see more updates to personalization soon with the December core update (I covered that",
+  "img": "https://pbs.twimg.com/media/HYOKJA-XcAALKNp.jpg",
+  "likes": 34,
+  "replies": 27,
+  "ts": "2026-11-28T15:12:20+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe saw ads in AI Mode with Personal Intelligence for the first time, after Google said in October they were rolling out. Glenn Gabe expects more personalization changes with the December core update.",
+  "themes": [
+   "ads",
+   "aimode"
   ]
  },
  {
