@@ -967,7 +967,7 @@
   "col": "g",
   "sum": "William Harvey tested Googlebot's 249-resource limit during indexing. On one test page, content from 41 JavaScript files was missing from the HTML that Google captured.",
   "themes": [
-   "agents"
+   "security"
   ]
  },
  {
@@ -1034,7 +1034,8 @@
   "col": "s",
   "sum": "The gap between a model's training data cutoff and its release has about halved in 4 years, Kevin Indig says. He compares model releases to Google's old index updates, so AEO moves in steps.",
   "themes": [
-   "models"
+   "models",
+   "tracking"
   ]
  },
  {
@@ -1157,7 +1158,9 @@
   "ts": "2026-11-30T23:01:32+00:00",
   "col": "t",
   "sum": "Anthropic released theoretical papers on lattice cryptography, the math behind encryption meant to resist quantum computers. The work is part of how it evaluates its models.",
-  "themes": []
+  "themes": [
+   "models"
+  ]
  },
  {
   "kind": "x",
@@ -1173,8 +1176,7 @@
   "col": "g",
   "sum": "Jonas Sickler points out that Google reports every citation in an AIO as position 1.",
   "themes": [
-   "gsc-ai",
-   "gsc"
+   "gsc-ai"
   ]
  },
  {
@@ -1692,7 +1694,7 @@
   "col": "g",
   "sum": "A new study says Googlebot can render up to 249 files per page.",
   "themes": [
-   "agents"
+   "security"
   ]
  },
  {
@@ -1826,8 +1828,7 @@
   "col": "g",
   "sum": "A UK CMA ruling requires Google to share click data for AIOs and AI Mode by Dec. 3, 2026. Lily Ray thinks this is one reason click data is coming to GSC.",
   "themes": [
-   "gsc-ai",
-   "gsc"
+   "gsc-ai"
   ]
  },
  {
@@ -1844,8 +1845,7 @@
   "col": "g",
   "sum": "Click data is coming to the Generative AI report in GSC for AIOs, AI Mode and other AI features. An anonymous source told Barry Schwartz.",
   "themes": [
-   "gsc-ai",
-   "gsc"
+   "gsc-ai"
   ]
  },
  {
@@ -1895,7 +1895,7 @@
   "col": "s",
   "sum": "Alex Lawford's team rebuilt its site with Claude Code on Nov. 18 after 79 days on Lovable. Google now finds new pages on 90% of days, up from 19%, and new-page crawls per day rose from 0.5 to 52.6.",
   "themes": [
-   "agents"
+   "security"
   ]
  },
  {
@@ -1910,8 +1910,7 @@
   "col": "g",
   "sum": "Simone De Palma built a GSC bookmarklet that puts Generative AI impressions and Search performance on one line chart. GSC shows AIO and AI Mode impressions in a separate report.",
   "themes": [
-   "gsc-ai",
-   "gsc"
+   "gsc-ai"
   ]
  },
  {
@@ -2011,7 +2010,7 @@
   "col": "g",
   "sum": "Google updated its crawling and indexing docs on 404 errors. 404s in GSC are normal, do not harm rankings and do not drain crawl budget, and you should remove those pages from your sitemap.",
   "themes": [
-   "gsc"
+   "security"
   ]
  },
  {
@@ -2365,7 +2364,8 @@
   "col": "s",
   "sum": "Tighter Cloudflare bot rules blocked Googlebot on a client site. GSC showed 403 errors, no robots.txt or sitemap fetch, and about 409,000 4XX crawl responses.",
   "themes": [
-   "agents"
+   "agents",
+   "security"
   ]
  },
  {
@@ -2408,7 +2408,9 @@
   "ts": "2026-11-25T07:41:00-05:00",
   "col": "b",
   "sum": "Bing tests an Ask button with a Copilot icon on image results. It opens an 'Ask anything about this image' box inside the SERP. Khushal Bherwani spotted it, and Barry Schwartz could not replicate it yet.",
-  "themes": []
+  "themes": [
+   "aimode"
+  ]
  },
  {
   "kind": "blog",
@@ -2559,7 +2561,6 @@
   "col": "g",
   "sum": "When Google posts a significant ranking change or policy update on the Search Status Dashboard, verified site owners can now send feedback with a Submit Feedback button in GSC.",
   "themes": [
-   "gsc",
    "core"
   ]
  },
@@ -2594,8 +2595,7 @@
   "col": "g",
   "sum": "Google launched a Search Ranking hub with its ranking principles. It also added a way to send feedback on ranking changes and a control for AI training.",
   "themes": [
-   "core",
-   "gsc"
+   "core"
   ]
  },
  {
@@ -2612,8 +2612,7 @@
   "col": "s",
   "sum": "Gaetano DiNardi and Alex Birkett pooled GSC data from 34 B2B sites. On the typical site, non-branded clicks fell 35% YoY and branded clicks fell 19%.",
   "themes": [
-   "traffic",
-   "gsc"
+   "traffic"
   ]
  },
  {
@@ -2699,7 +2698,7 @@
   "col": "g",
   "sum": "Jake Ward shares 20 GSC regex filters that find hidden keyword opportunities to target in new or existing pages.",
   "themes": [
-   "gsc"
+   "content"
   ]
  },
  {
@@ -2750,7 +2749,8 @@
   "col": "s",
   "sum": "SparkToro launched Share of Influence. It shows how much AI tools, search, social, YouTube and niche publications each count in a buyer's journey.",
   "themes": [
-   "traffic"
+   "traffic",
+   "tracking"
   ]
  },
  {
@@ -2763,7 +2763,9 @@
   "ts": "2026-11-24T07:51:00-05:00",
   "col": "b",
   "sum": "Bing tests a standalone 'AI-Generated answer' card on mobile and desktop. Barry Schwartz says it is different from Bing's AI Overviews and Copilot Search, and it sends users to sources through 'Learn more' links.",
-  "themes": []
+  "themes": [
+   "aimode"
+  ]
  },
  {
   "kind": "blog",
@@ -3244,7 +3246,9 @@
   "ts": "2026-11-23T12:31:23+00:00",
   "col": "t",
   "sum": "Bing now tests the name Copilot Answers in place of AI Overviews for its AI answers.",
-  "themes": []
+  "themes": [
+   "aimode"
+  ]
  },
  {
   "kind": "x",
@@ -3342,7 +3346,9 @@
   "ts": "2026-11-23T05:05:04+00:00",
   "col": "c",
   "sum": "California's Attorney General sued OpenAI. He says OpenAI did not keep its models secure and put public safety at risk.",
-  "themes": []
+  "themes": [
+   "models"
+  ]
  },
  {
   "kind": "x",
@@ -3357,7 +3363,9 @@
   "ts": "2026-11-23T00:32:21+00:00",
   "col": "g",
   "sum": "A Google Discover job listing names StarSearch, AIGC, Zero-History Discovery and feed ranking work. It shows where Discover can go next for publishers.",
-  "themes": []
+  "themes": [
+   "aimode"
+  ]
  },
  {
   "kind": "x",

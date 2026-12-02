@@ -2,27 +2,27 @@
   "items": [
     {
       "theme": "gsc-ai",
-      "text": "GSC now shows clicks and CTR from AIOs and AI Mode, plus AI query groups. Kevin Indig notes these clicks were already in Search totals, and Harpreet Chatha expects AI CTR to look worse than it is."
+      "text": "GSC now splits out clicks and CTR from AIOs and AI Mode, but Kevin Indig notes they were already in Search totals. Harpreet Chatha expects AI CTR to look worse than it is."
     },
     {
       "theme": "core",
-      "text": "The November core update hit scaled AI and templated pages, such as 'alternatives' and 'X vs Y' pages with no information gain, Nathan Gotch found. Glenn Gabe says visibility tools struggle with this update and uses GSC to judge it."
+      "text": "The November core update hit scaled AI and templated pages with no information gain, Nathan Gotch found. Glenn Gabe thinks Gemini activity in AI Mode could play a part in the December update."
     },
     {
-      "theme": "security",
-      "text": "Hackers mass-exploit a critical WP Rocket flaw, and WordPress 7.2 ships Dec. 8 with a /random/ URL that is on by default. The Hacker News says patching alone may not be enough."
+      "theme": "content",
+      "text": "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems and reward unique, non-commodity content. Lily Ray warns that viral SEO automation workflows invite targeted action by Google."
     },
     {
-      "theme": "tracking",
-      "text": "More AI citations do not mean more referral traffic, Kevin Indig found with HubSpot data. Neil Patel says citations, brand shortlists and leads are three separate outcomes."
-    },
-    {
-      "theme": "aimode",
-      "text": "Google plans to make Search a 'personal knowledge agent' in 2027 that knows each user's interests, Business Insider reports. Darren Shaw advises against opting out of AI features, since organic clicks fell in Cyrus Shepard's opt-out test."
+      "theme": "hydrogen",
+      "text": "AIOs now show on 88% of tracked commercial keywords, nearly double a year ago, a Semrush study found. Jonas Sickler sees more AIO 'Reputation' summaries that highlight bad press."
     },
     {
       "theme": "creators",
-      "text": "Google launched Search Profiles worldwide and merged Preferred Sources and Discover Follow into Favorites. Andell Dam has found about 4,000 claimed profiles so far, and Lily Ray says real, named experts are the SEO investment that lasted."
+      "text": "Favorites replaces Preferred Sources and Discover Follow, and Google says favorited sites are more likely to show as supporting links in AIOs and AI Mode. Steven Wilson-Beales thinks audience retention could matter more in SEO."
+    },
+    {
+      "theme": "security",
+      "text": "Hackers mass-exploit a critical WP Rocket flaw (CVSS 9.8), and The Hacker News says patching alone may not be enough. Varun Dubey notes that PHP 8.2 stops getting security fixes on Dec. 31."
     }
   ]
 }
