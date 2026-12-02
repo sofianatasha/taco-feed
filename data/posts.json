@@ -1,5 +1,34 @@
 [
  {
+  "kind": "blog",
+  "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+  "name": "OpenAI",
+  "sub": "openai.com",
+  "title": "The demand for frontier intelligence",
+  "logo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "ts": "2026-12-02T20:00:00+00:00",
+  "col": "c",
+  "sum": "OpenAI Economic Research found that weekly requests to frontier reasoning models per active business user grew 3.5x from April 20 to November 22, against 1.4x for all requests. Engineering and IT users rely on these models more than users in admin and sales.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-02T17:00:00+00:00",
+  "col": "g",
+  "sum": "Google released Gemini 4 Live and Gemini 4 Live Translate for real-time voice. Gemini 4 Live cuts audio latency by over 3x, and Google is rolling the models out to the Gemini app, Search, Google Translate and Google Meet.",
+  "themes": [
+   "models",
+   "aimode"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/darrenshawwhitespark_only-7-of-americans-have-purchase-intent-share-7533908194339893249-ns3K",
   "name": "Darren Shaw",
@@ -264,6 +293,21 @@
   "sum": "Barry Schwartz rounds up early GSC data: AI Mode and AIO CTR is not bad for every site. It depends on the query and the content.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-consolidated-ai-documentation-42667.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Consolidated Some Of Its AI Documentation",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-02T12:20:00-05:00",
+  "col": "b",
+  "sum": "Google removed its 'AI features and your website' page, which now redirects to the AI optimization guide, Barry Schwartz reports. The guide adds a section on how content shows in generative AI features and points to the new Search Console data for AIOs and AI Mode.",
+  "themes": [
+   "gsc-ai",
+   "content"
   ]
  },
  {

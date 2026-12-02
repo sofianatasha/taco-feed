@@ -120,8 +120,8 @@
   "id": "models",
   "label": "AI model and app news",
   "lines": [
-   "Google released Gemini 4 Neon, OpenAI is rolling out GPT-6.2 Sol, and Claude Projects now run large jobs in parallel threads.",
-   "Neon set a day-1 usage record on Google's paid APIs (Sundar Pichai), and Vercel says 61% of Carbon's first-week spend on its AI Gateway was new.",
+   "Google released Gemini 4 Neon and Gemini 4 Live, OpenAI is rolling out GPT-6.2 Sol, and Claude Projects now run large jobs in parallel threads.",
+   "Neon set a day-1 usage record on Google's paid APIs (Sundar Pichai), and OpenAI says frontier-model requests per business user grew 3.5x from April to November.",
    "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and he compares model releases to Google's old index updates."
   ]
  },
