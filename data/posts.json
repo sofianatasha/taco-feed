@@ -1,5 +1,842 @@
 [
  {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2128625362540151265",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "If your traffic is down, you're not imagining it. Researchers tested 1,065 US searchers with and without Google's AI Overviews. When the AI showed up, clicks to websites dropped almost 40%. Ahrefs found the click-through rate for top-ranking pages dropped 58% when an AI Overview",
+  "img": "https://pbs.twimg.com/media/HYple2YWQAAMztb.jpg",
+  "likes": 2,
+  "replies": 5,
+  "ts": "2026-12-03T23:00:09+00:00",
+  "col": "s",
+  "sum": "Neil Patel surveyed 1,065 US searchers and found that clicks drop almost 40% when an AIO shows. He notes that the 58% figure from Ahrefs covers informational searches.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RossHudgens/status/2128610190765457624",
+  "name": "Ross Hudgens",
+  "sub": "RossHudgens",
+  "avatar": "https://pbs.twimg.com/profile_images/1880081259830927360/o1XqHNab_bigger.jpg",
+  "text": "NEW DATA: We analyzed AI Mode + AI Overview clicks and CTR across 143 sites.\n\nThe TL:DR; median click-through rate (CTR) was 1.07% for AI features and 1.46% for everything else.\n\nWhen we start segmenting by industry, the benchmarks diverge, although they also get less and less",
+  "img": "https://pbs.twimg.com/media/HYpXqAxXMAAG1xp.jpg",
+  "likes": 10,
+  "replies": 2,
+  "ts": "2026-12-03T21:59:51+00:00",
+  "col": "g",
+  "sum": "Ross Hudgens looked at 143 sites in the new GSC report. The median AI CTR is 1.07% against 1.46% for all other results, and it differs by industry.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AndellDam/status/2128566344542990375",
+  "name": "Damien Andell",
+  "sub": "AndellDam",
+  "avatar": "https://pbs.twimg.com/profile_images/1786292725005873152/GuGN2FmX_bigger.jpg",
+  "text": "Another effect or bug of the merge to \"Favorite\"?! It's strange, I'm seeing Discover cards without any display of the featured publisher. We see the title and the Discover card image, but no favicon, no publisher link, and no option to \"add to favorites\" the publisher.\n\nYet I've",
+  "img": "https://pbs.twimg.com/media/HYovgg6WQAAgrHF.jpg",
+  "likes": 4,
+  "replies": 0,
+  "ts": "2026-12-03T19:05:38+00:00",
+  "col": "g",
+  "sum": "Andell Dam sees Discover cards with no favicon, publisher link or 'add to favorites' option.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2128565933027328501",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "Google updated its help docs to clarify what happens when a Maps user suggests an edit to your Business Profile. You get an email, and you have four days to review it. If you don't respond in time, Google may apply the change. @ownyourserp on our team flagged this, and anything",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128565830497533952/pu/img/TiMcZveU94CNmnDy.jpg",
+  "likes": 7,
+  "replies": 5,
+  "ts": "2026-12-03T19:03:59+00:00",
+  "col": "g",
+  "sum": "Joy Hawkins reports that Google now emails owners about user edits in Maps. Owners have 4 days to review an edit, or Google may apply it.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sahilships/status/2128563764278751321",
+  "name": "Sahil",
+  "sub": "sahilships",
+  "avatar": "https://pbs.twimg.com/profile_images/2121120450508161025/eA9Nq9t4_bigger.jpg",
+  "text": "Google search console showing AI clicks now. 👀\n\nPiknova.com got 2500 click just from AI suggestions in last 28 days, with 3.2% CTR. \n\nCurious to see how other site's are performing. \n\nLet's see how AI search is treating you :)\nDrop your screenshots below. 👇",
+  "img": "https://pbs.twimg.com/media/HYosU9yasAAQdv0.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-03T18:55:22+00:00",
+  "col": "g",
+  "sum": "Piknova got 2,500 AI clicks in 28 days at a 3.2% AI CTR.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128561723393048907",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Major changes coming to the Google Shopping Ads carousel in the EU where it will be controlled more by CSSs Comparison Shopping Services - hat tip @mikeryanretail\n\nseroundtable.com/css-google-sho…",
+  "img": null,
+  "likes": 8,
+  "replies": 1,
+  "ts": "2026-12-03T18:47:16+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz reports that comparison shopping services (CSSs) will control more of the Shopping Ads carousel in the EU.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RyanJones/status/2128558748407103591",
+  "name": "Ryan Jones",
+  "sub": "RyanJones",
+  "avatar": "https://pbs.twimg.com/profile_images/530105280206360576/tRTOLWuH_bigger.png",
+  "text": "Just went through the process of claiming a business profile on ChatGPT. DNS record added, Govt ID verified. Face profile photos submitted. EIN Number provided. Blood test and colonoscopy still pending.",
+  "img": "https://pbs.twimg.com/media/HYoos2hWgAANsfg.jpg",
+  "likes": 10,
+  "replies": 6,
+  "ts": "2026-12-03T18:35:26+00:00",
+  "col": "c",
+  "sum": "Ryan Jones tried to claim a business profile in ChatGPT. It asked for a DNS record, a government ID, face photos and an EIN.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128549669349290333",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Lost followers with your Google Search Profile? It is due to the Favorites change and the migration is still happening - it will be migrated and fixed said @rajanpatel hat tip @AndellDam\n\nseroundtable.com/lost-followers…",
+  "img": null,
+  "likes": 5,
+  "replies": 2,
+  "ts": "2026-12-03T17:59:22+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz reports that sites lost followers in the move to Favorites. Google's Rajan Patel says the followers will be migrated and the issue fixed.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128527882976723096",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "OK, now that clicks are in the Gen-AI reporting, WHEN WILL THE SEARCH ANALYTICS API BE UPDATED TO INCLUDE GEN-AI DATA???? Subtle nudge :) @danielwaisberg @JohnMu",
+  "img": "https://pbs.twimg.com/media/HYoMU4eXAAEXiiR.png",
+  "likes": 26,
+  "replies": 13,
+  "ts": "2026-12-03T16:32:48+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe asks when the Search Analytics API will get the generative AI data.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2128519607036285227",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "Interesting! Google appears to be appending ?googsrc=ai-uk to the landing URL for UK clicks.\n\nI just checked my own data and see this ramping up sharply on Dec 2 across multiple GA4 properties. The visits are bucketed under Organic Search (google / organic).",
+  "img": null,
+  "likes": 12,
+  "replies": 8,
+  "ts": "2026-12-03T15:59:54+00:00",
+  "col": "g",
+  "sum": "Marie Haynes sees Google add ?googsrc=ai-uk to UK clicks from AI features, starting Dec. 2 in her GA4. GA4 still puts these visits under google / organic.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/thomas-bogh-rasmussen-a46606126_google-just-published-its-official-ai-optimization-share-7534284509698088961-XHha",
+  "name": "Thomas Bogh Rasmussen",
+  "sub": "Building visibility, Bonzer & Morrison",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQFNO9I2hxc2Rg/profile-displayphoto-shrink_400_400-alternative/profile-displayphoto-shrink_400_400-alternative/0/1529487032971?e=2147483647&v=beta&t=UKg_kMH0-aCS9T1jMFb4OaKPWZKkJCBk8bTcD1YfcLI",
+  "text": "Google just published its official AI Optimization Guide - giving us much-needed clarity on what actually matters for AI Overviews and AI Mode. \n\nOver the past year, a lot of tactics have been tested across the industry. Google has now put in writing what Search actually ignores: \n❌ llms.txt files (Google Search doesn’t use them) \n❌ Artificial content \"chunking\" \n❌ Rewriting pages just for AI phrasing or every fan-out variation \n❌ Special AI schema or fake brand mentions \n\nInstead, Google confirms that visibility in generative AI comes down to: \n→ Non-commodity content built on first-hand experience - not summaries AI can generate itself \n→ Clean technical SEO & crawlability (RAG pulls directly from Google’s core Search index) \n→ Tracking real AI query groups and CTR in Search Console \n\nIn short: \"GEO\" and \"AEO\" aren't separate disciplines - they sit squarely under the modern SEO umbrella. We can simplify the checklist and double down on people-first, non-commodity content. \n\nIf you want to see how your own pages stack up against Google’s people-first and non-commodity standards, we’ve opened up a 14-day free trial of our Helpful Content Analyzer so anyone can test their key URLs against these guidelines. \n\nLink in the comments.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGvGif3mOuCrQ/feedshare-shrink_800/B4EaI8n1eJK8Ak-/0/1796313405677?e=2147483647&v=beta&t=anLYtBWh-iMkWRWwxgzkBGyxc2acPsxa64iscN0zXE0",
+  "ts": "2026-12-03T15:56:47.349000+00:00",
+  "col": "g",
+  "sum": "Thomas Bogh Rasmussen notes that Google's AI optimization guide says Search ignores llms.txt, content chunking and rewrites for each fan-out query.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_40-of-businesses-on-google-are-missing-out-share-7534275772346351617-k98e",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "40% of businesses on Google are missing out on one of the easiest local SEO opportunities.\n \nThey haven't added a single additional category to their Google Business Profile (and yes, these are businesses that have actually claimed their Profiles).\n \nIn our new study of 1.8 million Google Business Profiles, Miriam Ellis and I found some really interesting patterns in how businesses with different additional categories rank on Google.\n \nFor example, veterinarians:\n \n- No additional categories: average rank of 51\n- Added additional category \"Emergency veterinarian service\": average rank of 34\n- Added \"Service establishment\": average rank of 76 (Huh?)\n \nWe saw a similar pattern across electricians, plumbers, and roofers.\n \nBusinesses with relevant additional categories tended to rank significantly better.\n \nBut - and this is surprising - businesses with \"Service establishment\" as an additional category ranked WORSE than businesses with no additional categories at all.\n \nSo, maybe don’t add that one. Besides, nobody has ever searched for \"service establishment near me.\"\n \nHere’s your takeaway:\n \nGoogle lets you add up to 9 additional categories, so please take advantage of them (as long as they are relevant to your business).\n \nThere's a ton more actionable data in the full article.\n \nLet me know if you want the link to the research! | 23 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGuN9AcWzGzhg/feedshare-shrink_800/B56aI8f4x3GUAg-/0/1796311322219?e=2147483647&v=beta&t=7rV-hWTOz0bEtOEk3hal1Jk9IbmpRNVO6Xba83F4fvA",
+  "ts": "2026-12-03T15:22:04.202000+00:00",
+  "col": "s",
+  "sum": "Darren Shaw and Miriam Ellis studied 1.8M GBPs. 40% have no additional category, and profiles with specific categories ranked better.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2128505874268160006",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different. via @DuaneForrester: hubs.li/Q04GXxcF0\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HYn40CEWUAA6ec-.jpg",
+  "likes": 1,
+  "replies": 3,
+  "ts": "2026-12-03T15:05:20+00:00",
+  "col": "s",
+  "sum": "Duane Forrester writes that Google, OpenAI and Microsoft each count AI visibility in a different way in their reports.",
+  "themes": [
+   "tracking",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/theinformation/status/2128500776112619576",
+  "name": "The Information",
+  "sub": "theinformation",
+  "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_bigger.jpg",
+  "text": "Exclusive: Chinese AI developers are turning to Google's Gemini 4 models after Anthropic and OpenAI moved to block distillation of Claude and GPT. \n\nWith a U.S. rule already throttling their access to Nvidia chips, Gemini may be the last American model left to piggyback on.\n\nFull",
+  "img": null,
+  "likes": 17,
+  "replies": 1,
+  "ts": "2026-12-03T14:45:05+00:00",
+  "col": "g",
+  "sum": "The Information reports that Chinese AI developers turn to Gemini 4 after Anthropic and OpenAI blocked distillation.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/sofiko-saltkhutsishvili_kevin-indig-shared-his-take-on-what-geo-can-ugcPost-7534263035700338688-bVv4",
+  "name": "Sofiko Saltkhutsishvili",
+  "sub": "SEO/GEO Specialist, Foundation Marketing",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFrU8YxWrqpww/profile-displayphoto-scale_400_400/B4DaGw1PmLJsAg-/0/1793968111861?e=2147483647&v=beta&t=JkEAdS2CnfKor60A76DNhL3JdmZvIDk46i_BT-SO8bc",
+  "text": "Kevin Indig shared his take on what GEO can do for your business that SEO alone can't, and I put it to the test in Issue #4 of The Brand Narrative Police 🙏\n\nThe test: Zapier vs n8n. Zapier has 25x more Google traffic, yet ChatGPT still recommended n8n first and left Zapier off the final shortlist.\n\nInside:\n\n- Why a top-3 ranking only gets you into the room\n- How buyer follow-up questions decide who gets picked\n- The two metrics Kevin would show a CFO\n\nRanking gets you found. Evidence gets you PICKED.\n\nRead more ⬇️",
+  "img": null,
+  "ts": "2026-12-03T14:31:27.549000+00:00",
+  "col": "s",
+  "sum": "Sofiko Saltkhutsishvili shares Kevin Indig's example: Zapier gets 25x more Google traffic, yet ChatGPT recommended n8n first.",
+  "themes": [
+   "tracking",
+   "debate"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2128497096936308834",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "The data in Google's new Generative AI Search report that shows clicks is very useful!\n\nI dug into my own data and here's what I found:\n\n▪Nearly 1 in 5 of my Google clicks now come from AI features: Generative AI grew from 7.8% of my total Google clicks in June 2026 to 19.8% in",
+  "img": null,
+  "likes": 19,
+  "replies": 10,
+  "ts": "2026-12-03T14:30:28+00:00",
+  "col": "g",
+  "sum": "Marie Haynes says AI features brought 7.8% of her Google clicks in June and 19.8% in November.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128488792944267276",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "From Case 6 in my November 2026 core update blog post. If you are paywalling content, MAKE SURE GOOGLE KNOWS THAT (by adding paywall structured data). Users often run for the hills from paywalled content, and if you aren't telling Google it's paywalled, then it can't take that",
+  "img": "https://pbs.twimg.com/media/HYno5WjWMAAHRqE.png",
+  "likes": 7,
+  "replies": 8,
+  "ts": "2026-12-03T13:57:28+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe's Case 6 shows a site problem tied to paywall structured data.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/si_geek/status/2128487780972114327",
+  "name": "AGI Fly",
+  "sub": "si_geek",
+  "avatar": "https://pbs.twimg.com/profile_images/2125499834199396352/HYrLumJb_bigger.jpg",
+  "text": "Google just opened Search profiles to creators worldwide, and the bar is way lower now.\n\nBack in June, you needed 100k followers (300k on TikTok) in just a few countries. Now 10k on X, YouTube, Instagram, or TikTok gets you in anywhere.\n\nYou get a shot at an official Knowledge",
+  "img": null,
+  "likes": 5,
+  "replies": 0,
+  "ts": "2026-12-03T13:53:27+00:00",
+  "col": "g",
+  "sum": "Search Profiles now open worldwide to creators with 10K followers, against 100K (or 300K on TikTok) in June.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/damitour/status/2128486386135138614",
+  "name": "Dam - Building Hawkscan",
+  "sub": "damitour",
+  "avatar": "https://pbs.twimg.com/profile_images/2110724036166660096/hwLB_rHj_bigger.jpg",
+  "text": "7.1% CTR on AI answers.\n\nThat's the Generative AI report in Search Console, 6 months on one of my sites.\n\n559K impressions, 39.7K clicks.\nClose to zero before July, 639 clicks on Nov 23.\n\nPeople say AI answers kill clicks. Not here.\nWhat CTR are you getting in that report?",
+  "img": "https://pbs.twimg.com/media/HYnmeuCWkAE50E3.jpg",
+  "likes": 0,
+  "replies": 1,
+  "ts": "2026-12-03T13:47:54+00:00",
+  "col": "g",
+  "sum": "One site in the new report shows 559K AI impressions, 39.7K clicks and a 7.1% AI CTR over 6 months.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/HolguinMedia/status/2128483848157544548",
+  "name": "Holguin Media",
+  "sub": "HolguinMedia",
+  "avatar": "https://pbs.twimg.com/profile_images/860213581903679488/CJLkQixK_bigger.jpg",
+  "text": "Google Search Console has a \"Generative AI features\" report most owners haven't checked.\nAcross 6 of our projects: 7,200+ AI search impressions and 119 clicks in 3 months.\nHave you checked yours?\n#AISearch #SEO",
+  "img": "https://pbs.twimg.com/media/HYnkaLYXMAIiceB.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-03T13:37:49+00:00",
+  "col": "g",
+  "sum": "Across 6 projects, AI features brought 7,200+ impressions and 119 clicks in 3 months.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128479545430839342",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "With a mention of AEO/GEO Hacks (which I covered in my latest SMX Next presentation) -> \"Apply SEO best practices to generative AI search: Continue prioritizing foundational SEO best practices over \"AEO/GEO hacks\", such as building a clear technical structure and creating unique,",
+  "img": null,
+  "likes": 6,
+  "replies": 11,
+  "ts": "2026-12-03T13:20:43+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe notes that Google's consolidated docs point to foundational SEO over 'AEO/GEO hacks'.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2128478109406019792",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "On Oct. 13, Dan Taylor's prediction model gave a 96.8% chance of a Google update within 30 days.\n\nThe November core update started on day 28.\n\nNow he has gone back and marked his own homework, including the parts he got wrong.\n\nMore from @TaylorDanRW: hubs.li/Q04GQgkL0",
+  "img": "https://pbs.twimg.com/media/HYnfj7CXUAAFt3-.jpg",
+  "likes": 0,
+  "replies": 4,
+  "ts": "2026-12-03T13:15:01+00:00",
+  "col": "s",
+  "sum": "Dan Taylor's model gave a 96.8% prediction, and the November core update began on day 28. The article reviews how the model did.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2128474347740467380",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "Muse just became the 2nd most popular AI platform that marketers want to recommend their brand.\n\nCheck out the results.\n\nMeta's not out of the race by any means.",
+  "img": "https://pbs.twimg.com/media/HYVCtXabMAAKs8M.jpg",
+  "likes": 51,
+  "replies": 17,
+  "ts": "2026-12-03T13:00:04+00:00",
+  "col": "s",
+  "sum": "Neil Patel finds that Muse is the second most popular AI platform where marketers want brand recommendations.",
+  "themes": [
+   "ads",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128474097705160843",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Watch how fast people burn through their Gemini usage. Set up a few scheduled tasks and wait for the message... -> Google rolling out free access to Gemini Tasks around the world (formerly called Spark) 9to5google.com/2026/12/02/gem…",
+  "img": null,
+  "likes": 8,
+  "replies": 8,
+  "ts": "2026-12-03T12:59:04+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe notes that Gemini Tasks, formerly Spark, is now free worldwide.",
+  "themes": [
+   "models",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/lost-followers-google-search-profile-favorites-42678.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Lost Followers With Google Search Profile Favorites Change - It's Migrating",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-03T12:57:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz reports that sites lost followers in the switch to Favorites. Google says the followers are still migrating.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128469635238371484",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search Ecosystem carousel can now show in AI Mode results, says Google\n\nseroundtable.com/google-europea…",
+  "img": null,
+  "likes": 6,
+  "replies": 5,
+  "ts": "2026-12-03T12:41:20+00:00",
+  "col": "g",
+  "sum": "Google told Barry Schwartz that the European ecosystem carousel can show in AI Mode.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/IndianAppGuy/status/2128467262679945279",
+  "name": "Sanskar Tiwari",
+  "sub": "IndianAppGuy",
+  "avatar": "https://pbs.twimg.com/profile_images/2059820617881534464/aTx0TgyH_bigger.jpg",
+  "text": "ChatGPT ads are now live in India.\n\nAsk ChatGPT something, and a sponsored answer shows up below. That can be your business.\n\nMy first campaign: 567 clicks at ₹6.46 per click.\n\nAlmost nobody is running them yet. (Video in Hindi)",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2128467222221795328/img/JOnwnArBLU5cylfy.jpg",
+  "likes": 4,
+  "replies": 1,
+  "ts": "2026-12-03T12:31:55+00:00",
+  "col": "c",
+  "sum": "ChatGPT ads are live in India, and one early test got 567 clicks at ₹6.46 per click.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128467131503178104",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google's John Mueller confirmed, again, that the previous spammy history of a domain can be problematic for a while\n\nseroundtable.com/google-spammy-…",
+  "img": null,
+  "likes": 64,
+  "replies": 14,
+  "ts": "2026-12-03T12:31:23+00:00",
+  "col": "g",
+  "sum": "Google's John Mueller says a domain with a spammy history can have problems for a while.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128466049217515682",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "I hope Google fixes this, because I'm sure publishers will be very unhappy to learn that followers became non-followers when the change to 'favorites' was launched. I see that too for some publishers in my own list of favorites. \n\nAlso, I'm seeing the new 'Add to favorites'",
+  "img": null,
+  "likes": 4,
+  "replies": 4,
+  "ts": "2026-12-03T12:27:05+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe sees followers turn into non-followers in the switch to Favorites.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128464607568089358",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google updated its help documents to correct how Googlebot handles of errors and HTTP status codes\n\nseroundtable.com/googlebot-inte…",
+  "img": null,
+  "likes": 9,
+  "replies": 3,
+  "ts": "2026-12-03T12:21:22+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz reports that Google corrected its docs on how Googlebot handles errors and HTTP status codes.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/torresalfredo_la-ia-no-solo-est%C3%A1-quitando-clics-tambi%C3%A9n-share-7534228455060828160-B_oq",
+  "name": "Alfredo Torres",
+  "sub": "Local SEO consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEba7bzRSov9A/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1682369980766?e=2147483647&v=beta&t=fKG79ada02WjjVRCpKPLDDSNJEB7AuIBIvNVaWqYmIk",
+  "text": "La IA no solo está quitando clics. También puede estar generándolos.\n\nEn uno de mis proyectos, está consiguiendo un 14,4 % de CTR.\n\n¿Funciona igual en todos los sectores? \n\nEvidentemente, no.\n\nPero ya podemos dejar de especular y analizar qué está funcionando realmente.\n\n¿Habéis revisado vuestros datos?\n\nP. D. Si quieres saber qué oportunidades puede estar generando la IA para el SEO de tu proyecto, escríbeme. Lo analizamos. | 19 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQEA33OfmIzfFw/feedshare-shrink_800/B4DaI702wQGQAg-/0/1796300041538?e=2147483647&v=beta&t=-QLemUazVCgd2v7Dr0lHiLuD-ih-foS6HNvKM12wsGk",
+  "ts": "2026-12-03T12:14:02.882000+00:00",
+  "col": "g",
+  "sum": "Alfredo Torres sees a 14.4% AI CTR on one project and notes that the rate differs by sector.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128462090008424601",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google AI Overview follow up query link carousel takes you into AI Mode - via @GrowthwithMiraj\n\nseroundtable.com/google-ai-over…",
+  "img": null,
+  "likes": 7,
+  "replies": 6,
+  "ts": "2026-12-03T12:11:21+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz sees a carousel of follow-up queries in AIOs that leads into AI Mode.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2128451431967391937",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "ChatGPT ads now run in 89 countries. The platform has more than 1.2 billion weekly users, and just over 100,000 advertisers have launched campaigns so far, according to OpenAI.\n\nSo, how do ChatGPT ads actually work, how much do they cost, and how can marketers make the most of",
+  "img": null,
+  "likes": 24,
+  "replies": 6,
+  "ts": "2026-12-03T11:29:00+00:00",
+  "col": "c",
+  "sum": "Semrush says ChatGPT ads now run in 89 countries, with 1.2B weekly users and about 100,000 advertisers.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/georgeilich_google-gave-us-ai-click-data-2-days-ago-share-7534212739355893760-eYi0",
+  "name": "George Ilic",
+  "sub": "Founder, TheRTM",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHvg2SSndMrPQ/profile-displayphoto-scale_400_400/B4DZzT4MMrI4Ao-/0/1773081251627?e=2147483647&v=beta&t=mxAtAzaE0d1m4OASj1gSyrxBlX0QrXLAiJOF4EN2pKY",
+  "text": "Google gave us AI click data 2 days ago, so I pulled 6 months of it for one of our B2B cybersecurity clients.\n\nAI clicks: roughly 3x since June.\nAI Overview citations: 20 → 479 since we started.\n\nEncouraging. But not the whole story.\n\nAverage CTR from AI features? 0.6%.\nIn technical terms: super freaking low to be honest!\n\nNo surprise. Clicks are harder to earn than ever.\n\nBut here is where those clicks landed:\n→ Homepage\n→ Core service page\n→ Flagship product page\n→ Pricing guide\n\nAll money pages. \nNo blog filler.\n\nThat's the RTM strategy working. We optimized the pages that sell, built links to them, and structured them so LLMs could quote them. So that 0.6% shows up as buyers on the pages that convert, not readers skimming a random blog.\n\nThe conclusion is very anticlimactic actually - SEO experts just need to follow the same rule as always:\n1. Earn the clicks. 2. On the right pages. 3. From the right buyers.\n\nPS. Have you opened your AI clicks report yet? What's your CTR looking like? | 21 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHf9SqZjCI-gA/feedshare-shrink_800/B4DaI7mkGjI4Ak-/0/1796296295056?e=2147483647&v=beta&t=QleD0ttr3heA0ehHNgTKXFhKtdPoRvORMT67nd6wvPw",
+  "ts": "2026-12-03T11:11:35.966000+00:00",
+  "col": "g",
+  "sum": "George Ilic sees AI clicks up about 3x since June for a B2B cybersecurity site, with AIO citations up from 20 to 479 and an AI CTR of 0.6%.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_breaking-google-is-temporarily-removing-share-7534210376742334464-KWAf",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads Freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "🚨 BREAKING: Google is temporarily removing Shopping Ads in Italy🚨 \n\nStarting December 16, 2026, Google will temporarily remove:\n\n• Merchant Shopping Ads\n• Comparison Shopping Service (CSS) Ads\n• Local Inventory Ads\n\nThis affects Google Search, Google Images and Google Lens in Italy.\n\nThe decision comes in response to an application for an interim injunction.\n\nSearch text ads, YouTube Shopping, Display Ads and free listings remain unaffected.\nAll other markets will continue running as normal.\n\nGoogle is working towards introducing an updated Shopping Ads experience across the entire European Economic Area in January 2027.\n\nA massive change right in the middle of the Christmas shopping season.",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHvVF9xBqgaaA/feedshare-shrink_800/B4DaI7kab1H8Ag-/0/1796295731557?e=2147483647&v=beta&t=3RSQIPzgV7yIWLHM0zCGv-CL80wr6lER6bu7rOpM2DA",
+  "ts": "2026-12-03T11:02:12.675000+00:00",
+  "col": "g",
+  "sum": "Adriaan Dekker reports that from Dec. 16 Google removes Shopping, CSS and Local Inventory Ads in Italy on Search, Images and Lens, after an application for an interim injunction. Text ads, YouTube Shopping, Display and free listings stay.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AndellDam/status/2128430560619962699",
+  "name": "Damien Andell",
+  "sub": "AndellDam",
+  "avatar": "https://pbs.twimg.com/profile_images/1786292725005873152/GuGN2FmX_bigger.jpg",
+  "text": "Warning: The new \"Favorite\" feature, which links \"Preferred Sources\" and \"Follows,\" may unfollow users on some Publishers and Creators.\n\nFor example, I was following @glenngabe , and now the \"Add\" button on the Google Search Knowledge Panel and also on profile.google.com via",
+  "img": "https://pbs.twimg.com/media/HYm0H65WAAAJIq8.jpg",
+  "likes": 6,
+  "replies": 2,
+  "ts": "2026-12-03T10:06:04+00:00",
+  "col": "g",
+  "sum": "Andell Dam sees that Favorites may unfollow users from some publishers and creators.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simodepth96_techseo-share-7534184104783781888-_kEh",
+  "name": "Simone De Palma",
+  "sub": "Technical SEO Manager, seodepth.com",
+  "avatar": null,
+  "text": "AI Overviews in Google Search are not powered by generic Gemini API calls. They are driven by a fine-tuned Gemini model (MAGIT ) operating within a RAG framework on Google's internal web index.\n\nHere is how the AI Overview generation pipeline actually works:\n\n1. Semantic Parsing: The user's query is tokenized and converted into transformer embeddings to detect intent and language.\n2. Query Fan-Out: MAGIT decomposes the original query into multiple sub-queries to cover latent intents. For example, \"best half marathon training plan\" fans out into \"half marathon schedule 12 weeks\" and \"beginner half marathon tips\".\n3. Parallel Retrieval: Sub-queries retrieve passages from Google's cached web index, Knowledge Graph, YouTube transcripts, and Shopping feeds.\n4. RankedEmbed & Deduplication: Candidate passages are filtered based on E-E-A-T scores, freshness, and extractability\n5. LLM Synthesis: MAGIT synthesizes a concise response with inline citations, prioritizing sources offering complementary information rather than redundant consensus.\n\nTo rank in AI Overviews, focus on unique facts, clear semantic HTML, and structured data that can be easily extracted during retrieval.\n\n📍 For more data-driven SEO insights, add seodepths(.)com to your preferred sources.  \n\n#TechSEO",
+  "img": null,
+  "ts": "2026-12-03T09:17:48.952000+00:00",
+  "col": "g",
+  "sum": "Simone De Palma explains that AIOs run on a fine-tuned Gemini model (MAGIT) in a RAG setup over Google's index, with query parsing before fan-out.",
+  "themes": [
+   "hydrogen",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/davidkonitzny_chatgpt-doesnt-need-to-search-the-web-to-share-7534180390102638592-ghJR",
+  "name": "David Konitzny",
+  "sub": "GEO Researcher, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFo48OP-Aa6_g/profile-displayphoto-scale_400_400/B4EZ9wE1jkH8Ak-/0/1784291745465?e=2147483647&v=beta&t=HEN65RKo23s63cE66-RBmfI_gaR7W9DscwJMN25YzmE",
+  "text": "ChatGPT doesn't need to search the web to link to your website. 🔗\n\nAnd it's doing so more frequently than ever.\n\nI analyzed 92.3 million ChatGPT answers to understand how often ChatGPT includes clickable external links directly in its responses, regardless of whether it performs a web search.\n\nI'm not talking about citations or source references. I'm talking about actual links within the answer text that users can click on.\n\n📊 What I found:\nShare of ChatGPT answers containing at least one external link (before October 8 vs. since November 20):\n\n👉 Without web search: 3% to 73%\n👉 With web search: 10% to 50%\n\nThe first major shift occurred on October 9, just two days after GPT-6 became the default model. A second jump followed on November 20.\n\nToday, ChatGPT is more likely to include an external link when it doesn't search the web than when it does. | 34 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHAqhClEnYtPQ/feedshare-shrink_800/B4EaI7JI9VK8Ag-/0/1796288582189?e=2147483647&v=beta&t=hHutosiX7k7_jR6sbqMmrxDcc2oUccSbJ0YeOSeUer8",
+  "ts": "2026-12-03T09:03:03.303000+00:00",
+  "col": "c",
+  "sum": "David Konitzny studied 92.3M ChatGPT answers and found clickable links even when ChatGPT does not search the web.",
+  "themes": [
+   "tracking",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/BeingRajbhir/status/2128372781670944990",
+  "name": "Rajbhir | Hospitality Search Growth Strategist",
+  "sub": "BeingRajbhir",
+  "avatar": "https://pbs.twimg.com/profile_images/2109508884478189568/Zexo4PUm_bigger.jpg",
+  "text": "Google finally shows how many clicks AI Overviews send you. For one of our hotels, it's 21,900 in 90 days.\n\nNot impressions. Clicks: real people who landed on the website.\n\nThe numbers (Search Console → Generative AI report):\n\n→ 21.9K clicks\n\n→ 1.15M impressions\n\n→ 1.9% CTR",
+  "img": "https://pbs.twimg.com/media/HYl_vm2aUAAiuMe.jpg",
+  "likes": 0,
+  "replies": 2,
+  "ts": "2026-12-03T06:16:29+00:00",
+  "col": "g",
+  "sum": "A hotel site got 21.9K AI clicks from 1.15M AI impressions in 90 days, a 1.9% CTR.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/randfishkin_how-big-is-chatgpt-vs-google-if-you-take-share-7534137854986334208-B8z7",
+  "name": "Rand Fishkin",
+  "sub": "Co-founder, SparkToro",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQHwJ2u_k15CGA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1680388120786?e=2147483647&v=beta&t=SICSjqjVJnPuD6icXP3j0Y80dRbZCh9xMd3XBjHrEec",
+  "text": "How big is ChatGPT vs. Google?\n\nIf you take OpenAI's word for it, ChatGPT is now 20% of Google's size. But... we think that's a bunch of malarkey dressed up by using methodology no respectable statistician would apply. Thanks to our recent work with Verso, Similarweb, and Datos, A Semrush Company, we've got some estimates I'd trust far more.\n\nFor this analysis, I used only \"commercial intent\" searches to help remove the \"well, technically you could do that 'search' on Google or ChatGPT,\" argument. This uses all commercial-intent types of searches/prompts/conversations and shows multiple methodologies.\n\nThe one most generous to ChatGPT treats every prompt in a conversation as a separate search (which, if you looked through the raw conversations, you'd agree is nonsensical). The one I trust most is # 2, which uses the purchase intent analysis we ran on the Census-weighted panel from Ver/so + public numbers from Google and OpenAI + Datos' clickstream panel numbers. You can choose which one you believe 🤔 | 10 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGftl41CieMgQ/feedshare-shrink_800/B56aI6idIXJQAg-/0/1796278440790?e=2147483647&v=beta&t=ilKfCTdz0UEyshziPjYUA30lmuWaA6Tj6_6Li361bAU",
+  "ts": "2026-12-03T06:14:02.141000+00:00",
+  "col": "s",
+  "sum": "Rand Fishkin rejects the claim that ChatGPT is 20% the size of Google and compares commercial-intent searches only, with Verso, Similarweb and Datos data.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/gaganghotra_/status/2128337190170313203",
+  "name": "Gagan Ghotra",
+  "sub": "gaganghotra_",
+  "avatar": "https://pbs.twimg.com/profile_images/2023426880469368832/9OJcRM0x_bigger.jpg",
+  "text": "Google Favorites is a big changed I think cuz if anyone finds you in their Google Discover and decide to add you as Favorites!\n\nYou automatically start to get more visibility in Top Stories and AI Overviews/Mode of that user.",
+  "img": "https://pbs.twimg.com/media/HYlfFUXb0AAxK7L.jpg",
+  "likes": 10,
+  "replies": 4,
+  "ts": "2026-12-03T03:55:03+00:00",
+  "col": "g",
+  "sum": "Gagan Ghotra notes that a favorite added from Discover boosts the site in Top Stories, AIOs and AI Mode for that user.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2128262999349641274",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "Everyone's talking about advertising on AI. Most people mean different things. Google is testing ads inside AI Overviews and AI Mode. ChatGPT shows sponsored placements below its answers. Meta uses AI to run your buying for you. Same label. Three different products. Pick the job",
+  "img": "https://pbs.twimg.com/media/HYkb6dUXUAAX9cV.jpg",
+  "likes": 63,
+  "replies": 16,
+  "ts": "2026-12-02T23:00:14+00:00",
+  "col": "s",
+  "sum": "Neil Patel describes three kinds of AI ads: Google ads in AIOs and AI Mode, sponsored results in ChatGPT, and Meta AI ad buying.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2128254826928619579",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "So now we’ve fully entered the “I built an AEO agency that runs on autopilot” era of the hype cycle\n\nThe funny part is how they think calling it AEO or GEO means they can overlook Google & Bing’s content and spam policies 😆\n\nUnfortunately that doesn’t prevent those policies from",
+  "img": null,
+  "likes": 91,
+  "replies": 23,
+  "ts": "2026-12-02T22:27:46+00:00",
+  "col": "s",
+  "sum": "Lily Ray calls this the era of the 'AEO agency on autopilot' and notes that Google's spam policies still apply.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2128249859698204694",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Many publishers are rightfully concerned about how Google's AI answers are impacting their CTR and organic traffic. So now that we have AI click data in GSC, I wanted to dig deeper into which publisher pages have the highest CTR within Google's generative AI responses.\n\nI looked",
+  "img": null,
+  "likes": 153,
+  "replies": 30,
+  "ts": "2026-12-02T22:08:02+00:00",
+  "col": "g",
+  "sum": "Lily Ray looks at which publisher pages get the highest CTR in Google's AI answers.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/wilreynolds/status/2128233639242526872",
+  "name": "Wil Reynolds",
+  "sub": "wilreynolds",
+  "avatar": "https://pbs.twimg.com/profile_images/1829625956878716928/Ia1gKBAt_bigger.jpg",
+  "text": "WARNING: You shouldn't use AI CTR in Google Search Console in the aggregate as indicative of ANYTHING! I was analyzing the data with Claude and validating some hypotheses and it came back with this...\n\n138 prompts Seer tracks in your AI tracking tool appear word for word as",
+  "img": null,
+  "likes": 43,
+  "replies": 22,
+  "ts": "2026-12-02T21:03:34+00:00",
+  "col": "g",
+  "sum": "Wil Reynolds says aggregate AI CTR misleads, because 138 prompts that Seer tracks show up as real queries in GSC.",
+  "themes": [
+   "gsc-ai",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/virginiabuechel/status/2128233285671088473",
+  "name": "Virginia, Built To Optimize",
+  "sub": "virginiabuechel",
+  "avatar": "https://pbs.twimg.com/profile_images/1737795957054431233/255dyRjC_bigger.jpg",
+  "text": "Google Business Profile now lets you choose which booking links show on your listing. No more chasing a third-party app to remove one.\n\nSearch your business name and tap Book. If it doesn't lead to a booked job, turn that link off.\n\nseroundtable.com/google-busines…",
+  "img": null,
+  "likes": 3,
+  "replies": 6,
+  "ts": "2026-12-02T21:02:10+00:00",
+  "col": "g",
+  "sum": "Virginia Buechel reports that GBP now lets owners choose which booking links show.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2128230945064890377",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Cyber Monday AI Visits Converted 72% Better Than Other Traffic. via @MattGSouthern: hubs.li/Q04GSJ8g0\n\n #SEO",
+  "img": "https://pbs.twimg.com/media/HYj-xDCXwAIK9Cf.jpg",
+  "likes": 4,
+  "replies": 5,
+  "ts": "2026-12-02T20:52:52+00:00",
+  "col": "s",
+  "sum": "Matt G. Southern reports that AI visits on Cyber Monday converted 72% better.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sengineland/status/2128218646195622329",
+  "name": "Search Engine Land",
+  "sub": "sengineland",
+  "avatar": "https://pbs.twimg.com/profile_images/2003163817765638144/55xmWaAT_bigger.png",
+  "text": "Blocking GPTBot looks like a free move.\n\nThe data says otherwise: #ChatGPT cites those sites 30% less.\n\nWhy it happens, and which sites take the biggest hit (by @Kevin_Indig): searchengineland.com/blocking-ai-tr…",
+  "img": "https://pbs.twimg.com/media/HYjd1u7WkAAeRWq.jpg",
+  "likes": 6,
+  "replies": 8,
+  "ts": "2026-12-02T20:04:00+00:00",
+  "col": "s",
+  "sum": "Kevin Indig finds that ChatGPT cites sites that block GPTBot 30% less.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2128218639266349368",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Microsoft Clarity AI visibility data is now available via MCP, yay!\n\nlearn.microsoft.com/en-us/clarity/…",
+  "img": null,
+  "likes": 125,
+  "replies": 7,
+  "ts": "2026-12-02T20:03:58+00:00",
+  "col": "t",
+  "sum": "Lily Ray notes that Microsoft Clarity now gives AI visibility data through MCP.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2128218019105263787",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Just got these follow-up questions in AI Overviews to help refine the list of experts based on the user's needs \n\nI saw the follow-up questions in AI Mode a few days ago, but this is my first time seeing it in AIO.",
+  "img": "https://pbs.twimg.com/media/HYjy3XaXoAAO0Nm.png",
+  "likes": 12,
+  "replies": 12,
+  "ts": "2026-12-02T20:01:30+00:00",
+  "col": "g",
+  "sum": "Lily Ray now sees follow-up questions in AIOs, days after they showed in AI Mode.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
   "name": "OpenAI",
@@ -11,6 +848,129 @@
   "sum": "OpenAI Economic Research found that weekly requests to frontier reasoning models per active business user grew 3.5x from April 20 to November 22, against 1.4x for all requests. Engineering and IT users rely on these models more than users in admin and sales.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JonasSickler/status/2128214076350181516",
+  "name": "Jonas Sickler",
+  "sub": "JonasSickler",
+  "avatar": "https://pbs.twimg.com/profile_images/1791096573817999361/VOLEchOm_bigger.jpg",
+  "text": "36% of Fortune 1000 brands had a reputation-related section called out in their AIOs over the last 7 days, according to @Terakeet's RepSignal data",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-02T19:45:50+00:00",
+  "col": "g",
+  "sum": "Jonas Sickler reports that 36% of Fortune 1000 brands had a reputation section in AIOs within 7 days, per Terakeet RepSignal.",
+  "themes": [
+   "hydrogen",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aleyda/status/2128202121426157821",
+  "name": "Aleyda Solis 🕊️",
+  "sub": "aleyda",
+  "avatar": "https://pbs.twimg.com/profile_images/1803039284108083200/i0blVR4I_bigger.jpg",
+  "text": "Besides yesterday's very much awaited Search Console AI Search reporting update, there's another Google release, in this case, a new guidance worth reading: \"How to be heard within the AI search conversation\" by @dannysullivan  (thanks to @lilyraynyc  for bringing it to my",
+  "img": "https://pbs.twimg.com/media/HYjkVnMXwAAx05k.jpg",
+  "likes": 51,
+  "replies": 38,
+  "ts": "2026-12-02T18:58:20+00:00",
+  "col": "g",
+  "sum": "Aleyda Solis shares Danny Sullivan's post 'How to be heard within the AI search conversation'.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2128195340134232349",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "Google made some changes in their documentation on AI features in Search.\n\ndevelopers.google.com/search/docs/fu…\n\nThey added:\n\n▪\"Keep important information accurate and up to date: Check your pages for factual errors, and update them when information changes. This helps make sure your content",
+  "img": null,
+  "likes": 78,
+  "replies": 29,
+  "ts": "2026-12-02T18:31:23+00:00",
+  "col": "g",
+  "sum": "Marie Haynes notes that Google's AI optimization guide now stresses accurate, up-to-date information.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AravSrinivas/status/2128185898470908147",
+  "name": "Aravind Srinivas",
+  "sub": "AravSrinivas",
+  "avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__bigger.jpg",
+  "text": "In late October and early November, an attacker ran an autonomous AI agent against Perplexity for two weeks trying to steal Amazon Bedrock credentials for frontier model access. At its peak, it sent roughly 48,000 requests in 13 minutes. 1/n",
+  "img": null,
+  "likes": 12266,
+  "replies": 396,
+  "ts": "2026-12-02T17:53:52+00:00",
+  "col": "t",
+  "sum": "Aravind Srinivas says an autonomous AI agent attacked Perplexity for 2 weeks to get Bedrock credentials. At its peak it sent about 48,000 requests in 13 minutes.",
+  "themes": [
+   "security",
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128185269782278499",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search Live is now powered by Gemini 4 Live\n\nseroundtable.com/google-search-…",
+  "img": null,
+  "likes": 18,
+  "replies": 9,
+  "ts": "2026-12-02T17:51:22+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz reports that Search Live now runs on Gemini 4 Live.",
+  "themes": [
+   "aimode",
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/virginiabuechel/status/2128180430746665209",
+  "name": "Virginia, Built To Optimize",
+  "sub": "virginiabuechel",
+  "avatar": "https://pbs.twimg.com/profile_images/1737795957054431233/255dyRjC_bigger.jpg",
+  "text": "Google Maps' AI can now call local businesses to find open appointments for people. Home repair is one of the first categories in the US.\n\nIf it calls you and nobody picks up, you're likely not the one it shows.\n\nAnswer the phone. Keep your hours current.\n\nppc.land/google-maps-ai…",
+  "img": null,
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-02T17:32:09+00:00",
+  "col": "g",
+  "sum": "Virginia Buechel reports that AI in Maps now calls local businesses to book appointments, starting with home repair in the US.",
+  "themes": [
+   "local",
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2128175309677531261",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "The irony of companies writing self-promoting listicles to influence AI responses:\n\nMy newest data is showing that Google and ChatGPT are largely ignoring these types of pages now. Google rarely uses them to inform an AI Overview/AI Mode response, or may use the citation to",
+  "img": null,
+  "likes": 105,
+  "replies": 56,
+  "ts": "2026-12-02T17:11:48+00:00",
+  "col": "s",
+  "sum": "Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles.",
+  "themes": [
+   "content"
   ]
  },
  {
@@ -26,6 +986,75 @@
   "themes": [
    "models",
    "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rollerblader/status/2128166574398095364",
+  "name": "Adam Riemer",
+  "sub": "rollerblader",
+  "avatar": "https://pbs.twimg.com/profile_images/822925540776669185/1pG-m_CM_bigger.jpg",
+  "text": "New blog post is live.  One way to potentially match the new search console report for AI Overviews clicks to missing attribution gaps in clicks and website sales.\n\nadamriemer.me/ai-and-llms/ai…\n\n#SEO #GEO #AIO #HeyGoogle",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-02T16:37:05+00:00",
+  "col": "s",
+  "sum": "Adam Riemer compares AIO clicks in GSC with gaps in attribution and sales.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2128165310045847748",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "For about two days, Google’s AI said a guy named Mahboob was the top SEO expert in the world. He made the list himself and ranked himself number one. (I was number two, so no complaints.)\n\nLots of companies rank themselves first in “best of” listicles now, and @lilyraynyc found",
+  "img": "https://pbs.twimg.com/media/HYjDDxJWEAEmrxG.jpg",
+  "likes": 17,
+  "replies": 11,
+  "ts": "2026-12-02T16:32:03+00:00",
+  "col": "s",
+  "sum": "Joy Hawkins saw Google's AI name a self-ranked 'top SEO expert' for two days, a result of self-ranking listicles.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2128159598720831610",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "@G0alRival @gaganghotra_ @glenngabe the main report includes it all, web, AI and oither features, the AI gen report is just AI Overviews, AI Mode and AI in Discover",
+  "img": null,
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-02T16:09:22+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz explains that the main GSC report includes all clicks, while the generative AI report covers AIOs, AI Mode and AI in Discover.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AndellDam/status/2128152716572569646",
+  "name": "Damien Andell",
+  "sub": "AndellDam",
+  "avatar": "https://pbs.twimg.com/profile_images/1786292725005873152/GuGN2FmX_bigger.jpg",
+  "text": "Update: Google Discover now displays \"add to favorites\" instead of \"follow\" for a publisher or creator.\n\n#googlediscover\n\nCC @gaganghotra_ @rustybrick",
+  "img": "https://pbs.twimg.com/media/HYi3hiqWwAAhGnW.jpg",
+  "likes": 7,
+  "replies": 2,
+  "ts": "2026-12-02T15:42:01+00:00",
+  "col": "g",
+  "sum": "Andell Dam sees Discover show 'add to favorites' in place of 'follow'.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -991,6 +2020,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/prestonsboling_where-ai-gets-its-answers-ugcPost-7533611029096865793-fHPO",
+  "name": "Preston B.",
+  "sub": "BD, Searchable",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFTZTLQ2F14qQ/profile-displayphoto-scale_400_400/B56aIeIhErH0Ag-/0/1795801879576?e=2147483647&v=beta&t=f4hzikkk6hgRfXkCGx6DZEdSxX8QVVeIfZL99Dcu6ZQ",
+  "text": "Every AI model has its own favorite places to get answers. So I mapped 10 of them side by side using the last 30 days of Searchable data.\n\nChatGPT gets about 20% of its sources from government and health sites and almost never uses social (0.5%). Google's AI Overviews goes the other way. About 16% of what it reads is social and video, and YouTube alone is close to 10%.\n\nClaude and Meta AI read like researchers, with news and articles as their top source. DeepSeek gives a brand's own website more room than any other model (12.5%). Perplexity spreads out the most, and no single site gets more than 1% of its sources.\n\nThe thing most of them share is your competitors. For 8 of the 10 models, competitor sites make up 15% to 26% of everything they read. So if they're writing the comparison pages and you aren't, they're the ones telling AI how your space works.\n\nSwipe through for every model, the top sites it uses and what I'd do to show up in it. I also built an interactive version where you can zoom into every line. Link's in the comments. | 49 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D561FAQEBhg09dqPfvQ/feedshare-document-cover-images_480/B56aIzC_vCGUBA-/0/1796152755494?e=2147483647&v=beta&t=dn9-pdgtjA4Vx47uKhRkjMLmVTtdZmOf2paaSrBK1IU\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQEBhg09dqPfvQ/feedshare-document-cover-images_480/B56aIzC_vCGUBA-/1/1796152755494?e=2147483647&v=beta&t=nEiGrVAVprsluQw6ICUYR49DCd7WQrpM54Ve7s5izpI\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQEBhg09dqPfvQ/feedshare-document-cover-images_480/B56aIzC_vCGUBA-/2/1796152755494?e=2147483647&v=beta&t=43qfr1fQoCNDKTY6NJrb5vPAYMaWOzUdKVowJsSRCCY\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7533611029096865793\",\"height\":492,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-01T19:20:37.061000+00:00",
+  "col": "s",
+  "sum": "Preston B. compares the sources of 10 AI models. ChatGPT pulls about 20% from government and health sites and 0.5% from social, while AIOs pull about 16% from social and video, with YouTube near 10%.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/CyrusShepard/status/2127842664238235894",
   "name": "Cyrus SEO",
@@ -1086,6 +2130,23 @@
   "sum": "OtterlyAI got more paying customers from ChatGPT (24%) than from Google organic (18%) in November, Thomas Peham says. ChatGPT also sent more referral clicks than AIOs and AI Mode.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2127821529388040480",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "New from Google: Favorites. This will help you be seen more often in Top Stories and AI answers for people who favorite you.\n\nThey are combining Preferred Sources and Follows in Discover into a new feature called Favorites.\n\n\"A Favorite button for your website allows your",
+  "img": "https://pbs.twimg.com/media/HYdhG2XXwAAMTyo.jpg",
+  "likes": 46,
+  "replies": 10,
+  "ts": "2026-12-01T17:46:00+00:00",
+  "col": "g",
+  "sum": "Marie Haynes explains that Favorites combines Preferred Sources and Discover Follows, and favorited sites show more in Top Stories and AI answers.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -1238,6 +2299,23 @@
   "sum": "Lily Ray sees over 11% CTR from ChatGPT for one startup so far and wants to compare it with the new GSC data. She likes that a ChatGPT brand mention brings a visitor who is already qualified.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2127802404645069002",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "Google published a new blog post by Danny Sullivan on how to get featured in AI Search. There is some good stuff in here! Including a new feature - Favorites (an evolution of Preferred Sources.)\n\nMy notes:\n\n▪AI Overviews and AI Mode are built on their core Search ranking and",
+  "img": null,
+  "likes": 594,
+  "replies": 47,
+  "ts": "2026-12-01T16:30:00+00:00",
+  "col": "g",
+  "sum": "Marie Haynes notes from Danny Sullivan's post that AIOs and AI Mode are built on core ranking systems.",
+  "themes": [
+   "content"
   ]
  },
  {
@@ -1454,6 +2532,21 @@
   "ts": "2026-12-01T15:23:39+00:00",
   "col": "g",
   "sum": "Google says that among sites with daily impressions in its AI features, half see a higher CTR there than from Search overall, Charles Kergaravat notes.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/harpreetsingh8_ai-click-data-in-google-search-console-is-share-7533551354804559872-wf9X",
+  "name": "Harpreet S.",
+  "sub": "SEO Manager and SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGB5hXCPjHqtA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718309728067?e=2147483647&v=beta&t=fT-tomTyerexbWWQHdKpCwl-opxkXtShj-7PgZLon0A",
+  "text": "AI click data in Google Search Console is here, but your CTR is going to look worse than it actually is.\n\nThe data is wrong because, for many brands, millions of impressions are ghost impressions. They are wildly inflated by scraping from LLM prompt trackers.\n\nGoogle is NOT going to provide query-level data in the new AI report, instead, you'll just get topics. \n\nSo you have to do some math to make an estimate of what % of your impressions are fake.\n\nThe best way to solve this is to export the regular report to Excel or Google Sheets and remove repetitive, unnatural-looking queries (even punctuation) with 0 clicks and many impressions. \n\nYou have to find yours, but here are some common ones:\n\n1. i am a\n2. evaluate the\n3. i am the\n4. :\n5. —\n6. . \n7. \" \n\nFor a quick look at how AI scrapers are impacting your impressions, use the following regex:\n\n(^\\s*(i am (a|the)\\b|evaluate the\\b)|[:—.\"“”])\n\nObviously, the talking heads at AEO GEO LLMO prompt tracking companies will not be talking about this cause they are part of the problem. \n\nIf you're reporting on SEO & LLM performance, you have to clean up the data because this will make your numbers look better. | 29 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQFoBOEwmwWtgw/feedshare-shrink_800/B56aIyNCccKMAg-/0/1796138609011?e=2147483647&v=beta&t=PotAVz1J9wQO7Gip-hsoDjc3C72VL7gGiq3rjzyzaz0",
+  "ts": "2026-12-01T15:23:29.601000+00:00",
+  "col": "g",
+  "sum": "Harpreet S. warns that LLM prompt trackers create ghost impressions in the GSC AI report and reads the data by topic, not by query.",
   "themes": [
    "gsc-ai"
   ]
@@ -2244,6 +3337,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/resoneo_welcome-to-the-era-of-customer-ai-memory-share-7533491836649164800-wfkK",
+  "name": "Olivier de Segonzac",
+  "sub": "Founder, RESONEO",
+  "avatar": null,
+  "text": "Welcome to the era of Customer AI Memory Optimization (CAMO) - Yes, I can invent new SEO acronyms too ^^\n\nYesterday, Business Insider revealed Liz Reid's internal roadmap: Google Search is to become a personal knowledge agent that knows you, anticipates your needs and acts on your behalf...\n\nWe've been watching Google build exactly that for months\n\nOur latest RESONEO research reveals:\n- 39 consumer data sources and 26 derived profile types\n- 42 apps planned in AI Mode's settings, up from 6 in July\n- Autonomous purchasing mechanisms\n- 55,000 sites off-limits to Chrome's agents\n- and more..\n\n>> From Google's index to the customer's AI memory\n\nFor 25 years, we've optimized web pages to get brands and products into Google's index. Now we also need to consider how they become part of the customer's AI memory.\nOn Pixel, Google's Magic Cue already has instructions to extract brands, products, loyalty numbers and promotional codes from transactional emails.\nAn order confirmation email is no longer just a receipt. It becomes a source of information for the AI agent making your customer's next purchasing decision.\nSo emails, receipts, loyalty programs and purchase histories become new surfaces for optimization\n\n>> From ranking first to being authorized\n\nGoogle is preparing purchasing agents that operate within a budget and a list of merchants authorized by the customer.\nPart of the competition takes place before a search even happens\n\nFour levels of competition are emerging:\n- SEO: rank first\n- GEO: get recommended\n- CAMO: get remembered\n- Agentic commerce: get authorized\n\n>> From a conversion funnel to an agentic commerce loop\n\nEvery purchase leaves information that feeds the next purchasing decision.\nThe challenge goes far beyond SEO and GEO. It involves CRM, loyalty, product data and the entire commerce infrastructure.\n\nDon't just prepare your website for AI agents. Prepare your business.\n\nOur exclusive findings and eight strategic priorities for e-commerce:\nhttps://lnkd.in/eY2sh5Zh | 30 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHgtnB1K90g9g/feedshare-shrink_800/B4EaIxW6IFGoAg-/0/1796124418827?e=2147483647&v=beta&t=i-wymdBRelIBpsDSGPO_hZGni_Fujw3YUd7y3kFDCLk",
+  "ts": "2026-12-01T11:26:59.367000+00:00",
+  "col": "g",
+  "sum": "Olivier de Segonzac maps 39 consumer data sources behind Google's plan for a personal agent in Search.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/Kevin_Indig/status/2127724843986509966",
   "name": "Kevin_Indig",
@@ -2365,6 +3473,21 @@
   "sum": "Hackers are mass-exploiting a critical WP Rocket flaw (CVSS 9.8) that allows remote code execution on WordPress sites with no login. Patching alone may not be enough.",
   "themes": [
    "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/pedrobds_are-we-really-losing-traffic-because-of-ai-share-7533347616579944449-wOxR",
+  "name": "Pedro Da Silva",
+  "sub": "SEO/AEO, BILL",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHrK5UflwSlbQ/profile-displayphoto-scale_400_400/B4EaFc8O7nJAAg-/0/1792560657507?e=2147483647&v=beta&t=yxS05QpOcXgEiNQKBu1Q5wYF8vRcMrnLqUiHrgTrfko",
+  "text": "Are we really losing traffic because of AI search, or do we have an attribution problem?\n\nThere's been some interesting research and discussion around the correlation (or lack thereof) between direct traffic, organic search, and AI search. A big shout-out to Kevin Indig for his contributions to this conversation!\n\nI wanted to put this theory to the test myself.\n\nWe were seeing YoY increases in MQLs while organic traffic and new users were declining. Something wasn't adding up.\n\nMore qualified traffic? Maybe. But were we missing part of the picture?\n\nHere's how I approached the analysis:\nWe use Segment to collect our website data, which we can access through Claude. This allows us to interact with our data using natural language, ask questions, investigate trends, and conduct deeper analyses without having to manually build reports for every hypothesis.\n\nMy workflow was relatively simple:\n- Analyze direct traffic over the same period as organic search and AI referral traffic.\n- Compare overall traffic volumes and YoY trends.\n- Break down direct traffic by website subfolder.\n- Identify subfolders with significant YoY growth.\n- Isolate SEO/AEO-exclusive subfolders and exclude bot traffic.\n- Recalculate traffic trends using an expanded attribution model.\n\nLooking at direct traffic at the channel level, nothing really stood out. But once I broke it down by subfolder, things got interesting.\n\n- Product pages saw triple-digit YoY growth.\n- 3 SEO/AEO-exclusive subfolders saw triple-digit YoY growth.\n- A handful of other subfolders saw double-digit YoY growth.\n\nI focused on those three SEO/AEO-exclusive subfolders because they're entirely owned, managed, and executed by the SEO team. They're specifically designed for search and are not leveraged by other marketing channels.\n\nTo minimize attribution uncertainty, I excluded the homepage, product pages, and other subfolders, despite their potential SEO/AEO contribution. I then compared two attribution models:\n• Current attribution: Organic search + AI referral traffic.\n• Expanded attribution: Organic search + AI referral traffic + direct traffic to those three SEO/AEO-exclusive subfolders (excluding bots).\n\nThe results tell two very different stories.\nUnder the current model, traffic is declining. Under the expanded model, traffic is trending upward.\nA few important caveats:\n- These graphs represent one company with very high traffic volume.\n- I've observed similar patterns across two other websites.\n- These observations are not statistically significant or easily replicable across businesses.\n\nAnd yes, I absolutely believe organic CTR has taken a massive hit due to AI Overviews (something Cyrus Shepard has done a fantastic job of showcasing), the increasing amount of SERP real estate occupied by sponsored results, and other changes to Google's search experience.\nBut declining organic CTR and declining overall traffic generated by SEO/AEO are not necessarily the same thing.\n\nGenuine traffic loss and attribution gaps can coexist.\nSearch behavior is evolving. Our attribution models may not be evolving at the same pace.\n\nPerhaps some of the traffic we think we're losing isn't lost at all. We're just not giving it the right credit.\n\nI'm curious if others in the SEO/AEO community have gone beyond channel-level reporting and are seeing similar patterns in their data.\n\nDisclaimer: The image is AI-generated because I'm not permitted to disclose the actual numbers. However, the trend lines are intended to accurately reflect the original data.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFxe7XnQFCIIA/feedshare-shrink_800/B4EaIvTvRpHAAk-/0/1796090033589?e=2147483647&v=beta&t=qejkxdUxyVGz4kaExlDJuOyf8c8PIg_KDuLKB8AcbV8",
+  "ts": "2026-12-01T01:53:54.623000+00:00",
+  "col": "s",
+  "sum": "Pedro Da Silva saw MQLs grow year over year while organic traffic fell, and tests attribution to explain the gap.",
+  "themes": [
+   "traffic"
   ]
  },
  {
@@ -5549,7 +6672,7 @@
   "url": "https://www.linkedin.com/posts/for-everyone-using-wordpress-introducing-share-7529150772257804288-KKhe/",
   "name": "Google Search Central",
   "sub": "Google",
-  "avatar": null,
+  "avatar": "https://pbs.twimg.com/profile_images/1326578374085472256/zBYZNAJN_bigger.jpg",
   "text": "For everyone using WordPress, introducing a new SiteKit feature to help you grow your audience: quickly launch a newsletter sign-up CTA from your WordPress dashboard to collect newsletter signups and connect directly with your site's visitors. \n\nSite Kit is Google’s official plugin for WordPress, connecting critical Google tools like Search Console, AdSense, and Analytics, directly to your WordPress dashboard. \n\nHere’s what makes it easy: \n• Quickly launch a sign-up form as Site Kit handles the verification steps \n• Customize the form: write your own message, preview it live, and choose which pages show the sign-up before publishing \n• No coding or editing your theme needed, so you don’t have to worry about breaking your site layout to collect emails\n\nNewsletter signup CTAs are available for all WordPress sites using Site Kit with Google Analytics. To try it out, install Site Kit: https://lnkd.in/fxR27A4 | 28 comments on LinkedIn",
   "img": "https://media.licdn.com/dms/image/v2/D4E22AQFR9opx3QZtJg/feedshare-shrink_800/B4EaHzqu6tIkAg-/0/1795089428448?e=2147483647&v=beta&t=-KA6RuEY3X4vLPmz-vxdIVV_6VdfWw_2fklxfCNV4xo",
   "ts": "2026-11-19T11:57:08.963000+00:00",

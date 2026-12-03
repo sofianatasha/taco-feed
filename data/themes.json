@@ -3,9 +3,9 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, plus AI query groups with an AI impression share, ahead of the UK CMA's Dec. 3 deadline.",
-   "Early reads vary widely: AI features bring 6% to 41% of Google clicks across 11 projects (Emilio Miguel López), and across 250,000 URLs AI CTR is 0.63% against 0.71% for organic (Daniel Foley Carter).",
-   "Krešimir Ćorluka finds that an AIO citation earns about the CTR of a position 6 link, Kevin Indig notes these clicks were already in Search totals, and Simone De Palma still asks for query-level and API data."
+   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and from Dec. 2 Marie Haynes sees UK AI clicks tagged ?googsrc=ai-uk in GA4.",
+   "Across 143 sites the median AI CTR is 1.07% against 1.46% for other results (Ross Hudgens), and AI features grew from 7.8% to 19.8% of Marie Haynes's Google clicks from June to November.",
+   "Wil Reynolds and Harpreet S. say prompt trackers inflate AI impressions, Krešimir Ćorluka finds that an AIO citation earns about position 6 CTR, and Glenn Gabe asks when the API gets the data."
   ]
  },
  {
@@ -21,18 +21,18 @@
   "id": "content",
   "label": "Content that earns visibility",
   "lines": [
-   "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems and reward unique, non-commodity content.",
-   "In the November core update, Victoria Kurichenko's review posts gained 34% more daily clicks while her listicles lost 13%, and Loïs Guillermond notes that Google's guide calls a new date without real edits no refresh.",
-   "Lily Ray warns that viral SEO automation workflows invite targeted action by Google, and Emilis Zabilius saw ChatGPT pull a new entity map page within three days."
+   "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems, and Google's guide says Search ignores llms.txt, chunking and fan-out rewrites (Thomas Bogh Rasmussen).",
+   "In the November core update, Victoria Kurichenko's review posts gained 34% more daily clicks while her listicles lost 13%, and Joy Hawkins saw Google's AI name a self-ranked 'top SEO expert' for two days.",
+   "Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles, and Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks'."
   ]
  },
  {
   "id": "creators",
   "label": "Search Profiles and Favorites",
   "lines": [
-   "Google launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button.",
-   "Google says favorited sites are more likely to show as supporting links in AI Mode and AIOs (Marie Haynes), and Andell Dam counts about 4,000 claimed profiles across some 40 million entities.",
-   "Steven Wilson-Beales thinks Favorites could make audience retention a bigger part of SEO, and Andell Dam sees a problem in merging two different types of Favorites."
+   "Google launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button, but some sites lost followers in the switch.",
+   "Search Profiles now open at 10K followers against 100K in June, and Google's Rajan Patel says the lost followers will be migrated (Barry Schwartz).",
+   "Gagan Ghotra notes that a favorite from Discover boosts a site in Top Stories and AI answers for that user, and Andell Dam sees Discover cards with no favicon or Favorites option."
   ]
  },
  {
@@ -49,8 +49,8 @@
   "label": "AIOs on Gemini 4 Hydrogen",
   "lines": [
    "Google moved Search to Gemini 4 Hydrogen on Nov. 17, and a Semrush study now finds AIOs on 88% of tracked commercial keywords, nearly double a year ago.",
-   "David Konitzny tracked 88M+ AIOs, and only 51.8% put the first inline link in the first third on Nov. 20, down from 76.8% on Sept. 21.",
-   "Jonas Sickler sees AIOs show 'Reputation' summaries with bad press more often, and Andrew Shotland warns that AIOs are not safe for YMYL searches."
+   "In 7 days, 36% of Fortune 1000 brands got a reputation section in AIOs (Jonas Sickler, Terakeet), and only 51.8% of 88M+ AIOs put the first inline link in the first third (David Konitzny).",
+   "Simone De Palma explains that AIOs run on a fine-tuned Gemini model in a RAG setup over Google's index, and Andrew Shotland warns that AIOs are not safe for YMYL searches."
   ]
  },
  {
@@ -84,18 +84,18 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "Google gives rank trackers fake results to fight AI scrapers, and a new study shows AI Mode almost never ranks a GBP below 4.6 stars.",
-   "Whitespark found the business website in 86% of Maps Web Results across 21,000+ businesses, and Barry Schwartz sees 'No reviews' in the local pack for businesses that have reviews.",
-   "Darren Shaw says Whitespark now filters the fake results, and Joy Hawkins notes that rank trackers can show the local pack higher than customers see it."
+   "GBP owners can now pick which booking links show, AI in Maps calls local businesses to book home repair jobs in the US, and Google emails owners about user edits in Maps.",
+   "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and a study shows AI Mode almost never ranks a GBP below 4.6 stars.",
+   "Joy Hawkins notes that Google may apply user edits that owners do not review in 4 days, and Ryan Jones reports that a ChatGPT business profile claim asked for a government ID and face photos."
   ]
  },
  {
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Ads, shopping results and checkout now show inside AI answers, and Meta's Muse placed 53% of AI agent orders in Black Friday week (Forter).",
-   "Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads, and Google now labels ads made or edited with AI.",
-   "Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds, and Adriaan Dekker notes that ChatGPT ads give no search term reports."
+   "ChatGPT ads now run in 89 countries with about 100,000 advertisers (Semrush), and Google removes Shopping, CSS and Local Inventory Ads in Italy from Dec. 16 (Adriaan Dekker).",
+   "Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads, and Meta's Muse placed 53% of AI agent orders in Black Friday week (Forter).",
+   "Neil Patel describes three kinds of AI ads across Google, ChatGPT and Meta AI, and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
   ]
  },
  {

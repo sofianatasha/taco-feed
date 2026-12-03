@@ -2,7 +2,7 @@
   "items": [
     {
       "theme": "gsc-ai",
-      "text": "GSC AI clicks show wide gaps: AI features bring 6% to 41% of Google clicks across 11 projects (Emilio Miguel López). Krešimir Ćorluka finds an AIO citation earns about position 6 CTR."
+      "text": "GSC AI clicks show lower CTR than other results: the median is 1.07% against 1.46% across 143 sites (Ross Hudgens). Wil Reynolds says prompt trackers make aggregate AI CTR misleading."
     },
     {
       "theme": "core",
@@ -14,11 +14,11 @@
     },
     {
       "theme": "hydrogen",
-      "text": "AIOs now show on 88% of tracked commercial keywords, nearly double a year ago, a Semrush study found. Jonas Sickler sees more AIO 'Reputation' summaries that highlight bad press."
+      "text": "AIOs now show on 88% of tracked commercial keywords, nearly double a year ago (Semrush). Jonas Sickler finds AIO reputation sections for 36% of Fortune 1000 brands in 7 days."
     },
     {
       "theme": "creators",
-      "text": "Favorites replaces Preferred Sources and Discover Follow, and Google says favorited sites are more likely to show as supporting links in AIOs and AI Mode. Steven Wilson-Beales thinks audience retention could matter more in SEO."
+      "text": "The move to Favorites cost some sites followers, and Google's Rajan Patel says they will be migrated (Barry Schwartz). Gagan Ghotra notes that a Discover favorite boosts the site in AI answers for that user."
     },
     {
       "theme": "security",
