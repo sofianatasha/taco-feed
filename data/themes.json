@@ -3,9 +3,9 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and from Dec. 2 Marie Haynes sees UK AI clicks tagged ?googsrc=ai-uk in GA4.",
-   "Across 143 sites the median AI CTR is 1.07% against 1.46% for other results (Ross Hudgens), and AI features grew from 7.8% to 19.8% of Marie Haynes's Google clicks from June to November.",
-   "Wil Reynolds and Harpreet S. say prompt trackers inflate AI impressions, Krešimir Ćorluka finds that an AIO citation earns about position 6 CTR, and Glenn Gabe asks when the API gets the data."
+   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and at Search Central Live Zurich on Dec. 4 it explained AI query groups, impression share and how impressions count.",
+   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), and across 139 sites the typical AI CTR is 1.46% against 1.38% for other results (Patrick Schofield, iPullRank).",
+   "Wil Reynolds and Glenn Gabe say prompt trackers inflate aggregate AI CTR, Darshan Dagli notes that AIOs and AI Mode are lumped together and not in the API, and Google calls incomplete data the new normal (Aleyda Solis)."
   ]
  },
  {
@@ -14,7 +14,7 @@
   "lines": [
    "The November 2026 core update finished on Nov. 24, and Google preannounced a December core update the same day it launched a Search Ranking hub.",
    "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and across 70 sites TJ Robertson saw blog posts lose 13% of clicks while category pages gained 21%.",
-   "Joy Hawkins saw the first recoveries of small business sites hit by past core updates, and Glenn Gabe thinks Gemini activity in AI Mode could be part of the December update."
+   "Gagan Ghotra quotes Google in Zurich: scaled AI pages with no added value may violate spam policy, and Glenn Gabe sees Facebook Answers grow from 6M to over 12M indexed URLs."
   ]
  },
  {
@@ -23,7 +23,7 @@
   "lines": [
    "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems, and Google's guide says Search ignores llms.txt, chunking and fan-out rewrites (Thomas Bogh Rasmussen).",
    "In the November core update, Victoria Kurichenko's review posts gained 34% more daily clicks while her listicles lost 13%, and Joy Hawkins saw Google's AI name a self-ranked 'top SEO expert' for two days.",
-   "Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles, and Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks'."
+   "Clara Soteras reports that Google stressed non-commodity content at Search Central Live Zurich, and Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks'."
   ]
  },
  {
@@ -32,16 +32,16 @@
   "lines": [
    "Google launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button, but some sites lost followers in the switch.",
    "Search Profiles now open at 10K followers against 100K in June, and Google's Rajan Patel says the lost followers will be migrated (Barry Schwartz).",
-   "Gagan Ghotra notes that a favorite from Discover boosts a site in Top Stories and AI answers for that user, and Andell Dam sees Discover cards with no favicon or Favorites option."
+   "Clara Soteras reports that Google's Discover eligibility gate filters policy violations and low-quality content, and Gagan Ghotra notes that a Discover favorite boosts a site in AI answers for that user."
   ]
  },
  {
   "id": "aimode",
   "label": "AI Mode and AI SERPs",
   "lines": [
-   "Business Insider reported Liz Reid's plan to turn Search into a 'personal knowledge agent', and AI Mode checkout now works in Australia and India.",
-   "Chris Long and Similarweb found AI Mode use up 478% since October 2025, and Barry Schwartz reports multiple-choice follow-up questions in AI Mode.",
-   "Simon Lesser notes that past personalization in Google had muted effects, and Glenn Gabe warns that Discover may turn into a maze of listings that lead to AIOs."
+   "Gemini 4 Neon is rolling out in AI Mode for Google AI Pro and Ultra subscribers, and AI Mode got a navigational site card plus aggregator and supplier features.",
+   "Google said in Zurich that AI Mode queries are 2 to 3 times longer than traditional searches (Aleyda Solis), and Chris Long and Similarweb found AI Mode use up 478% since October 2025.",
+   "Kevin Indig reads Neon in AI Mode as better results for paying users that prop up soft ad revenue, and Marie Haynes expects Neon to improve AI answers a lot."
   ]
  },
  {
@@ -59,7 +59,7 @@
   "lines": [
    "New studies show that AI citations differ by platform and favor YouTube and Reddit, while Ahrefs and Semrush stopped their Copilot data.",
    "James Cadwallader's team found YouTube in 37% of AIO answers that cite a source, and AirOps found that ChatGPT sends about 22% of its citations to comparison pages.",
-   "Duane Forrester notes that Google, OpenAI and Microsoft each count AI visibility in a different way, and Neil Patel treats citations, brand shortlists and leads as separate outcomes."
+   "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, and Duane Forrester notes that Google, OpenAI and Microsoft count AI visibility in different ways."
   ]
  },
  {
@@ -93,8 +93,8 @@
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "ChatGPT ads now run in 89 countries with about 100,000 advertisers (Semrush), and Google removes Shopping, CSS and Local Inventory Ads in Italy from Dec. 16 (Adriaan Dekker).",
-   "Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads, and Meta's Muse placed 53% of AI agent orders in Black Friday week (Forter).",
+   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, and ChatGPT ads run in 89 countries with about 100,000 advertisers (Semrush).",
+   "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads.",
    "Neil Patel describes three kinds of AI ads across Google, ChatGPT and Meta AI, and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
   ]
  },
@@ -111,7 +111,7 @@
   "id": "debate",
   "label": "SEO vs GEO debate",
   "lines": [
-   "Google's Danny Sullivan suggests 'AI SEO' as the name, and marketing VPs now call most GEO offers 'snake oil', Jeremy Moser says.",
+   "Google said on stage in Zurich that good SEO is good GEO (Clara Soteras), and Danny Sullivan suggests 'AI SEO' as the name.",
    "Rankability found that 60% of 1,387 SEO job listings now mention AI search, and roles with a major AI search focus pay 27% more at the median.",
    "Jake Ward says 80% of good AEO is good SEO, and Danny Postma argues that SEO and AEO are the same thing."
   ]

@@ -2,15 +2,19 @@
   "items": [
     {
       "theme": "gsc-ai",
-      "text": "GSC AI clicks show lower CTR than other results: the median is 1.07% against 1.46% across 143 sites (Ross Hudgens). Wil Reynolds says prompt trackers make aggregate AI CTR misleading."
+      "text": "AI's share of Google clicks grew from 10.6% to 14% in five months across 154 sites, as organic clicks fell (Ross Hudgens). Glenn Gabe and Wil Reynolds say prompt trackers make aggregate AI CTR misleading."
     },
     {
       "theme": "core",
       "text": "The November core update hit scaled AI and templated pages with no information gain, Nathan Gotch found. Glenn Gabe thinks Gemini activity in AI Mode could play a part in the December update."
     },
     {
+      "theme": "aimode",
+      "text": "Gemini 4 Neon now runs in AI Mode for Google AI Pro and Ultra subscribers. Kevin Indig reads it as better search results for paying users that prop up soft ad revenue."
+    },
+    {
       "theme": "content",
-      "text": "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems and reward unique, non-commodity content. Lily Ray warns that viral SEO automation workflows invite targeted action by Google."
+      "text": "Google stressed non-commodity content in Zurich and said good SEO is good GEO (Clara Soteras). Gagan Ghotra quotes Google: scaled AI pages with no added value may violate spam policy."
     },
     {
       "theme": "hydrogen",
@@ -19,10 +23,6 @@
     {
       "theme": "creators",
       "text": "The move to Favorites cost some sites followers, and Google's Rajan Patel says they will be migrated (Barry Schwartz). Gagan Ghotra notes that a Discover favorite boosts the site in AI answers for that user."
-    },
-    {
-      "theme": "security",
-      "text": "Hackers mass-exploit a critical WP Rocket flaw (CVSS 9.8), and The Hacker News says patching alone may not be enough. Varun Dubey notes that PHP 8.2 stops getting security fixes on Dec. 31."
     }
   ]
 }
