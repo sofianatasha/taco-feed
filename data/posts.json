@@ -1,6 +1,222 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/RossHudgens/status/2128978522878177779",
+  "name": "Ross Hudgens",
+  "sub": "RossHudgens",
+  "avatar": "https://pbs.twimg.com/profile_images/1880081259830927360/o1XqHNab_bigger.jpg",
+  "text": "Implications: Google encroaching on Claude's audience. \n\nAverage user is not paying for AI Pro/Ultra, developers are. That's a heavy Claude base, if this makes Google search feel comparative, it could syphon off users.",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-04T22:23:29+00:00",
+  "col": "g",
+  "sum": "Ross Hudgens reads Neon in AI Mode as Google moving on Claude's audience. He notes that developers, not average users, pay for AI Pro and Ultra, and they are a heavy Claude base.",
+  "themes": [
+   "aimode",
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RossHudgens/status/2128977459160768528",
+  "name": "Ross Hudgens",
+  "sub": "RossHudgens",
+  "avatar": "https://pbs.twimg.com/profile_images/1880081259830927360/o1XqHNab_bigger.jpg",
+  "text": "I'd say this is most pronounced in Google, not Claude/ChatGPT.\n\nGoogle has obvious reasons to use their own web index to inform AI Mode + AI Overviews, so the causal link between organic and LLM is going to be stronger than other models.",
+  "img": null,
+  "likes": 2,
+  "replies": 0,
+  "ts": "2026-12-04T22:19:15+00:00",
+  "col": "s",
+  "sum": "Ross Hudgens says the link between organic rankings and AI visibility is strongest in Google, not Claude or ChatGPT, because Google uses its own web index for AI Mode and AIOs.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128971387771801786",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "After adding navigational links in a new module/feature in AI Mode, Robby says Google will continue to do more in that area. YES, MORE LINKS! :)",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HYugMMwWsAAxdVE.jpg",
+  "likes": 5,
+  "replies": 3,
+  "ts": "2026-12-04T21:55:07+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe reports that Google's Robby Stein says Google will do more with navigational links after the new site card module in AI Mode.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/SeerInteractive/status/2128965655177122296",
+  "name": "Seer Interactive",
+  "sub": "SeerInteractive",
+  "avatar": "https://pbs.twimg.com/profile_images/2128966206019235841/RhrABnvz_bigger.jpg",
+  "text": "Google Search Console now shows clicks from AI Overviews and AI Mode, so we pulled it for 67 of our clients.\n\nThe visibility is real, but don't trust the CTR yet. Prompt tracking tools create impressions no human sees.\n\n138 of our own tracked prompts: ~28K impressions, 2 clicks.",
+  "img": "https://pbs.twimg.com/media/HYuS7B9XQAAokXA.jpg",
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-04T21:32:21+00:00",
+  "col": "g",
+  "sum": "Seer Interactive pulled the new GSC AI click data for 67 accounts. It warns that prompt tracking tools create impressions no human sees: 138 of its own tracked prompts made about 28K impressions and 2 clicks.",
+  "themes": [
+   "gsc-ai",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128943558598029796",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Interesting and makes sense... -> Internal memo: OpenAI Tells Staff To Target Revenue Versus Increasing User Base As ‘North Star’ Before IPO\n\n\"OpenAI is pushing staff to prioritize efforts that grow revenue in the near-term rather than on increasing its user base, according to a",
+  "img": "https://pbs.twimg.com/media/HYuGp19XUAEVmlu.png",
+  "likes": 1,
+  "replies": 4,
+  "ts": "2026-12-04T20:04:32+00:00",
+  "col": "c",
+  "sum": "An internal memo tells OpenAI staff to put near-term revenue ahead of user growth before the IPO. Glenn Gabe says the move makes sense.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2128935219235328319",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "Google is exploring a new method to verify Business Profiles, and they're asking for a photo of your driver's license.\n\nMy colleague @StefanSomborac spotted this on the Local Search Forum. One business owner shared that their client's listing was back online just 10 minutes after",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2128935079271391234/pu/img/z74CbyLwrRm3iWRo.jpg",
+  "likes": 1,
+  "replies": 6,
+  "ts": "2026-12-04T19:31:24+00:00",
+  "col": "g",
+  "sum": "Google is testing a new GBP verification method that asks for a photo of a driver's license, Joy Hawkins reports. Stefan Somborac spotted it on the Local Search Forum, where one listing came back online 10 minutes later.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Kevin_Indig/status/2128930250880868379",
+  "name": "Kevin_Indig",
+  "sub": "Kevin_Indig",
+  "avatar": "https://pbs.twimg.com/profile_images/2028121904565960705/y0y5hAES_bigger.jpg",
+  "text": "That then means that the query growth google sees must come from... ai conversations!",
+  "img": null,
+  "likes": 9,
+  "replies": 8,
+  "ts": "2026-12-04T19:11:40+00:00",
+  "col": "g",
+  "sum": "Lily Ray notes that Google's '15% of searches are new' stat has not changed. Kevin Indig replies that the query growth Google reports must then come from AI conversations.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2128922066904850723",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "I think that discussions about high CTRs from the GSC Generative AI Report need to account for which pages are driving those CTRs and the intent behind the queries.\n\nFor many types of queries and pages, high CTRs should be expected, regardless of the presence of AI features.\n\nI’m",
+  "img": null,
+  "likes": 20,
+  "replies": 13,
+  "ts": "2026-12-04T18:39:08+00:00",
+  "col": "g",
+  "sum": "Lily Ray says talk about high CTRs in the GSC generative AI report must account for the pages that drive them and the intent behind the queries. She notes that many queries and pages get high CTRs with or without AI features.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/googles-generative-ai-click-reports-in-gsc-what-you-can-do-with-this-information/600094/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google's Generative AI Click Reports In GSC: What You Can Do With This Information",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-04T18:00:00+00:00",
+  "col": "b",
+  "sum": "Marie Haynes uses her own GSC data to find which pages earn clicks from AIOs and AI Mode.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/google-shows-how-structured-data-reaches-ai-mode-answers/600308/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google Shows How Structured Data Reaches AI Mode Answers",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-04T17:08:08+00:00",
+  "col": "b",
+  "sum": "Matt G. Southern reports a Google slide from Search Central Live: AI Mode does not read raw JSON-LD at query time. Markup goes into indexed entities first.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aswinshok/status/2128894835620782203",
+  "name": "Aswin Ashok",
+  "sub": "aswinshok",
+  "avatar": "https://pbs.twimg.com/profile_images/2126726909761650688/-BJoxB2r_bigger.jpg",
+  "text": "Google updated its Search Central docs this week: the old \"AI features and your website\" page is gone. It now redirects to the AI optimization guide, which Google says the old page mostly duplicated.\n\nThe guide also got a new section on controlling how your content appears in",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-04T16:50:56+00:00",
+  "col": "g",
+  "sum": "Google removed its 'AI features and your website' page. It now redirects to the AI optimization guide, which also got a new section on control of how content appears in AI features.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aleyda/status/2128891884617466012",
+  "name": "Aleyda Solis 🕊️",
+  "sub": "aleyda",
+  "avatar": "https://pbs.twimg.com/profile_images/1803039284108083200/i0blVR4I_bigger.jpg",
+  "text": "Key Insights about the State of Search, AI Search, AI Insights in Search Console, & Structured Data in the age of AI Search from Google Search Central Zurich - My coverage going through 👇\n\n1. AI in search: principles, optimization and consideration by Google\n\n2. The State of",
+  "img": "https://pbs.twimg.com/media/HYtX0sSXgAAmokt.jpg",
+  "likes": 35,
+  "replies": 7,
+  "ts": "2026-12-04T16:39:12+00:00",
+  "col": "g",
+  "sum": "Aleyda Solis published her coverage of Search Central Live Zurich: Google's AI search principles, the state of search, the latest GSC releases and structured data in AI search.",
+  "themes": [
+   "gsc-ai",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/quentin-yacoub-seo-geo-specialist_google-just-confirmed-it-structured-data-ugcPost-7534649465694117888-GuE8/",
+  "name": "Quentin Yacoub",
+  "sub": "SEO/GEO Specialist, Adobe",
+  "avatar": null,
+  "text": "Google just confirmed it: structured data grounds AI Mode and AI Overviews!!\n\nFlavio Longato went to Search Central Live in Zürich today and shared these slides with me. One of them is called \"Clarifying the AIM Myth.\"\n\nThe TL;DR on structured data:\n→ The myth: AI Mode reads the raw JSON-LD of your page at query time.\n→ The reality: Google cleans and filters your schema markup, then turns it into indexed entities (Shopping, Events, Reviews). AI Mode bases its answers on those verified entities.\n→ One pipeline, two outputs: the same entities feed rich snippets in the classic results and give AI answers their grounded context.\n\nHere's why it's interesting. A few months ago, I saw tests with the main LLMs (ChatGPT, Claude, etc.) showing that they strip schema markup out of the page during RAG.\n\nBoth can be true. The AI doesn't read your JSON-LD when it writes the answer. Google uses it earlier, when it builds its index.\n\nAnd it goes beyond Google. Many LLMs do their RAG on top of a search engine. Those search engines use structured data to understand and rank your pages. So even if the LLM never reads your JSON-LD, it has already shaped the results the LLM gets back.\n\nMy advice: optimize your structured data. JSON-LD is a very practical format for AI because it labels your information directly: this is a product, this is its price, these are its reviews.\n\nBut stay true to the page. Don't mark up anything that isn't visible on it. Google cleans and checks your markup before anything reaches the index.\n\nYour markup doesn't talk to the AI. It talks to the index, and the index talks to the AI. | 13 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQF0C5Gx7S3gug/feedshare-shrink_800/B4DaJBzwdFJ4Ag-/0/1796400418375?e=2147483647&v=beta&t=ZgPA-ShljoQgJAjkYmLGxe47J1KAwJBQ3t3rlkciHqE",
+  "ts": "2026-12-04T16:06:59.639000+00:00",
+  "col": "g",
+  "sum": "A Google slide from Zurich, shared by Flavio Longato, says AI Mode does not read raw JSON-LD at query time. Google turns schema into indexed entities first. Quentin Yacoub says structured data still shapes the results LLMs get back.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/RossHudgens/status/2128880774141067461",
   "name": "Ross Hudgens",
   "sub": "RossHudgens",
@@ -49,6 +265,21 @@
   "themes": [
    "core",
    "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_kids-products-ecommerce-27-clicks-with-share-7534637717381636096-aUbi/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO Consultant for eCommerce brands",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGSiso6wAF5Gw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1728237344723?e=2147483647&v=beta&t=AgPzmRERCCUJMVeLnoBG94_yy7mxoQ4Z-pnX2qeiEuI",
+  "text": "Kids’ products ecommerce +27% clicks with fewer impressions\n\nWe removed 35% of a site's indexed pages.\n \nImpressions dropped 14%.\n \nClicks went up 27%.\n \nAn Italian ecommerce selling baby gear, toys and children's furniture.\n \nAfter years of growth, Google had thousands of indexed pages:\n \n→ Old blog posts\n→ Expired campaign pages\n→ Out-of-stock variants\n→ Tag pages\n and many more\n \nGoogle spent its time on pages that never sold anything.\n \nMeanwhile the money categories were stuck around position 15.\n \nWhat we did:\n \n- Audit of 4,200 indexed URLs\n \nEach one assigned an action: keep, merge, redirect or remove.\n \n~35% removed or consolidated.\n \n- Blog cleanup\n \nPosts ranking for \"nomi per bambini\" (baby names) lists and generic parenting news were removed.\n \nThey brought impressions. They never brought a buyer.\n \n- Out-of-stock rules\n \nDiscontinued forever → redirect to the closest product or category.\n \nTemporarily unavailable → stays live, with alternatives shown.\n \nAnd I used my framework that you can find on my website.\n \n- Cannibalization fixed\n \ne.g., \"passeggini\" (strollers) vs \"passeggino\" (stroller). Age-based toy pages competing with each other.\n \nMerged into single, stronger pages.\n \n- Titles built around what parents compare\n \nAge, safety standard (i-Size R129 for car seats), price range.\n \nResults (last 3 months vs previous 3 months):\n \n→ Clicks: 73.6K → 93.5K (+27.06%)\n→ Impressions: 1.57M → 1.35M (-13.98%)\n→ CTR: 4.7% → 6.9% (+46.81%)\n→ Sales grew faster than traffic: more of the organic traffic is now parents ready to buy\n \nMany ecommerce teams panic when impressions drop.\n \nBut impressions from people who never buy are just noise in your GSC.\n \nShowing up less often, for the right searches, is a win.\n \nWant to increase your ecommerce sales by getting rid of the pages that bring traffic but never convert? Write me.",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQEtxs2vh2WzHA/feedshare-shrink_1280/B4DaJBpE1eH8AI-/0/1796397616915?e=2147483647&v=beta&t=xSkW7F-997dGGqS37GyH9fkwjl3-g6Qso_ZTOsMj2NY",
+  "ts": "2026-12-04T15:20:18.623000+00:00",
+  "col": "s",
+  "sum": "Simone Parodi removed or merged about 35% of 4,200 indexed URLs on an Italian kids' products store. Impressions fell 14%, but clicks grew 27%, from 73.6K to 93.5K over three months.",
+  "themes": [
+   "security"
   ]
  },
  {
@@ -151,6 +382,23 @@
   "sum": "Barry Schwartz shares Microsoft Clarity data on AI agent shopping over Black Friday and Cyber Monday.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/hodsonated/status/2128854645900460439",
+  "name": "Matt",
+  "sub": "hodsonated",
+  "avatar": "https://pbs.twimg.com/profile_images/1895762692595494912/m7gBEugq_bigger.jpg",
+  "text": "Google Search Central docs change: Help your readers find your site through favorites in Google Search\n\nGoogle renamed the favorites button attribute to google-favorites-btn and added a data-label option for source or creator labels.\n\nlincolndigital.co.uk/tools/search-c…",
+  "img": "https://pbs.twimg.com/media/HYs2AmBXgAA5YPb.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-04T14:11:14+00:00",
+  "col": "g",
+  "sum": "Google changed its Favorites docs again. The button attribute is now google-favorites-btn, and a new data-label option sets source or creator labels.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -268,6 +516,24 @@
   "sum": "LLMtel asked GPT-6.1, Gemini 3.8 Flash, Claude Haiku 5.5 and Perplexity Sonar the same shopping questions. The AI named a store 9% of the time, and 64% when the question added 'Black Friday'.",
   "themes": [
    "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2128838508311875706",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Neon in AI Mode. You should watch it run through the research... Pretty interesting compared to Hydrogen :) -> Gemini 4 Neon Now On Google AI Mode For Subscribers \nseroundtable.com/google-ai-mode… via @rustybrick",
+  "img": "https://pbs.twimg.com/media/HYsnPTJWYAA0Hrz.jpg",
+  "likes": 10,
+  "replies": 4,
+  "ts": "2026-12-04T13:07:06+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe finds it interesting to watch Gemini 4 Neon run through its research steps in AI Mode, compared with Hydrogen.",
+  "themes": [
+   "aimode",
+   "models"
   ]
  },
  {
@@ -646,6 +912,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/ClaraSoteras/status/2128790768349323555",
+  "name": "Clara Soteras",
+  "sub": "ClaraSoteras",
+  "avatar": "https://pbs.twimg.com/profile_images/1841940552117342208/jb8RjHgE_bigger.jpg",
+  "text": "Google is going to become our new homepage… and it's building a social network. 🏠📱\n\n⭐ Follow and Preferred Sources are turning into Favourites, where publishers and creators can work on their engagement and their relationship with their audience.\n\n“Readers click through to",
+  "img": "https://pbs.twimg.com/media/HYr76z_WcAAtyU0.jpg",
+  "likes": 43,
+  "replies": 4,
+  "ts": "2026-12-04T09:57:24+00:00",
+  "col": "g",
+  "sum": "Clara Soteras reports from Zurich that Google wants to become a homepage with a social layer. Follow and Preferred Sources become Favorites, where publishers and creators build ties with their audience.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/ClaraSoteras/status/2128786386052329587",
   "name": "Clara Soteras",
   "sub": "ClaraSoteras",
@@ -730,6 +1013,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/louis-smith-b968a5b5_7-hours-ago-openai-updated-its-official-share-7534545421566918656-FWix/",
+  "name": "Louis Smith",
+  "sub": "Shopify SEO & AI Search Consultant, Shopclix",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHHWZrQT6WzDg/profile-displayphoto-scale_400_400/B4DZ2417ZBHIAg-/0/1776922640690?e=2147483647&v=beta&t=pnCSQHxKpjsZwNG0RZtZ9MlYwH7czuCqqxpx5xXbsi4",
+  "text": "7 hours ago, OpenAI updated its official documentation on how products get featured in ChatGPT. I'm leading the AI search strategy for a $30M+ eCommerce brand, here's what we're monitoring going into 2027:\n\nYou don't need to invest more in paid marketing.\n\nI've tracked and tested how important data accuracy is for not just SEO, but AI search and agentic commerce (eventually). \n\nWhen ranking merchants, OpenAI is looking at:\n\n- who manufactures the product\n- who is the primary seller\n- product availability\n- merchant quality\n- product price\n\nThat's what OpenAI wants to see.\n\nHow to optimise your product catalog, make it:\n\n- easier for LLMs to understand\n- match customer searches/intent\n(I use different search data here)\n- rich in structured product data\n- accurate with pricing and availability\n- better than your category leaders\n\nProduct pages are your core data source for matching buying intent and winning AI clicks. There's not an easy route with this, but there are ways to match what your audience wants and spoon-feed LLMs the data they need to feature your products. \n\nShare this with your SEO and merchandising team. | 63 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQEwBaPj3H5pKg/feedshare-image-high-res/B4DaJAVIklHkAU-/0/1796375612284?e=2147483647&v=beta&t=931DVgD-kekCms1eUYLVWpmosWDf0zcU75ZnW-byHsc",
+  "ts": "2026-12-04T09:13:33.586000+00:00",
+  "col": "c",
+  "sum": "OpenAI updated its docs on how products get featured in ChatGPT. Louis Smith lists the merchant signals: who makes the product, the primary seller, availability, merchant quality and price.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/aleyda/status/2128776503651455344",
   "name": "Aleyda Solis 🕊️",
@@ -762,6 +1060,20 @@
   "sum": "Google shared in Zurich that AI Mode queries are 2 to 3 times longer than traditional searches, and US AI Mode brainstorming queries grow 30% faster, Aleyda Solis reports.",
   "themes": [
    "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-updates-favorites-button-documentation-42685.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Updates Favorites Button Docs With More Customizations & Info",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-04T08:17:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz reports that Google updated its Favorites docs with more customization and new JavaScript code. The old code still works.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -799,6 +1111,24 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/carlhendy/status/2128731871811100686",
+  "name": "Carl Hendy",
+  "sub": "carlhendy",
+  "avatar": "https://pbs.twimg.com/profile_images/2122807013348716544/4KLgL_xG_bigger.jpg",
+  "text": "You can now track UK clicks from Google's AI Overviews and AI Mode. \n\nGoogle adds ?googsrc=ai-uk to the landing URL, so these visits show up in your server logs.\n\nGoogle's documentation doesn't say why it added the parameter, but the timing fits the CMA's ruling on Google search.",
+  "img": "https://pbs.twimg.com/media/HYrGQfPXwAAixRz.jpg",
+  "likes": 16,
+  "replies": 17,
+  "ts": "2026-12-04T06:03:22+00:00",
+  "col": "g",
+  "sum": "Carl Hendy reports that Google adds ?googsrc=ai-uk to landing URLs for UK clicks from AIOs and AI Mode, so these visits show in server logs. Google's docs do not say why, but he notes the timing fits the CMA ruling.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/AravSrinivas/status/2128727663288426797",
   "name": "Aravind Srinivas",
   "sub": "AravSrinivas",
@@ -827,6 +1157,41 @@
   "sum": "One site's AIOs in the new GSC report show 28 clicks, 2.15K impressions and a 1.3% average CTR over three months, Princy Prayosh shares.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/gaganghotra_/status/2128697409639481482",
+  "name": "Gagan Ghotra",
+  "sub": "gaganghotra_",
+  "avatar": "https://pbs.twimg.com/profile_images/2023426880469368832/9OJcRM0x_bigger.jpg",
+  "text": "Today Google released Gemini 4 Neon in AI Mode!\n\nI ran this same query - which I've been tracking across model changes\n\"best seo agency in australia\"\n\nStudioHawk continue to show up as top choice.\n\nAI - 4 Hydrogen vs 4 Cardon vs Gemini 4 Neon (High) VS Gemini 4 Neon in AI Mode",
+  "img": "https://pbs.twimg.com/media/HYqnATSbIAA0yrt.jpg",
+  "likes": 0,
+  "replies": 3,
+  "ts": "2026-12-04T03:46:26+00:00",
+  "col": "g",
+  "sum": "Gagan Ghotra tracks 'best seo agency in australia' across AI Mode model changes. StudioHawk stays the top choice under Hydrogen, Carbon and Neon.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/gaganghotra_/status/2128696072319193373",
+  "name": "Gagan Ghotra",
+  "sub": "gaganghotra_",
+  "avatar": "https://pbs.twimg.com/profile_images/2023426880469368832/9OJcRM0x_bigger.jpg",
+  "text": "Today Google released Gemini 4 Neon in AI Mode!\n\nI ran this same query - which I've been tracking across model changes\n\"restaurant where i can get like best yumcha in melbourne cbd area\"\nand still Secret Kitchen Chinatown and Shark Fin Inn continue to show up as top 2 mentions in",
+  "img": "https://pbs.twimg.com/media/HYqlo5jbAAATbSh.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-04T03:41:07+00:00",
+  "col": "g",
+  "sum": "Gagan Ghotra ran his tracked yum cha query for Melbourne in AI Mode on Neon. The same two restaurants stay the top two mentions across model changes.",
+  "themes": [
+   "aimode",
+   "local"
   ]
  },
  {
@@ -894,6 +1259,24 @@
   "ts": "2026-12-04T02:06:55+00:00",
   "col": "g",
   "sum": "Google is rolling out Gemini 4 Neon in AI Mode worldwide for Google AI Pro and Ultra subscribers. Users pick it from the model menu for harder, multi-step questions.",
+  "themes": [
+   "aimode",
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rmstein/status/2128669477265170586",
+  "name": "Robby Stein",
+  "sub": "rmstein",
+  "avatar": "https://pbs.twimg.com/profile_images/1620586957733793794/fQrEYsJp_bigger.jpg",
+  "text": "Gemini 4 Neon is rolling out in Search!\n\nNeon is a *really* incredible model – excited to bring it to all Google AI Pro & Ultra subs in AI Mode. You’ll get fast help on your tougher, multi-step Qs – plus responses are direct & clear with fresh info and links to the web.",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2128669434168725505/img/gMCxkTXug_vctJyW.jpg",
+  "likes": 908,
+  "replies": 71,
+  "ts": "2026-12-04T01:55:26+00:00",
+  "col": "g",
+  "sum": "Google's Robby Stein announces Gemini 4 Neon in AI Mode for all Google AI Pro and Ultra subscribers. He says it gives fast help on multi-step questions, with fresh information and links to the web.",
   "themes": [
    "aimode",
    "models"
@@ -980,6 +1363,21 @@
   "ts": "2026-12-03T21:59:51+00:00",
   "col": "g",
   "sum": "Ross Hudgens looked at 143 sites in the new GSC report. The median AI CTR is 1.07% against 1.46% for all other results, and it differs by industry.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/vallecoccia_seo-aioverview-seoconsultant-share-7534374713004019712-tVIm/",
+  "name": "Francesco Vallecoccia",
+  "sub": "Technical SEO Manager, SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQE-QTPJXWysNQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1701277959906?e=2147483647&v=beta&t=D7TsN63V4nTpqRGZCVV7UyGvtLJlbZYCGNytaBUxHg0",
+  "text": "On Wednesday I said Google's new AI report hides the individual queries. Here's how to see them anyway(in an unofficial way).\n\nThe new generative AI report in Search Console groups your queries and gives you impression share as a range. \n\nFor privacy, you never see the exact phrases. But those exact phrases are the gold: the long, conversational questions that trigger AI Overviews and AI Mode.\n\nThe good news is the GSC bulk export in BigQuery still hands you the real query strings.\n\nSo while everyone waits for this data to land in the API, you can approximate the intent today. \n\nPull every query of 5 words or more. That's your conversational-intent proxy: the questions, the comparisons, the \"best X for Y under £Z\" phrases AI features love to answer.\n\nWhat you do with the output:\n1. Read the actual questions your audience asks, in their own words.\n2. Reshape content around the long queries pulling impressions but no clicks.\n3. Spot where an AI Overview is answering instead of you, and win that answer back.\n\nIt isn't the official AI Overview query report. But it's the closest thing you can run today, it's free, and it's sitting in your export right now.\n\n#SEO #AIOVERVIEW #SEOCONSULTANT #BIGQUERY",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHd6JZLFkV7Sg/feedshare-shrink_800/B4EaI954IrIIAk-/0/1796334912395?e=2147483647&v=beta&t=A9IhdOVEwuiH9kt0x8eG4ePDTFke9o8188aF4Kk-5_A",
+  "ts": "2026-12-03T21:55:13.493000+00:00",
+  "col": "g",
+  "sum": "The GSC AI report hides individual queries, but the GSC bulk export in BigQuery still has the query strings. Francesco Vallecoccia uses queries of 5+ words as a proxy for the conversational searches that trigger AIOs and AI Mode.",
   "themes": [
    "gsc-ai"
   ]
@@ -1319,6 +1717,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simodepth96_compare-ai-search-vs-traditional-metrics-ugcPost-7534249354040377344-9kwV/",
+  "name": "Simone De Palma",
+  "sub": "Technical SEO Manager, seodepth.com",
+  "avatar": null,
+  "text": "🔔Compare AI search vs traditional metrics the right way\n \nWhile Google's recent data pull is certainly flabbergasting, you have to account for some caveats, making the release a proper data salad in GSC\n \nThe standard Google Search Console performance report combines traditional search metrics with AI search activity from AI Overviews and AI Mode.\n\nHowever, AI metrics are still included in the standard Search performance report, while the Generative AI report only provides page-level data, as opposed to the more granular traditional report. \n\nNothing too awkward to be fair, given that queries from AI features are normally longer, more conversational- in a word, too exposed to break Google's privacy thresholds.\n \nTo avoid double-counting and better isolate traditional search performance, this tool compares the two reports and subtracts AI metrics from the standard Search performance totals.\n \nFor the first time ever you will see classic Organic Search on its own, although bloom filtering looms right behind the corner\n\n📍Try it out: https://seodepths(.)com/tools-for-seo/gsc-ai-comparison/",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHEOWHMvK1ySQ/feedshare-image-high-res/B4EaI8H3KeGoAU-/0/1796305023889?e=2147483647&v=beta&t=_1DCLhyhnrfkNoSPA36GwAnMFgZV6b5riemxH_6xdbM",
+  "ts": "2026-12-03T13:37:05.587000+00:00",
+  "col": "g",
+  "sum": "Simone De Palma built a free tool that subtracts the AI report metrics from GSC Search totals, so classic organic search shows on its own. He notes the AI report gives only page-level data.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/glenngabe/status/2128479545430839342",
   "name": "Glenn Gabe",
@@ -1549,6 +1962,24 @@
   "sum": "Semrush says ChatGPT ads now run in 89 countries, with 1.2B weekly users and about 100,000 advertisers.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/natzir9/status/2128450498487353593",
+  "name": "Natzir",
+  "sub": "natzir9",
+  "avatar": "https://pbs.twimg.com/profile_images/2125607195991552000/nDz9qxcB_bigger.jpg",
+  "text": "UK visits from AI Overviews and AI Mode now show up in GA4 and server logs. Google adds ?googsrc=ai-uk to the landing URL.\n\nScrapers hit those URLs too. CrolBot made 46 requests to one site in a day.\n\nGA4's AI Assistant channel misses them. Filter on landing page + query string.",
+  "img": "https://pbs.twimg.com/media/HYnGP2lXEAAhSUj.jpg",
+  "likes": 33,
+  "replies": 14,
+  "ts": "2026-12-03T11:25:18+00:00",
+  "col": "g",
+  "sum": "Natzir Turrado finds that scrapers also hit the ?googsrc=ai-uk URLs: one bot made 46 requests to one site in a day. He notes that GA4's AI Assistant channel misses these visits and suggests a filter on landing page plus query string.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
   ]
  },
  {
@@ -3985,6 +4416,21 @@
   "sum": "A user linked an X account to a Google Search Profile. Google showed three posts under 'Latest posts', and the newest was three months old. Google says new posts can take 24 to 48 hours to show.",
   "themes": [
    "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kevinindig_google-has-really-added-ai-clicks-to-search-share-7533528157140848641-w1tY/",
+  "name": "Kevin Indig",
+  "sub": "Growth Advisor",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQH0W3jJfrJmjg/profile-displayphoto-shrink_400_400/B4EZOTOTj8HkAk-/0/1733341823286?e=2147483647&v=beta&t=IDdleMo-nAqe1J2FVY2Xa5NdoiL7zfPvugowmlLIj1M",
+  "text": "Google has REALLY added AI clicks to Search Console.\n\nWe can now see how many clicks our sites get from links in AI Overviews, AI Mode and generative AI features in Discover.\n\nHere’s what’s easy to miss about the announcement:\n\n1/ The generative AI performance reports now show clicks and CTR alongside impressions, and it combines AI Overviews and AI Mode! AI clicks are still included in the regular Search performance total, and they now also appear in a separate AI performance report.\n\n2/ AI clicks were already included in your regular Search Console totals! Google was already counting clicks from AI Overviews and AI Mode in the regular Search Console Search performance report, but it mixed them in with other Search clicks.\n\n3/ The underlying AI reports have been available worldwide since August. The new query groups are rolling out gradually to a subset of properties.\n\n4/ Google groups similar searches and shows how often your site appeared, plus an impression share: the percentage of AI responses in that group that included a link to your site.\n\nThe catch: impression share comes in broad 20-percentage-point ranges and only appears for groups with more than 100 impressions.\n\n5/ You can see AI performance for verified YouTube, Instagram, TikTok and X properties. Google is also introducing property groups that combine related website and social properties into one view. LinkedIn is missing.\n\n6/ A click means someone followed a link to your page. Opening an AI response or source panel alone doesn’t count as a click to your site. An impression doesn’t necessarily mean someone saw your link. I counts even when the link wasn’t scrolled into view.\n\n7/ Google doesn’t show individual AI queries. And while we can now measure clicks from AI links, the report won’t tell us how many clicks AI answers took away.\n\nInteresting timing: the announcement comes two days before the UK’s December 3 deadline for Google to provide publishers with AI impression, click and CTR metrics. | 256 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEmiQ0f3DqUxQ/feedshare-shrink_800/B4EaIx38JBI8Ag-/0/1796133077940?e=2147483647&v=beta&t=gH4FGoKYfC1E7gcN3MrladgiORdbmzYCR-4xHzX6SvQ",
+  "ts": "2026-12-01T13:51:18.847000+00:00",
+  "col": "g",
+  "sum": "Kevin Indig notes that AI clicks were always in the GSC Search totals and now also show in a separate report. Impression share comes in 20-point ranges and only for query groups with more than 100 impressions.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {

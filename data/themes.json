@@ -4,8 +4,8 @@
   "label": "GSC AI clicks report",
   "lines": [
    "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and at Search Central Live Zurich on Dec. 4 it explained AI query groups, impression share and how impressions count.",
-   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), and across 139 sites the typical AI CTR is 1.46% against 1.38% for other results (Patrick Schofield, iPullRank).",
-   "Wil Reynolds and Glenn Gabe say prompt trackers inflate aggregate AI CTR, Darshan Dagli notes that AIOs and AI Mode are lumped together and not in the API, and Google calls incomplete data the new normal (Aleyda Solis)."
+   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), and Seer Interactive found that 138 of its tracked prompts made about 28K impressions and 2 clicks.",
+   "Lily Ray says high AI CTRs depend on the pages and query intent behind them, Wil Reynolds and Glenn Gabe say prompt trackers skew aggregate AI CTR, and Darshan Dagli notes that AIOs and AI Mode are lumped together and not in the API."
   ]
  },
  {
@@ -22,8 +22,8 @@
   "label": "Content that earns visibility",
   "lines": [
    "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems, and Google's guide says Search ignores llms.txt, chunking and fan-out rewrites (Thomas Bogh Rasmussen).",
-   "In the November core update, Victoria Kurichenko's review posts gained 34% more daily clicks while her listicles lost 13%, and Joy Hawkins saw Google's AI name a self-ranked 'top SEO expert' for two days.",
-   "Clara Soteras reports that Google stressed non-commodity content at Search Central Live Zurich, and Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks'."
+   "A Google slide at Search Central Live Zurich shows that schema markup feeds indexed entities, not AI Mode at query time (Matt G. Southern), and OpenAI updated its docs on how products get featured in ChatGPT.",
+   "Clara Soteras reports that Google stressed non-commodity content in Zurich, Quentin Yacoub says structured data still shapes the results LLMs get back, and Glenn Gabe reads Google's docs as a push for foundational SEO."
   ]
  },
  {
@@ -32,16 +32,16 @@
   "lines": [
    "Google launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button, but some sites lost followers in the switch.",
    "Search Profiles now open at 10K followers against 100K in June, and Google's Rajan Patel says the lost followers will be migrated (Barry Schwartz).",
-   "Clara Soteras reports that Google's Discover eligibility gate filters policy violations and low-quality content, and Gagan Ghotra notes that a Discover favorite boosts a site in AI answers for that user."
+   "Clara Soteras reports that Google framed Favorites in Zurich as a way for publishers and creators to build audience ties, and Gagan Ghotra notes that a Discover favorite boosts a site in AI answers for that user."
   ]
  },
  {
   "id": "aimode",
   "label": "AI Mode and AI SERPs",
   "lines": [
-   "Gemini 4 Neon is rolling out in AI Mode for Google AI Pro and Ultra subscribers, and AI Mode got a navigational site card plus aggregator and supplier features.",
-   "Google said in Zurich that AI Mode queries are 2 to 3 times longer than traditional searches (Aleyda Solis), and Chris Long and Similarweb found AI Mode use up 478% since October 2025.",
-   "Kevin Indig reads Neon in AI Mode as better results for paying users that prop up soft ad revenue, and Marie Haynes expects Neon to improve AI answers a lot."
+   "Gemini 4 Neon is rolling out in AI Mode for Google AI Pro and Ultra subscribers, and AI Mode got a navigational site card that Google's Robby Stein says Google will build on (Glenn Gabe).",
+   "Google said in Zurich that AI Mode queries are 2 to 3 times longer than traditional searches (Aleyda Solis), and Gagan Ghotra's tracked AI Mode queries keep the same top picks under Hydrogen, Carbon and Neon.",
+   "Kevin Indig reads Neon in AI Mode as better results for paying users that prop up soft ad revenue, and Ross Hudgens sees Google moving on Claude's developer audience."
   ]
  },
  {
@@ -84,7 +84,7 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "GBP owners can now pick which booking links show, AI in Maps calls local businesses to book home repair jobs in the US, and Google emails owners about user edits in Maps.",
+   "GBP owners can now pick which booking links show, Google emails owners about user edits in Maps, and Google tests GBP verification with a driver's license photo (Joy Hawkins).",
    "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and a study shows AI Mode almost never ranks a GBP below 4.6 stars.",
    "Joy Hawkins notes that Google may apply user edits that owners do not review in 4 days, and Ryan Jones reports that a ChatGPT business profile claim asked for a government ID and face photos."
   ]
@@ -113,7 +113,7 @@
   "lines": [
    "Google said on stage in Zurich that good SEO is good GEO (Clara Soteras), and Danny Sullivan suggests 'AI SEO' as the name.",
    "Rankability found that 60% of 1,387 SEO job listings now mention AI search, and roles with a major AI search focus pay 27% more at the median.",
-   "Jake Ward says 80% of good AEO is good SEO, and Danny Postma argues that SEO and AEO are the same thing."
+   "Ross Hudgens says the link between organic rankings and AI visibility is strongest in Google, which uses its own index for AI Mode and AIOs, and Jake Ward says 80% of good AEO is good SEO."
   ]
  },
  {
