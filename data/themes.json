@@ -75,7 +75,7 @@
   "id": "security",
   "label": "Technical SEO and site health",
   "lines": [
-   "Hackers mass-exploit a critical WP Rocket flaw, WordPress 7.2 ships Dec. 8, and PHP 8.2 stops getting security fixes on Dec. 31.",
+   "Hackers mass-exploit a critical WP Rocket flaw, WordPress 7.2 ships Dec. 8, and Anthropic and OpenAI found weaknesses in some web cryptography while testing unreleased models.",
    "The WP Rocket flaw scores CVSS 9.8 (The Hacker News), and William Harvey found content from 41 JavaScript files missing from what Googlebot captured on one test page.",
    "The Hacker News says patching WP Rocket alone may not be enough, and Marie Haynes notes that Google's new docs call 404s in GSC normal and harmless to rankings."
   ]

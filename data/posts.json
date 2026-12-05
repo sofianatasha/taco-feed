@@ -156,6 +156,21 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "name": "Anthropic",
+  "sub": "anthropic.com",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "logo": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+  "ts": "2026-12-05T09:00:00+00:00",
+  "col": "t",
+  "sum": "Anthropic and OpenAI say researchers found weaknesses in some of the cryptography that protects the internet while they tested unreleased models. NIST's post-quantum standards are not affected, and both labs will move their own systems to them in the first half of 2027.",
+  "themes": [
+   "security",
+   "models"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/sundarpichai/status/2129009868380279120",
   "name": "Sundar Pichai",
