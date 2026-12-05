@@ -4,8 +4,8 @@
   "label": "GSC AI clicks report",
   "lines": [
    "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and at Search Central Live Zurich on Dec. 4 it explained AI query groups, impression share and how impressions count.",
-   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), and Seer Interactive found that 138 of its tracked prompts made about 28K impressions and 2 clicks.",
-   "Lily Ray says high AI CTRs depend on the pages and query intent behind them, Wil Reynolds and Glenn Gabe say prompt trackers skew aggregate AI CTR, and Darshan Dagli notes that AIOs and AI Mode are lumped together and not in the API."
+   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), while Jan-Willem Bobbink found AI impressions up 64% as total impressions fell 3%.",
+   "Lily Ray says high AI CTRs depend on the pages and query intent behind them, Wil Reynolds and Glenn Gabe say prompt trackers skew aggregate AI CTR, and Kevin Indig notes that an impression counts even when no one scrolled to the link."
   ]
  },
  {
@@ -14,7 +14,7 @@
   "lines": [
    "The November 2026 core update finished on Nov. 24, and Google preannounced a December core update the same day it launched a Search Ranking hub.",
    "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and across 70 sites TJ Robertson saw blog posts lose 13% of clicks while category pages gained 21%.",
-   "Gagan Ghotra quotes Google in Zurich: scaled AI pages with no added value may violate spam policy, and Glenn Gabe sees Facebook Answers grow from 6M to over 12M indexed URLs."
+   "Gagan Ghotra quotes Google in Zurich: scaled AI pages with no added value may violate spam policy, and Harpreet Chatha shows a public LMS company that scaled AI content, lost rankings in November and lost its AIO citations."
   ]
  },
  {
@@ -40,7 +40,7 @@
   "label": "AI Mode and AI SERPs",
   "lines": [
    "Gemini 4 Neon is rolling out in AI Mode for Google AI Pro and Ultra subscribers, and AI Mode got a navigational site card that Google's Robby Stein says Google will build on (Glenn Gabe).",
-   "Google said in Zurich that AI Mode queries are 2 to 3 times longer than traditional searches (Aleyda Solis), and Gagan Ghotra's tracked AI Mode queries keep the same top picks under Hydrogen, Carbon and Neon.",
+   "Google's docs now list Gemini 4 Hydrogen as the AI Mode default for everyone and Carbon and Neon for paid plans (Marie Haynes), and Google said in Zurich that AI Mode queries are 2 to 3 times longer (Aleyda Solis).",
    "Kevin Indig reads Neon in AI Mode as better results for paying users that prop up soft ad revenue, and Ross Hudgens sees Google moving on Claude's developer audience."
   ]
  },
@@ -84,7 +84,7 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "GBP owners can now pick which booking links show, Google emails owners about user edits in Maps, and Google tests GBP verification with a driver's license photo (Joy Hawkins).",
+   "GBP owners can now pick which booking links show, Google tests GBP verification with a driver's license photo (Joy Hawkins), and Google Maps tests Ask Maps in the search field (Mike Blumenthal).",
    "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and a study shows AI Mode almost never ranks a GBP below 4.6 stars.",
    "Joy Hawkins notes that Google may apply user edits that owners do not review in 4 days, and Ryan Jones reports that a ChatGPT business profile claim asked for a government ID and face photos."
   ]
@@ -121,7 +121,7 @@
   "label": "AI model and app news",
   "lines": [
    "Google released Gemini 4 Neon and Gemini 4 Live, OpenAI is rolling out GPT-6.2 Sol, and Claude Projects now run large jobs in parallel threads.",
-   "Neon set a day-1 usage record on Google's paid APIs (Sundar Pichai), and OpenAI says frontier-model requests per business user grew 3.5x from April to November.",
+   "Neon passed 100T API tokens in two weeks and Google AI Ultra paid subscriptions more than doubled (Sundar Pichai), and OpenAI says frontier-model requests per business user grew 3.5x from April to November.",
    "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and he compares model releases to Google's old index updates."
   ]
  },
