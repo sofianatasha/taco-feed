@@ -4,7 +4,7 @@
   "label": "GSC AI clicks report",
   "lines": [
    "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and at Search Central Live Zurich on Dec. 4 it explained AI query groups, impression share and how impressions count.",
-   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), while Jan-Willem Bobbink found AI impressions up 64% as total impressions fell 3%.",
+   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), and across 9 sites Kevin Indig found AI clicks up 6.8% while regular clicks fell 16.7%.",
    "Lily Ray says high AI CTRs depend on the pages and query intent behind them, Wil Reynolds and Glenn Gabe say prompt trackers skew aggregate AI CTR, and Kevin Indig notes that an impression counts even when no one scrolled to the link."
   ]
  },
@@ -14,7 +14,7 @@
   "lines": [
    "The November 2026 core update finished on Nov. 24, and Google preannounced a December core update the same day it launched a Search Ranking hub.",
    "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and across 70 sites TJ Robertson saw blog posts lose 13% of clicks while category pages gained 21%.",
-   "Gagan Ghotra quotes Google in Zurich: scaled AI pages with no added value may violate spam policy, and Harpreet Chatha shows a public LMS company that scaled AI content, lost rankings in November and lost its AIO citations."
+   "Lily Ray says scaled comparison and alternative pages are the next spam target and sees a likely manual action on a $100B+ B2B brand, and Glenn Gabe reports very big Discover drops for some publishers after the November update."
   ]
  },
  {
@@ -93,7 +93,7 @@
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, and ChatGPT ads run in 89 countries with about 100,000 advertisers (Semrush).",
+   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, a Google DeepMind job listing points to ads in the Gemini app (Glenn Gabe), and ChatGPT tests image carousel ads (Adriaan Dekker).",
    "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads.",
    "Neil Patel describes three kinds of AI ads across Google, ChatGPT and Meta AI, and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
   ]

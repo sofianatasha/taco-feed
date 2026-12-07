@@ -6,7 +6,7 @@
     },
     {
       "theme": "core",
-      "text": "The November core update hit scaled AI and templated pages with no information gain, Nathan Gotch found. Glenn Gabe thinks Gemini activity in AI Mode could play a part in the December update."
+      "text": "The November core update hit 'X vs Y' and alternative pages with no information gain (Nathan Gotch). Lily Ray called them the next spam target and sees a likely manual action on a $100B+ brand."
     },
     {
       "theme": "aimode",
@@ -17,12 +17,12 @@
       "text": "Google stressed non-commodity content in Zurich and said good SEO is good GEO (Clara Soteras). Gagan Ghotra quotes Google: scaled AI pages with no added value may violate spam policy."
     },
     {
-      "theme": "hydrogen",
-      "text": "AIOs now show on 88% of tracked commercial keywords, nearly double a year ago (Semrush). Jonas Sickler finds AIO reputation sections for 36% of Fortune 1000 brands in 7 days."
-    },
-    {
       "theme": "creators",
       "text": "The move to Favorites cost some sites followers, and Google's Rajan Patel says they will be migrated (Barry Schwartz). Gagan Ghotra notes that a Discover favorite boosts the site in AI answers for that user."
+    },
+    {
+      "theme": "ads",
+      "text": "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz). Glenn Gabe reports a Google DeepMind job listing to bring ads to the Gemini app."
     }
   ]
 }
