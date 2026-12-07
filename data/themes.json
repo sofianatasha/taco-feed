@@ -3,9 +3,9 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and at Search Central Live Zurich on Dec. 4 it explained AI query groups, impression share and how impressions count.",
-   "Across 154 sites, AI's share of Google clicks grew from 10.6% to 14% in five months (Ross Hudgens), and across 9 sites Kevin Indig found AI clicks up 6.8% while regular clicks fell 16.7%.",
-   "Lily Ray says high AI CTRs depend on the pages and query intent behind them, Wil Reynolds and Glenn Gabe say prompt trackers skew aggregate AI CTR, and Kevin Indig notes that an impression counts even when no one scrolled to the link."
+   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and UK clicks from these features now carry a googsrc=ai-uk tag because of the CMA ruling.",
+   "Across 143 sites, Siege Media found web clicks down 28% year over year and AI features at 1 in 7 clicks (Chris Long), and Jason Faber sees 6% to 21% of Google clicks come from AI across 12 accounts.",
+   "Kevin Indig says the higher AI CTR does not offset lost clicks, Glenn Gabe says AI data must come out of the web report before any comparison, and Aleyda Solis finds the US has the lowest AI CTR for most sites she checked."
   ]
  },
  {
@@ -13,8 +13,8 @@
   "label": "Core update and spam",
   "lines": [
    "The November 2026 core update finished on Nov. 24, and Google preannounced a December core update the same day it launched a Search Ranking hub.",
-   "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and across 70 sites TJ Robertson saw blog posts lose 13% of clicks while category pages gained 21%.",
-   "Lily Ray says scaled comparison and alternative pages are the next spam target and sees a likely manual action on a $100B+ B2B brand, and Glenn Gabe reports very big Discover drops for some publishers after the November update."
+   "Nathan Gotch found that 'best alternatives' and 'X vs Y' pages with no information gain lost most, and Joy Hawkins sees organic traffic fall on hit sites while GBP rankings hardly move.",
+   "Lily Ray expects a big algorithm update against scaled comparison pages, and Barry Schwartz now reads Fortinet's drop from Google Search as a likely 403 tech issue, not a manual action."
   ]
  },
  {
@@ -31,7 +31,7 @@
   "label": "Search Profiles and Favorites",
   "lines": [
    "Google launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button, but some sites lost followers in the switch.",
-   "Search Profiles now open at 10K followers against 100K in June, and Google's Rajan Patel says the lost followers will be migrated (Barry Schwartz).",
+   "Search Profiles now open at 10K followers against 100K in June, and Google's Rajan Patel says Search Profile follows should show up in Favorites in about a week.",
    "Clara Soteras reports that Google framed Favorites in Zurich as a way for publishers and creators to build audience ties, and Gagan Ghotra notes that a Discover favorite boosts a site in AI answers for that user."
   ]
  },
@@ -57,8 +57,8 @@
   "id": "tracking",
   "label": "AI visibility tracking",
   "lines": [
-   "New studies show that AI citations differ by platform and favor YouTube and Reddit, while Ahrefs and Semrush stopped their Copilot data.",
-   "James Cadwallader's team found YouTube in 37% of AIO answers that cite a source, and AirOps found that ChatGPT sends about 22% of its citations to comparison pages.",
+   "New studies show that AI citations differ by platform, and Semrush finds Reddit's share of US ChatGPT citations fell from 6.5% in June to 1.1% in October.",
+   "Kaleigh Moore's review of 20+ studies finds that about 85% of brand mentions in AI answers come from pages the brand does not own, and AirOps found that ChatGPT sends about 22% of its citations to comparison pages.",
    "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, and Duane Forrester notes that Google, OpenAI and Microsoft count AI visibility in different ways."
   ]
  },
@@ -86,14 +86,14 @@
   "lines": [
    "GBP owners can now pick which booking links show, Google tests GBP verification with a driver's license photo (Joy Hawkins), and Google Maps tests Ask Maps in the search field (Mike Blumenthal).",
    "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and a study shows AI Mode almost never ranks a GBP below 4.6 stars.",
-   "Joy Hawkins notes that Google may apply user edits that owners do not review in 4 days, and Ryan Jones reports that a ChatGPT business profile claim asked for a government ID and face photos."
+   "Joy Hawkins sees GBP rankings hold while organic traffic falls on sites hit by core updates, and Ryan Jones reports that a ChatGPT business profile claim asked for a government ID and face photos."
   ]
  },
  {
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, a Google DeepMind job listing points to ads in the Gemini app (Glenn Gabe), and ChatGPT tests image carousel ads (Adriaan Dekker).",
+   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, a Google job listing points to ads in the Gemini app (Glenn Gabe, Marie Haynes), and ChatGPT tests image carousel ads and a 'Chat with us' button (Adriaan Dekker).",
    "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads.",
    "Neil Patel describes three kinds of AI ads across Google, ChatGPT and Meta AI, and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
   ]
@@ -102,7 +102,7 @@
   "id": "agents",
   "label": "AI agents and crawlers",
   "lines": [
-   "Google will charge for large-scale AI agents on Workspace apps from April, and Apple will pay news publishers for Siri AI answers.",
+   "Nvidia, OpenAI, Microsoft and Notion formed a consortium to make AI agents interoperable, and Google will charge for large-scale AI agents on Workspace apps from April.",
    "AirOps data shared by Kevin Indig shows about 1 in 10 of the biggest sites block GPTBot, against 1 in 37 small sites.",
    "Jake Ward says 63.4% of web traffic now comes from bots that most marketers do not track, and Simone De Palma proposes a Crawl-to-Referral Ratio for LLM bots."
   ]
