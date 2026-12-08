@@ -1,5 +1,61 @@
 [
  {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-08T07:31:00-05:00",
+  "col": "b",
+  "sum": "Google now shows recipe carousel cards in AI Mode for unbranded queries such as [butter sandwich recipe], Barry Schwartz reports. Adam Gallagher, who spotted it, says it looks like Google is starting to prioritize trusted recipes.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-08T07:21:00-05:00",
+  "col": "b",
+  "sum": "Google posted a new Publisher Center help doc on the Google News AI features that licensed partner content powers, Barry Schwartz reports. The features are story previews, audio briefings and multimedia article cards, fed through the News AI pilot and Google News Showcase.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Unleashed The December 2026 Spam Update",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-08T05:50:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz reports that Google released the December 2026 spam update, its fifth spam update of 2026, instead of the December core update SEOs expected. The dashboard says the rollout may take up to a week, but Google's LinkedIn post says up to two weeks.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://status.search.google.com/incidents/heo3hA3QQ3rnMjqxFW5z",
+  "name": "Google Search Status Dashboard",
+  "sub": "status.search.google.com",
+  "title": "December 2026 spam update",
+  "logo": "https://www.google.com/s2/favicons?domain=status.search.google.com&sz=128",
+  "ts": "2026-12-08T00:29:00-08:00",
+  "col": "g",
+  "sum": "Google released the December 2026 spam update on Dec. 8. It applies globally and to all languages, and the rollout may take up to a week to complete.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/neilkpatel_the-next-big-opportunity-in-marketing-is-share-7535840935377518592-9G5U/",
   "name": "Neil Patel",
