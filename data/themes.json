@@ -4,17 +4,17 @@
   "label": "GSC AI clicks report",
   "lines": [
    "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and UK clicks from these features now carry a googsrc=ai-uk tag because of the CMA ruling.",
-   "Across 154 sites, Ross Hudgens sees AI impressions flat and web clicks down almost 25%, and Jason Faber finds that 6% to 21% of Google clicks come from AI features across 12 accounts.",
-   "Kevin Indig says the higher AI CTR does not offset lost clicks, Nick LeRoy says AI clicks alone are not growth, and Marie Haynes thinks rank trackers inflate the low US AI CTR that Aleyda Solis found."
+   "Across 154 sites, Ross Hudgens sees AI impressions flat and web clicks down almost 25%, Jason Faber finds that 6% to 21% of Google clicks come from AI features, and John Shehata notes that Web clicks in GSC have included AI clicks since May 18.",
+   "Kevin Indig says the higher AI CTR does not offset lost clicks, Ross Simmonds warns that a small AI share of clicks does not prove AI barely matters, and Limor Barenholtz and Marco Bonomo note the report still has no queries and merges AIOs with AI Mode."
   ]
  },
  {
   "id": "core",
   "label": "Core update and spam",
   "lines": [
-   "Google released the December 2026 spam update on Dec. 8, its fifth spam update of 2026, while the December core update it preannounced on Nov. 24 has not launched yet.",
-   "Google's dashboard says the rollout may take up to a week and its LinkedIn post says up to two weeks, and Marie Haynes saw real YMYL experts gain over general sites across 30+ sites in the November core update.",
-   "Glenn Gabe reads the fifth spam update as a sign of how much spam targets AI search, Gagan Ghotra expects listicle and scaled AI content sites to be hit, and Lily Ray still expects an update against scaled comparison pages."
+   "Google released the December 2026 spam update on Dec. 8, and John Mueller confirmed that it is not the December core update Google preannounced on Nov. 24 (Eli Schwartz).",
+   "Google's dashboard says the rollout may take up to a week and its LinkedIn post says up to two weeks, and Filipe Lins Duarte counts 5 spam updates in 2026 against 1 in 2025.",
+   "Glenn Gabe reads the pace as a sign of how much spam targets AI search, Gagan Ghotra suspects the update sets up the results for the next one, and Eli Schwartz says penalized brands no longer recover fast."
   ]
  },
  {
@@ -58,8 +58,8 @@
   "label": "AI visibility tracking",
   "lines": [
    "New studies show that AI citations differ by platform and by prompt, and Semrush finds Reddit's share of US ChatGPT citations fell from 6.5% in June to 1.1% in October.",
-   "Kaleigh Moore's review of 20+ studies finds that about 85% of brand mentions in AI answers come from pages the brand does not own, and Jimmy Park finds the same prompt run twice returns the same brands only 7.49% of the time.",
-   "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, and Joy Hawkins notes that Ahrefs shows Google ranking gains for YellowPages that searchers cannot find."
+   "Kaleigh Moore's review of 20+ studies finds that about 85% of brand mentions in AI answers come from pages the brand does not own, and Mandar Sawant finds Reddit in 0 of 208 ChatGPT answers about Pipedrive since August, against about 1 in 4 before.",
+   "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, and Tim Soulo says branded prompts belong outside an AI visibility score."
   ]
  },
  {
@@ -84,26 +84,26 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "GBP owners can now pick which booking links show, Google tests GBP verification with a driver's license photo (Joy Hawkins), and Google Maps tests Ask Maps in the search field (Mike Blumenthal).",
+   "GBP owners can now add Facebook Messenger as a chat option (Darren Shaw), Google tests GBP verification with a driver's license photo (Joy Hawkins), and Google support can now send a link to fix GBP invites that never arrive (Stefan Somborac).",
    "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and a study shows AI Mode almost never ranks a GBP below 4.6 stars.",
-   "Joy Hawkins sees GBP rankings hold while organic traffic falls on sites hit by core updates, and Ryan Jones reports that a ChatGPT business profile claim asked for a government ID and face photos."
+   "Joy Hawkins sees GBP rankings hold while organic traffic falls on sites hit by core updates, and Neil Patel cites Google saying that Business Profiles help businesses show up in its AI answers."
   ]
  },
  {
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, a Google job listing points to ads in the Gemini app (Glenn Gabe, Marie Haynes), and ChatGPT tests image carousel ads and a 'Chat with us' button (Adriaan Dekker).",
+   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, Google published help docs on AI Brief guidelines (Adriaan Dekker), and ChatGPT tests image carousel ads and a 'Chat with us' button.",
    "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads.",
-   "Neil Patel describes three kinds of AI ads across Google, ChatGPT and Meta AI, and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
+   "Nick Fox of Google says Google is reinventing the ads experience in Search (Barry Schwartz), and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
   ]
  },
  {
   "id": "agents",
   "label": "AI agents and crawlers",
   "lines": [
-   "Nvidia, OpenAI, Microsoft and Notion formed a consortium to make AI agents interoperable, and Google will charge for large-scale AI agents on Workspace apps from April.",
-   "AirOps data shared by Kevin Indig shows about 1 in 10 of the biggest sites block GPTBot, against 1 in 37 small sites.",
+   "Nvidia, OpenAI, Microsoft and Notion formed a consortium to make AI agents interoperable, and ChatGPT dots can now get their own email address to take tasks by email.",
+   "AirOps data shared by Kevin Indig shows about 1 in 10 of the biggest sites block GPTBot, and Ben Moore says AI agents make up 20% to 25% of the traffic to Discovered Labs' site.",
    "Jake Ward says 63.4% of web traffic now comes from bots that most marketers do not track, and Simone De Palma proposes a Crawl-to-Referral Ratio for LLM bots."
   ]
  },

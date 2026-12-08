@@ -1,6 +1,193 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/TheCoolestCool/status/2130438699884380585",
+  "name": "Ross Simmonds",
+  "sub": "TheCoolestCool",
+  "avatar": "https://pbs.twimg.com/profile_images/1901456296760520704/VNW4xQkG_bigger.jpg",
+  "text": "Great breakdown. But I think many CMOs will misread this data over the next 2 months.\n\nTheir first instinct: look at the 4% and say, \"AI barely sends traffic. Nothing to worry about.\"\n\nBut that's the wrong takeaway. Here's what I'd do instead👇\n\n1. Stop trying to win back the",
+  "img": null,
+  "likes": 2,
+  "replies": 2,
+  "ts": "2026-12-08T23:05:42+00:00",
+  "col": "g",
+  "sum": "Ross Simmonds expects many CMOs to misread the new GSC AI click data. He says the small share of clicks that AI sends, about 4%, does not prove that AI search barely matters.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/gaganghotra_/status/2130432620974817695",
+  "name": "Gagan Ghotra",
+  "sub": "gaganghotra_",
+  "avatar": "https://pbs.twimg.com/profile_images/2023426880469368832/9OJcRM0x_bigger.jpg",
+  "text": "Some updates are just to bring the results in a position so that the next update is more effective to boost or deboost the pages that Google want to boost or deboost 😄\n\nThat's why I guess this December 2026 Spam Update might not be about just spam. And actually it's just to",
+  "img": null,
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-08T22:41:33+00:00",
+  "col": "g",
+  "sum": "Gagan Ghotra suspects the December 2026 spam update is not only about spam. He thinks some updates set up the results so that the next update can boost or demote pages more effectively.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/ChatGPT/status/2130424188087533570",
+  "name": "ChatGPT",
+  "sub": "ChatGPT",
+  "avatar": "https://pbs.twimg.com/profile_images/2081980424666935296/qU5G7mQg_bigger.jpg",
+  "text": "You’ve got dotmail! Your dot can now have its own email address.\n\nEmail it a task, forward it a message, or cc it on a thread, and your dot can do the work and reply from its own email.\n\nRolling out today for Pro and Business users, and in preview for Enterprise. To get started,",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2130424065878077440/img/Ba_Y4ZyVLgrgM3-K.jpg",
+  "likes": 2921,
+  "replies": 205,
+  "ts": "2026-12-08T22:08:02+00:00",
+  "col": "c",
+  "sum": "A ChatGPT dot can now have its own email address. Users can email a dot a task, forward it a message or cc it on a thread, and the dot does the work and replies from its own address. It rolls out to Pro and Business users, with a preview for Enterprise.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/kaleighf/status/2130423268150550778",
+  "name": "Kaleigh Moore",
+  "sub": "kaleighf",
+  "avatar": "https://pbs.twimg.com/profile_images/2128931774751297536/s82VhqKr_bigger.jpg",
+  "text": "Meltwater and LinkedIn looked at 9.5 million AI citations and found that 75% of the LinkedIn ones pointed at individual people, not company pages. More than half of those people had fewer than 10,000 followers. So the thing standing between most experts and a citation isn't their",
+  "img": null,
+  "likes": 0,
+  "replies": 1,
+  "ts": "2026-12-08T22:04:23+00:00",
+  "col": "s",
+  "sum": "Meltwater and LinkedIn looked at 9.5 million AI citations, Kaleigh Moore reports. 75% of the LinkedIn citations pointed at individual people, not company pages, and more than half of those people had fewer than 10,000 followers.",
+  "themes": [
+   "tracking",
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2130422868634636352",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "@StefanSomborac on our team just posted two reliable fixes for the Google Business Profile bug where manager and owner invites never arrive.\n\nGoogle support now has a way to send you a link your client clicks to accept.\n\nIf you hit this bug a lot, Stefan also explains how to",
+  "img": "https://pbs.twimg.com/media/HZDITqzXYAAu9pw.jpg",
+  "likes": 5,
+  "replies": 3,
+  "ts": "2026-12-08T22:02:47+00:00",
+  "col": "g",
+  "sum": "Joy Hawkins shares two fixes from Stefan Somborac for the GBP bug where manager and owner invites never arrive. Google support can now send a link that the profile owner clicks to accept.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7536171171181121536-hU8h/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads Freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google now explains how to write an AI Brief for your campaigns.\n\nTwo new help documents cover creating guidelines and writing good prompts. You can type a prompt or enter rules manually. Google turns it into structured guidelines you can review and edit before saving, and you can preview sample ad copy and search queries.\n\nWhere guidelines apply:\nAI Max for Search: generated text assets and search term matching\nNon-retail Performance Max: Search text ads only\nEligible AI Max for Shopping and retail PMax: Shopping and text ads, including product titles and headlines\n\nWhat Google recommends:\nFor matching, describe your ideal customers, their needs and intent, and explain why you include or exclude things. Keep it flexible.\nFor messaging, define brand spelling, tone, topics to avoid, pricing and promo limits, compliance rules and competitor exclusions.\nUse absolute language for must-haves and directional language for preferences.\n\nWatch out: AI Brief is not meant for bidding targets, budget limits or performance guarantees. Overly broad exclusions can cut off good traffic.\n\nExisting Text guidelines move into AI Brief. Google Ads Editor and API support is planned for the first half of 2027, with reporting on generated and served assets, search queries and URLs.\n\nVia Search Engine Land.\n\n#news",
+  "img": null,
+  "ts": "2026-12-08T20:53:42.499000+00:00",
+  "col": "g",
+  "sum": "Google published two help docs on how to write an AI Brief for Google Ads campaigns, Adriaan Dekker reports. Advertisers type a prompt or enter rules, and Google turns them into guidelines they can review, with sample ad copy and search queries to preview.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/timsoulo/status/2130388196991095153",
+  "name": "Tim Soulo 🇺🇦",
+  "sub": "timsoulo",
+  "avatar": "https://pbs.twimg.com/profile_images/1757758819134836736/LJevsZAx_bigger.jpg",
+  "text": "I spent a full hour debating the best way to track AI prompts with @dejanseo and @JHTScherck. Here are my top 6 takeaways: 👇\n\n1. Keep branded prompts out of your AI visibility score. \nIf your brand is in the prompt, it will also be in the answer. Same for your competitors.",
+  "img": null,
+  "likes": 16,
+  "replies": 6,
+  "ts": "2026-12-08T19:45:01+00:00",
+  "col": "s",
+  "sum": "Tim Soulo shares 6 takeaways from a debate on AI prompt tracking with Dan Petrovic and John-Henry Scherck. The first: keep branded prompts out of an AI visibility score, because a brand in the prompt also shows up in the answer.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JShehata/status/2130388194797756523",
+  "name": "John Shehata",
+  "sub": "JShehata",
+  "avatar": "https://pbs.twimg.com/profile_images/1613288843549069313/zzpZruqJ_bigger.jpg",
+  "text": "Search Console tip: your Web clicks already include AI clicks.\n\nKevin Indig found that Search Console's \"Search results\" report has included AI clicks since May 18. So classic clicks = Web clicks minus AI clicks.\n\nThe catch: it only works on all-country rows. Split by country or",
+  "img": "https://pbs.twimg.com/media/HZCoxeLaYAAaoS7.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-08T19:45:00+00:00",
+  "col": "g",
+  "sum": "John Shehata notes that Web clicks in GSC already include AI clicks, since Kevin Indig found the Search results report has counted them since May 18. So classic clicks equal Web clicks minus AI clicks, but John says this works only on all-country rows.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Reuters/status/2130386978663227462",
+  "name": "Reuters",
+  "sub": "Reuters",
+  "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_bigger.jpg",
+  "text": "Anthropic to stop users from developing new or improved code-breaking methods reut.rs/49J7II5",
+  "img": null,
+  "likes": 121,
+  "replies": 13,
+  "ts": "2026-12-08T19:40:11+00:00",
+  "col": "t",
+  "sum": "Anthropic will stop users from developing new or improved code-breaking methods, Reuters reports.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/prestonboling/status/2130383668535562519",
+  "name": "Preston Boling",
+  "sub": "prestonboling",
+  "avatar": "https://pbs.twimg.com/profile_images/2123246296605896704/zFvebujd_bigger.jpg",
+  "text": "Google started a spam update today. If your traffic moves this week, check which pages lost clicks before you rewrite anything. If your comparison pages dropped but your product pages didn’t, that tells you more than the sitewide chart.",
+  "img": null,
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-08T19:27:01+00:00",
+  "col": "g",
+  "sum": "Preston Boling suggests a look at which pages lost clicks during the spam update before any rewrite. He says a drop in comparison pages but not in product pages tells more than a sitewide chart.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2130376993271111872",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "You don't need a bigger budget to show up in AI answers. You need a complete Google Business Profile. Google says Business Profiles help you show up in its AI answers, and it costs you nothing. Hours. Photos. Services. Reviews. Fill in every part of it before you spend a dollar",
+  "img": "https://pbs.twimg.com/media/HZCelHGXUAAloGP.jpg",
+  "likes": 16,
+  "replies": 10,
+  "ts": "2026-12-08T19:00:30+00:00",
+  "col": "g",
+  "sum": "Neil Patel says Google states that Business Profiles help a business show up in its AI answers. He advises a complete GBP with hours, photos, services and reviews before any paid spend.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/semrush/status/2130368318297002281",
   "name": "Semrush",
   "sub": "semrush",
@@ -271,6 +458,21 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-reinventing-search-ads-42720.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Nick Fox: Google Is Reinventing Its Search Ads Experience",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-08T15:15:00-05:00",
+  "col": "b",
+  "sum": "Nick Fox, Google's SVP of Knowledge and Information, told Fortune that Google is 'reinventing the advertising experience' in Search. Barry Schwartz points to his remarks on how hard it is for Google to monetize answers in AI Mode.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/sejournal/status/2130317920727146542",
   "name": "SearchEngineJournal®",
@@ -372,6 +574,21 @@
   "sum": "Brave Search now offers versions of its search engine with no AI, Safe Search and school-safe defaults, Glenn Gabe reports.",
   "themes": [
    "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-bonomo-48b68ba0_yay-google-finally-added-ai-clicks-and-ctr-share-7536063636180590592-6RB4/",
+  "name": "Marco Bonomo",
+  "sub": "Global SEO and AI Search Manager",
+  "avatar": null,
+  "text": "Yay! Google finally added AI clicks and CTR to Search Console  🎉 \n\nIn my view, this is a genuine step forward, and I will definitely use it. Still, sitting with the announcement, two gaps stand out if you run enterprise search.\n\nAI Overviews and AI Mode are still grouped together, even though user intent in a quick summary and a multi-turn chat is completely different. And you still cannot tell whether your brand was visibly cited as a primary source or just quietly used in the background.\n\nBetter data is always welcome. Just do not mistake a partial Google dashboard for full AI visibility.\n\nSource: https://lnkd.in/einj8edf",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEz5MPUT71HmA/feedshare-shrink_1280/B4EaJV58QrKEAI-/0/1796737582382?e=2147483647&v=beta&t=5Q9d_vo0SRZRp4J24emYywL9Yq3g_uopzL1TxajMhjA",
+  "ts": "2026-12-08T13:46:24.157000+00:00",
+  "col": "g",
+  "sum": "Marco Bonomo calls the new AI clicks and CTR in GSC a real step forward, but he sees two gaps for enterprise sites. AIOs and AI Mode are still grouped together, and the report does not show whether a brand was cited as a main source.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -624,6 +841,38 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/benkarlmoore_one-of-our-clients-recently-got-a-demo-booking-share-7536023025314574336-DYct/",
+  "name": "Ben Moore",
+  "sub": "Co-founder and CTO, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEb0IT2oHSKAQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1712613816931?e=2147483647&v=beta&t=qy8X74iiMWCK7HkesUW4MwykodRitrMf12eVQQqQtfE",
+  "text": "One of our clients recently got a demo booking from an OpenClaw agent. And that tells me a lot about how we'll need to architect websites going forward.\n\nAgent traffic is also accounting for ~20-25% of our traffic at Discovered Labs and we're seeing more activity from headless browsers.\n\nRight now people are still dipping their toes in the water. They'll use an LLM to explore their options, narrow them down to 3 companies and manually visit each website, to validate information and book a demo.\n\nBut ultimately agents are there to do the work end-to-end, and static websites aren't particularly conducive to that.\n\nMy take is that we’ll start treating websites more like agents in and of themselves, moving towards an agent-to-agent experience.\n\nWe've already seen an explosion in content driven by long-tail queries and query fan-outs. At some point I think this flips, and websites start dynamically resolving queries against a curated knowledge base rather than creating a static page for every possible intent.\n\nThis introduces an interesting optimisation problem:\n\n* What are user-directed agents looking for on your website?\n* How are they retrieving and interpreting your data?\n* How reliably can they execute actions on behalf of the user?\n\nIt's one of the reasons AI search is one of the highest-stakes problems to be solving going into 2027. We're optimising for systems that could eventually handle much of the buying process.",
+  "img": null,
+  "ts": "2026-12-08T11:05:01.772000+00:00",
+  "col": "t",
+  "sum": "Ben Moore says a Discovered Labs customer got a demo booking from an OpenClaw agent. AI agents make up about 20% to 25% of the traffic to Discovered Labs' own site, and he sees more visits from headless browsers.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/fililinsduarte/status/2130255356894835002",
+  "name": "Filipe Lins Duarte",
+  "sub": "fililinsduarte",
+  "avatar": "https://pbs.twimg.com/profile_images/2082079253101723648/JJrlV6fr_bigger.jpg",
+  "text": "google dropped the december 2026 spam update this morning... not the december core update (still preannounced)\n\nspam updates on google's dashboard:\n2024: 3\n2025: 1\n2026: 5\n\ncore updates: 4, 3, 3\n\ngoogle is clearly fighting spam",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-08T10:57:09+00:00",
+  "col": "g",
+  "sum": "Filipe Lins Duarte counts the spam updates on Google's status dashboard: 3 in 2024, 1 in 2025 and 5 in 2026. Core updates went from 4 to 3 to 3 over the same years.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/alifiya-j-seo_for-months-i-have-been-telling-brands-to-share-7536020796343836672-MW7y/",
   "name": "Alifiya J",
   "sub": "SEO and AEO, Retell AI",
@@ -668,6 +917,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schwartze_google-launched-the-december-spam-update-share-7536003441140137984-3hJr/",
+  "name": "Eli Schwartz",
+  "sub": "Author of Product-Led SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQETrv47KB328w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516270641283?e=2147483647&v=beta&t=vzX1o8GuZBaqCE8VEu7lgWw_jAV6T2cO2mxZylobYbY",
+  "text": "Google launched the December spam update, but this is NOT the core update that Google pre-announced, according to John Mueller's comment on Aleyda Solís' post. \n\nFor most of my career, actual algorithmic penalties have been rare on real brands' websites, and when they did happen, they typically recovered fast. This is no longer the case. \n\nEvery month, I meet brands who have experienced unexplained steep drop-offs in search traffic, and when I push them on what they might have done that was not in compliance with Google's best practices, they confess to what  many brands have been able to get away with for years:\n\nAggressive link buying\nAI slop content\nHundreds of thousands of programmatic pages\n... and even PBNs. \n\nTheir excuse is always that everyone does it, so how can it be bad? But those days might be over. \n\nIn the age of AI, where Google seeks to surface the best brands and recommendations for users, no one seems to be immune. | 13 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQG1g7GTFitc9A/feedshare-shrink_800/B4EaJVDMftK8Ag-/0/1796723231862?e=2147483647&v=beta&t=W2mqiEW8IJvZZYetpeaG-P5t387N--BnGwFwemIotx8",
+  "ts": "2026-12-08T09:47:12.541000+00:00",
+  "col": "g",
+  "sum": "John Mueller confirmed in a comment on Aleyda Solis's post that the December spam update is not the preannounced core update, Eli Schwartz reports. Eli says algorithmic penalties now hit real brands more often, and they no longer recover fast.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/adriagf/status/2130235488254427342",
   "name": "Adrià GF",
@@ -682,6 +946,24 @@
   "sum": "A museum guide site got 935K impressions, 14.9K clicks and a 1.6% CTR from AI features in GSC over 3 months, against a 0.5% CTR in classic search, Adrià GF reports. Blog posts got 32.5% of AI impressions but 24.7% of AI clicks.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Ldnbox/status/2130221603703116196",
+  "name": "Alek Asaduryan",
+  "sub": "Ldnbox",
+  "avatar": "https://pbs.twimg.com/profile_images/1956803579408195584/IbMSvioV_bigger.jpg",
+  "text": "Google's December 2026 spam update started rolling out today.\n\nIf your traffic drops this week, don't panic. \n\nCheck for: \n\n-scaled pages with no first-hand experience\n-content hosted on someone else's domain\n-links you paid for or swapped \n\nWhat tends to survive these updates is",
+  "img": null,
+  "likes": 136,
+  "replies": 4,
+  "ts": "2026-12-08T08:43:02+00:00",
+  "col": "g",
+  "sum": "Alek Asaduryan lists what he checks when traffic drops during the December 2026 spam update: scaled pages with no first-hand experience, content hosted on another site's domain, and paid or swapped links.",
+  "themes": [
+   "core",
+   "content"
   ]
  },
  {
@@ -971,6 +1253,21 @@
   "sum": "Google Ads will pause Shopping ads in Italy on Dec. 16, Brooke Osmundson reports.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/lem44_seo-geo-aeo-share-7535803946108461056-s1pR/",
+  "name": "Limor Barenholtz",
+  "sub": "Director of SEO and AI Search, Similarweb",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQEByI76x5z3kA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1517738060894?e=2147483647&v=beta&t=5qlHU5IvdfFM6eYpa3TdEHF9JEJgAPI9oQPvlXSqiaA",
+  "text": "Google just added clicks and CTR to the Search Console AI report. Until December 1, it only showed impressions. 🤔\n \nMeaning: for the first time, we can see whether AI features send traffic, not just whether they show our pages.\n \nThere are (still?) no queries, no average position, and AI Overviews and AI Mode are merged. The report tells you what happened and says nothing about why. 🙄\n \nI dug into it the day it changed and wrote down 15 things you can do with it. Nine need only Search Console. Six add Similarweb data to explain the \"why\". I ran all of them on real site data. 🤓\n \nThere's also a free weekly tracking sheet 🎁 to keep your numbers comparable week to week (easily filled with Claude & Similarweb MCP.\n \nDo you know which of your pages get AI impressions but zero clicks?\n \n👉 https://lnkd.in/dQeitq-g\n \n#SEO #GEO #AEO #AISearch #GoogleSearchConsole #Claude #MCP | 34 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-07T20:34:29.219000+00:00",
+  "col": "g",
+  "sum": "Limor Barenholtz of Similarweb notes that the GSC AI report still has no queries and no average position, and it merges AIOs and AI Mode. She says it shows what happened but not why, and she lists 15 ways to use it.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -1559,6 +1856,21 @@
   "themes": [
    "gsc-ai",
    "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/-mandar-_chatgpt-has-stopped-listening-to-reddit-about-share-7535559257534918657-3w4V/",
+  "name": "Mandar Sawant",
+  "sub": "Co-founder, Prefer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFpb96-REPp0A/profile-displayphoto-scale_400_400/B4DaDN85xMKgAg-/0/1790161690632?e=2147483647&v=beta&t=oUxqOI1JerTtUZCBVIe_gesi2kRx-f8QqD8C3jtgClo",
+  "text": "ChatGPT has stopped listening to Reddit about CRMs.\n\nI checked 372 ChatGPT answers about Pipedrive, a popular sales CRM.\n\nReddit was a source in about 1 in 4 answers before August.\n\nSince August, it's 0 of 208.\n\nAnd Reddit isn't the only website ChatGPT dropped:\n\n→ TechRadar: from 37 to 9 of 100 answers\n→ Forbes: from 15 to 0\n→ Wikipedia: from 11 to 1\n\nSo who took their place?\n\n→ HubSpot's website: from 7 to 27\n→ Salesforce's website: from 9 to 21\n→ G2: from 2 to 18\n→ Zapier: from 7 to 16\n→ Capterra: from 1 to 13\n\nPipedrive's own website went from 9 to 15.\n\nMy first doubt was that people just asked different questions.\n\nSo I kept only the \"best CRM\" questions. Same story:\n\n→ Reddit: from 31 to 0\n→ G2: from 4 to 23\n\nThen I checked another CRM, Attio:\n\n→ Before August: Reddit in 5 of 12 answers\n→ Since August: Reddit in 0 of 25\n\nGoogle's AI Overviews are the opposite:\n\n→ YouTube: 82 of 100 answers about Pipedrive\n→ Reddit: 40 of 100\n→ Pipedrive's own website: 25 of 100\n→ G2: 18 of 100\n\nSo \"get on Reddit\" is advice for Google, not for ChatGPT.\n\nHere's what to do:\n\n→ Ask ChatGPT for the best tools in your category\n→ Open the sources under its answer\n→ Fill in your G2 and Capterra pages\n→ Get into the best-of lists it cites\n→ Keep your pricing page public and current\n→ Then ask Google and watch the videos it shows\n\nNext time someone tells you to post on Reddit for ChatGPT, send them this.\n\nData: DataForSEO's records of real ChatGPT and Google AI Overview answers in the US, pulled 7 Dec 2026. | 51 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGIkz3ksBtBJg/feedshare-image-high-res/B4DaJOvNqnK4AU-/0/1796617329600?e=2147483647&v=beta&t=vUs19ixFKlefVfpFryeU70u6k1pMaRFjl3KYtcF7xsA",
+  "ts": "2026-12-07T04:22:10.917000+00:00",
+  "col": "c",
+  "sum": "Mandar Sawant checked 372 ChatGPT answers about Pipedrive. Reddit was a source in about 1 in 4 answers before August and in 0 of 208 since, while HubSpot's own site went from 7 to 27 citations and Salesforce's from 9 to 21.",
+  "themes": [
+   "tracking"
   ]
  },
  {
