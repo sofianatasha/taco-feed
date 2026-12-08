@@ -11,6 +11,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 AR = timezone(timedelta(hours=-3))
 KEEP_DAYS = 28
 MAX_TAKE = 6
+# Trending topic (fire on the chip, chip moves to the front of the row):
+# at least HOT_MIN posts in the last HOT_HOURS, at a daily pace HOT_RATIO times
+# the topic's own pace before that window. At most HOT_MAX topics, so the fire
+# keeps its meaning and the gsc-ai focus chip stays in the first three.
+HOT_HOURS = 48
+HOT_MIN = 6
+HOT_RATIO = 2.0
+HOT_MAX = 2
 
 
 def load(name, default):
@@ -60,9 +68,11 @@ for p in posts:
     kept.append(p)
 posts = sorted(kept, key=lambda p: p["_t"], reverse=True)
 
+recent_cut = now - timedelta(hours=HOT_HOURS)
 weeks = {}
 for p in posts:
     t = p.pop("_t")
+    p["_new"] = t >= recent_cut
     p["day"] = t.strftime("%a %b %d").replace(" 0", " ")
     p["time"] = t.strftime("%I:%M %p").lstrip("0")
     monday = t.date() - timedelta(days=t.weekday())
@@ -73,10 +83,29 @@ for p in posts:
 theme_ids = {t["id"] for t in themes}
 for p in posts:
     p["themes"] = [t for t in (p.get("themes") or []) if t in theme_ids]
+window_days = HOT_HOURS / 24
 for t in themes:
-    t["n"] = sum(1 for p in posts if t["id"] in p["themes"])
+    mine = [p for p in posts if t["id"] in p["themes"]]
+    t["n"] = len(mine)
     t["archived"] = bool(t.get("archived"))
+    t.pop("hot", None)
+    new = sum(1 for p in mine if p["_new"])
+    before = (len(mine) - new) / (KEEP_DAYS - window_days)
+    pace = new / window_days
+    t["_new"] = new
+    t["_score"] = pace / before if before else float("inf")
+for p in posts:
+    p.pop("_new", None)
 themes = [t for t in themes if t["n"] > 0]
+hot = [t for t in themes if not t["archived"] and t["_new"] >= HOT_MIN and t["_score"] >= HOT_RATIO]
+hot = sorted(hot, key=lambda t: (t["_score"], t["_new"]), reverse=True)[:HOT_MAX]
+for t in hot:
+    t["hot"] = t["_new"]
+for t in themes:
+    t.pop("_new", None)
+    t.pop("_score", None)
+hot_ids = [t["id"] for t in hot]
+themes = hot + [t for t in themes if t["id"] not in hot_ids]
 live = {t["id"] for t in themes}
 
 items = take.get("items", []) if isinstance(take, dict) else (take or [])
@@ -99,3 +128,4 @@ with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
 active = sum(1 for t in themes if not t["archived"])
 print(f"index.html: {len(posts)} posts in {len(weeks)} weeks, {active} topics ({len(themes) - active} archived), "
       f"{len(takeaways)} takeaways, {len(out) // 1024} KB")
+print("trending: " + (", ".join(f"{t['label']} ({t['hot']} posts in {HOT_HOURS}h)" for t in hot) or "none"))

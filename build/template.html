@@ -22,6 +22,8 @@ button{font:inherit;color:inherit}
 .theme .c{opacity:.6;font-variant-numeric:tabular-nums}
 .theme:hover{border-color:var(--line)}
 .theme.on{background:var(--chipOn);color:var(--chipOnInk)}
+.theme.hot{border-color:color-mix(in srgb,#ff7a00 60%,transparent);font-weight:600}
+.theme .fire{margin-right:-2px}
 .filters{display:flex;gap:4px}
 .filters button{border:1px solid var(--line);background:var(--col);border-radius:999px;padding:5px 12px;font-size:12.5px;cursor:pointer}
 .filters button.on{background:var(--chipOn);color:var(--chipOnInk);border-color:var(--chipOn)}
@@ -179,7 +181,11 @@ COLS.forEach(c=>{
   deck.appendChild(sec);
 });
 const deckEmpty=document.createElement("div"); deckEmpty.className="deckempty hide"; deckEmpty.textContent="No posts"; deck.appendChild(deckEmpty);
-document.getElementById("themes").innerHTML=THEMES.filter(t=>!t.archived).map(t=>`<button class="theme" data-theme="${esc(t.id)}" aria-pressed="false">${esc(t.label)} <span class="c">${t.n}</span></button>`).join("");
+document.getElementById("themes").innerHTML=THEMES.filter(t=>!t.archived).map(t=>{
+  const hot=t.hot?` title="Trending: ${t.hot} posts in the last 2 days"`:"";
+  const fire=t.hot?`<span class="fire" aria-hidden="true">🔥</span>`:"";
+  return `<button class="theme${t.hot?" hot":""}" data-theme="${esc(t.id)}" aria-pressed="false"${hot}>${fire}${esc(t.label)} <span class="c">${t.n}</span></button>`;
+}).join("");
 const ov=document.getElementById("overview");
 function slot(){
   const t=state.theme?TM[state.theme]:null;
