@@ -1,28 +1,28 @@
 {
-  "items": [
-    {
-      "theme": "gsc-ai",
-      "text": "AI features now bring about 1 in 7 Google clicks across 143 sites (Siege Media). Kevin Indig says the higher AI CTR does not offset the drop in total clicks."
-    },
-    {
-      "theme": "core",
-      "text": "Google released the December 2026 spam update on Dec. 8 instead of the core update SEOs expected (Barry Schwartz). Lily Ray still expects a big algorithm update against scaled comparison pages."
-    },
-    {
-      "theme": "aimode",
-      "text": "Gemini 4 Neon now runs in AI Mode for Google AI Pro and Ultra subscribers. Kevin Indig reads it as better search results for paying users that prop up soft ad revenue."
-    },
-    {
-      "theme": "content",
-      "text": "Google stressed non-commodity content in Zurich and said good SEO is good GEO (Clara Soteras). Gagan Ghotra quotes Google: scaled AI pages with no added value may violate spam policy."
-    },
-    {
-      "theme": "creators",
-      "text": "The move to Favorites cost some sites followers, and Google's Rajan Patel says they should come back in about a week. Gagan Ghotra notes that a Discover favorite boosts a site in that user's AI answers."
-    },
-    {
-      "theme": "ads",
-      "text": "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz). Marie Haynes reports a Google job listing for Gemini app ads that Google renamed after a journalist asked."
-    }
-  ]
+ "items": [
+  {
+   "theme": "gsc-ai",
+   "text": "Across 154 sites, AI impressions stayed flat while web clicks fell almost 25% (Ross Hudgens). Kevin Indig says the higher AI CTR does not offset the drop in total clicks."
+  },
+  {
+   "theme": "core",
+   "text": "Google released its fifth spam update of 2026 on Dec. 8, with a rollout of up to two weeks. Glenn Gabe says the pace shows how much spam targets AI search."
+  },
+  {
+   "theme": "aimode",
+   "text": "AI Mode is now 6.8% of total search and grew 400% in a year, per Nectiv and Similarweb. Chris Long says AI Mode is coming fast as prompt depth rises from 3 to 8."
+  },
+  {
+   "theme": "content",
+   "text": "Google stressed non-commodity content in Zurich and said good SEO is good GEO (Clara Soteras). Gagan Ghotra quotes Google: scaled AI pages with no added value may violate spam policy."
+  },
+  {
+   "theme": "creators",
+   "text": "The move to Favorites cost some sites followers, and Google's Rajan Patel expects them back in about a week. Gagan Ghotra notes that a Discover favorite boosts a site in that user's AI answers."
+  },
+  {
+   "theme": "ads",
+   "text": "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz). Marie Haynes reports a Google job listing for Gemini app ads that Google renamed after a journalist asked."
+  }
+ ]
 }
