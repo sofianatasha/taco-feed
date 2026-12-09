@@ -573,7 +573,7 @@
   "col": "t",
   "sum": "Brave Search now offers versions of its search engine with no AI, Safe Search and school-safe defaults, Glenn Gabe reports.",
   "themes": [
-   "aimode"
+   "models"
   ]
  },
  {
@@ -1023,7 +1023,8 @@
   "col": "b",
   "sum": "Google posted a new Publisher Center help doc on the Google News AI features that licensed partner content powers, Barry Schwartz reports. The features are story previews, audio briefings and multimedia article cards, fed through the News AI pilot and Google News Showcase.",
   "themes": [
-   "aimode"
+   "aimode",
+   "creators"
   ]
  },
  {
@@ -1335,7 +1336,8 @@
   "col": "s",
   "sum": "A Search Engine Journal column says the real threat to publishers is 'Discover Zero', the loss of Google Discover traffic, more than 'Google Zero'.",
   "themes": [
-   "traffic"
+   "traffic",
+   "creators"
   ]
  },
  {
@@ -2704,7 +2706,7 @@
   "col": "g",
   "sum": "Jonas Sickler sees survey-style AIOs more often and thinks Google may be testing user interaction rates.",
   "themes": [
-   "hydrogen"
+   "aimode"
   ]
  },
  {
@@ -4545,7 +4547,6 @@
   "col": "g",
   "sum": "Simone De Palma explains that AIOs run on a fine-tuned Gemini model (MAGIT) in a RAG setup over Google's index, with query parsing before fan-out.",
   "themes": [
-   "hydrogen",
    "aimode"
   ]
  },
@@ -4656,7 +4657,7 @@
   "col": "s",
   "sum": "Christopher Jan Benitez checked 80 Google searches. The #1 site was a source in the AIO 87% of the time, against 44% for the site at #7.",
   "themes": [
-   "hydrogen",
+   "aimode",
    "tracking"
   ]
  },
@@ -4857,8 +4858,8 @@
   "col": "g",
   "sum": "Jonas Sickler reports that 36% of Fortune 1000 brands had a reputation section in AIOs within 7 days, per Terakeet RepSignal.",
   "themes": [
-   "hydrogen",
-   "aimode"
+   "aimode",
+   "tracking"
   ]
  },
  {
@@ -5260,8 +5261,7 @@
   "col": "g",
   "sum": "Chris Long and Similarweb found that AI Mode use is up 478% since October 2025. AIOs are the main way users enter AI Mode.",
   "themes": [
-   "aimode",
-   "hydrogen"
+   "aimode"
   ]
  },
  {
@@ -7725,8 +7725,7 @@
   "col": "s",
   "sum": "AirOps tracked 11.2M AI answers from Nov. 16 to 29. ChatGPT sent about 22% of its citations to comparison pages, AIOs about 15% and AI Mode about 14%.",
   "themes": [
-   "tracking",
-   "hydrogen"
+   "tracking"
   ]
  },
  {
@@ -8139,7 +8138,7 @@
   "col": "g",
   "sum": "Resoneo found references to Gemini Embedding 3 in Google's code, for both image indexing and query encoding. Google's public API still stops at Gemini Embedding 2.",
   "themes": [
-   "hydrogen"
+   "aimode"
   ]
  },
  {

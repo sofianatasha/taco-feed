@@ -3,62 +3,44 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "On Dec. 1, Google added clicks and CTR for AIOs, AI Mode and AI features in Discover to GSC, and UK clicks from these features now carry a googsrc=ai-uk tag because of the CMA ruling.",
-   "Across 154 sites, Ross Hudgens sees AI impressions flat and web clicks down almost 25%, Jason Faber finds that 6% to 21% of Google clicks come from AI features, and John Shehata notes that Web clicks in GSC have included AI clicks since May 18.",
-   "Kevin Indig says the higher AI CTR does not offset lost clicks, Ross Simmonds warns that a small AI share of clicks does not prove AI barely matters, and Limor Barenholtz and Marco Bonomo note the report still has no queries and merges AIOs with AI Mode."
+   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, but the report still has no single queries, no API access and no split between AIOs and AI Mode.",
+   "Kevin Indig's 9-site study finds regular clicks down 16.7% and AI clicks up 6.8% since May, Siege Media puts AI at about 1 in 7 Google clicks across 143 sites, and Aleyda Solis finds the lowest desktop AI CTR in the US on 8 of 10 multi-market sites.",
+   "Kevin Indig says the higher AI CTR does not offset lost clicks, and Wil Reynolds and Seer Interactive warn that prompt trackers inflate AI impressions, with 138 tracked prompts making about 28K impressions and 2 clicks."
   ]
  },
  {
   "id": "core",
-  "label": "Core update and spam",
+  "label": "Spam and core updates",
   "lines": [
-   "Google released the December 2026 spam update on Dec. 8, and John Mueller confirmed that it is not the December core update Google preannounced on Nov. 24 (Eli Schwartz).",
+   "Google released the December 2026 spam update on Dec. 8, and John Mueller confirmed that it is not the December core update Google preannounced (Eli Schwartz).",
    "Google's dashboard says the rollout may take up to a week and its LinkedIn post says up to two weeks, and Filipe Lins Duarte counts 5 spam updates in 2026 against 1 in 2025.",
-   "Glenn Gabe reads the pace as a sign of how much spam targets AI search, Gagan Ghotra suspects the update sets up the results for the next one, and Eli Schwartz says penalized brands no longer recover fast."
+   "Gagan Ghotra expects the update to hit sites that max out listicles or abuse scaled AI content, and Eli Schwartz says brands hit by algorithmic penalties no longer recover fast."
+  ]
+ },
+ {
+  "id": "aimode",
+  "label": "AI Mode and AIOs",
+  "lines": [
+   "Gemini 4 Neon now runs in AI Mode for Google AI Pro and Ultra subscribers, the classic Google homepage got a makeover on Dec. 8 (Rehat Chugh), and Nano Banana 3 now makes images in Search and AI Mode.",
+   "Nectiv and Similarweb put AI Mode at 6.8% of total search, up 400% in a year (Chris Long), and in 80 searches Christopher Jan Benitez finds the #1 result cited in the AIO 87% of the time, against 44% for #7.",
+   "Kevin Indig reads Neon in AI Mode as better answers for paying users that prop up soft ad revenue, and Ross Hudgens reads AIOs on the right for brand searches as Google's answer to the low homepage AI CTR."
   ]
  },
  {
   "id": "content",
   "label": "Content that earns visibility",
   "lines": [
-   "Google's Dec. 1 post by Danny Sullivan says AIOs and AI Mode run on core ranking systems, and Google's guide says Search ignores llms.txt, chunking and fan-out rewrites (Thomas Bogh Rasmussen).",
-   "A Google slide at Search Central Live Zurich shows that schema markup feeds indexed entities, not AI Mode at query time (Matt G. Southern), and OpenAI updated its docs on how products get featured in ChatGPT.",
-   "Clara Soteras reports that Google stressed non-commodity content in Zurich, Quentin Yacoub says structured data still shapes the results LLMs get back, and Glenn Gabe reads Google's docs as a push for foundational SEO."
-  ]
- },
- {
-  "id": "creators",
-  "label": "Search Profiles and Favorites",
-  "lines": [
-   "Google launched Search Profiles worldwide with new Insights, and Favorites now replaces Preferred Sources and the Discover Follow button, but some sites lost followers in the switch.",
-   "Search Profiles now open at 10K followers against 100K in June, and Google's Rajan Patel says Search Profile follows should show up in Favorites in about a week.",
-   "Clara Soteras reports that Google framed Favorites in Zurich as a way for publishers and creators to build audience ties, and Gagan Ghotra notes that a Discover favorite boosts a site in AI answers for that user."
-  ]
- },
- {
-  "id": "aimode",
-  "label": "AI Mode and AI SERPs",
-  "lines": [
-   "Rehat Chugh of Google says the classic Google homepage got a makeover on Dec. 8, Nano Banana 3 now creates images in AI Mode, and Gemini 4 Neon runs in AI Mode for Google AI Pro and Ultra subscribers.",
-   "Nectiv and Similarweb find AI Mode at 6.8% of total search, up 400% in a year, with average prompt depth up from 3 to 8 (Chris Long), and Semrush finds AI prompts average 58 characters.",
-   "Chris Long says AI Mode is coming fast, Kevin Indig reads Neon in AI Mode as better results for paying users that prop up soft ad revenue, and Glenn Gabe sees the AI Mode recipe carousel only with personalization off."
-  ]
- },
- {
-  "id": "hydrogen",
-  "label": "AIOs on Gemini 4 Hydrogen",
-  "lines": [
-   "Google moved Search to Gemini 4 Hydrogen on Nov. 17, and a Semrush study now finds AIOs on 88% of tracked commercial keywords, nearly double a year ago.",
-   "In 7 days, 36% of Fortune 1000 brands got a reputation section in AIOs (Jonas Sickler, Terakeet), and only 51.8% of 88M+ AIOs put the first inline link in the first third (David Konitzny).",
-   "Simone De Palma explains that AIOs run on a fine-tuned Gemini model in a RAG setup over Google's index, and Andrew Shotland warns that AIOs are not safe for YMYL searches."
+   "Danny Sullivan's Dec. 1 post says AIOs and AI Mode run on Google's core ranking systems, and Google's AI optimization guide says Search ignores llms.txt, content chunking and fan-out rewrites (Thomas Bogh Rasmussen).",
+   "A Google slide in Zurich shows that AI Mode does not read raw JSON-LD at query time (Matt G. Southern), and AirOps data shared by Josh Spilker shows the share of vendor citations to 'best' and 'alternatives' pages up 45% in ChatGPT but down 35% in AIOs.",
+   "Clara Soteras reports that Google stressed non-commodity content in Zurich, Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks', and Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles."
   ]
  },
  {
   "id": "tracking",
   "label": "AI visibility tracking",
   "lines": [
-   "New studies show that AI citations differ by platform and by prompt, and Semrush finds Reddit's share of US ChatGPT citations fell from 6.5% in June to 1.1% in October.",
-   "Kaleigh Moore's review of 20+ studies finds that about 85% of brand mentions in AI answers come from pages the brand does not own, and Mandar Sawant finds Reddit in 0 of 208 ChatGPT answers about Pipedrive since August, against about 1 in 4 before.",
+   "New studies find that AI answers lean on pages brands do not own, and Semrush finds that Reddit's share of US ChatGPT citations fell from 6.5% in June to 1.1% in October.",
+   "Kaleigh Moore's review of 20+ studies puts about 85% of brand mentions in AI answers on pages the brand does not own, and across 1,455 prompts Jimmy Park finds the same prompt run twice returns the same brands only 7.49% of the time.",
    "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, and Tim Soulo says branded prompts belong outside an AI visibility score."
   ]
  },
@@ -66,45 +48,54 @@
   "id": "traffic",
   "label": "AI traffic and attribution",
   "lines": [
-   "Organic CTR keeps falling and AI answers send few clicks, but AI visitors often convert better than organic visitors.",
-   "SE Ranking found that CTR for the #1 result fell from 15.9% to 9.0%, almost all of it on desktop, and Rand Fishkin finds only 7% of ChatGPT prompts have purchase intent against 15% of Google searches.",
-   "Kevin Indig found that more AI citations do not bring more referral traffic, while Steven Schneider reports AI visits turned into leads at 11.43% against 3.79% for search."
-  ]
- },
- {
-  "id": "security",
-  "label": "Technical SEO and site health",
-  "lines": [
-   "Hackers mass-exploit a critical WP Rocket flaw, WordPress 7.2 ships Dec. 8, and Anthropic and OpenAI found weaknesses in some web cryptography while testing unreleased models.",
-   "The WP Rocket flaw scores CVSS 9.8 (The Hacker News), and William Harvey found content from 41 JavaScript files missing from what Googlebot captured on one test page.",
-   "The Hacker News says patching WP Rocket alone may not be enough, and Marie Haynes notes that Google's new docs call 404s in GSC normal and harmless to rankings."
+   "Organic CTR keeps falling as AIOs spread, and UK clicks from AIOs and AI Mode now carry a googsrc=ai-uk tag that GA4 still files under google / organic (Marie Haynes).",
+   "SE Ranking finds that CTR for the #1 result fell from 15.9% to 9.0%, almost all of it on desktop, and Steven Schneider reports AI visits turned into leads at 11.43% against 3.79% for search at one healthcare tech company.",
+   "Kevin Indig doubts a Financial Times report that AI agents bring 40% to 50% of Vanguard's traffic, and Brodie Clark warns that older URL tagging credits free listing clicks to paid."
   ]
  },
  {
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "GBP owners can now add Facebook Messenger as a chat option (Darren Shaw), Google tests GBP verification with a driver's license photo (Joy Hawkins), and Google support can now send a link to fix GBP invites that never arrive (Stefan Somborac).",
-   "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and a study shows AI Mode almost never ranks a GBP below 4.6 stars.",
-   "Joy Hawkins sees GBP rankings hold while organic traffic falls on sites hit by core updates, and Neil Patel cites Google saying that Business Profiles help businesses show up in its AI answers."
+   "GBP owners can now add Facebook Messenger chat (Darren Shaw), Google tests GBP verification with a driver's license photo (Joy Hawkins), and AI in Maps now calls local businesses to book home repair jobs in the US (Virginia Buechel).",
+   "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and Google now gives owners 4 days to review user edits in Maps before it may apply them (Joy Hawkins).",
+   "Joy Hawkins sees GBP rankings hold while organic traffic falls on sites hit by core updates, and Neil Patel cites AI Syndicate Research data that price sways which local businesses AI assistants pick more than reviews do."
+  ]
+ },
+ {
+  "id": "security",
+  "label": "Technical SEO and site health",
+  "lines": [
+   "Fortinet reportedly dropped out of Google Search, and Barry Schwartz now reads it as a likely 403 error, not a manual action, after a hint from John Mueller.",
+   "Google updated its docs on crawl errors, HTTP status codes and sitemaps (Barry Schwartz), and hackers mass-exploit a critical WP Rocket flaw rated CVSS 9.8 (The Hacker News).",
+   "Ryan Jones checks the CDN for 403 errors or blocked Google IPs before he suspects a penalty, and Mark Williams-Cook notes that the GSC URL Inspection tool reports only the final URL in a redirect chain."
   ]
  },
  {
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google Ads exact and phrase match can now serve in AIOs and AI Mode, Google published help docs on AI Brief guidelines (Adriaan Dekker), and ChatGPT tests image carousel ads and a 'Chat with us' button.",
-   "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Neil Patel notes that ChatGPT ads get about 0.7% CTR against about 6.7% for search ads.",
-   "Nick Fox of Google says Google is reinventing the ads experience in Search (Barry Schwartz), and Brodie Clark says many marketplaces are invisible to AI Shopping because of their product feeds."
+   "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz), ChatGPT tests image carousel ads and a 'Chat with us' button, and Google Ads gets Nano Banana 3.",
+   "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Semrush says ChatGPT ads run in 89 countries with about 100,000 advertisers.",
+   "Nick Fox of Google tells Fortune that Google is reinventing the ads experience in Search (Barry Schwartz), and Virginia Buechel notes a New York Times report that small businesses pull money from search ads as AI answers push the ads down."
+  ]
+ },
+ {
+  "id": "creators",
+  "label": "Favorites, Profiles and Discover",
+  "lines": [
+   "Google merged Preferred Sources and Discover Follows into Favorites on Dec. 1 and launched Search Profiles worldwide, and some sites lost followers in the switch.",
+   "Search Profiles now open at 10K followers against 100K in June, Google's Rajan Patel expects migrated follows to show in Favorites in about a week, and Jes Scholz finds that X now earns more Discover visibility than all brand websites combined.",
+   "Glenn Gabe sees very big Discover drops for some publishers after the November core update, and Gagan Ghotra notes that a Discover favorite boosts a site in AI answers for that user."
   ]
  },
  {
   "id": "agents",
   "label": "AI agents and crawlers",
   "lines": [
-   "Nvidia, OpenAI, Microsoft and Notion formed a consortium to make AI agents interoperable, and ChatGPT dots can now get their own email address to take tasks by email.",
-   "AirOps data shared by Kevin Indig shows about 1 in 10 of the biggest sites block GPTBot, and Ben Moore says AI agents make up 20% to 25% of the traffic to Discovered Labs' site.",
-   "Jake Ward says 63.4% of web traffic now comes from bots that most marketers do not track, and Simone De Palma proposes a Crawl-to-Referral Ratio for LLM bots."
+   "Nvidia, OpenAI and Microsoft are forming a consortium to make AI agents interoperable (Reuters), and ChatGPT dots can now get their own email address to take tasks.",
+   "Ben Moore says AI agents make up 20% to 25% of the traffic to Discovered Labs' site, and Stripe saw only about $20M in agent orders through Link out of $40B processed from Black Friday to Cyber Monday (Glenn Gabe).",
+   "Lily Ray found a well-known ecommerce brand with about 400 pages built for AI agents, and Kevin Indig calls optimizing for AI traffic a bad idea and optimizing for AI recommendations a smart one."
   ]
  },
  {
@@ -112,17 +103,27 @@
   "label": "SEO vs GEO debate",
   "lines": [
    "Google said on stage in Zurich that good SEO is good GEO (Clara Soteras), and Danny Sullivan suggests 'AI SEO' as the name.",
-   "Rankability found that 60% of 1,387 SEO job listings now mention AI search, and roles with a major AI search focus pay 27% more at the median.",
-   "Ross Hudgens says the link between organic rankings and AI visibility is strongest in Google, which uses its own index for AI Mode and AIOs, and Jake Ward says 80% of good AEO is good SEO."
+   "Emilia Möller finds that 'SEO' gets about 89,000 monthly Google searches, about 10x more than GEO and AEO together, and Jeremy Moser says marketing VPs now call most GEO offers 'snake oil'.",
+   "Ross Hudgens says AEO can matter more than SEO in B2B when buyers trust AI more than a colleague, and Gagan Ghotra questions paying twice the SEO rate for GEO work when some sites get 20 times more clicks from regular results."
   ]
  },
  {
   "id": "models",
   "label": "AI model and app news",
   "lines": [
-   "Google released Gemini 4 Neon and Gemini 4 Live, OpenAI is rolling out GPT-6.2 Sol, and Claude Projects now run large jobs in parallel threads.",
-   "Neon passed 100T API tokens in two weeks and Google AI Ultra paid subscriptions more than doubled (Sundar Pichai), and OpenAI says frontier-model requests per business user grew 3.5x from April to November.",
-   "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and he compares model releases to Google's old index updates."
+   "Google released Nano Banana 3 and Gemini 4 Live, Gemini 4 Neon reached AI Mode, and OpenAI added dots to Plus, Pro, Business and Enterprise plans worldwide.",
+   "Sundar Pichai says Neon passed 100T API tokens in two weeks and Google AI Ultra paid subscriptions more than doubled, while a report shared by Glenn Gabe puts OpenAI at $50B annualized revenue, 20% below its internal outlook.",
+   "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and a Harvard Business School paper finds that only 2.9% of Americans pay for AI (Glenn Gabe)."
+  ]
+ },
+ {
+  "id": "hydrogen",
+  "label": "AIOs on Gemini 4 Hydrogen",
+  "archived": true,
+  "lines": [
+   "Google moved Search to Gemini 4 Hydrogen on Nov. 17, and a Semrush study now finds AIOs on 88% of tracked commercial keywords, nearly double a year ago.",
+   "In 7 days, 36% of Fortune 1000 brands got a reputation section in AIOs (Jonas Sickler, Terakeet), and only 51.8% of 88M+ AIOs put the first inline link in the first third (David Konitzny).",
+   "Simone De Palma explains that AIOs run on a fine-tuned Gemini model in a RAG setup over Google's index, and Andrew Shotland warns that AIOs are not safe for YMYL searches."
   ]
  },
  {

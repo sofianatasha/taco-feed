@@ -2,27 +2,27 @@
  "items": [
   {
    "theme": "gsc-ai",
-   "text": "Across 154 sites, AI impressions stayed flat while web clicks fell almost 25% (Ross Hudgens). Kevin Indig says the higher AI CTR does not offset the drop in total clicks."
+   "text": "Since May, regular Google clicks fell 16.7% while AI clicks rose 6.8% across 9 sites, per Kevin Indig. He says the higher AI CTR does not offset the lost clicks."
   },
   {
    "theme": "core",
-   "text": "Google released its fifth spam update of 2026 on Dec. 8, and John Mueller confirmed it is not the preannounced core update. Glenn Gabe says the pace shows how much spam targets AI search."
+   "text": "Google's December 2026 spam update started Dec. 8, and John Mueller confirmed it is not the preannounced core update. Gagan Ghotra expects it to hit maxed-out listicles and scaled AI content."
+  },
+  {
+   "theme": "tracking",
+   "text": "Prompt trackers inflate AI impressions in GSC: Seer Interactive's 138 tracked prompts made about 28K impressions and 2 clicks. Wil Reynolds says this makes aggregate AI CTR misleading."
   },
   {
    "theme": "aimode",
-   "text": "AI Mode is now 6.8% of total search and grew 400% in a year, per Nectiv and Similarweb. Chris Long says AI Mode is coming fast as prompt depth rises from 3 to 8."
+   "text": "AI Mode now makes up 6.8% of total search, up 400% in a year, per Nectiv and Similarweb. Kevin Indig says the query growth Google reports must come from AI conversations."
   },
   {
    "theme": "content",
-   "text": "Google stressed non-commodity content in Zurich and said good SEO is good GEO (Clara Soteras). Gagan Ghotra quotes Google: scaled AI pages with no added value may violate spam policy."
+   "text": "Google says AIOs and AI Mode run on its core ranking systems, and its AI optimization guide says Search ignores llms.txt. Glenn Gabe reads the docs as a push for foundational SEO."
   },
   {
-   "theme": "creators",
-   "text": "The move to Favorites cost some sites followers, and Google's Rajan Patel expects them back in about a week. Gagan Ghotra notes that a Discover favorite boosts a site in that user's AI answers."
-  },
-  {
-   "theme": "ads",
-   "text": "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz). Marie Haynes reports a Google job listing for Gemini app ads that Google renamed after a journalist asked."
+   "theme": "security",
+   "text": "Barry Schwartz now reads Fortinet's drop out of Google Search as a likely 403 error, not a manual action. Ryan Jones says CDN blocks on Google IPs happen often to big sites."
   }
  ]
 }
