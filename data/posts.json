@@ -1,5 +1,85 @@
 [
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-long-marketing_amazing-seo-news-search-console-ai-click-share-7536442742005014528-lIpH/",
+  "name": "Chris Long",
+  "sub": "Co-founder, Nectiv",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEf7iyuuMOsyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1696859606064?e=2147483647&v=beta&t=aXra4UyUJSs6shwTwE7K4nEnsm7T2lck5omg5hAy4FE",
+  "text": "Amazing SEO News: Search Console AI click + CTR data is now AVAILABLE IN THE SEARCH CONSOLE API!!! The \"generativeAi\" scope gives you AI performance metrics: \n\nSo this is really really freaking awesome. Google is adding the generative AI performance reporting directly in the Search Console API. Now you can analyze data at a lot more scale and do a lot more with it just as merging it into other datasets such as Ahrefs or even other components of the Search Console performance reporting. \n\nNow that most SEOs have access to Claude/Claude Code, a lot more people are going to be able to have access to do something with this data. You'll be able to perform custom analysis + structure reporting directly through the API!",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQECTKkxFUbdRQ/feedshare-shrink_800/B4EaJbSuvrGgAg-/0/1796827967694?e=2147483647&v=beta&t=zDL9rclvNggdsc8WqeR-QYWSMDRarsQcBw6Kudal9BA",
+  "ts": "2026-12-09T14:52:50.029000+00:00",
+  "col": "g",
+  "sum": "Chris Long calls the new generativeAi scope in the Search Console API a big step. He expects SEOs to merge AI click and CTR data with Ahrefs and other GSC data, and to build custom reports with tools like Claude Code.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Ldnbox/status/2130673113721651653",
+  "name": "Alek Asaduryan",
+  "sub": "Ldnbox",
+  "avatar": "https://pbs.twimg.com/profile_images/1956803579408195584/IbMSvioV_bigger.jpg",
+  "text": "Google finally gave us first-party AI Overview data.\n\nAnd left out the one thing everyone wanted: queries.\n\nYou'll see a page got 20K AI impressions. You won't see what people asked to trigger them.\n\nAEO measurement is still half data, half detective work.",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-09T14:37:10+00:00",
+  "col": "g",
+  "sum": "Alek Asaduryan says the new first-party AI data in GSC still leaves out queries. He notes that a page can show 20K AI impressions with no view of what people asked to trigger them.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Bringing the Gemini agent to businesses everywhere",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-09T14:30:00+00:00",
+  "col": "g",
+  "sum": "Sundar Pichai says Google is expanding its Gemini agent for business worldwide on web and mobile. The agent works inside Gmail, Sheets and other tools, uses company data and runs helper agents called minis. Google says nearly 90% of the Fortune 100 use Gemini.",
+  "themes": [
+   "agents",
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aleyda/status/2130666370962518402",
+  "name": "Aleyda Solis 🕊️",
+  "sub": "aleyda",
+  "avatar": "https://pbs.twimg.com/profile_images/1803039284108083200/i0blVR4I_bigger.jpg",
+  "text": "🤖 Delighted to announce The #SEOFOMO Agentic Findability & Experience Interactive Checklist: Can AI systems find your content, cite it, correctly select your offer… and successfully use your site to complete a task? 👇 This checklist has your back: \n\nThe checklist helps you",
+  "img": "https://pbs.twimg.com/media/HZGls5WWIAAHO-O.jpg",
+  "likes": 4,
+  "replies": 3,
+  "ts": "2026-12-09T14:10:23+00:00",
+  "col": "s",
+  "sum": "Aleyda Solis launched the SEOFOMO Agentic Findability & Experience checklist. It checks if AI systems can find a site's content, cite it, select the right offer and use the site to complete a task.",
+  "themes": [
+   "agents",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glen-allsopp-63084025_ahrefs-ships-november-2026-37-product-updates-ugcPost-7536427161667379201-2lKA/",
+  "name": "Glen Allsopp",
+  "sub": "SEO and marketing, Ahrefs",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGrdN-gkwGH2w/profile-displayphoto-scale_400_400/B56ZqLBg9WKAAg-/0/1763269024676?e=2147483647&v=beta&t=9Otus1ozQdvNGHXgoLkuTIY5TsEvcEy_uNlyPQSnztQ",
+  "text": "I've documented 310 product updates since joining Ahrefs last year.\n\nToday I wanted to share my favorites from October & November.\n\nIt's always hard to choose, but I've had the most insights playing with Traffic Explorer, so that had to top the list.\n\nIf you didn't know, Ahrefs now has estimated traffic data for sites across 10+ channels (direct, AI search, paid, social, etc.). Site Explorer now includes a new widget showing top-level stats, with an add-on available for more granular reports.  \n​\nBrand Radar can now show sentiment in AI responses, the most-cited page types, the intent and funnel stage of prompts, and much more.\n​\nMCP and API usage is hitting new records each month (which is super cool to see), and we've continued adding new endpoints to make those better.\n\nYou can find every single change in the carousel below.\n​\nIf you haven't seen me post Ahrefs Ships before (I’ve most recently been sharing it on official accounts), it’s an idea I had not long after joining the company.\n​\nEven as a customer for 10+ years, I hadn't realized how many updates are released, so I wanted to try a different approach to help users know what's new.\n​\nPlease let me know if it's useful, and I'll keep sharing them here as well. 🙌\n​\nThank you!",
+  "img": "https://media.licdn.com/dms/image/v2/D561FAQGZgdFFYl7f5w/feedshare-document-cover-images_480/B56aJbEG68GUBA-/0/1796824135634?e=2147483647&v=beta&t=nuZXWeFFmiIX18VycLaaBwjTJ5Dz7oWnO5bhGjrJnk0\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQGZgdFFYl7f5w/feedshare-document-cover-images_480/B56aJbEG68GUBA-/1/1796824135634?e=2147483647&v=beta&t=sU4HTy1UfCwW_xoG8Y6sF2RF2DqYArSw9aRHSr28rwE\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQGZgdFFYl7f5w/feedshare-document-cover-images_480/B56aJbEG68GUBA-/2/1796824135634?e=2147483647&v=beta&t=bDV5T0u1YOsl0LjvtIdVFdhTjATFd--STf2rNWtA5k4\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7536427161667379201\",\"height\":487,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-09T13:50:55.387000+00:00",
+  "col": "s",
+  "sum": "Glen Allsopp lists Ahrefs' top product updates from October and November. Traffic Explorer now estimates site traffic across 10+ channels, AI search included, and Brand Radar now shows sentiment in AI answers, the most-cited page types and prompt intent.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/glenngabe/status/2130661055810486699",
   "name": "Glenn Gabe",
@@ -99,6 +179,23 @@
   "themes": [
    "content",
    "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2130652902851019118",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "@matteogiannone @glenngabe @lilyraynyc @JohnMu Any manual actions in GSC? A drop to zero is pretty extreme. Could be something technical.\n\nWhat was the date of the drop? Are you sure it was Dec spam? If it was it always means one or more tactics from this list has been devalued or penalized for: developers.google.com/search/docs/es…\n\nThe",
+  "img": null,
+  "likes": 3,
+  "replies": 0,
+  "ts": "2026-12-09T13:16:52+00:00",
+  "col": "g",
+  "sum": "Asked about a site whose traffic fell to zero, Marie Haynes asks about manual actions in GSC and says a drop that extreme could be technical. She says a true spam update hit means Google devalued or penalized one or more tactics from its spam policies.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -219,6 +316,22 @@
   "sum": "Google Shopping ads now show an AI disclosure label, a circle with an 'i' next to the AI text, Barry Schwartz reports.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/zevelez_fortinet-a-100b-cybersecurity-company-share-7536405999931478016-XNNZ/",
+  "name": "José Velez",
+  "sub": "Founder and CEO, Reach",
+  "avatar": null,
+  "text": "Fortinet, a $100B+ cybersecurity company, lost approximately 50% of its organic search traffic in just 9 days, according to data from Ahrefs.\n \nA lot of people are drawing the conclusion that companies should stop creating listicles to rank in Google and AI search.\n \nI think that’s the wrong conclusion.\n \nWe’ve analyzed 37 million AI answer citations across 133 brands at Reach, and listicles are actually the most cited page type, accounting for 15.6% of citations.\n \nKevin Indig also found that 62% of vendor listicles gained organic search traffic this year.\n \nSo what’s actually happening?\n \nAfter seeing Lily Ray’s post about Fortinet, I went through their sitemaps and found that they’d replicated 576 glossary pages across 10 country folders, accounting for 21% of all the URLs they’re submitting to Google.\n \nThey’ve also been publishing listicles where they consistently rank themselves first.\n \nWe don’t know whether Fortinet was penalized by Google. John Mueller even pointed out the following day that technical issues can look like penalties.\n \nBut we’ve seen other companies experience similar drops after aggressively scaling content production.\n \nMark Williams-Cook recently shared an example of a company that lost over 90% of its organic traffic after scaling AI generated comparison pages and listicles.\n \nClickUp’s blog went from 1.19M monthly organic visits to 28.8K between January 2025 and April 2026.\n \nSo how do you leverage these content formats without putting your existing organic search performance at risk?\n \nHere’s how we’re approaching this at Reach, based on what we’ve learned from our research and working with our customers:\n \n\n1/ Be much more selective about which pages you create.\n \nSomething particularly interesting we found in our research is that websites with 200+ listicles, comparison and alternatives pages only get 11% of those pages cited by AI even once.\n \nFor websites with between 50 and 199 of these pages, that number goes up to 39%.\n \nInstead of trying to create a page for every possible variation of a query, identify the categories with meaningful demand that are actually relevant to your product and how you sell it.\n \nGoogle’s own AI search guidance explicitly addresses the practice of creating pages for every variation of a query, including the queries AI generates in the background, when the intent is to manipulate rankings.\n \n\n2/ If you’re going to include yourself in a listicle, give buyers a genuine reason to trust your recommendation.\n \nLily Ray found that when Google’s AI cites a brand’s own listicle, it leaves that brand out of its recommendations 83% of the time.\n \nInterestingly, a listicle we created for Carro is the most cited page in its entire industry within our dataset, with 1,614 citations, ahead of publications like Forbes and websites like Shopify.\n \nWhat we did differently was explain which type of buyer each solution is actually best suited for with actual evidence from reviews and product screenshots, including Carro, rather than trying to convince everyone that our customer’s product is the best solution for every use case.\n \n\n3/ Include information that buyers can’t find anywhere else.\n \nActually use the products you’re comparing, take screenshots, verify their pricing and include insights from your own research and customer data.\n \nIf all you’re doing is aggregating information from competitor websites and G2 reviews, you’re not giving Google, AI search engines or your potential customers much of a reason to choose your content over what’s already out there.\n \n\n4/ Be mindful of how much of your website consists of these content formats.\n \nThe median website in our dataset has just 3.3% of its pages dedicated to listicles, comparisons and alternatives.\n \nOnly 4 of the 28 brands most frequently mentioned by AI have more than 10% of their pages in these formats, compared to 11 of the 28 least mentioned brands.\n \nBased on what we’ve seen, we’re generally aiming to keep this below 10%.\n \n\n5/ Validate your content strategy before scaling it.\n \nInstead of publishing hundreds of pages at once, start with 5 to 10 and understand how they’re performing across Google and AI search.\n \nAre they ranking? Are they getting cited? Are people actually engaging with them?\n \nThis isn’t about hiding your publishing velocity from Google. John Mueller has already clarified that publishing speed isn’t what determines whether content is spam.\n \nIt’s about validating your methodology before investing heavily in scaling it, and continuously improving or consolidating the pages that aren’t performing.\n \n\n6/ Use AI prompt research to inform what each page should cover, rather than how many pages you should create.\n \nWe look at the searches ChatGPT generates in the background, Google’s People Also Ask questions and conversations happening on Reddit to understand what information buyers actually need when evaluating a solution.\n \nMore often than not, those insights should help you create a more comprehensive page rather than another 20 variations of the same page.\n \nIf you follow this approach, you’ll find that producing these pages becomes considerably more resource intensive.\n \nAnd that’s precisely the point.\n \nThe biggest opportunity AI has created in SEO isn’t the ability to produce more content. It’s the ability to do considerably more research, analyze more data (to be more targeted) and produce much better content. | 20 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEjfUZht4OBYw/feedshare-shrink_1280/B4EaJaxSl7IkAM-/0/1796819209111?e=2147483647&v=beta&t=equ7mxY4D1zLPfW0Yd4eGSkkw-lrLnqvvAzpmUHebT4",
+  "ts": "2026-12-09T12:26:50.036000+00:00",
+  "col": "s",
+  "sum": "José Velez says Reach's analysis of 37 million AI answer citations across 133 brands finds listicles are the most cited page type, at 15.6%. He found that Fortinet copied 576 glossary pages across 10 country folders, 21% of the URLs it submits to Google.",
+  "themes": [
+   "content",
+   "security"
   ]
  },
  {
@@ -391,6 +504,20 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Adds API For Search Console AI Performance Data & Platform Properties",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-09T09:05:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz reports that the Search Console API now gives access to the AI performance data and the platform properties in GSC, per Google's Dec. 9 announcement.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/juan-gonzalez-villa_he-comparado-los-nuevos-datos-de-clics-en-share-7536346332991488000-L8Mv/",
   "name": "Juan González Villa",
@@ -404,6 +531,80 @@
   "themes": [
    "gsc-ai",
    "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/pete-buckley_brand-matters-more-when-shopping-with-ai-share-7536341792166797312-ovZ0/",
+  "name": "Peter Buckley",
+  "sub": "Connection Planning Director, Meta",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQHcHgRfcCIDZQ/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1516816557610?e=2147483647&v=beta&t=0RF9kPvcAkpwDneUlqfWS4_JrKNOO6c0iQoin0kyTzI",
+  "text": "Brand matters more when shopping with AI agents. Shoppers using an agent are half as likely to switch brands as people shopping for themselves.\n\nThat's what you see when you compare Profound's new agent study with Google's messy middle research.\n\nIn Google's research, a third of people left their favourite brand just because their second favourite showed up. With agents, only one in six switched when shoppers told the agent their preferred brand. Different studies, but a clear direction.\n\nProfound found what works with agents and what doesn't:\n\n1. Being named matters most.\nWhen a shopper named the number two brand, the agent picked it 8x more often than when it wasn't named.\n\n2. Pressure tricks fail.\n\"Only 2 left\" made the agent far less likely to recommend it. Charm pricing (£199.99 vs £200) did nothing. Upsells failed.\n\n3. Real value still works.\nThe agent acted on what it could check: independent test scores, fees, warranties.\n\nIn many ways with agents, the messy middle is the missing middle.\n\nAs Jack Smyth at Brandtech puts it, you win by \"building a brand people ask for by name.\" Then make the facts easy to check.\n\nA test worth trying: ask an agent what to buy, then ask mentioning your brand. See whether it backs you. | 29 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEpqiDIEVqv3w/feedshare-shrink_800/B4EaJZ26a2IkAk-/0/1796803897392?e=2147483647&v=beta&t=yZid1z7J8wwNMtAbT5XjW_rteDX93IBjPyZzZjdXzi0",
+  "ts": "2026-12-09T08:11:41.712000+00:00",
+  "col": "s",
+  "sum": "Profound's new agent study finds that shoppers who use an AI agent are half as likely to switch brands, Peter Buckley reports. When a shopper named the number two brand, the agent picked it 8x more often, and pressure tricks such as 'Only 2 left' made a recommendation less likely.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/openai-chatgpt-hero-ad-units-42712.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "OpenAI ChatGPT Hero Ad Units Still Rolling Out",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-09T07:51:00-05:00",
+  "col": "b",
+  "sum": "OpenAI's help docs now say that ChatGPT hero image ads (16:9) are still rolling out in Ads Manager and may not be available in every account yet, Barry Schwartz reports.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google December 2026 Spam Update Has Finished Rolling Out",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-09T07:45:00-05:00",
+  "col": "b",
+  "sum": "The December 2026 spam update started Dec. 8 at about 3 AM ET and finished Dec. 9 at 7:43 AM ET, in about one day. Barry Schwartz expects the December 2026 core update to start soon.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/harry-sanders_seo-wrapped-2026-ugcPost-7536295206464364544-EcK0/",
+  "name": "Harry Sanders",
+  "sub": "Founder, StudioHawk",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQHdgK8U-Cuvgw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1534915480353?e=2147483647&v=beta&t=l47xrfUIXbdzk937JDDpxZw7-agcupMCyPjtAC1zpAY",
+  "text": "My SEO Wrapped for 2026.\n\nFive SEO tactics I'd keep, five I'd bin, and my top Claude skills.\n\nKeep:\n1. Information gain - say something the top results don't.\n2. Topical authority - answer every question a customer has.\n3. Digital PR - built on data only you have to outreach to news.\n4. Free tools - they earn the most AI traffic per page in our data.\n5. Case studies - proof people can check.\n\nBin:\n1. Chasing page speed scores - no link to rankings across 1,000+ sites we tested.\n2. Keyword density - nobody has ranked off it in a decade.\n3. Mass-produced AI pages - an update rips them up.\n4. llms.txt - no major AI assistant has said they read them.\n5. FAQ schema - stuffing a page with schema and questions won't do sh*t.\n\nTop Claude skills for SEO:\n1. Content Brief and Draft\n2. AI Visibility Check\n3. Information Gain Analyser\n4. Technical SEO Audit\n5. Data PR and Outreach\n\nWant my Claude skills? \n\nThey're in the comments 👇 | 14 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D561FAQG2z_39wXu6bw/feedshare-document-cover-images_480/B56aJZMX2MJsBA-/0/1796792746300?e=2147483647&v=beta&t=8KJbAv5FWS34C9itqt_hADv3KB6az5rTTVN1_kwkYQM\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQG2z_39wXu6bw/feedshare-document-cover-images_480/B56aJZMX2MJsBA-/1/1796792746300?e=2147483647&v=beta&t=bXNTsGPUBHnFIde3_l31kCiNpNfoVAM8TRPpqnS7tQw\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7536295206464364544\",\"height\":487,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-09T05:06:34.815000+00:00",
+  "col": "s",
+  "sum": "Harry Sanders lists the SEO tactics he would keep and bin for 2027. In StudioHawk's data, free tools earn the most AI traffic per page, and page speed scores showed no link to rankings across 1,000+ sites. He would bin llms.txt and FAQ schema.",
+  "themes": [
+   "content",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/cyrusshepard_til-google-search-has-a-filter-to-find-forums-share-7536285160686796800-mszU/",
+  "name": "Cyrus Shepard",
+  "sub": "Founder, Zyppy",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQHjoQV8Qjd5oA/profile-displayphoto-scale_400_400/B56aEPHjbzH8Ao-/0/1791255001500?e=2147483647&v=beta&t=yVh51mwxWr43Y9AwbwWRaoKNIsckxyeEorqbQnEH3vM",
+  "text": "TIL: Google Search has a filter to find forums\n\n&udm=18\n\nAdd \"&udm=18\" to the end of any Google search URL, and you'll see all the forum sites ranking for that term. \n\nh/t Olivier de Segonzac | 39 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHFND0WWczedQ/feedshare-image-high-res/B56aJZDa_LKYAY-/0/1796790399249?e=2147483647&v=beta&t=4xrT7gTE11ZfrVki2fn2ln0aMZnagssYMkB_lkDfHBQ",
+  "ts": "2026-12-09T04:26:39.715000+00:00",
+  "col": "g",
+  "sum": "Cyrus Shepard shares that adding '&udm=18' to a Google search URL shows only the forum sites that rank for the term.",
+  "themes": [
+   "content"
   ]
  },
  {
@@ -709,6 +910,23 @@
   ]
  },
  {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2130363785458200757",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google’s December 2026 Spam Update rolls out alongside new guidance that explains why some ranking losses cannot be reversed. via @martinibuster",
+  "img": "https://pbs.twimg.com/media/HZCSktEWEAEbFET.jpg",
+  "likes": 19,
+  "replies": 5,
+  "ts": "2026-12-08T18:08:01+00:00",
+  "col": "g",
+  "sum": "Google released the December 2026 spam update with new guidance that explains why some ranking losses cannot be reversed, Roger Montti reports for SEJ.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/nickleroyseo_great-news-your-next-paycheck-will-be-paid-share-7536125213575528450-JbUG/",
   "name": "Nick LeRoy",
@@ -941,6 +1159,21 @@
   "themes": [
    "local",
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/metehanyesilyurt_a-new-ai-crawler-is-climbing-fast-on-sites-share-7536086877225844736-vegD/",
+  "name": "Metehan Yeşilyurt",
+  "sub": "GEO Researcher",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGITfc3ckgs2A/profile-displayphoto-scale_400_400/B4DZ7MKVisLAAg-/0/1781541725327?e=2147483647&v=beta&t=525DNqjJGuvjSRagLvXDVyw8It9AxWatEbYlsLhX-Mc",
+  "text": "A new AI crawler is climbing fast on sites connected to Peec.\n\nShapBot, the crawler behind Parallel's web search index, went from almost nothing to the top 10 AI bots in just a few weeks. Over the last 90 days it already holds 2.9% of verified AI bot traffic, which makes it #8.\n\nIn the last 7 days its share was 4.8%, making it #6. That is 1.6x the requests of ChatGPT-User and 1.5x Claude-User.\n\nApplebot, OAI-SearchBot and GPTBot still lead. But the list of bots reading your site keeps growing, and most robots.txt files were written before ShapBot existed.\n\nHave you checked your logs yet? How much ShapBot activity are you seeing? | 31 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQE1Z7ggibU74w/feedshare-image-high-res/B4EaJWPFHUJwAY-/0/1796743123695?e=2147483647&v=beta&t=Kdm2cmU1tXIs5-GxVnW1AdzbiGfYaCQn1PPiCbJG7cc",
+  "ts": "2026-12-08T15:18:45.254000+00:00",
+  "col": "t",
+  "sum": "ShapBot, the crawler behind Parallel's web search index, is now the #6 AI bot on sites connected to Peec, Metehan Yeşilyurt reports. It had 4.8% of verified AI bot traffic in the last 7 days, 1.6x the requests of ChatGPT-User. He notes that most robots.txt files predate it.",
+  "themes": [
+   "agents"
   ]
  },
  {
@@ -2277,6 +2510,24 @@
   "sum": "Google updated its help docs on crawling errors, sitemaps and multi-regional and multilingual sites, Barry Schwartz reports.",
   "themes": [
    "security"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/danielkbuilds/status/2129904974121353441",
+  "name": "DanielK",
+  "sub": "danielkbuilds",
+  "avatar": "https://pbs.twimg.com/profile_images/1997732424558559232/WeXqIcMM_bigger.jpg",
+  "text": "Google's November core update smashed my site. \n\nGoogle clicks halved almost overnight, and daily users dropped from ~1,500 to ~1,000.\n\nWhat I found: most of the damage hit my ~1,000 \"X vs Y\" tax comparison pages. Hundreds got zero clicks, and some even existed twice (\"A vs B\"",
+  "img": "https://pbs.twimg.com/media/HY7vNX8W0AA9w64.jpg",
+  "likes": 128,
+  "replies": 32,
+  "ts": "2026-12-07T11:44:52+00:00",
+  "col": "g",
+  "sum": "DanielK says the November core update cut his site's Google clicks in half almost overnight, and daily users fell from about 1,500 to about 1,000. Most of the loss hit about 1,000 'X vs Y' tax comparison pages, where hundreds got zero clicks and some existed twice.",
+  "themes": [
+   "core",
+   "content"
   ]
  },
  {

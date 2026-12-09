@@ -13,7 +13,7 @@
   "label": "Spam and core updates",
   "lines": [
    "Google released the December 2026 spam update on Dec. 8 and finished it on Dec. 9, about a day later, and John Mueller confirmed that it is not the December core update Google preannounced (Eli Schwartz).",
-   "Google had said the rollout could take up to a week, Filipe Lins Duarte counts 5 spam updates in 2026 against 1 in 2025, and Alie Jules notes that the September spam update ran almost 14 days.",
+   "Google had said the rollout could take up to a week, Filipe Lins Duarte counts 5 spam updates in 2026 against 1 in 2025, and Roger Montti reports new Google guidance on why some ranking losses cannot be reversed.",
    "Gagan Ghotra expects the update to hit sites that max out listicles or abuse scaled AI content, and Barry Schwartz and Glenn Gabe expect the core update to start soon."
   ]
  },
@@ -93,8 +93,8 @@
   "id": "agents",
   "label": "AI agents and crawlers",
   "lines": [
-   "Nvidia, OpenAI and Microsoft are forming a consortium to make AI agents interoperable (Reuters), and ChatGPT dots can now get their own email address to take tasks.",
-   "Ben Moore says AI agents make up 20% to 25% of the traffic to Discovered Labs' site, and Stripe saw only about $20M in agent orders through Link out of $40B processed from Black Friday to Cyber Monday (Glenn Gabe).",
+   "Google is expanding its Gemini agent for business worldwide (Sundar Pichai), Nvidia, OpenAI and Microsoft are forming a consortium to make AI agents interoperable (Reuters), and ChatGPT dots can now get their own email address.",
+   "Profound finds that shoppers who use an AI agent are half as likely to switch brands (Peter Buckley), Ben Moore says agents make up 20% to 25% of Discovered Labs' traffic, and Stripe saw about $20M in agent orders out of $40B over Black Friday weekend (Glenn Gabe).",
    "Lily Ray found a well-known ecommerce brand with about 400 pages built for AI agents, and Kevin Indig calls optimizing for AI traffic a bad idea and optimizing for AI recommendations a smart one."
   ]
  },
