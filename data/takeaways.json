@@ -2,11 +2,11 @@
  "items": [
   {
    "theme": "gsc-ai",
-   "text": "GSC AI clicks and CTR are now in the Search Console API, and tools such as Analytics Edge added them within hours. Ian Ferguson puts AI at about 15% of November's Google clicks across 23 sites."
+   "text": "Chris Long's review of 4 GSC AI click studies finds AI features bring about 10% to 14% of organic clicks, with 17% to 18% fewer clicks per impression than classic results."
   },
   {
    "theme": "core",
-   "text": "Google's December 2026 spam update finished Dec. 9, about a day after it started, and it is not the preannounced core update. Marie Haynes confirms the core update has not started, and Barry Schwartz and Glenn Gabe expect it soon."
+   "text": "Google's December 2026 spam update finished Dec. 9 after about a day. Glenn Gabe sees drops on sites that scaled 100% AI content, and Marie Haynes confirms the preannounced core update has not started."
   },
   {
    "theme": "tracking",
@@ -22,7 +22,7 @@
   },
   {
    "theme": "security",
-   "text": "Barry Schwartz now reads Fortinet's drop out of Google Search as a likely 403 error, not a manual action. Ryan Jones says CDN blocks on Google IPs happen often to big sites."
+   "text": "Bots have clicked Google results since Oct. 31 and GSC counts those clicks, per Morningscore data reported by Barry Schwartz. Glenn Gabe says GSC cannot be the source of truth if this continues."
   }
  ]
 }

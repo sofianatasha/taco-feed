@@ -3,9 +3,9 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1 and opened the same data in the Search Console API on Dec. 9, and Analytics Edge, SEO Gets and Kelsey added it within hours.",
-   "Kevin Indig's 9-site study finds regular clicks down 16.7% and AI clicks up 6.8% since May, Ian Ferguson puts AI at about 15% of November's Google clicks across 23 sites, and Filipe Lins Duarte sees AI at 7.5% of his site's impressions but 4.2% of clicks.",
-   "Marco Giordano notes that the API still has no queries and no average position, and Wil Reynolds and Seer Interactive warn that prompt trackers inflate AI impressions, with 138 tracked prompts making about 28K impressions and 2 clicks."
+   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1 and opened the same data in the Search Console API on Dec. 9, and tools such as Analytics Edge, OpenSEO, LLM Pulse and Visby added it within a day.",
+   "Chris Long's review of 4 studies finds AI links get 17% to 18% fewer clicks per impression than classic results, Pedro Rocha sees AI's share of Google clicks on 18 sites rise from 6.9% in May to 15.9% in November, and SmartRanking finds classic clicks down 20% on the median site.",
+   "Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth if Google does not stop the bot clicks that Morningscore traces back to Oct. 31."
   ]
  },
  {
@@ -14,7 +14,7 @@
   "lines": [
    "Google released the December 2026 spam update on Dec. 8 and finished it on Dec. 9, about a day later, and John Mueller confirmed that it is not the December core update Google preannounced (Eli Schwartz).",
    "Google had said the rollout could take up to a week, Filipe Lins Duarte counts 5 spam updates in 2026 against 1 in 2025, and Roger Montti reports new Google guidance on why some ranking losses cannot be reversed.",
-   "Marie Haynes confirms the core update has not started, Barry Schwartz and Glenn Gabe expect it soon, and Lily Ray says more people write to her after AI or GEO tactics caused Google issues for their sites."
+   "Glenn Gabe sees spam update drops on sites that scaled 100% AI content and some sites cut to one indexed page, and Marie Haynes confirms the preannounced core update has not started."
   ]
  },
  {
@@ -22,7 +22,7 @@
   "label": "AI Mode and AIOs",
   "lines": [
    "Gemini 4 Neon now runs in AI Mode for Google AI Pro and Ultra subscribers, Nano Banana 3 now makes images in Search and AI Mode, and Google's Rajan Patel says a fix for a bug that cuts AI Mode link titles at a hyphen rolls out within days.",
-   "Nectiv and Similarweb put AI Mode at 6.8% of total search, up 400% in a year (Chris Long), and in 80 searches Christopher Jan Benitez finds the #1 result cited in the AIO 87% of the time, against 44% for #7.",
+   "Liz Reid says queries of more than 15 words have tripled (SEJ), Nectiv and Similarweb put AI Mode at 6.8% of total search, and Kevin Indig finds informational sites' share of AIO mentions fell from 16% to 7% in November.",
    "Kevin Indig reads Neon in AI Mode as better answers for paying users that prop up soft ad revenue, and Ross Hudgens reads AIOs on the right for brand searches as Google's answer to the low homepage AI CTR."
   ]
  },
@@ -66,7 +66,7 @@
   "id": "security",
   "label": "Technical SEO and site health",
   "lines": [
-   "Fortinet reportedly dropped out of Google Search, and Barry Schwartz now reads it as a likely 403 error, not a manual action, after a hint from John Mueller.",
+   "Morningscore finds that bots have clicked Google results since Oct. 31 and that GSC counts those clicks (Barry Schwartz), and Barry Schwartz reads Fortinet's drop out of Google Search as a likely 403 error.",
    "Google updated its docs on crawl errors, HTTP status codes and sitemaps (Barry Schwartz), and hackers mass-exploit a critical WP Rocket flaw rated CVSS 9.8 (The Hacker News).",
    "Ryan Jones checks the CDN for 403 errors or blocked Google IPs before he suspects a penalty, and Mark Williams-Cook notes that the GSC URL Inspection tool reports only the final URL in a redirect chain."
   ]
@@ -75,7 +75,7 @@
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz), ChatGPT tests image carousel ads and a 'Chat with us' button, and Google Shopping ads now carry an AI disclosure label.",
+   "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz), Google tests discovery ads in Search (Adriaan Dekker), and Google tests URLs in AI Mode sponsored results.",
    "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Semrush says ChatGPT ads run in 89 countries with about 100,000 advertisers.",
    "Nick Fox of Google tells Fortune that Google is reinventing the ads experience in Search, and Mordy Oberstein and Glenn Gabe say the old ad model does not work for AI Mode."
   ]
@@ -112,7 +112,7 @@
   "label": "AI model and app news",
   "lines": [
    "Google released Nano Banana 3 and Gemini 4 Live, Anthropic launched Explore for shared Claude artifacts, and Google AI Ultra plans now work in third-party coding agents in a 30-day pilot (Logan Kilpatrick).",
-   "Sundar Pichai says Neon passed 100T API tokens in two weeks and Google AI Ultra paid subscriptions more than doubled, while a report shared by Glenn Gabe puts OpenAI at $50B annualized revenue, 20% below its internal outlook.",
+   "Similarweb puts Claude at 13.2% of gen AI website traffic in November, up from 2.0% a year earlier, while ChatGPT fell from 66.0% to 55.6%, and Sundar Pichai says Neon passed 100T API tokens in two weeks.",
    "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and a Harvard Business School paper finds that only 2.9% of Americans pay for AI (Glenn Gabe)."
   ]
  },
