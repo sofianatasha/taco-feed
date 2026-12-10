@@ -3,27 +3,27 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1 and opened the same data in the Search Console API on Dec. 9, and tools such as Analytics Edge, OpenSEO, LLM Pulse and Visby added it within a day.",
-   "Chris Long's review of 4 studies finds AI links get 17% to 18% fewer clicks per impression than classic results, Pedro Rocha sees AI's share of Google clicks on 18 sites rise from 6.9% in May to 15.9% in November, and SmartRanking finds classic clicks down 20% on the median site.",
-   "Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth if Google does not stop the bot clicks that Morningscore traces back to Oct. 31."
+   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and brought it into GA4 on Dec. 10, and tools such as Analytics Edge, SEOcrawl, WordLift and LLM Pulse added it within a day.",
+   "Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% from June to November while total clicks fell 18.0%, Chris Long's review of 4 studies finds AI links get 17% to 18% fewer clicks per impression, and SEOcrawl reports 17.1% of its own Google clicks from AI.",
+   "Joshua Squires says AI's click share grew mainly because total clicks fell, Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth while the bot clicks that Morningscore traces to Oct. 31 continue."
   ]
  },
  {
   "id": "core",
-  "label": "Spam and core updates",
+  "label": "Core, spam and rater updates",
   "lines": [
-   "Google released the December 2026 spam update on Dec. 8 and finished it on Dec. 9, about a day later, and John Mueller confirmed that it is not the December core update Google preannounced (Eli Schwartz).",
-   "Google had said the rollout could take up to a week, Filipe Lins Duarte counts 5 spam updates in 2026 against 1 in 2025, and Roger Montti reports new Google guidance on why some ranking losses cannot be reversed.",
-   "Glenn Gabe sees spam update drops on sites that scaled 100% AI content and some sites cut to one indexed page, and Marie Haynes confirms the preannounced core update has not started."
+   "Google finished the December 2026 spam update on Dec. 9, about a day after it started, and on Dec. 10 it updated its Search Quality Rater Guidelines for the first time in about 15 months, while the preannounced December core update has not started.",
+   "Google calls the rater update minor with seven new pages (Barry Schwartz), Orit Mutznik counts 189 pages against 182 with a new Highly Meets+ rating and checks for multi-part queries, and Filipe Lins Duarte counts 5 spam updates in 2026.",
+   "Lily Ray notes that the guidelines now name fake dates that make old content look new, Nicholas McDonough expects heavy volatility once the core update starts, and Kristine Schachinger reminds SEOs that the guidelines are for raters, not an SEO guide."
   ]
  },
  {
   "id": "aimode",
   "label": "AI Mode and AIOs",
   "lines": [
-   "Gemini 4 Neon now runs in AI Mode for Google AI Pro and Ultra subscribers, Nano Banana 3 now makes images in Search and AI Mode, and Google's Rajan Patel says a fix for a bug that cuts AI Mode link titles at a hyphen rolls out within days.",
+   "Search Live now shows visual responses with web links worldwide on Gemini 4 Live, Gemini 4 Neon runs in AI Mode for Google AI Pro and Ultra subscribers, and Google's Rajan Patel says a fix for a bug that cuts AI Mode link titles at a hyphen rolls out within days.",
    "Liz Reid says queries of more than 15 words have tripled (SEJ), Nectiv and Similarweb put AI Mode at 6.8% of total search, and Kevin Indig finds informational sites' share of AIO mentions fell from 16% to 7% in November.",
-   "Kevin Indig reads Neon in AI Mode as better answers for paying users that prop up soft ad revenue, and Ross Hudgens reads AIOs on the right for brand searches as Google's answer to the low homepage AI CTR."
+   "Devesh Khanal sees AIO impressions fall for listicles with 'best' or 'top' in the title while their blue-link rankings hold, and Kevin Indig reads Neon in AI Mode as better answers for paying users that prop up soft ad revenue."
   ]
  },
  {
@@ -31,8 +31,8 @@
   "label": "Content that earns visibility",
   "lines": [
    "Google says AIOs and AI Mode run on its core ranking systems and that Search ignores llms.txt, and Microsoft's Dec. 9 GEO update says content must now give facts an AI agent can trust to make a decision (Krishna Madhavan).",
-   "A Google slide in Zurich shows that AI Mode does not read raw JSON-LD at query time (Matt G. Southern), and AirOps data shared by Josh Spilker shows the share of vendor citations to 'best' and 'alternatives' pages up 45% in ChatGPT but down 35% in AIOs.",
-   "Clara Soteras reports that Google stressed non-commodity content in Zurich, Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks', and Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles."
+   "Steve Toth finds that listicles fell from 83% to 12% of AIO citations for 'best AEO agency' searches while YouTube rose to 31%, and AirOps data shared by Josh Spilker shows vendor citations to 'best' and 'alternatives' pages up 45% in ChatGPT but down 35% in AIOs.",
+   "Cyrus Shepard says small sites that win show firsthand experience and original information, Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks', and Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles."
   ]
  },
  {
@@ -58,8 +58,8 @@
   "label": "Local SEO and AI",
   "lines": [
    "GBP owners can now add Facebook Messenger chat (Darren Shaw), Google tests GBP verification with a driver's license photo (Joy Hawkins), and AI in Maps now calls local businesses to book home repair jobs in the US (Virginia Buechel).",
-   "Darren Shaw and Miriam Ellis studied 1.8M GBPs and found that 40% have no additional category, and Google now gives owners 4 days to review user edits in Maps before it may apply them (Joy Hawkins).",
-   "Joy Hawkins shares a Ranking Academy test where a press release lifted two businesses in Google Maps rankings, and Neil Patel says AI assistants check 30-plus sources such as reviews and Reddit before they recommend a business."
+   "Darren Shaw saw a bakery climb from an average rank of 21.4 to 1.2 after 164 mostly negative reviews, and Darren Shaw and Miriam Ellis found that 40% of 1.8M GBPs have no additional category.",
+   "Joy Hawkins says AI tools send B2C local businesses about 2% of their Google traffic and warns that one suspended account can remove every location it owns, and Neil Patel says AI assistants check 30-plus sources before they recommend a business."
   ]
  },
  {
@@ -67,7 +67,7 @@
   "label": "Technical SEO and site health",
   "lines": [
    "Morningscore finds that bots have clicked Google results since Oct. 31 and that GSC counts those clicks (Barry Schwartz), and Barry Schwartz reads Fortinet's drop out of Google Search as a likely 403 error.",
-   "Google updated its docs on crawl errors, HTTP status codes and sitemaps (Barry Schwartz), and hackers mass-exploit a critical WP Rocket flaw rated CVSS 9.8 (The Hacker News).",
+   "Google updated its docs on crawl errors, HTTP status codes and sitemaps (Barry Schwartz), and Jan-Willem Bobbink traced a 16% drop in organic clicks after a migration to a much heavier HTML template.",
    "Ryan Jones checks the CDN for 403 errors or blocked Google IPs before he suspects a penalty, and Mark Williams-Cook notes that the GSC URL Inspection tool reports only the final URL in a redirect chain."
   ]
  },
@@ -93,7 +93,7 @@
   "id": "agents",
   "label": "AI agents and crawlers",
   "lines": [
-   "Google is expanding its Gemini agent for business worldwide (Sundar Pichai), Nvidia, OpenAI and Microsoft are forming a consortium to make AI agents interoperable (Reuters), and ChatGPT dots can now get their own email address.",
+   "Anthropic took Claude Duet out of research preview, Google launched 70+ connected apps in Gemini and brought UCP checkout to YouTube Ads, and Perplexity added a headless browser to its Agent API (Aravind Srinivas).",
    "Profound finds that shoppers who use an AI agent are half as likely to switch brands (Peter Buckley), Ben Moore says agents make up 20% to 25% of Discovered Labs' traffic, and Stripe saw about $20M in agent orders out of $40B over Black Friday weekend (Glenn Gabe).",
    "Lily Ray found a well-known ecommerce brand with about 400 pages built for AI agents, and Neil Patel notes that Airbnb calls its bookings from AI agents 'very, very low'."
   ]
@@ -111,7 +111,7 @@
   "id": "models",
   "label": "AI model and app news",
   "lines": [
-   "Google released Nano Banana 3 and Gemini 4 Live, Anthropic launched Explore for shared Claude artifacts, and Google AI Ultra plans now work in third-party coding agents in a 30-day pilot (Logan Kilpatrick).",
+   "Google released Gemini Transcribe 1 and Transcribe Live 1 (Sundar Pichai), Anthropic launched Explore and a Claude changelog, and Time named Anthropic CEO Dario Amodei its Person of the Year (Reuters).",
    "Similarweb puts Claude at 13.2% of gen AI website traffic in November, up from 2.0% a year earlier, while ChatGPT fell from 66.0% to 55.6%, and Sundar Pichai says Neon passed 100T API tokens in two weeks.",
    "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and a Harvard Business School paper finds that only 2.9% of Americans pay for AI (Glenn Gabe)."
   ]

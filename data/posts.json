@@ -1,5 +1,588 @@
 [
  {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2131162077398008216",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "I keep hearing that AI is killing Google. The data says otherwise. Search queries are growing at the fastest rate in five years. Revenue hit $127.6 billion last quarter, its 13th straight quarter of double-digit growth. The real risk isn't Google disappearing. It's running your",
+  "img": "https://pbs.twimg.com/media/HZNonDFXAAA27Eu.jpg",
+  "likes": 1,
+  "replies": 3,
+  "ts": "2026-12-10T23:00:08+00:00",
+  "col": "s",
+  "sum": "Neil Patel argues that AI is not killing Google. He notes that search queries grow at the fastest rate in five years and that Google's revenue hit $127.6 billion last quarter, its 13th straight quarter of double-digit growth.",
+  "themes": [
+   "debate",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/nic_mcdonough/status/2131146129035391231",
+  "name": "Nicholas McDonough",
+  "sub": "nic_mcdonough",
+  "avatar": "https://pbs.twimg.com/profile_images/1660334153852936194/TA07eE_d_bigger.jpg",
+  "text": "🆕Google’s Search Quality Raters Guide Updated —with notable sections. Def NOT minor....\n\nExpect heavy volatility once the Dec core update is released (imminent). Some sites are going to be cooked.",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-10T21:56:46+00:00",
+  "col": "g",
+  "sum": "Nicholas McDonough says the rater guidelines update has notable sections and is not minor. He expects heavy ranking volatility once the December core update starts.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2131145748687306837",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "@DavidGQuaid @ownyourserp It's incredibly low for b2c local businesses. Nothing like what we see for our agency which is B2B. It's typically around 2% of the volume they get from Google. I shared that in my Chiang Mai presentation.",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-10T21:55:15+00:00",
+  "col": "s",
+  "sum": "Asked by David Quaid about AI traffic volume, Joy Hawkins says traffic from AI tools such as ChatGPT is very low for B2C local businesses, typically about 2% of what they get from Google. Her B2B agency sees much more.",
+  "themes": [
+   "local",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Google/status/2131134938934124764",
+  "name": "Google",
+  "sub": "Google",
+  "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_bigger.jpg",
+  "text": "Search Live now delivers glanceable, visual responses on your screen to complement your voice conversation, thanks to our new Gemini 4 Live model.\n\nTalk through ideas out loud and see details like step-by-step guides, comparisons and web links appear on screen in real time — all",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2131134483541671936/img/73eXCwvXCCKaRzih.jpg",
+  "likes": 179,
+  "replies": 24,
+  "ts": "2026-12-10T21:12:18+00:00",
+  "col": "g",
+  "sum": "Google says Search Live now shows visual responses on screen during a voice conversation, powered by its new Gemini 4 Live model. Step-by-step guides, comparisons and web links appear in real time, and the feature is now available worldwide.",
+  "themes": [
+   "aimode",
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/joshsquiresrva_new-analysis-live-on-the-amsive-blog-i-share-7536891982552510464-YAzs/",
+  "name": "Joshua Squires",
+  "sub": "Director, AI Search, Amsive",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQG3FHnmtm72LQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1517260057961?e=2147483647&v=beta&t=fnDrSA9cH8jedLb9Jl03bQ2KndNCIoZA0as8mM9tPuU",
+  "text": "New analysis live on the Amsive blog! \n\nI looked at data from the new Google generative AI report in search console across 270 domains and 18 industries. \n\nWe looked at device splits, content types, page intent and more. \n\nTake a look and let me know what questions you have that aren't answered in the post. We'll be doing a follow up soon, as well as some industry specific deep dives.\n\nhttps://lnkd.in/gAEE7Juy",
+  "img": null,
+  "ts": "2026-12-10T20:37:57.322000+00:00",
+  "col": "g",
+  "sum": "Joshua Squires reviewed the GSC generative AI report for 270 domains in 18 industries. From June to November, AI's share of web search clicks rose from 11.6% to 14.4%, while total web search clicks fell 18.0%, and Amsive says the share grew mainly because total clicks fell.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131121532084564130",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Coming to GSC reports in GA4 today -> GA4 introduces Generative AI reporting via GSC\n\n\"You can now see how your website performs in generative AI features in Google Search (AI Overviews and AI Mode), directly in Google Analytics. A new Generative AI pages report shows",
+  "img": "https://pbs.twimg.com/media/HZNDeuNWUAAczBd.png",
+  "likes": 17,
+  "replies": 8,
+  "ts": "2026-12-10T20:19:02+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe reports that GA4 now shows generative AI reporting from GSC. A new Generative AI pages report shows how a site performs in AIOs and AI Mode inside Google Analytics.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Google/status/2131115363450417508",
+  "name": "Google",
+  "sub": "Google",
+  "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_bigger.jpg",
+  "text": "Less app switching, more getting things done.\n\nWe've launched over 70 connected apps in @GeminiApp to help you delegate everyday to-dos in one place — from managing calendars and meeting recaps to searching for homes and comparing medication prices. \n\nTo get started, you can",
+  "img": null,
+  "likes": 459,
+  "replies": 46,
+  "ts": "2026-12-10T19:54:31+00:00",
+  "col": "g",
+  "sum": "Google launched more than 70 connected apps in the Gemini app. Users can hand off to-dos such as calendar management, meeting recaps, home searches and medication price comparisons.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2131112376355213436",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Google might not even need to do a big “mega update” to address all the spammy stuff happening this year; it looks like death by a thousand cuts is already happening with all the core & spam updates recently\n\nAnd Dec core hasn’t even started 😬😬",
+  "img": null,
+  "likes": 32,
+  "replies": 3,
+  "ts": "2026-12-10T19:42:39+00:00",
+  "col": "g",
+  "sum": "Lily Ray thinks Google may not need a big 'mega update' to deal with this year's spam. She sees 'death by a thousand cuts' already in the recent core and spam updates, and notes that the December core update has not started.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/chris_nectiv/status/2131111765736108059",
+  "name": "Chris Long",
+  "sub": "chris_nectiv",
+  "avatar": "https://pbs.twimg.com/profile_images/1712431730043314176/cvpXNMLd_bigger.jpg",
+  "text": "AEO Tip: With Google's new AI click reporting, you can identify content that performs well in AI search but not traditional search results. \n\nHave Claude leverage the Search Console API to compare traditional vs generative AI click data:",
+  "img": "https://pbs.twimg.com/media/HZM6hc7WYAAL6lR.jpg",
+  "likes": 13,
+  "replies": 3,
+  "ts": "2026-12-10T19:40:13+00:00",
+  "col": "g",
+  "sum": "Chris Long suggests using Claude with the Search Console API to compare classic and generative AI click data. He says this finds content that performs well in AI search but not in traditional results.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/deveshkhanal_we-are-seeing-evidence-across-many-clients-share-7536876497127682049-LV_s/",
+  "name": "Devesh Khanal",
+  "sub": "Co-founder, Grow and Convert",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQEI95RslPsh4A/profile-displayphoto-scale_400_400/B56aGxwGswJoAg-/0/1793983543053?e=2147483647&v=beta&t=GlGtCxJ8-qF82i0PnLPFe1_jU7MrG_-7S0ttK7FIUI8",
+  "text": "We are seeing evidence across many clients that Google AIO has significantly dropped impressions for listicles with \"best\" or \"top\" in the title. Solid line is posts with best or top in the title, dotted line is also listicles but without best or top in the title. (The last week is a partial week so it looks artificially lower)\n\nBut before the marketing community just latches on and over generalizes this, there is a lot of nuance: \n\n- We are not seeing any evidence of traditional SEO rankings dropping. Essentially all of these best or top titled posts have held their very high organic \"blue link\" ranking. \n\n- It's not about all \"listicles are bad\" or even \"self-promotional listicles are bad\". They dotted line are also self promotional listicles! It seems oddly related to \"best\" or \"top\" in the title. Seems almost too simple for Google but that's what our data is showing so far. \n\n- Most seemed to drop at the end of July, some in November. None of the drops neatly correlate with a known Google core or spam update. (Which is consistent with the fact that traditional organic rankings have remained steady for this content). \n\n- We are seeing this only apply to Google AIO. We're still seeing really good performance for the same clients and same content on ChatGPT, Claude, and even Gemini. \n\n- Confusingly, if you Google these keywords, you see the top AIO sources be...other self promotional listicles (and the usual Reddit, etc.) \n\nThere is even more nuance than this and we are continuing to investigate, experiment, and adjust course for our clients. I suggest you do the same and not trust blanket rules from LinkedIn, including from me! \n\nAEO/GEO is rapidly moving, Google could update things again tomorrow and it can change again. I think what companies need form their marketing teams or agencies is not one set strategy but rather: \n\n(1) flexibility in strategy, not rinse and repeat, and dear lord not AI automated rinse and repeat strategies\n(2) constant data analysis, if an agency then also like this across multiple clients, not just only your site, cause it's easier to see trends like this",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQEyH8lL3dYw7Q/feedshare-shrink_800/B56aJhdPCMJ0Ag-/0/1796931383725?e=2147483647&v=beta&t=ll3J7G37ZPJW81vXuEX_TL9HugWIqI8WXLvWTrybCeU",
+  "ts": "2026-12-10T19:36:25.309000+00:00",
+  "col": "g",
+  "sum": "Devesh Khanal sees AIO impressions drop sharply across many sites for listicles with 'best' or 'top' in the title, while similar listicles without those words hold up. He says classic blue-link rankings for those posts have not dropped.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/therudtech/status/2131109702604087540",
+  "name": "Ivan Rud",
+  "sub": "therudtech",
+  "avatar": "https://pbs.twimg.com/profile_images/1881148631459254272/GCYL3nCo_bigger.jpg",
+  "text": "Google's AI showed our site 13,300 times in three months. We got 10 clicks.\n\nOur two most shown pages, a \"best tools\" list and an \"alternatives\" page, took 41% of those impressions. Zero clicks.\n\nFive small posts that each answer one narrow question got 6 clicks.\n\nAI reads the",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-10T19:32:01+00:00",
+  "col": "g",
+  "sum": "Ivan Rud says Google's AI showed his site 13,300 times in three months for 10 clicks. A 'best tools' list and an 'alternatives' page took 41% of those impressions with zero clicks, while five posts that each answer one narrow question got 6 clicks.",
+  "themes": [
+   "gsc-ai",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/AravSrinivas/status/2131109544562680080",
+  "name": "Aravind Srinivas",
+  "sub": "AravSrinivas",
+  "avatar": "https://pbs.twimg.com/profile_images/2099903483457703936/U-W6QQk__bigger.jpg",
+  "text": "We built a custom headless browser on top of Chromium and added it as a tool to the Perplexity Agent API. This lets agents reach pages that web search and fetch miss, e.g., selecting a product configuration to see a price, submitting a form, or expanding collapsed sections.",
+  "img": "https://pbs.twimg.com/media/HZM3JxuasAAcIcF.jpg",
+  "likes": 118,
+  "replies": 40,
+  "ts": "2026-12-10T19:31:24+00:00",
+  "col": "t",
+  "sum": "Perplexity added a custom headless browser, built on Chromium, as a tool in its Agent API, Aravind Srinivas says. Agents can now reach pages that search and fetch miss, such as a price behind a product configuration, a form or a collapsed section.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2131108585266405628",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "@samiimuhammad23 There's a good chance the benefit they previously carried was neutralised unfortunately.\n\nI think that with core updates Google gets better at using signals other than links to determine which pages are popular. \n\nIf there's a drop with the spam update it can mean the links were",
+  "img": null,
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-10T19:27:35+00:00",
+  "col": "g",
+  "sum": "Replying to a site owner, Marie Haynes says a drop in the spam update can mean the benefit that links once carried was neutralized. She thinks core updates make Google better at using signals other than links to judge which pages are popular.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/david-kaufmann-79a5b72b_los-clics-de-ai-mode-y-ai-overviews-en-seocrawl-ugcPost-7536872523381080065-t7jO/",
+  "name": "David Kaufmann",
+  "sub": "CEO, Alive Holding (SEOcrawl)",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEQn3aVRByg_g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1714995442509?e=2147483647&v=beta&t=V1RP0eMWw-JbUyQ2YTTfxbxTCGK982l5a55rEBtW2IQ",
+  "text": "Ayer por la tarde Google abrió en su API los clics de AI Overviews y AI Mode.\n\nLo vimos y dijimos: esto lo queremos hoy.\n\nA las 22:30 estaba en producción. En beta y gratis para todos los usuarios de SEOcrawl AI.\n\nNo lo cuento por la prisa. Lo cuento porque es la pregunta que se hace cualquiera que trabaje en SEO: vale, la IA de Google me cita, pero ¿me manda visitas? Desde ayer se responde con un número.\n\nDónde lo tienes:\n• Google AI: el total de clics que te manda la IA de Google\n• Páginas: clics de IA y % de IA, URL a URL\n• Prompt Tracker: los clics junto a los prompts que citan cada URL\n• Informes y MCP\n\nEn seocrawl.ai, el 17,1 % de los clics de Google ya viene de su IA. Casi uno de cada seis.\n\nUn aviso honesto: Google da AI Overviews y AI Mode juntos, sin keywords ni posición.\nSi tienes Search Console conectado, ya lo tienes.\n\nGracias al equipo. Días como el de ayer son por los que hacemos esto.\n\nPasión, esfuerzo y constancia ❤️",
+  "img": "https://media.licdn.com/dms/image/v2/D4E1FAQHiy8TxR9UC7g/feedshare-document-cover-images_480/B4EaJhZiB4KUBA-/0/1796930413815?e=2147483647&v=beta&t=vXG2BT4Jg6ii-XJTLLxMxJomdwC9oupBRg5_k6XAZuQ\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQHiy8TxR9UC7g/feedshare-document-cover-images_480/B4EaJhZiB4KUBA-/1/1796930413815?e=2147483647&v=beta&t=ggFbC2ZYgIwfuJ302IrWlsodpd8FFQw4Cl9_2CX2FT4\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQHiy8TxR9UC7g/feedshare-document-cover-images_480/B4EaJhZiB4KUBA-/2/1796930413815?e=2147483647&v=beta&t=OZcfwebSCOLW7Ro0PKIyIZEXUzpBP3DkHmqP8cVzQA4\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7536872523381080065\",\"height\":492,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-10T19:20:37.894000+00:00",
+  "col": "g",
+  "sum": "SEOcrawl AI added the AIO and AI Mode clicks from the Search Console API the same night Google opened them, David Kaufmann says. On seocrawl.ai, 17.1% of Google clicks now come from Google's AI, and the data still has no keywords or position.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/OpenAI/status/2131102053875544569",
+  "name": "OpenAI",
+  "sub": "OpenAI",
+  "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+  "text": "Meet your dot in ChatGPT— it can help you with just about anything.",
+  "img": "https://pbs.twimg.com/media/HZMyx1ZasAATbxs.jpg",
+  "likes": 3889,
+  "replies": 726,
+  "ts": "2026-12-10T19:01:38+00:00",
+  "col": "c",
+  "sum": "OpenAI introduced 'your dot' in ChatGPT, an agent that OpenAI says can help with just about anything.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/brooke-weller-aeo-optimization_breaking-linkedins-robotstxt-reveals-how-share-7536863055603777536-Uqai/",
+  "name": "Brooke Weller",
+  "sub": "AI Search Expert, LinkedIn",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQGh4IPXURcaOQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1648053843492?e=2147483647&v=beta&t=TVvxiRtKu1O58FJANtNFKhwWYbfDdq3lET-v6RaaRvc",
+  "text": "BREAKING: LinkedIn's robots.txt reveals how content gets discovered, retrieved, and cited by AI. \n\nFor all my technical SEOs out there, this one is for you. In my recently published Search Engine Land article, I analyzed LinkedIn's robots.txt file so you don't have to! While what is allowed and blocked will continue to evolve, for now here is the breakdown. \n\nLinkedIn sets rules for specific crawlers. It blocks PerplexityBot and GPTBot sitewide and limits access to certain paths for Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, and Claude-SearchBot.\n\nPlus a few more tips & tricks on how to use this information to improve your own LinkedIn content's visibility. \n\nhttps://lnkd.in/g3pAYbfi",
+  "img": null,
+  "ts": "2026-12-10T18:43:00.600000+00:00",
+  "col": "s",
+  "sum": "Brooke Weller analyzed LinkedIn's robots.txt for Search Engine Land. LinkedIn blocks PerplexityBot and GPTBot sitewide and limits some paths for Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User and Claude-SearchBot.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/claudeai/status/2131090969177334183",
+  "name": "Claude",
+  "sub": "claudeai",
+  "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_bigger.jpg",
+  "text": "Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+  "img": "https://pbs.twimg.com/media/HZMo7vBWAAA49U7.jpg",
+  "likes": 17714,
+  "replies": 872,
+  "ts": "2026-12-10T18:17:35+00:00",
+  "col": "t",
+  "sum": "Anthropic took Claude Duet out of research preview. The proactive agent checks connected tools such as email and calendar and picks up tasks without being asked, and it is open to Pro, Max, Ultra and Team plans in more than 150 countries.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/cyberandy/status/2131089815534002250",
+  "name": "Andrea Volpini",
+  "sub": "cyberandy",
+  "avatar": "https://pbs.twimg.com/profile_images/1712383096895557632/n9IJhtgK_bigger.jpg",
+  "text": "Agent WordLift (via MCP or...your old R1 Rabbit) now integrates Google Search Console’s API for AI Performance Data & Platform Properties 🚀\n\nTalk to your data. Understand how your brand performs in AI Search. \n\nYour knowledge. Every AI. 🤖",
+  "img": "https://pbs.twimg.com/media/HZMllwoWAAAaKGj.jpg",
+  "likes": 5,
+  "replies": 1,
+  "ts": "2026-12-10T18:13:00+00:00",
+  "col": "g",
+  "sum": "Andrea Volpini says Agent WordLift now pulls the Search Console API data for AI performance and platform properties. Users can ask how their brand performs in AI search through MCP.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131087883859525708",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google Lets Gemini In Chrome Apply Saved Skills On Its Own. via @MattGSouthern: hubs.li/Q04HCdCw0\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZMlIxVW4AE33IP.jpg",
+  "likes": 3,
+  "replies": 0,
+  "ts": "2026-12-10T18:05:19+00:00",
+  "col": "g",
+  "sum": "Google now lets Gemini in Chrome apply saved skills on its own, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/oritsimu_seo-aisearch-aeo-share-7536847197103902720-PXTn/",
+  "name": "Orit Mutznik",
+  "sub": "Director of Organic Search & AI Discovery, Twinkl",
+  "avatar": null,
+  "text": "Google refreshed their Search Quality Raters Guidelines. What's new from the previous version and what that means for SEO 👇\n \nMany of the changes match how people now search in AI Mode (and ChatGPT), with longer questions, more than one intent and less patience for content that overpromises. The new version is 189 pages, up from 182 in September 2025.\n \n1️⃣ New Highly Meets+ rating\nSome queries have two strong intents, like a museum search where some people want the official site and others want opening times and tickets. A result that fully serves one of those intents now gets a higher rating.\n 💡 Find your key queries that split two ways and decide which intent each page owns, then serve that intent completely instead of half-answering both.\n \n2️⃣ Multi-part queries\nRaters now check whether a result answers every part of a query or only one, e.g. \"best budget laptop for students with long battery life\". A page that only covers \"best laptops\" might not make the cut.\n 💡 Look at the longer queries in Search Console and make sure your pages answer each part, with a clear section for each.\n \n3️⃣ Outdated content\nOlder content can still get a High or Highest rating if it's clearly presented as historical and still does its original job. Old medical advice presented as current can be rated Low or Lowest.\n 💡 Audit older pages - add dates and context to historical pieces, and update or retire anything that presents old advice as current, especially in YMYL topics.\n \n4️⃣ \"Mildly Misleading\" content\nThis is now its own category under Low Quality - it covers content that isn't false but overpromises or exaggerates.\n 💡 Check titles, intros and claims against what the page actually delivers: Cut clickbait and back up every claim.\n \n5️⃣ Result blocks\nRaters now judge what's in a result block separately from the page it links to.\n 💡 Make sure your titles, snippets and structured data match the landing page. If the snippet promises an answer, the page has to give it straight away.\n \nMy 2 pence:\nRaters don't rank pages, but the guidelines show where Google is heading. Pages that answer the whole question clearly and honestly will do better in both classic and AI search.\n\nLinks in 1st comment 👇 via Barry Schwartz\n\n#seo #aisearch #aeo #geo",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFUbDow8bCS2A/feedshare-shrink_800/B4EaJhClZgIQAk-/0/1796924397943?e=2147483647&v=beta&t=RibRMyCNA6odMyoCo1Xt-5Hz67jH5o--qsfQVAmhjsg",
+  "ts": "2026-12-10T17:39:59.639000+00:00",
+  "col": "g",
+  "sum": "Orit Mutznik lists what changed in Google's rater guidelines, now 189 pages against 182 in September 2025. A new Highly Meets+ rating rewards a result that fully serves one of two strong intents, and raters now check if a result answers every part of a multi-part query.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2131080665420771345",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Well look what Google added to the Search Quality Rater Guidelines here: pages with fake dates that trick readers into thinking old content is new.\n\nI've recently shared examples of sites doing exactly this (best XYZ in 2027) in the last few months.",
+  "img": "https://pbs.twimg.com/media/HZMeae0XMAAdSeR.jpg",
+  "likes": 81,
+  "replies": 16,
+  "ts": "2026-12-10T17:36:38+00:00",
+  "col": "g",
+  "sum": "Lily Ray notes that Google's updated Search Quality Rater Guidelines now name pages with fake dates that trick readers into thinking old content is new. She has shared examples of sites that do this, such as 'best XYZ in 2027' lists.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sundarpichai/status/2131077945620086944",
+  "name": "Sundar Pichai",
+  "sub": "sundarpichai",
+  "avatar": "https://pbs.twimg.com/profile_images/2051799620062429184/AL8CoAUG_bigger.jpg",
+  "text": "Introducing Gemini Transcribe 1 + Gemini Transcribe Live 1: two speech-to-text models built for real-time voice agents and long-form audio.\n\nGemini Transcribe Live 1 ranks #1 on Voice Arena for streaming, staying accurate even with accented speech and background chatter. \n\nGemini",
+  "img": "https://pbs.twimg.com/media/HZMb-IDbIAENgP0.jpg",
+  "likes": 4922,
+  "replies": 279,
+  "ts": "2026-12-10T17:25:50+00:00",
+  "col": "g",
+  "sum": "Google launched Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech-to-text models for real-time voice agents and long audio, Sundar Pichai says. Transcribe Live 1 ranks #1 on Voice Arena for streaming.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/CyrusShepard/status/2131076215889146362",
+  "name": "Cyrus SEO",
+  "sub": "CyrusShepard",
+  "avatar": "https://pbs.twimg.com/profile_images/2107302110866063360/UmdziLzu_bigger.jpg",
+  "text": "When Google released the \"Hidden Gems\" update, most SEOs focused on Reddit + forums\n\nBut we've seen A LOT of small/independent sites make huge gains for competitive terms\n\nHow? Not \"traditional\" SEO, but these sites all have 4-5 things in common, and Google says exactly what...",
+  "img": "https://pbs.twimg.com/media/HZMYwejbUAA6uk4.jpg",
+  "likes": 20,
+  "replies": 10,
+  "ts": "2026-12-10T17:18:58+00:00",
+  "col": "s",
+  "sum": "Cyrus Shepard sees many small, independent sites make big gains on competitive terms. He says the winners share personal perspective, firsthand experience, original information, personal expertise and visible effort.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2131076033847623914",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "An SEO agency's site got obliterated by the Nov 26 core update, including its main commerical service pages dropping out of the top 100. \n\nAmong other things, it was doing exactly this (pulled from a Jan 2025 update to Google's Search Quality Guidelines) across ~100 pages",
+  "img": "https://pbs.twimg.com/media/HZMZWVmWAAAhsY1.jpg",
+  "likes": 37,
+  "replies": 6,
+  "ts": "2026-12-10T17:18:14+00:00",
+  "col": "g",
+  "sum": "Lily Ray shares an SEO agency site that the Nov. 26 core update hit hard, with its main commercial service pages out of the top 100. She says the site used, across about 100 pages, a practice that a January 2025 update to the rater guidelines describes.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kschachinger-seo_seo-share-7536839552452460544-lkdO/",
+  "name": "Kristine Schachinger",
+  "sub": "SEO and LLM visibility consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGdTls082YJUg/profile-displayphoto-scale_400_400/B56aATX8WdIcAg-/0/1787031439621?e=2147483647&v=beta&t=8c6YC5p9rZcFrropzDypeiAaYSIcr8IZryKuW66ZUQc",
+  "text": "Just a reminder to everybody these are not for #SEO, these are for Quality Raters to rate websites for Google engineers when they test changes.",
+  "img": null,
+  "ts": "2026-12-10T17:09:37.012000+00:00",
+  "col": "g",
+  "sum": "Kristine Schachinger reminds SEOs that the rater guidelines are not an SEO guide. Quality raters use them to rate sites for Google engineers who test changes.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131073814805291377",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Right before the December core update. Google says minor update to the QRG, but there are some interesting additions there (like multi-part queries, HM+, etc.)",
+  "img": "https://pbs.twimg.com/media/HZMYIl9XYAAFUU6.png",
+  "likes": 26,
+  "replies": 4,
+  "ts": "2026-12-10T17:09:25+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe notes that Google updated its rater guidelines right before the December core update. Google calls it a minor update, but he points to new parts on multi-part queries and a Highly Meets+ (HM+) rating.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2131071636346376587",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search Quality Raters guidelines PDF updated after 15 months, Google said this is a \"minor update\" but here is what changed 📚\n\nseroundtable.com/google-search-…",
+  "img": null,
+  "likes": 92,
+  "replies": 6,
+  "ts": "2026-12-10T17:00:46+00:00",
+  "col": "g",
+  "sum": "Google updated its Search Quality Rater Guidelines PDF for the first time in about 15 months, Barry Schwartz reports. Google told him it is a 'minor update' that adds seven pages.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "UCP checkout expands across Google and more platforms",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-10T17:00:00+00:00",
+  "col": "g",
+  "sum": "Google brings checkout powered by the Universal Commerce Protocol (UCP) to YouTube Ads on mobile and TV in the U.S., with Google Pay. Shopify expands direct checkout on Google to all eligible merchants in Canada, Australia and the U.S.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/claudeai/status/2131062331207569431",
+  "name": "Claude",
+  "sub": "claudeai",
+  "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_bigger.jpg",
+  "text": "Claude now has a changelog.\n\nSee what's new across the Claude apps, Claude Code, and the Claude Platform in one place. Filter by product or launch stage, or subscribe by RSS.\n\nclaude.com/changelog",
+  "img": "https://pbs.twimg.com/media/HZMNyCbXEAAzbeX.jpg",
+  "likes": 5372,
+  "replies": 352,
+  "ts": "2026-12-10T16:23:47+00:00",
+  "col": "t",
+  "sum": "Anthropic launched a Claude changelog. It lists what is new across the Claude apps, Claude Code and the Claude Platform, with filters by product and launch stage and an RSS feed.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131057856963125304",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "The Top GEO Tactics From 2024 Stopped Working – Keyword Stuffing Now Beats Them. via @DuaneForrester: hubs.li/Q04HB2w10\n\n #SEO",
+  "img": "https://pbs.twimg.com/media/HZMJ0-yWQAAtFbU.jpg",
+  "likes": 2,
+  "replies": 3,
+  "ts": "2026-12-10T16:06:00+00:00",
+  "col": "s",
+  "sum": "Duane Forrester writes in SEJ that the top GEO tactics from 2024 stopped working and that keyword stuffing now beats them.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131057814600593714",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Cloudflare Will Extend Page Data Sharing For AI To Every Site. via @MattGSouthern: hubs.li/Q04HB78r0\n\n #SEO",
+  "img": "https://pbs.twimg.com/media/HZMJyhvWgAAnNTD.jpg",
+  "likes": 4,
+  "replies": 2,
+  "ts": "2026-12-10T16:05:50+00:00",
+  "col": "s",
+  "sum": "Cloudflare will extend its page data sharing for AI to every site, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_if-all-publicity-is-good-publicity-then-share-7536816712395010050-p2l_/",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "If all publicity is good publicity, then perhaps all reviews (good AND bad) boost rankings. And I can support this hypothesis with data from this rye bread study.\n\nLast month, a bakery in New York City called “RYE by MARTIN AUER” went viral for selling a single loaf of bread for 60 dollars. Needless to say, it got a bunch of hate online, and a bunch of negative Google reviews.\n\nSo, naturally, as a local SEO, I set up a ranking grid for it to see what would happen. After a month of tracking, here are the results and my analysis:\n\nSeptember 25: I set up the first grid\n\n- The bakery had 2 reviews and a star rating of 1.\n- Their average ranking position was 21.4\n- Their visibility score was only 4%\n\nOctober 15-29:\n\n- They gained 106 new reviews, almost all negative (avg. rating 2.3 stars)\n- Their average ranking position rose to 13.3\n- Their visibility score was now 10%\n\nNovember 9-19:\n\n- The bakery gained another 58 reviews\n- Their average rating was still a horrible 2.4 stars,\n\nBUT:\n\n- Their average ranking position SKYROCKETED to 1.2!!!\n- And their visibility score jumped to 97%\n\nWhy? Does the number of reviews matter more than the star rating? How long does it take for new reviews to impact rankings? Was this ranking spike caused by the reviews, or was something else going on?\n\nI answer these questions in my newest YouTube video. Watch it on the Whitespark channel, or read the research report on whitespark*ca/research | 21 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQFGNn_IjKhLfw/feedshare-shrink_800/B56aJgm2xrIMAg-/0/1796917129754?e=2147483647&v=beta&t=Y9oapf8i6QdtfCmLJfazBRsqw8D-KlmXQw4rx8W8SMk",
+  "ts": "2026-12-10T15:38:51.518000+00:00",
+  "col": "s",
+  "sum": "Darren Shaw tracked a New York bakery that got a flood of negative Google reviews after a $60 loaf went viral. With 164 new reviews at about 2.4 stars, its average ranking moved from 21.4 to 1.2 and its visibility score from 4% to 97%.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2131049148107379041",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "One Google account suspension could wipe out ALL your business locations, and it might not even be your fault.\n\nIf Google suspends the owner's account, every location that account owns can be removed. Customers can't find the profiles and you can't manage them. A suspended",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2131049059108495360/pu/img/966g4sEoFMXWsWCM.jpg",
+  "likes": 8,
+  "replies": 7,
+  "ts": "2026-12-10T15:31:24+00:00",
+  "col": "s",
+  "sum": "Joy Hawkins warns that one suspended Google account can remove every business location that the account owns. Customers then cannot find the profiles, and the owner cannot manage them.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Reuters/status/2131048406902886514",
+  "name": "Reuters",
+  "sub": "Reuters",
+  "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_bigger.jpg",
+  "text": "Time magazine named Anthropic CEO Dario Amodei its 'Person of the Year,' citing his role making historic decisions about the ways AI will change the world reut.rs/3WgRtio",
+  "img": "https://pbs.twimg.com/media/HZMBNyVbkAEMHg8.jpg",
+  "likes": 50,
+  "replies": 42,
+  "ts": "2026-12-10T15:28:27+00:00",
+  "col": "t",
+  "sum": "Time magazine named Anthropic CEO Dario Amodei its Person of the Year, Reuters reports. Time cites his role in historic decisions about how AI will change the world.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Analytics Now Has Search Console Generative AI Metrics",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-10T15:10:00+00:00",
+  "col": "b",
+  "sum": "Google Analytics now shows the Search Console generative AI metrics for AIOs and AI Mode, Barry Schwartz reports. Google says sites can see how they perform in these features directly in Google Analytics.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7536807026467950592-2Ahh/",
   "name": "Adriaan Dekker",
@@ -102,6 +685,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jbobbink_i-watched-bloated-html-cost-a-client-16-share-7536792002806476801-gPf5/",
+  "name": "Jan-Willem Bobbink",
+  "sub": "Enterprise international SEO and GEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF_bu77PFv_1g/profile-displayphoto-shrink_400_400/B4EZVtCEyjGYAg-/0/1741291015723?e=2147483647&v=beta&t=mEjwx1TD7CjeRY5C0NxuOPH2k9BfBla7cO4T4xCkKmc",
+  "text": "I watched bloated HTML cost a client 16% of organic clicks. I fixed it with Notepad++, the editor I also used 23 years ago.\n\nThe client moved from a slow WordPress setup to a static site generator, which on paper should have been an easy win for speed and crawlability. The body content stayed the same, the H1 to H6 structure stayed the same and every URL stayed exactly where it was, so the standard migration checklist was simple this time. \n\nThe only thing that really changed was the HTML template that wrapped all of that content, and the new one was a lot heavier than the old one. Compared to market trends, organic clicks dropped 16% after launch, and clicks from generative AI platforms dropped 14% over the same period. \n\nNothing in the content or the URL structure explained that, which is why I started looking at the raw HTML that Googlebot and the AI crawlers actually receive.  Google explained this year that Googlebot only fetches the first 2MB of an HTML file, and it advises moving heavy CSS and JavaScript into external files so the important parts sit higher in the document.\n\nThe major AI crawlers from OpenAI and Anthropic do not run JavaScript at all (not yet at least), so they work with the raw HTML only, and everything the template adds around the content is what they have to dig through first.\n\nI cannot prove which mechanism did the damage on this site, but a template that buries the same text under far more code gives every crawler more work and more chances to miss something.  So I rewrote the templates by hand in Notepad++, the way I built websites 23 years ago, with semantic HTML, the main content close to the top of the document, CSS in one external file and only the JavaScript the page actually needed.\n\nTwo weeks after the new templates went live, traffic was 5% higher than before the migration. Two weeks is a short window and we keep monitoring it, but the direction is clear enough to share.\n\nMy advice for every rebuild is to keep things simple and to put performance budgets in the brief before anyone writes a line of code. Set a maximum HTML size per template, a maximum number of DOM nodes, a JavaScript budget and a rule that the main content has to be in the raw HTML without rendering. Then test every template against those numbers before launch, the same way you already test redirects and canonicals.",
+  "img": null,
+  "ts": "2026-12-10T14:00:40.293000+00:00",
+  "col": "s",
+  "sum": "Jan-Willem Bobbink saw organic clicks fall 16% and clicks from generative AI platforms fall 14% after a client moved to a static site generator with a much heavier HTML template. Content, headings and URLs stayed the same, so he traced the loss to the raw HTML that Googlebot and AI crawlers receive.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/glenngabe/status/2131016806735184304",
   "name": "Glenn Gabe",
@@ -187,6 +785,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131009977787486213",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "As Discover evolves, important to watch Dreambeans -> She tried Google's Dreambeans app; and her Discover feed now feels outdated\n\n\"Google Labs' Dreambeans takes a different approach, and after seeing how it connects the dots between my interests, activities, and everyday plans,",
+  "img": "https://pbs.twimg.com/media/HZLePX3XsAAUNbh.png",
+  "likes": 5,
+  "replies": 2,
+  "ts": "2026-12-10T12:55:45+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe flags Google Labs' Dreambeans app as one to watch as Discover changes. He shares a review where the writer's Discover feed felt outdated after Dreambeans connected her interests, activities and plans.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/rustybrick/status/2131006352658952412",
   "name": "Barry Schwartz",
   "sub": "rustybrick",
@@ -253,6 +868,20 @@
   "sum": "Google Ads Asset Studio now makes AI videos from images that contain human faces, Barry Schwartz reports.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Quality Raters Guidelines Updated After Almost 15 Months",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-10T12:00:00+00:00",
+  "col": "b",
+  "sum": "Barry Schwartz details the first update to Google's Search Quality Rater Guidelines in almost 15 months. Google calls it a minor update that adds seven pages.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -369,6 +998,22 @@
   "themes": [
    "content",
    "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/stevetothjr_listicles-were-83-of-what-googles-ai-overviews-share-7536605646100602880-E9io/",
+  "name": "Steve Toth",
+  "sub": "AI SEO for B2B SaaS",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFWlV1i7oFd0g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718257613514?e=2147483647&v=beta&t=JekFQBiLnyQ6qvjw-l3j36YegVbm4xLbjYs8SyXj4DY",
+  "text": "Listicles were 83% of what Google's AI Overviews cited for \"best AEO agency\" searches in Q1. This December that number is: 12% 📉\n\nI pulled every saved Google result in DataForSEO for 5 \"best\" agency searches:\n\n- 20 pulls\n- 150 cited pages\n- Dec 2025 to Dec 2026\n\nThen I checked every listicle to see who wrote it and where they ranked themselves (spoiler, it was most of them).\n\nHere's what changed:\n\n- 20 of 21 agencies that ranked themselves in their own list got dropped\n- The drop came after Google's September spam update, not January\n- Optimist still ranks #1 organically for \"best aeo agency,\" but it's not cited.\n\nThe biggest winner? YouTube.\n\nIt went from 0% of citations Dec 2025 to March 2026 to whopping 31% in December 2026!\n\nBut most of these videos are low quality informational videos. Generic advice. Tiny channels.\n\nWhich format gets rotated out next: low-effort YouTube videos or \"how to choose an agency\" guides?\n\nToday's note also covers:\n- What's working instead (plain service pages and buyer's guides that don't rank themselves, with links)\n- Why \"no sweat, no links\" doesn't make your listicle strategy safe\n- The 20 agencies that got rotated out\n- A cleanup plan if you've already gone down this path\n- A prompt to run this study on your own niche inside Claude with DataForSEO\n- Next up: the same study in ChatGPT\n\nFull note is up, free for 7 days: https://lnkd.in/g_sTNY7i\n\n...and if you sign up, don't forget to connect the MCP and make tothbot part of your workflow directly in Claude and ChatGPT! | 17 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQEeX7Biiy86tQ/feedshare-shrink_800/B56aJdm5ubH0Ak-/0/1796866809005?e=2147483647&v=beta&t=NKsBHhu6w3kPgC13l41CCZMyFpkWD11gg7Ab8ZaysaY",
+  "ts": "2026-12-10T01:40:09.392000+00:00",
+  "col": "s",
+  "sum": "Steve Toth finds that listicles fell from 83% of AIO citations for 'best AEO agency' searches in Q1 to 12% in December, from DataForSEO pulls of 5 searches. 20 of 21 agencies that ranked themselves in their own lists got dropped, and YouTube rose from 0% to 31% of citations.",
+  "themes": [
+   "content",
+   "tracking"
   ]
  },
  {

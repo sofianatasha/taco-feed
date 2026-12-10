@@ -2,11 +2,11 @@
  "items": [
   {
    "theme": "gsc-ai",
-   "text": "Chris Long's review of 4 GSC AI click studies finds AI features bring about 10% to 14% of organic clicks, with 17% to 18% fewer clicks per impression than classic results."
+   "text": "Across 270 domains, Amsive finds AI's share of Google web clicks rose from 11.6% to 14.4% while total clicks fell 18.0%. Joshua Squires says the fall in total clicks drives most of that gain."
   },
   {
    "theme": "core",
-   "text": "Google's December 2026 spam update finished Dec. 9 after about a day. Glenn Gabe sees drops on sites that scaled 100% AI content, and Marie Haynes confirms the preannounced core update has not started."
+   "text": "Google updated its rater guidelines on Dec. 10, adding fake-date pages and a Highly Meets+ rating, ahead of the preannounced core update. Nicholas McDonough expects heavy volatility once that update starts."
   },
   {
    "theme": "tracking",
@@ -18,7 +18,7 @@
   },
   {
    "theme": "content",
-   "text": "Google says AIOs and AI Mode run on its core ranking systems, and its AI optimization guide says Search ignores llms.txt. Glenn Gabe reads the docs as a push for foundational SEO."
+   "text": "Listicles fell from 83% to 12% of AIO citations for 'best AEO agency' searches, per Steve Toth. Devesh Khanal sees AIO impressions drop for 'best' and 'top' titles while blue-link rankings hold."
   },
   {
    "theme": "security",
