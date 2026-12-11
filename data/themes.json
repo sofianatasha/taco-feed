@@ -3,9 +3,9 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and brought it into GA4 on Dec. 10, and tools such as SEOcrawl, WordLift, SiteGuru and Ian Nuttall's free checker added it within a day.",
-   "Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% from June to November while total clicks fell 18.0%, Chris Long's review of 4 studies finds AI links get 17% to 18% fewer clicks per impression, and SEOcrawl reports 17.1% of its own Google clicks from AI.",
-   "Joshua Squires says AI's click share grew mainly because total clicks fell, Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth while the bot clicks that Morningscore traces to Oct. 31 continue."
+   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and announced it in GA4 on Dec. 11, though Barry Schwartz cannot see it there yet.",
+   "Google says 50% of sites in AI features beat Search's overall CTR and Kevin Indig finds 48%, while Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% as total clicks fell 18.0%.",
+   "Kevin Indig calls the 48% a 'red herring' because overall traffic still falls, Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth while bot clicks continue."
   ]
  },
  {
@@ -39,9 +39,9 @@
   "id": "tracking",
   "label": "AI visibility tracking",
   "lines": [
-   "New studies find that AI answers lean on pages brands do not own and often get brand facts wrong, and Semrush finds that Reddit's share of US ChatGPT citations fell from 6.5% in June to 1.1% in October.",
+   "New studies find that AI answers lean on pages brands do not own and often get brand facts wrong, HubSpot's AEO tool now tracks AIOs, AI Mode and Claude, and Copilot now requires sign-in (Tomek Rudzki).",
    "Kaleigh Moore's review of 20+ studies puts about 85% of brand mentions on pages the brand does not own, SerpCite finds that ChatGPT cited 1 of the 300 URLs in Google's top 3 for 100 B2B SaaS prompts while AIOs cited 114 (Will Leatherman), and David Konitzny finds pricing behind 38.5% of AI contradictions about 2,000+ brands.",
-   "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, Tim Soulo says branded prompts belong outside an AI visibility score, and Glenn Gabe sees no real change in most properties after the new GSC branded query classifier."
+   "Aleyda Solis reports that Google warned in Zurich that third-party AI search tools have no access to its internal metrics, Tomek Rudzki finds Bing AI Mode a good stand-in for signed-in Copilot, and Antonio Atilio Maculus expects ChatGPT Business Hub clicks to be undercounted."
   ]
  },
  {
@@ -57,7 +57,7 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "GBP owners can now add Facebook Messenger chat (Darren Shaw), OpenAI opened the ChatGPT Business Hub to more businesses with new ways to verify (Barry Schwartz), and AI in Maps now calls local businesses to book home repair jobs in the US (Virginia Buechel).",
+   "GBP owners can now add Facebook Messenger chat (Darren Shaw), OpenAI opened the ChatGPT Business Hub to more businesses, and Olivier de Segonzac finds ChatGPT prototypes for its own reviews of local businesses.",
    "Darren Shaw saw a bakery climb from an average rank of 21.4 to 1.2 after 164 mostly negative reviews, and Loren Baker finds that ChatGPT shows Home Slice Pizza at 4.4 stars from Yelp against 4.7 from 11,177 Google reviews.",
    "Joy Hawkins says AI tools send B2C local businesses about 2% of their Google traffic and warns that one suspended account can remove every location it owns, and Darren Shaw says forum results for a prompt show where AI looks for business mentions."
   ]
@@ -76,7 +76,7 @@
   "label": "AI ads and paid search",
   "lines": [
    "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz), ChatGPT ads add Business Agent links and product feeds through the Ads Manager plugin, and Microsoft Ads Copilot audience generation is live in seven markets (Adriaan Dekker).",
-   "Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Semrush says ChatGPT ads run in 89 countries with about 100,000 advertisers.",
+   "Piper Sandler finds that 88% of ad buyers see Google Search growth at structural risk from AI (Tae Kim), Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Semrush says ChatGPT ads run in 89 countries with about 100,000 advertisers.",
    "Nick Fox of Google tells Fortune that Google is reinventing the ads experience in Search, and Mordy Oberstein and Glenn Gabe say the old ad model does not work for AI Mode."
   ]
  },
@@ -111,9 +111,9 @@
   "id": "models",
   "label": "AI model and app news",
   "lines": [
-   "Google released Gemini Transcribe 1 and Transcribe Live 1 (Sundar Pichai), Anthropic launched Explore and a Claude changelog, and Time named Anthropic CEO Dario Amodei its Person of the Year (Reuters).",
-   "Similarweb puts Claude at 13.2% of gen AI website traffic in November, up from 2.0% a year earlier, while ChatGPT fell from 66.0% to 55.6%, and Sundar Pichai says Neon passed 100T API tokens in two weeks.",
-   "Kevin Indig says the gap between training cutoff and release has about halved in 4 years, and a Harvard Business School paper finds that only 2.9% of Americans pay for AI (Glenn Gabe)."
+   "OpenAI released GPT-6.3 Astra on Dec. 11 with a Persistent mode that can work on one request for more than a day, Google released Gemini Transcribe 1, and Time named Anthropic CEO Dario Amodei its Person of the Year (Reuters).",
+   "OpenAI says Astra beats Gemini 4 Neon, Opus 5.5 and Fable 5.2 on Terminal-Bench 4.1 at one-third of Opus's cost per task, and Similarweb puts Claude at 13.2% of gen AI website traffic in November while ChatGPT fell to 55.6%.",
+   "Dan Shipper says Astra fixes most of what the Every team disliked in GPT-6.2, Arvid Kahl warns that OpenAI turns off GPT-5-mini on Dec. 12, and Kevin Indig says the gap between training cutoff and release has about halved in 4 years."
   ]
  },
  {

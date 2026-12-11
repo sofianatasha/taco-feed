@@ -1,5 +1,226 @@
 [
  {
+  "kind": "x",
+  "url": "https://x.com/arvidkahl/status/2131493091697914045",
+  "name": "Arvid Kahl",
+  "sub": "arvidkahl",
+  "avatar": "https://pbs.twimg.com/profile_images/1201525049766883328/QPimCC9z_bigger.jpg",
+  "text": "If you're using GPT-5-mini or its siblings, OpenAI will turn them off tomorrow. Just FYI, in case you have some n8n automation or some project that uses these models :)",
+  "img": null,
+  "likes": 15,
+  "replies": 22,
+  "ts": "2026-12-11T20:55:28+00:00",
+  "col": "c",
+  "sum": "Arvid Kahl warns that OpenAI turns off GPT-5-mini and its sibling models tomorrow. He flags it for anyone with n8n automations or other projects that use these models.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Kevin_Indig/status/2131481226376888517",
+  "name": "Kevin_Indig",
+  "sub": "Kevin_Indig",
+  "avatar": "https://pbs.twimg.com/profile_images/2028121904565960705/y0y5hAES_bigger.jpg",
+  "text": "\"Kevin Indig, a search researcher who advises tech companies like Meta and Reddit, said his independent analysis arrived at a similar figure of 48%, but he also called it a \"red herring\" since overall traffic for many websites is still hemorrhaging.\"\n\nbusinessinsider.com/google-search-…",
+  "img": null,
+  "likes": 12,
+  "replies": 5,
+  "ts": "2026-12-11T20:08:20+00:00",
+  "col": "g",
+  "sum": "Kevin Indig tells Business Insider that his own analysis finds 48% of sites in AI features get a higher CTR than Search overall, close to Google's 50%. He calls the figure a 'red herring' because overall traffic for many sites still falls.",
+  "themes": [
+   "gsc-ai",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131480604851970316",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Publisher Traffic During Google’s November Core Update – U.K. State Of Publishing 2026. : hubs.li/Q04HLfZx0\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZSKUJgXgAAi2-7.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-11T20:05:51+00:00",
+  "col": "s",
+  "sum": "Harry Clarkson-Bennett tracks 52 UK publishers in the month of Google's November core update for SEJ. Digital publishers rose 8.2% in daily visits, regional publishers fell 7.4%, and GB News lost nearly a quarter of its daily visits.",
+  "themes": [
+   "core",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/alexjbauer_hubspot-aeo-share-7537245561494634496-iI8D/",
+  "name": "Alex Bauer",
+  "sub": "VP of Marketing, DemandWorks",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFvuj4cTemDlg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1727310598974?e=2147483647&v=beta&t=d9ODMc0mqMUCmpXnlFGO6orOoC974CyElmlEP_l4lYk",
+  "text": "TGIF!! HubSpot just released a new beta that doubles the power of its AEO tool, going from monitoring three to six AI answer engines. Something fun to turn on heading into the weekend and dig into next week!\n\nPreviously limited to ChatGPT, Gemini, and Perplexity, the new Premium Pack adds:\n→ Google AI Overviews\n→ Google AI Mode\n→ Claude\n\nI'm particularly excited about the addition of Google AI Overviews. It will be interesting to see how this stacks up to what we are seeing now in Google Search Console. \n\nThere's a huge opportunity to better understand how brand visibility, competitive mentions, and cited sources vary across these platforms, even when asking the exact same question.\n\nOne thing to note: enabling the Premium Pack doubles your prompt capacity usage. If your subscription includes 50 prompts, you'll now be able to monitor 25 across all six engines.\n\nIf you're already using HubSpot's AEO tool, you can enable the Premium Pack under Settings → Answer engine settings. \n\n#HubSpot #AEO",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGdwa7KGJUdBg/feedshare-shrink_800/B4EaJms5dwH0Ag-/0/1797019376642?e=2147483647&v=beta&t=Gh-a9_P4-SbvuyiHPiqG7oAtIwFTeqvoJZSpWRX_ntM",
+  "ts": "2026-12-11T20:02:57.111000+00:00",
+  "col": "s",
+  "sum": "HubSpot's AEO tool now tracks AIOs, AI Mode and Claude next to ChatGPT, Gemini and Perplexity in a Premium Pack beta, Alex Bauer reports. The pack doubles prompt use, so a 50-prompt plan covers 25 prompts on all six.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/OpenAI/status/2131479151567843480",
+  "name": "OpenAI",
+  "sub": "OpenAI",
+  "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+  "text": "With Persistent mode, GPT-6.3 Astra can spend more time, even over a day, on one request.\n\nThat extra time allows it to explore more ambitious approaches and improve its work through repeated experimentation.\n\nIn persistent mode, GPT‑6.3 Astra can build a custom renderer for an",
+  "img": "https://pbs.twimg.com/media/HZSI-vMbAAA4njs.png",
+  "likes": 1107,
+  "replies": 26,
+  "ts": "2026-12-11T20:00:05+00:00",
+  "col": "c",
+  "sum": "GPT-6.3 Astra has a new Persistent mode. OpenAI says it can spend more than a day on one request and improve its work through repeated tests.",
+  "themes": [
+   "models",
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/OpenAI/status/2131478545449046096",
+  "name": "OpenAI",
+  "sub": "OpenAI",
+  "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+  "text": "It’s our best coding model ever, and further extends Astra’s lead on cost efficiency.\n\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus’s estimated cost per task.",
+  "img": "https://pbs.twimg.com/media/HZSISe8aAAAMnnM.png",
+  "likes": 2564,
+  "replies": 49,
+  "ts": "2026-12-11T19:57:40+00:00",
+  "col": "c",
+  "sum": "OpenAI calls GPT-6.3 Astra its best coding model. On Terminal-Bench 4.1 it scores higher than Gemini 4 Neon, Opus 5.5 and Fable 5.2, at one-third of Opus's estimated cost per task.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/antonio-atilio-maculus-70b6b9196_i-spent-two-days-reading-the-api-responses-share-7537239394152452097-wNTY/",
+  "name": "Antonio Atilio Maculus",
+  "sub": "Director of AI Content Strategy, Better Collective",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQESuaQ0FjRF-Q/profile-displayphoto-scale_400_400/B4DZ3L6ldeIEAg-/0/1777242636004?e=2147483647&v=beta&t=ImxtDXlS6dGHS-02eyZz_AhkB-IMRKocZ8ZDkPDEv1Q",
+  "text": "I spent two days reading the API responses behind the ChatGPT Business Hub. I wanted to know what the \"mentions\" number on the dashboard counts before I show it to a client. All of this is from one property, a travel brand.\n\n1. A \"mention\" looks like a citation of your website. The report is tied to my verified domain. The brand entity field is empty, at least for me, and the metric definition is named \"nonlocal_reference_source\". So I think it counts the times ChatGPT used my site as a source. If ChatGPT names the brand and links to another site, I doubt it counts. That's my inference from the field names.\n\n2. 26% of my mentions have no topic. The chart says \"Other: 8.7%\". The response has a second bucket, unmatched_mention_count, that the chart leaves out. With it, 295 of 1,154 mentions have no topic. The API doesn't say what those were about.\n\n3. Clicks are less reliable than mentions. Each metric has a status. Mentions are \"complete\" and clicks are \"observed\". The dashboard draws both the same way. I'd guess clicks are undercounted, so compare them with ChatGPT referrals in your analytics.\n\n4. Recent numbers can change. Days are counted by when OpenAI processed the data, and a flag called event_time_complete is false. If you compare two periods, pull both on the same day.\n\n5. An empty topics week is probably a data gap. The help page says topics need enough conversations to pass a privacy threshold. My empty weeks had 1,100+ mentions each. All 5 empty date ranges had a day missing from OpenAI's data, and the 6 ranges with data had none. If your topics come back blank, try a different date range.\n\n6. The API has 90 days and the date picker has 28. I got 56 days back, which is all my history: 10,124 mentions and 1,013 clicks, about a 10% click rate.\n\nHow I'd use the number: to see if it goes up or down over a month. I wouldn't report exact figures, week-to-week changes or topic shares from it. If it does count citations, the way to raise it is to get your pages used as sources.\n\nI only have this one property, so I'd like to see other people's results. If you have Business Hub access, open DevTools on the insights page and check two things: is entity_lookup_id filled, and do your topics add up to your total?",
+  "img": null,
+  "ts": "2026-12-11T19:38:26.702000+00:00",
+  "col": "c",
+  "sum": "Antonio Atilio Maculus read the API behind the ChatGPT Business Hub for one travel brand. A 'mention' looks like a citation of the verified site, 295 of 1,154 mentions have no topic, and he expects clicks to be undercounted.",
+  "themes": [
+   "local",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/danshipper/status/2131467108550905874",
+  "name": "Dan Shipper",
+  "sub": "danshipper",
+  "avatar": "https://pbs.twimg.com/profile_images/1946219091305340928/_Ef-eDlc_bigger.jpg",
+  "text": "BREAKING:\n\nGPT-6.3 Astra is out and it's good. \n\nAlmost everyone at @Every hated 6.2 when it came out, and 6.3 corrects a lot of those issues. It has all of the things we've come to really love from OpenAI's models (concision, speed, and low-cost.)\n\nBut with Anthropic and Google",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2131459717624893440/img/o14v7eHH7oT70uTS.jpg",
+  "likes": 523,
+  "replies": 35,
+  "ts": "2026-12-11T19:12:14+00:00",
+  "col": "c",
+  "sum": "Dan Shipper says GPT-6.3 Astra is good and fixes many of the issues the Every team had with GPT-6.2. He credits it with concision, speed and low cost.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/OpenAI/status/2131466959531442389",
+  "name": "OpenAI",
+  "sub": "OpenAI",
+  "avatar": "https://pbs.twimg.com/profile_images/1885410181409820672/ztsaR0JW_bigger.jpg",
+  "text": "GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs",
+  "img": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+  "likes": 50695,
+  "replies": 2179,
+  "ts": "2026-12-11T19:11:38+00:00",
+  "col": "c",
+  "sum": "OpenAI launched GPT-6.3 Astra and says it sets the frontier across coding, visual design and professional work. It rolls out today with 3x more usage for Plus, Pro and Business users.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131450584930943173",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "My initial reaction when seeing this ChatGPT update was \"this is so gimmicky\". Then I just tested it and literally bought a coffee mug with my design. LOL -> ChatGPT now lets users turn AI-generated images into custom merchandise\n\nHow it works:\n1. Create a new image on Instant by",
+  "img": "https://pbs.twimg.com/media/HZRu9qlXcAATcag.jpg",
+  "likes": 10,
+  "replies": 6,
+  "ts": "2026-12-11T18:06:34+00:00",
+  "col": "c",
+  "sum": "ChatGPT now lets users turn AI-generated images into custom merchandise, Glenn Gabe reports. He first called it gimmicky, then tested it and bought a coffee mug with his own design.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/digitalquokka/status/2131430509087498721",
+  "name": "Andy Chadwick",
+  "sub": "digitalquokka",
+  "avatar": "https://pbs.twimg.com/profile_images/2003229355103903744/7coX1HYJ_bigger.jpg",
+  "text": "Cloudflare is turning on \"Share site and page insights\" by default for all existing sites on 15 January.\n\nMost of the coverage is treating this like an automatic sitemap for AI crawlers, which misses the bigger story.\n\nOne of Google's biggest advantages over AI search engines is",
+  "img": null,
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-11T16:46:48+00:00",
+  "col": "s",
+  "sum": "Cloudflare turns on 'Share site and page insights' by default for all existing sites on Jan. 15, Andy Chadwick notes. He says most coverage reads it as an automatic sitemap for AI crawlers and misses the bigger story.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2131417575494176880",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "I still don't see the AI Search Console data in Google Analytics but GA just posted about it - updated my story at seroundtable.com/google-analyti…",
+  "img": null,
+  "likes": 16,
+  "replies": 6,
+  "ts": "2026-12-11T15:55:24+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz still does not see the Search Console AI data in Google Analytics, even after Google Analytics posted about the launch. He updated his story on it.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/googleanalytics/status/2131415658000695376",
+  "name": "Google Analytics",
+  "sub": "googleanalytics",
+  "avatar": "https://pbs.twimg.com/profile_images/1021848775885651968/cU74ahCn_bigger.jpg",
+  "text": "Building on last week's new updates in Search Console, we're bringing that same organic visibility straight into Google Analytics 🔍\n\nNow when you link Search Console in Google Analytics, you can measure organic impressions, clicks, and click-through rate, from Search AI",
+  "img": "https://pbs.twimg.com/media/HZRPPumXoAEvy24.jpg",
+  "likes": 236,
+  "replies": 13,
+  "ts": "2026-12-11T15:47:47+00:00",
+  "col": "g",
+  "sum": "Google Analytics now shows organic impressions, clicks and CTR from Search AI features when Search Console is linked. Google says it builds on last week's Search Console updates.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/darrenshawwhitespark_this-is-a-brilliant-tip-to-improve-your-ai-share-7537169905150967808-PzFR/",
   "name": "Darren Shaw",
@@ -13,6 +234,22 @@
   "themes": [
    "local",
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/inessa-bokhan-9b058234_seo-geo-share-7537168339492564994-tnGD/",
+  "name": "Inessa Bokhan",
+  "sub": "Head of Partnerships, SEO PowerSuite",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQEuz-HaHiDglQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1626863342396?e=2147483647&v=beta&t=fT7tPnwQaFIj-KipBZ-6TqcNPfrOQJkgocJOwhgsEbI",
+  "text": "If you're planning to bulk-update your blog titles from 2026 to 2027, you might want to reconsider 🧐\n\nGoogle updated its Search Quality Rater Guidelines on December 10, and a few things stood out to me, particularly in the context of SEO and GEO:\n\n→ Fake freshness. Pages with misleading dates should receive Low or Lowest quality ratings. Simply changing the year in a title without substantially updating the content is a risky strategy.\n\n→ Old ≠ low quality. Google explicitly acknowledges that older, unchanged content can still deserve the highest quality ratings. Not every article needs an annual refresh.\n\n→ Excessive self-promotion. Google's guidelines also address exaggerated claims of expertise. Worth keeping in mind if your GEO strategy relies heavily on self-promotional listicles and \"we're the best\" content.\n\n→ Complex search intent. Google now provides dedicated guidance on multi-part queries. As conversational search grows, addressing multiple user requirements within a single page becomes increasingly important.\n\nWhat I'd recommend for your 2027 SEO strategy:\n\n• Prioritize content updates based on relevance, not age.\n• Review automated content and date-refresh workflows.\n• Back up commercial claims with verifiable evidence.\n• Optimize for complete user needs, not just individual keywords.\n\nQuality rater guidelines aren't direct ranking factors, but they're a useful indication of what Google wants its systems to reward.\n\nAnd I'd keep that in mind when experimenting with new GEO tactics, too.\n\n#SEO #GEO",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFCTWOxjVRR-Q/feedshare-shrink_800/B4DaJlmqgwJ8Ak-/0/1797000964438?e=2147483647&v=beta&t=-JwzHFQasrXKoZZiHPgIMUEIP34qsSTXvWwAnZeZaQE",
+  "ts": "2026-12-11T14:56:05.951000+00:00",
+  "col": "g",
+  "sum": "Inessa Bokhan reads Google's Dec. 10 rater guidelines. Pages with misleading dates should get Low or Lowest ratings, but old unchanged pages can still earn the highest ratings. She advises against a bulk change of the year in titles without real updates.",
+  "themes": [
+   "core",
+   "content"
   ]
  },
  {
@@ -69,6 +306,24 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/firstadopter/status/2131383001724387455",
+  "name": "tae kim",
+  "sub": "firstadopter",
+  "avatar": "https://pbs.twimg.com/profile_images/2038758350561607680/NDo0EYpY_bigger.jpg",
+  "text": "Piper: \"Weakening Google Search Sentiment a Key Takeaway: Advertisers flagged structural disruption from AI and lower expected spend on Google Search. 88% of buyers say Google Search growth is structurally at risk from the rise of AI. On average, respondents expect Google to be",
+  "img": null,
+  "likes": 92,
+  "replies": 9,
+  "ts": "2026-12-11T13:38:01+00:00",
+  "col": "s",
+  "sum": "In a Piper Sandler survey, 88% of ad buyers say AI puts Google Search growth at structural risk, Tae Kim reports. Advertisers also flagged lower expected spend on Google Search.",
+  "themes": [
+   "ads",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/glenngabe/status/2131382191875661905",
   "name": "Glenn Gabe",
   "sub": "glenngabe",
@@ -100,6 +355,21 @@
   "themes": [
    "debate",
    "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/liamdunne05_ive-said-it-once-and-ill-say-it-again-ugcPost-7537143043947343872-1By1/",
+  "name": "Liam Dunne",
+  "sub": "Co-founder, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQFeHQc14EX_sg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1650123730377?e=2147483647&v=beta&t=1vWsKNf-3iahRzqgltRzZTq9SubjJ5NpDjFOVVUTZJA",
+  "text": "I've said it once and I'll say it again: relevance CAN beat authority in AI search. \n\nExhibit A: our organic search agency was getting $100K+ inbound leads from LLMs with ZERO keywords in Google's top 10.\n\nQuite embarrassing actually, but it proves my point.\n\nIf you threw our domain into Ahrefs or Semrush at the time, we looked absolutely terrible. We had a DR of around 20 (from memory) and weren't doing any proactive link building\n\n(FWIW, DR isn't a great metric by itself but it can be a useful proxy for assessing a website's link graph)\n\nYet every week on sales calls I’d ask people how they heard about us and they'd say ChatGPT, Claude, etc.\n\nIt was one of my biggest aha moments in AI search.\n\nLet's say you're a CRM startup trying to outrank HubSpot or Salesforce for \"best CRM software\" on Google. It’s an uphill battle. You're fighting incumbents who've spent the last 20 years becoming VERY difficult to displace.\n\nThe good news is that all of the context buyers throw into LLMs (their business model, pain points, tech stack, requirements, etc.) creates a long-tail distribution of queries with far less competition you can own\n\nThis is where startups & challengers have an opportunity to compete on relevancy without spending years building authority.\n\nSo instead of pulling a bunch of high-volume keywords from Ahrefs and burning every penny on them, i'd be asking:\n\nfor which specific buyer questions do we have the strongest answer? is our content structured for LLM retrieval so it's actually going to get discovered?\n\nThere's a LOT of commercial intent up for grabs here that your keyword research tools won't even tell you about\n\nP.S. If you're unsure how to structure your content for LLM retrieval, we developed a framework called CITABLE for exactly this (i'll drop the link in the comments)",
+  "img": null,
+  "ts": "2026-12-11T13:15:35.023000+00:00",
+  "col": "s",
+  "sum": "Liam Dunne says Discovered Labs got $100K+ inbound leads from LLMs while it had zero keywords in Google's top 10 and a DR of about 20. He argues that relevance can beat authority in AI search because buyers add long-tail context to prompts.",
+  "themes": [
+   "debate"
   ]
  },
  {
@@ -982,6 +1252,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/tomekrudzki_copilot-now-makes-you-sign-in-so-whats-share-7536818372722937856-fJdG/",
+  "name": "Tomek Rudzki",
+  "sub": "GEO and AI Search optimization, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQG7wIxd2mHw4A/profile-displayphoto-scale_400_400/B4DZt7IiVqKQAk-/0/1767297395970?e=2147483647&v=beta&t=ypxLQquzd5a5dEGJy4wuNEjW9UcpQdBm4oEIAQwch3o",
+  "text": "Copilot now makes you sign in.\nSo what's the best way to track it?\nA signed-in account gives personalized answers, based on one person's history, not what your market sees. That's a problem if you want to know how brands show up.\n\nI tried Bing AI Mode instead. No login, and its URL even says \"copilotsearch\". \nI tested it on 100+ projects. Its top brands and top sources differ from Copilot's less than Copilot differed from itself after its own update on November 5.\n\nMy take: Bing AI Mode a good stand-in for Copilot. If the two differ at all, it's within normal week-to-week variation.\n\nP.S. If your numbers moved around November 5, look at Copilot's update first.\nFull report in the comments!",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHYyK12tQyj2A/feedshare-image-high-res/B56aJgoXzhIMAU-/0/1796917525996?e=2147483647&v=beta&t=iO3EtP-RgkFAcXQZqYyWufJFaGWtTxQkLRmZWWDvhPg",
+  "ts": "2026-12-10T15:45:27.371000+00:00",
+  "col": "t",
+  "sum": "Copilot now makes users sign in, which gives personalized answers, Tomek Rudzki notes. On 100+ projects, Bing AI Mode differed from Copilot less than Copilot differed from itself after its Nov. 5 update, so he finds it a good stand-in.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/darrenshawwhitespark_if-all-publicity-is-good-publicity-then-share-7536816712395010050-p2l_/",
   "name": "Darren Shaw",
   "sub": "Founder, Whitespark",
@@ -1488,6 +1773,21 @@
   "sum": "Simone Parodi turned Google's Search Central Live Zurich slides into an ecommerce recap. Google said AI Mode does not read JSON-LD at query time, Merchant Center has 6 conversational attributes for AI shopping, and the Shopping Graph holds 50B+ listings.",
   "themes": [
    "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/resoneo_chatgpt-is-building-its-own-review-platform-share-7536713690004463619-0B64/",
+  "name": "Olivier de Segonzac",
+  "sub": "Founder, RESONEO",
+  "avatar": null,
+  "text": "ChatGPT is building its own review platform for restaurants and local businesses\n\nWe've uncovered internal prototypes in ChatGPT's code revealing how OpenAI plans to collect ratings and reviews directly from its users\n\nAnd ChatGPT interviews users and writes their reviews for them\n\nHere's how it works:\n▪️ A place's panel gets a new \"ChatGPT reviews\" section: \"Been here? Leave a rating or share what stood out\"\n▪️ Clicking \"Write a review\" starts a conversation: \"I'd like to write a restaurant review for this location\" ChatGPT interviews the user and drafts the review. The user can edit it, give a rating from 1 to 5 stars and write up to 4,000 characters\n▪️ Reviews can be public or private: \"Other signed-in ChatGPT users can see your name, rating, and review\" or \"Only you can see your review\"\n▪️ Users don't even need to write a review. Anonymous star ratings count toward the business's overall rating\n▪️ Users can choose to publish the conversation behind their review: \"Share the questions and answers used to write this review. Other messages stay private\"\n▪️ Published reviews indicate how they were written: \"Summarized by ChatGPT\" or \"AI-assisted summary · Edited by the reviewer\"\n\nEvery screen is currently labelled \"Prototype · Internal only\".\n\nA second prototype shows a restaurant reviews block combining third-party reviews with native ChatGPT reviews identified by the OpenAI logo, an AI-generated summary naming its sources, and a list of dishes.\n\nBy turning everyday conversations into customer reviews, OpenAI could build a proprietary review database at scale, just as Google did with Maps.\n\nGoogle is taking the same road. Since September, US users can update a place or add a tip by chatting with Ask Maps, and the AI posts it for them. In Google Maps' code, Ask Maps now gets a \"Post a review\" entry... | 16 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEoNrw2nw5eBA/feedshare-image-high-res/B4EaJfJKO6I0AU-/0/1796892566845?e=2147483647&v=beta&t=loRAcui69RqNzh5piasUtYkE5Qa2DJlB9SpqhHGco6w",
+  "ts": "2026-12-10T08:49:29.066000+00:00",
+  "col": "c",
+  "sum": "Olivier de Segonzac finds prototypes in ChatGPT's code for its own reviews of restaurants and local businesses. ChatGPT interviews the user and drafts the review, and anonymous star ratings count toward the business's overall rating.",
+  "themes": [
+   "local"
   ]
  },
  {
