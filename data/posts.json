@@ -1,5 +1,433 @@
 [
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_this-is-a-brilliant-tip-to-improve-your-ai-share-7537169905150967808-PzFR/",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "This is a brilliant tip to improve your AI visibility. Cyrus Shepard shared this Google search parameter that only shows you forum results: &udm=18\n\n1. Google a prompt you want your business to show up for, like “recommend a good dentist in Atlanta”.\n2. Go to the end of the URL and add this: &udm=18\n3. Hit enter.\n\nNow Google is only showing you forums, which are the exact places where your business should be mentioned, because AI references forums all the time when it’s putting together an answer.\n\nBut it turns out you don’t even need the parameter. Just click the “Forums” tab in the menu at the top of the search results, and you’ll get the exact same list.\n\nSo, the strategy is:\n\n- Make a list of the 10 to 20 prompts you want your business to be visible for in AI search.\n- Run each of those queries in Google using the URL parameter above (or just click the Forums tab).\n- Take a note of all the forums and threads that show up. Those are the places that your business needs to be present on.\n- Look for opportunities to participate in these discussions and earn genuine mentions of your business.\n\nIf your competitors are being recommended in these discussions and you're not, you've just uncovered some great opportunities to improve your AI visibility.",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQG8VTpGBrg9wg/feedshare-image-high-res/B56aJloFb_IYAY-/0/1797001336844?e=2147483647&v=beta&t=9o9UG1dKYnK0ND0FSFpF9ERN69tiCMLTj2cIS8fgm1k",
+  "ts": "2026-12-11T15:02:19.233000+00:00",
+  "col": "s",
+  "sum": "Darren Shaw shares Cyrus Shepard's &udm=18 tip and adds that the Forums tab in Google gives the same list of forum results for a prompt. He says AI often uses forums when it builds an answer, so these are the places a business wants mentions.",
+  "themes": [
+   "local",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131394298310529392",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Focus on news SEO? You'll love this 'Dive Deeper' with link to news publishers based on the Fury fight tonight.",
+  "img": "https://pbs.twimg.com/media/HZQ7uUPXwAAAE8O.jpg",
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-11T14:22:54+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe spots a 'Dive Deeper' unit with links to news publishers on searches about the Fury fight. He flags it for news SEOs.",
+  "themes": [
+   "aimode",
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/iPullRank/status/2131392934033694758",
+  "name": "iPullRank Digital Marketing Agency",
+  "sub": "iPullRank",
+  "avatar": "https://pbs.twimg.com/profile_images/1131186632328134656/eoDXBqmV_bigger.png",
+  "text": "Is your web team blocking AI bots? Mike King says that's now a business decision. Block the bots that look up pages in real time and your brand drops out of AI answers.\n\nFull webinar and slides: ipullrank.com/resources/webi…",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2131392890957971456/img/kmZdyN0X7bSQ-JRR.jpg",
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-11T14:17:29+00:00",
+  "col": "s",
+  "sum": "Mike King says that blocking AI bots is now a business decision. He says a brand drops out of AI answers when it blocks the bots that look up pages in real time (iPullRank webinar).",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RussLobo/status/2131392169613426870",
+  "name": "Russell Lobo",
+  "sub": "RussLobo",
+  "avatar": "https://pbs.twimg.com/profile_images/2005558533732061184/A-ANbMyg_bigger.jpg",
+  "text": "Google just opened AI Overviews and AI Mode data in the Search Console API.\n\nMy good friend Robert Niechciał's Search Console MCP server already supports it. You can use it for free with Claude Code, Codex, Cursor or any other agent that speaks MCP.\n\nLink in the comments.",
+  "img": null,
+  "likes": 0,
+  "replies": 2,
+  "ts": "2026-12-11T14:14:27+00:00",
+  "col": "g",
+  "sum": "Russell Lobo says Robert Niechciał's free Search Console MCP server already supports the new AIO and AI Mode data in the API. It works with Claude Code, Codex, Cursor and other MCP agents.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131382191875661905",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Not really seeing much difference based on the GSC change announced the other day with 'branded queries'. Google said you could see a decrease in clicks/impressions when filtering for branded queries based on a new classifier being used, but most properties show no change... See",
+  "img": "https://pbs.twimg.com/media/HZQwxltXwAAHXGf.jpg",
+  "likes": 2,
+  "replies": 3,
+  "ts": "2026-12-11T13:34:48+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe sees no real change in most properties after the new branded query classifier in GSC. Google had said that clicks and impressions under a branded query filter could fall.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/jmoserr/status/2131379977304039706",
+  "name": "Jeremy Moser",
+  "sub": "jmoserr",
+  "avatar": "https://pbs.twimg.com/profile_images/2097659595221004288/EZozSJ4E_bigger.jpg",
+  "text": "We haven't chunked any content or chased mention-building tactics, yet 50% of our leads in come from GEO.\n\n@buzzstream and @vincethenero me on their podcast to break it down. Here's the TLDR:\n\n1. uSERP hasn’t chunked content or chased mention-building tactics, yet about 50% of",
+  "img": "https://pbs.twimg.com/media/HZQuyt7WoAARQ9V.jpg",
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-11T13:26:00+00:00",
+  "col": "s",
+  "sum": "Jeremy Moser says about 50% of uSERP's leads now come from GEO. He says uSERP did not chunk content or chase mention-building tactics to get there.",
+  "themes": [
+   "debate",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131377210447544656",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Home Slice Pizza in Austin has a 4.7 on Google from 11,177 reviews. In ChatGPT, it shows a 4.4. That rating is credited to Yelp.\n\nBusinesses can now claim a profile in ChatGPT through OpenAI's Business Hub.\n\nRead the full review from @lorenbaker: hubs.li/Q04Hzlqh0",
+  "img": "https://pbs.twimg.com/media/HZQsRtgWkAARolt.jpg",
+  "likes": 1,
+  "replies": 6,
+  "ts": "2026-12-11T13:15:00+00:00",
+  "col": "c",
+  "sum": "Loren Baker finds that Home Slice Pizza in Austin has 4.7 stars from 11,177 Google reviews, but ChatGPT shows 4.4 and credits that rating to Yelp. Businesses can now claim a ChatGPT profile through OpenAI's Business Hub (SEJ).",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131374844373528703",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "I believe this is just the tools catching up to the December spam update volatility. Again, the tools need more time to catch up based on the poisoning situation. It's not unusual (now) to see the volatility charts spike a few days AFTER the actual volatility. I'm saying this",
+  "img": null,
+  "likes": 4,
+  "replies": 2,
+  "ts": "2026-12-11T13:05:36+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe thinks the new spike in ranking volatility tools shows the December spam update, not the core update. He says the tools now often show volatility a few days after it happens.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_googlesearch-aisearch-seo-ugcPost-7537140211630206976-pRLF/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Google can grow while your traffic shrinks. 10 years ago, that would have made no sense. Google got bigger, you got more visitors. Simple. That's not how it works anymore. When an AI summary shows up, people click regular links about half as often. If your traffic is down while your rankings hold steady, this is why.\n\n#GoogleSearch #AISearch #SEO #ContentMarketing | 15 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-11T13:04:19.746000+00:00",
+  "col": "s",
+  "sum": "Neil Patel notes that people click regular links about half as often when an AI summary shows. He says this explains traffic that falls while rankings hold.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/willleatherman_a-little-friday-rant-about-ranking-reports-share-7537139183816155138-6VL0/",
+  "name": "Will Leatherman",
+  "sub": "AEO, AI SEO and GTM",
+  "avatar": null,
+  "text": "A little Friday rant about ranking reports.\n\nSerpCite ran 100 B2B SaaS buying prompts through ChatGPT on November 26. Google's top 3 results for those prompts held 300 URLs.\n\nChatGPT cited 1 of them.\n\nGoogle's AI Overviews cited 114 of the same 300.\n\nSo your ranking report still predicts AI Overviews. It says almost nothing about ChatGPT.\n\nSomeone will use this to tell you SEO is dead, usually while selling you a visibility tool.\n\nKeep the pages that rank. They still feed Google's own answers.\n\nThe useful part is where ChatGPT's citations went instead.\n\n61.5% went to vendor product, docs and pricing pages. Those are pages you already own.\n\nSo read your pricing page and your docs the way a buyer building a shortlist would.\n\nFix every page that doesn't answer the question that buyer just asked.",
+  "img": null,
+  "ts": "2026-12-11T13:00:14.696000+00:00",
+  "col": "s",
+  "sum": "SerpCite ran 100 B2B SaaS buying prompts through ChatGPT on Nov. 26, Will Leatherman reports. Of the 300 URLs in Google's top 3, ChatGPT cited 1 and AIOs cited 114, and 61.5% of ChatGPT's citations went to vendor product, docs and pricing pages.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-ai-overviews-external-links-drops-share-7537136910998188033-oajW/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "In September, we reported that Google AI Overviews were showing far more external links in AI-generated responses in Google Search. Well, that seemed to be short-lived because I asked the folks at Peec AI to rerun the data, and it fell back down to the previous rate. via David Konitzny",
+  "img": null,
+  "ts": "2026-12-11T12:51:12.814000+00:00",
+  "col": "g",
+  "sum": "Peec AI reran its data for Barry Schwartz, and the external links in AIOs fell back to their earlier rate after the rise reported in September. The data comes via David Konitzny.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2131368739903828177",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google AI Mode \"Where to learn more\" carousel cards/websites - via @glenngabe\n\nseroundtable.com/google-ai-mode…",
+  "img": null,
+  "likes": 4,
+  "replies": 1,
+  "ts": "2026-12-11T12:41:21+00:00",
+  "col": "g",
+  "sum": "Google AI Mode shows a 'Where to learn more' carousel with cards for websites, Barry Schwartz reports via Glenn Gabe.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2131366241717658010",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "OpenAI opens the ChatGPT Business Hub to more and adds more verification methods - hat tip @EthanLazuk\n\nseroundtable.com/chatgpt-busine…",
+  "img": null,
+  "likes": 3,
+  "replies": 0,
+  "ts": "2026-12-11T12:31:25+00:00",
+  "col": "c",
+  "sum": "OpenAI opened the ChatGPT Business Hub to more businesses and added more ways to verify them, Barry Schwartz reports with a hat tip to Ethan Lazuk.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/feed/update/urn:li:share:7537119409585246208/",
+  "name": "David Konitzny",
+  "sub": "GEO Researcher, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFo48OP-Aa6_g/profile-displayphoto-scale_400_400/B4EZ9wE1jkH8Ak-/0/1784291745465?e=2147483647&v=beta&t=HEN65RKo23s63cE66-RBmfI_gaR7W9DscwJMN25YzmE",
+  "text": "𝗔𝗜 𝗿𝗲𝗰𝗼𝗺𝗺𝗲𝗻𝗱𝘀 𝘆𝗼𝘂𝗿 𝗽𝗿𝗼𝗱𝘂𝗰𝘁. 𝗚𝗲𝘁𝘀 𝘆𝗼𝘂𝗿 𝗽𝗿𝗶𝗰𝗲 𝘄𝗿𝗼𝗻𝗴. 𝗬𝗼𝘂 𝗰𝗲𝗹𝗲𝗯𝗿𝗮𝘁𝗲 𝘁𝗵𝗲 𝗺𝗲𝗻𝘁𝗶𝗼𝗻. 🚩\n\nYour AI visibility dashboard counts it as a win. Meanwhile, your potential customer might have already ruled you out based on a price you never published, and they may never visit your website.\n\nI analyzed ~50,000 AI-generated claims across 2,000+ brands using Peec's fact-checking data. Each claim is checked against the facts a company states about itself. If the two conflict, it counts as a contradiction.\n\n📊 𝗣𝗿𝗶𝗰𝗶𝗻𝗴 𝗶𝘀 𝘄𝗵𝗲𝗿𝗲 𝗔𝗜 𝗰𝗼𝗻𝘁𝗿𝗮𝗱𝗶𝗰𝘁𝘀 𝗯𝗿𝗮𝗻𝗱𝘀 𝗺𝗼𝘀𝘁\n→ 38.5% of all contradictions are about pricing. \n→ 6.06% of pricing claims contradict company-stated facts. \n→ That's 4.5x the contradiction rate of product features.\n\n🌐 𝗡𝗼 𝗔𝗜 𝗽𝗹𝗮𝘁𝗳𝗼𝗿𝗺 𝗶𝘀 𝗶𝗺𝗺𝘂𝗻𝗲\nOn every major platform, pricing claims are contradicted 2.4 to 3.1x more often than other claims. Pricing contradiction rates:\n→ ChatGPT: 4.28% \n→ Gemini: 5.44% \n→ Perplexity: 6.17% \n→ Google AI Mode: 6.83% \n→ Claude Sonnet 5: 7.21% \n→ Google AI Overviews: 7.58%\n\n🎯 𝗥𝗶𝗴𝗵𝘁 𝗽𝗿𝗶𝗰𝗲. 𝗪𝗿𝗼𝗻𝗴 𝗰𝗼𝗻𝘁𝗲𝘅𝘁.\nIn 16.4% of pricing contradictions, the number matches the company's own, but AI attaches it to the wrong plan, billing interval, or condition. Your pricing page can be perfectly up to date, and AI can still misrepresent your offer.\n\n💸 𝗡𝗼𝘁 𝗲𝘃𝗲𝗿𝘆 𝗽𝗿𝗶𝗰𝗶𝗻𝗴 𝗲𝗿𝗿𝗼𝗿 𝗵𝗮𝘀 𝗮 𝗽𝗿𝗶𝗰𝗲 𝘁𝗮𝗴\n33.6% of pricing contradictions contain no amount at all. They're about what's free, what's included, and whether additional fees apply. And when the amount differs, it goes both ways:\n→ 21.9% of pricing contradictions: lower than the company's price. \n→ 19.3%: higher.\n\n👉What's the value of being visible if the information your buyers see is wrong?\n\nRead the full research here:\nhttps://lnkd.in/emskvbTQ | 13 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEpUz8-VUCq1Q/feedshare-shrink_800/B4EaJk6KY9H0Ag-/0/1796989298724?e=2147483647&v=beta&t=99lwVxQSGx9KvfTbCWv4jc577IdqYPx7zd-6jta-_vk",
+  "ts": "2026-12-11T11:41:40.152000+00:00",
+  "col": "s",
+  "sum": "David Konitzny checked about 50,000 AI claims about 2,000+ brands with Peec's fact-check data. Pricing makes up 38.5% of all contradictions, and 6.06% of pricing claims conflict with what the company states, 4.5x the rate for product features.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/gpelogia_last-week-i-came-across-this-in-line-banner-share-7537098365981982722-Oq6o/",
+  "name": "Gus Pelogia",
+  "sub": "SEO and Product, Indeed",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHRq0WlBisR5Q/profile-displayphoto-scale_400_400/B4DaGhQpIzKMAg-/0/1793706859342?e=2147483647&v=beta&t=KCcm8m51KECacaOAFc3GkkUnFeoeIZr_6Wd_b8w34pc",
+  "text": "Last week I came across this in line banner on Google Search. It was between the search box and search results - first time I get such notification on search. Has anyone else seen it?\n\nPure speculation, but comes with links to a new page about \"Manage Search Services Personalization\". Perhaps Olivier de Segonzac knows more about it given how much RESONEO is looking into Google's code?\n\nI think these are the first steps of personalization coming to Google Search next year.\n\nThese settings don't seem to be live for me yet. EU countries aren't listed under the \"Personal Intelligence in Search\", that's probably why. I'll leave links to some of the help center articles below.",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQF83sLvjYioSQ/feedshare-shrink_800/B4DaJknBkHJ8Ag-/0/1796984282107?e=2147483647&v=beta&t=c188xqUkTKn1fIVZt1qJa0AGleYCaiiraa2LqrXxWYU",
+  "ts": "2026-12-11T10:18:02.966000+00:00",
+  "col": "g",
+  "sum": "Gus Pelogia saw a new inline banner on Google Search with links to a page about 'Manage Search Services Personalization'. He thinks it is a first step toward personalization in Google Search next year.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/timsoulo/status/2131309521524216049",
+  "name": "Tim Soulo 🇺🇦",
+  "sub": "timsoulo",
+  "avatar": "https://pbs.twimg.com/profile_images/1757758819134836736/LJevsZAx_bigger.jpg",
+  "text": "Please recommend a legit AEO agency.  👀 \n\nWe need help with some of @Ahrefs' own projects, plus (a tiny number) of my consulting clients might use some AEO help too.\n\nWhat I'm looking for:\n\n- Expertise in setting up AI visibility tracking that actually makes sense.\n- Expertise",
+  "img": null,
+  "likes": 81,
+  "replies": 89,
+  "ts": "2026-12-11T08:46:02+00:00",
+  "col": "s",
+  "sum": "Tim Soulo asks for a legit AEO agency to help with some of Ahrefs' own projects. He wants experience in AI visibility tracking that makes sense and in outreach and digital PR.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131299323136573660",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API. via @MattGSouthern: hubs.ly/Q04HGvQn0\n\n#Google #searchconsole #SEO",
+  "img": "https://pbs.twimg.com/media/HZPlcLFWEAAyWoP.jpg",
+  "likes": 3,
+  "replies": 2,
+  "ts": "2026-12-11T08:05:30+00:00",
+  "col": "g",
+  "sum": "Google now puts AIO and AI Mode clicks in a GA4 report and in the Search Console API, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Pre-Core Update Search Volatility Hits Hard",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-11T07:55:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz reports heavy ranking volatility on Dec. 11. The December spam update ended on Dec. 9, and the preannounced December core update has not started.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7537062036275654657-ojLF/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Microsoft Ads can now build an audience from a plain-language description.\n\nCopilot audience generation is live for everyone in Australia, Canada, India, Ireland, New Zealand, Scotland and the UK. In the US, pilot sign-ups are open until January.\n\nWhat changed since the beta:\nAdd a landing page URL and Copilot suggests a starting prompt you can edit before you click Generate\nResults for the Copilot audience show up in the Audiences tab\nAPI users can access existing Copilot audiences in the Audience library\n\nYou can edit the generated targeting or switch to manual targeting at any time.\n\nWatch out: it only works with Audience ads for now. It is also not available for gambling, adult content, health & wellness and pharmaceuticals.\n\nVia PPC News Feed.\n\n#news",
+  "img": null,
+  "ts": "2026-12-11T07:53:41.289000+00:00",
+  "col": "t",
+  "sum": "Microsoft Ads Copilot audience generation, which builds an audience from a plain-language description, is now live in Australia, Canada, India, Ireland, New Zealand, Scotland and the UK, Adriaan Dekker reports. US pilot sign-ups are open until January, and it works only with Audience ads for now.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/alexey-trudov_remember-grokipedia-6-million-ai-generated-share-7537047957523718144-C-Xi/",
+  "name": "Aleksei Trudov",
+  "sub": "Growth strategist and researcher",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQFZV-g90aGG3w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1660544842056?e=2147483647&v=beta&t=t_pn8_vUdcJvC88uO777wZ-dt74ax14dB87QjuJyrqk",
+  "text": "Remember Grokipedia? 6 million AI-generated articles, a nice example of AI content at enormous scale. Its Google visibility history in a nutshell:\n\nThe first months: quick growth. Then a peak in Feb 2026 and an equally fast decline. Very typical. Pages get a freshness boost, then the algorithm weighs all the factors and decides it doesn't like them.\n\nBut the second burst in summer is surprising. It started with the May Core Update, continued after the June Spam Update... and began falling long before the next spam update.\n\nI briefly checked Webarchive. No apparent technical reason.\n\nWhat do you think is going on? \n\nTim Soulo, could the huge number of keywords mean Ahrefs visibility data lags by a month or so, and it was actually the June 2026 Spam Update that ended the second rise? | 21 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFxu_cdAZT31g/feedshare-shrink_800/B4DaJj5LZHGQAg-/0/1796972263262?e=2147483647&v=beta&t=aNvVyXtg7__HFb0vI6nBOTvWQiWgdxy_Kpto0LZtOvg",
+  "ts": "2026-12-11T06:57:44.653000+00:00",
+  "col": "s",
+  "sum": "Aleksei Trudov tracks Grokipedia's 6 million AI-generated articles in Google. Visibility grew fast, peaked in February 2026 and fell, then rose again after the May core update and fell before the next spam update.",
+  "themes": [
+   "content",
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131276713862529509",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base. via @MattGSouthern: hubs.li/Q04HGqhl0\n\n#seonews #SEO",
+  "img": "https://pbs.twimg.com/media/HZPQ4GsWwAA8qe_.jpg",
+  "likes": 2,
+  "replies": 3,
+  "ts": "2026-12-11T06:35:40+00:00",
+  "col": "s",
+  "sum": "AI referrals to Chewy rose 790% from a small base, and Chewy's SEO traffic still grew, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2131255351060152447",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google’s Rater Guidelines Add Guidance On Old Pages & Fake Dates. via @MattGSouthern: hubs.li/Q04HGpQT0\n\n#seonews  #Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZO9cqUWMAAOksy.jpg",
+  "likes": 14,
+  "replies": 2,
+  "ts": "2026-12-11T05:10:47+00:00",
+  "col": "g",
+  "sum": "Google's updated rater guidelines add guidance on old pages and fake dates, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lawrencehitches/status/2131204726402535631",
+  "name": "Lawrence Hitches",
+  "sub": "lawrencehitches",
+  "avatar": "https://pbs.twimg.com/profile_images/1176431183229403136/QBqbiIHu_bigger.jpg",
+  "text": "Google updated its Search Quality Rater Guidelines for the first time in over a year\n\nNew guidance lines up with how people search in ChatGPT and AI Mode\n\n1. Fake dates\n\n\"Pages with fake dates that trick readers into thinking old content is new\" should be rated Low or Lowest\n\n2.",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-11T01:49:37+00:00",
+  "col": "g",
+  "sum": "Lawrence Hitches says the rater guideline update lines up with how people search in ChatGPT and AI Mode. Raters must now rate pages with fake dates that make old content look new as Low or Lowest.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sengineland/status/2131177266931515806",
+  "name": "Search Engine Land",
+  "sub": "sengineland",
+  "avatar": "https://pbs.twimg.com/profile_images/2003163817765638144/55xmWaAT_bigger.png",
+  "text": "Local SEO now plays out in Google Maps, AI Overviews and Ask Maps at the same time.\n\nMiriam Ellis rounds up the tactics that move both organic and AI visibility ⬇️\nsearchengineland.com/guide/local-se…",
+  "img": "https://pbs.twimg.com/media/HZN2biIXoAA64rN.jpg",
+  "likes": 8,
+  "replies": 6,
+  "ts": "2026-12-11T00:00:30+00:00",
+  "col": "s",
+  "sum": "Miriam Ellis rounds up local SEO tactics for Google Maps, AIOs and Ask Maps in a Search Engine Land guide. Her list covers tactics that help both organic and AI visibility.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2131175941648912793",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "ChatGPT Ads news: Share links to your Business Agents, an updated layout for ads with a Business Agents, a way to use Ads Manager plugin to setup your product feeds\n\nseroundtable.com/chatgpt-ads-up…",
+  "img": null,
+  "likes": 9,
+  "replies": 9,
+  "ts": "2026-12-10T23:55:14+00:00",
+  "col": "c",
+  "sum": "ChatGPT ads now let advertisers share links to their Business Agents, show a new ad layout with a Business Agent, and set up product feeds through the Ads Manager plugin, Barry Schwartz reports.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-lever-seo_dont-write-bing-off-another-one-of-my-share-7536932544148074496-LSX7/",
+  "name": "Chris Lever",
+  "sub": "Technical Marketer, TechSEO North",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFWI94rJxsA2w/profile-displayphoto-scale_400_400/B4EZgdpO1IGoAk-/0/1752844005255?e=2147483647&v=beta&t=43kppPHLOw3mHr2WMoOFdrHatbGNgcQJBWbZ54DYHeY",
+  "text": "Don't write Bing off.\n\nAnother one of my 2026 SEO experiments, this time generating over 35k clicks and 3 million impressions in Bing.\n\nBoth Bing and ChatGPT seem to love this website. Google, on the other hand, hasn't been quite so receptive. The site sits within an area of search where Google has its own Maps functionality, which I suspect has limited its organic visibility.\n\nIt's been interesting to see just how differently the search engines have responded to the same website.\n\nA good reminder that Google isn't the only source of organic traffic worth paying attention to. | 22 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQENSGjEYcv8mQ/feedshare-shrink_800/B4EaJiQNedK8Ag-/0/1796944746687?e=2147483647&v=beta&t=8JDS7otWv6WQC162EWFgGNtjTsMwgRviiqCoxvVan5k",
+  "ts": "2026-12-10T23:19:07.960000+00:00",
+  "col": "s",
+  "sum": "Chris Lever's 2026 test site got more than 35K clicks and 3M impressions in Bing, and Bing and ChatGPT both favor it. Google gives it little visibility, which he thinks is due to Google's own Maps features in that search area.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/neilpatel/status/2131162077398008216",
   "name": "Neil Patel",
@@ -256,6 +684,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/kevinindig_i-cannot-help-but-eye-twitch-when-i-read-share-7536866891017990146-avhL/",
+  "name": "Kevin Indig",
+  "sub": "Growth Advisor",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQH0W3jJfrJmjg/profile-displayphoto-shrink_400_400/B4EZOTOTj8HkAk-/0/1733341823286?e=2147483647&v=beta&t=IDdleMo-nAqe1J2FVY2Xa5NdoiL7zfPvugowmlLIj1M",
+  "text": "I cannot help but eye twitch when I read “AI running marketing on its own”... It  was also the idea experts most often called overhyped in Uberall’s 2027 research.\n\nProducing more work creates more work to evaluate. Someone still has to catch unsupported claims, decide which recommendations make commercial sense, and take responsibility for what gets published. Attention is finite.\n\nThat's why I suggest my clients to look for 2 signals when hiring:\n1/ How candidates use AI. A polished deliverable tells me less than an explanation of what they changed and why. Do they send slop bombs or can they use AI with high signal, low noise?\n2/ Can they demonstrate judgment or do they regurgitate what AI says? You can usually tell when someone doesn’t really understand what they’re talking about, and to me that’s the safest way to mediocrity.\n\nUberall’s new report on the great marketing reset is the result of 230 (human) marketing experts and covers these changes alongside AI discovery and measurement. Oh, I contributed, too.\n\n-> Link in the comments. | 32 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQF8q8pHAmLt_w/feedshare-image-high-res/B4EaJhUf7NHEAU-/0/1796929093553?e=2147483647&v=beta&t=1PU8rjxmNo01FSr-gvN8vYL-8d_Okdt3SJWwkKRautQ",
+  "ts": "2026-12-10T18:58:15.034000+00:00",
+  "col": "s",
+  "sum": "Kevin Indig notes that experts in Uberall's 2027 research most often called 'AI running marketing on its own' overhyped. He says more AI output means more work to check, and someone still has to own what gets published.",
+  "themes": [
+   "debate",
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/brooke-weller-aeo-optimization_breaking-linkedins-robotstxt-reveals-how-share-7536863055603777536-Uqai/",
   "name": "Brooke Weller",
   "sub": "AI Search Expert, LinkedIn",
@@ -267,6 +711,23 @@
   "sum": "Brooke Weller analyzed LinkedIn's robots.txt for Search Engine Land. LinkedIn blocks PerplexityBot and GPTBot sitewide and limits some paths for Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User and Claude-SearchBot.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/copperchunk/status/2131093974249001146",
+  "name": "Ben Luong",
+  "sub": "copperchunk",
+  "avatar": "https://pbs.twimg.com/profile_images/1631690455854338052/BxfC0vHr_bigger.jpg",
+  "text": "Check out my latest article: Stop Saying the Search Quality Rater Guidelines Aren&#39;t for SEO linkedin.com/pulse/stop-say… via @LinkedIn",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-10T18:29:31+00:00",
+  "col": "g",
+  "sum": "Ben Luong argues in a LinkedIn article that SEOs should stop saying the Search Quality Rater Guidelines are not for SEO.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -583,6 +1044,23 @@
   ]
  },
  {
+  "kind": "x",
+  "url": "https://x.com/AkramFawzi/status/2131042239593816345",
+  "name": "Akram Fawzi",
+  "sub": "AkramFawzi",
+  "avatar": "https://pbs.twimg.com/profile_images/2011897340240564224/uZYjaFqV_bigger.jpg",
+  "text": "Spent a day chasing a core update that had not started. The status page showed a preannouncement, and its start field prints when the notice was created, not when a rollout began.\n\nThree trackers repeated it. Read the notice, not the label.\n\n#SEO #GoogleUpdates #AISearch",
+  "img": "https://pbs.twimg.com/media/HZL7RUOWgAAH1kp.png",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-10T15:03:57+00:00",
+  "col": "g",
+  "sum": "Akram Fawzi notes that the start field on Google's Search Status Dashboard shows when a notice was created, not when a rollout began. He saw three trackers report the December core update as started when it had not.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7536807026467950592-2Ahh/",
   "name": "Adriaan Dekker",
@@ -595,6 +1073,36 @@
   "sum": "Google tests discovery ads in Search for people who research products with AI before they know what to buy, Adriaan Dekker reports. Nick Fox mentioned the pilot at Fortune Brainstorm AI, and there are no details yet on rollout or access.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schwartze_too-many-companies-bought-into-the-decline-share-7536806361733496832-3U4N/",
+  "name": "Eli Schwartz",
+  "sub": "Author of Product-Led SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQETrv47KB328w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516270641283?e=2147483647&v=beta&t=vzX1o8GuZBaqCE8VEu7lgWw_jAV6T2cO2mxZylobYbY",
+  "text": "Too many companies bought into the decline of SEO hype and did the things Google always said were a bad idea. \n\nMany of them are finding out that their AEO channels may have nice dashboards showing thousands of percent growth in LLM visibility, but no attributable revenue. \n\nMeanwhile, their SEO traffic  fell off a cliff because of a self-inflicted wound. \n\nSEO agencies and consultants will be in high demand to clean up this mess. \n\nIf your graph looks like the one below, you are not alone, and help is available. | 13 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGVReYJXo27zQ/feedshare-shrink_800/B4EaJgdclVG8Ag-/0/1796914662328?e=2147483647&v=beta&t=lj1EMpvQGpOsUkMw6jVD5GT56liHv1PAOCKmaAgsuZM",
+  "ts": "2026-12-10T14:57:43.728000+00:00",
+  "col": "s",
+  "sum": "Eli Schwartz says many companies that bought into the 'SEO is dying' hype now see AEO dashboards with big LLM visibility growth but no attributable revenue. He says their SEO traffic fell after tactics Google always warned against.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rickvanhaasteren_yesterday-google-started-sharing-ai-overviews-share-7536805504401211392-ZfSU/",
+  "name": "Rick van Haasteren",
+  "sub": "Owner, SiteGuru",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQH08SOL2L8T5Q/profile-displayphoto-scale_400_400/B4EZoqwtzHIIAg-/0/1761654005690?e=2147483647&v=beta&t=fTmPB2krsz0GspchbqitJi5a1vw8fpG-gsSY1L_1KQc",
+  "text": "Yesterday, Google started sharing AI Overviews data in the Search Console API.\n \n 🚀 Less than 24 hours later, it's live in SiteGuru. AI clicks and impressions back to May, the share of your Google clicks that comes from AI, and the pages Google's AI shows most.\n \nNo dev team, just me, as a solo founder. With a lot of help from Claude Code.\n \nI couldn't have built this in a day without Claude Code. \n\nBut Claude Code couldn't have built it without me either. \n 💻 Claude wrote the code. \n 👨 I made the calls: which data to store, how to backfill six months for thousands of sites without flooding the queue, and which design was good enough to ship. \n\nI checked every step, and sent plenty of them back.\n \nThat's what building with AI looks like for me. Faster than ever, but not on auto-pilot. Always a human in the loop. | 33 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-10T14:54:19.324000+00:00",
+  "col": "g",
+  "sum": "SiteGuru added the GSC API's AI data less than a day after Google opened it, Rick van Haasteren says. It shows AI clicks and impressions back to May, the share of Google clicks that comes from AI and the pages Google's AI shows most.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -718,6 +1226,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/r_onoprienko/status/2131016052582858818",
+  "name": "Ruslan Onoprienko",
+  "sub": "r_onoprienko",
+  "avatar": "https://pbs.twimg.com/profile_images/2050266485403074560/Gyo-dNrF_bigger.jpg",
+  "text": "Google Search Console now shows clicks and CTR from AI Overviews and AI Mode.\n\nI checked my projects. On Deely Notes, CTR from AI is 1.7% vs 0.7% across web search.\n\nStill, regular search drives more traffic overall.\n\n#BuildInPublic #SEO #AI",
+  "img": null,
+  "likes": 1,
+  "replies": 3,
+  "ts": "2026-12-10T13:19:53+00:00",
+  "col": "g",
+  "sum": "Ruslan Onoprienko checked the new GSC AI data on his own sites. On Deely Notes, AI CTR is 1.7% against 0.7% across web search, but regular search still sends more traffic.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/jakezward/status/2131015861984981249",
   "name": "Jake Ward",
   "sub": "jakezward",
@@ -732,6 +1257,23 @@
   "themes": [
    "tracking",
    "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/iannuttall/status/2131015093630722057",
+  "name": "Ian Nuttall",
+  "sub": "iannuttall",
+  "avatar": "https://pbs.twimg.com/profile_images/2117712252937621504/qiKADHgw_bigger.jpg",
+  "text": "I built a free AI Overviews and AI Mode traffic checker powered by the Search Console API.\n\n- See which pages get AI clicks + which to work on next\n- Spot pages Google shows but people don't click\n- Catch declining pages before you lose traffic\n\nseoskill.dev/tools/ai-overv…",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2131015074651443200/img/dRByrfU1PrfatEd9.jpg",
+  "likes": 26,
+  "replies": 11,
+  "ts": "2026-12-10T13:16:05+00:00",
+  "col": "g",
+  "sum": "Ian Nuttall built a free AIO and AI Mode traffic checker on the Search Console API. It shows which pages get AI clicks, which pages Google shows but people do not click, and which pages decline.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -980,6 +1522,22 @@
   "sum": "Andrei Saioc says his site, which got a Google penalty last month, is recovering after the December 2026 spam update. He changed the design and CSS framework, stopped posting one article a day and edited a few articles.",
   "themes": [
    "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/romana-kuts_people-started-talking-to-google-like-its-share-7536701188105367552--Pdp/",
+  "name": "Romana Kuts",
+  "sub": "Founder, SaaStorm",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGBw-nw3NhCHQ/profile-displayphoto-scale_400_400/B4EZx6HpuAGgAg-/0/1771575353716?e=2147483647&v=beta&t=DnP3R0soRJ3BHHbgbxY4WpKa7UZJ80gTUflRAkMu_PA",
+  "text": "People started talking to Google like it's ChatGPT. Our GSC data shows it: long queries tripled in a year.\n\nI looked at non-branded Google searches across 13 B2B SaaS websites, comparing November 2025 with November 2026.\n\nQueries of 8+ words: \n\n→ Unique queries: 22,970 → 77,749 (3.4x) \n→ Impressions: 367K → 1.1M (3x) \n→ Share of all non-branded impressions: 6.4% → 16.7% \n→ Share of clicks: still about 1%\n\nQueries of 12+ words grew 6x.\n\nSome of them are 30 words long: \"As a founder expanding to Europe for the first time, what options are considered most reliable for…\"\n\nThat's not a keyword, that's literally a prompt.\n\nAnd here's the strange part: \n\n→ These long queries rank BETTER than short ones (average position 5–6 vs 15) \n→ Even in the top 3, their CTR is 0.04%\n\nYou win the ranking, and nobody clicks. Google answers on the results page.\n\nWhat it means for B2B SaaS? Your Search Console is now a free list of the prompts your buyers ask AI.\n\nHere's what we're doing with it for our clients:\n\n1. Pull the long queries \n\nIn Search Console, filter queries with this regex: ^(\\S+\\s+){7,}\\S+$ It shows every query of 8+ words.\n\n2. Turn them into tracked prompts \n\nWe add the best ones to our AI visibility tracking and check: does the brand show up in ChatGPT, Perplexity, Claude and Google AI Mode for this exact question? Who does show up instead?\n\n3. Answer the question on the page \n\nFind the page Google already shows for that query. Then add a section or FAQ that answers the full question in plain words, in the first lines, not hidden in paragraph 7.\n\n4. Measure citations, not clicks \n\nFor these queries, success is being the source AI quotes. We track mentions and citations next to clicks.\n\nSearch didn't disappear, it turned into a conversation, and your buyers are already telling you what they ask. It's sitting in your Search Console ;)\n\nWhat's the longest query you've found in your GSC? | 51 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEyyi6Kcqt_mg/feedshare-shrink_1280/B4EaJcw7f7JsAI-/0/1796852660727?e=2147483647&v=beta&t=1Kpug2QmblEq_Nk_ItizcwIgoI6z5pMbhj9HMiMhbU0",
+  "ts": "2026-12-10T07:59:48.381000+00:00",
+  "col": "s",
+  "sum": "Across 13 B2B SaaS sites, Romana Kuts finds non-branded queries of 8+ words grew from 22,970 to 77,749 in a year, from 6.4% to 16.7% of impressions. These long queries rank at position 5 to 6 on average, but their CTR in the top 3 is 0.04%.",
+  "themes": [
+   "aimode",
+   "traffic"
   ]
  },
  {
@@ -1649,6 +2207,23 @@
   "themes": [
    "agents",
    "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/alexgroberman/status/2130670493716054398",
+  "name": "Alex Groberman",
+  "sub": "alexgroberman",
+  "avatar": "https://pbs.twimg.com/profile_images/1847759351802716160/5MTXOpZ__bigger.jpg",
+  "text": "Google just announced its newest update and we're already seeing early winners and losers.\n\nAs usual, even though the update was just announced, businesses have been seeing unusual ranking movement in the leadup - with the automotive space showing the most volatility and",
+  "img": "https://pbs.twimg.com/media/HZGphQEbgAAIL8F.jpg",
+  "likes": 53,
+  "replies": 18,
+  "ts": "2026-12-09T14:26:46+00:00",
+  "col": "g",
+  "sum": "Alex Groberman says businesses saw unusual ranking movement before Google announced the December spam update. He sees the most volatility in the automotive space.",
+  "themes": [
+   "core"
   ]
  },
  {
