@@ -5,7 +5,7 @@
   "lines": [
    "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and is rolling out a GA4 Generative AI report, where the AI metrics do not combine with sessions or key events (Search Engine Land).",
    "Google says 50% of sites in AI features beat Search's overall CTR and Kevin Indig finds 48%, while Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% as total clicks fell 18.0%.",
-   "Kevin Indig calls the 48% a 'red herring' because overall traffic still falls, Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth while bot clicks continue."
+   "Kevin Indig calls the 48% a 'red herring' because overall traffic still falls, Robert Niechciał notes that the data has no queries, no average position and one combined AIO and AI Mode number, and Chris Long finds that templates, case studies and original data earn the most AI clicks."
   ]
  },
  {
@@ -50,7 +50,7 @@
   "lines": [
    "Organic CTR keeps falling as AIOs spread, and UK clicks from AIOs and AI Mode now carry a googsrc=ai-uk tag that GA4 still files under google / organic (Marie Haynes).",
    "SE Ranking finds that CTR for the #1 result fell from 15.9% to 9.0%, SEJ reports that Chewy's AI referrals rose 790% from a small base, and Ross Hudgens says 20% of Siege Media's leads now name ChatGPT as their source.",
-   "Marco Giordano warns that many AI visits arrive with no referrer and hide in Direct or Organic Search, and Neil Patel says AI summaries cut clicks on regular links by about half, which explains traffic that falls while rankings hold."
+   "Lily Ray shows a comparison site whose Google visibility recovered after an audit while AIOs and AI Mode cut deeply into its traffic, and Neil Patel says AI summaries cut clicks on regular links by about half, which explains traffic that falls while rankings hold."
   ]
  },
  {

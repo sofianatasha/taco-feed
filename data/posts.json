@@ -1,6 +1,110 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/alexanderrusso/status/2131850253532107213",
+  "name": "Alexander Russo",
+  "sub": "alexanderrusso",
+  "avatar": "https://pbs.twimg.com/profile_images/1843301151174733824/hk8_mLrs_bigger.jpg",
+  "text": "Education groups call on Google to let schools disable AI overviews and use Search\nchalkbeat.org/2026/12/10/edu…",
+  "img": null,
+  "likes": 5,
+  "replies": 0,
+  "ts": "2026-12-12T20:34:42+00:00",
+  "col": "g",
+  "sum": "Education groups asked Google to let schools turn off AIOs while students still use Search, Chalkbeat reports.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/perplexity_ai/status/2131846009944994275",
+  "name": "Perplexity",
+  "sub": "perplexity_ai",
+  "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_bigger.jpg",
+  "text": "GPT-6.3 Astra is now available in Perplexity and Computer.\n\nOn our WANDR benchmark, it scored 84.6% at $3.13 per task, up 6.7 points from GPT-6.2 Astra at less than half the cost.\n\nAvailable now for Max and Enterprise Max subscribers on web, mobile, and desktop.",
+  "img": "https://pbs.twimg.com/media/HZXWpfEbIAAZjD5.jpg",
+  "likes": 167,
+  "replies": 34,
+  "ts": "2026-12-12T20:17:51+00:00",
+  "col": "t",
+  "sum": "GPT-6.3 Astra is now in Perplexity and Perplexity Computer for Max and Enterprise Max users. On Perplexity's WANDR benchmark it scored 84.6% at $3.13 per task, 6.7 points above GPT-6.2 Astra at less than half the cost.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/robertniechcial/status/2131796269622550551",
+  "name": "Robert Niechcial",
+  "sub": "robertniechcial",
+  "avatar": "https://pbs.twimg.com/profile_images/2118650228853141504/E5pl2g4__bigger.jpg",
+  "text": "Building a report from the new AI data in Search Console? Leave the position column empty.\n\nGoogle returns no average position for AI features. If your sheet or agent fills it with 0, it reads like \"better than #1\".\n\nAlso not in the data:\n→ AI Overviews vs AI Mode. One combined",
+  "img": "https://pbs.twimg.com/media/HZWpaOzbMAEa7Tx.jpg",
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-12T17:00:12+00:00",
+  "col": "g",
+  "sum": "Robert Niechciał notes that the Search Console AI data has no average position, so a report that fills the column with 0 reads like 'better than #1'. The data also combines AIOs and AI Mode, has no queries and starts on May 18, 2026.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2131793755690663944",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "This one's wild - an audit project I worked on in 2024 and 2025. We did a lot of clean up work - improving overall quality, removing underperforming, thin, scaled content, technical/architectural cleanup and optimization, etc. \n\nYou can see the culling of low-quality pages in",
+  "img": "https://pbs.twimg.com/media/HZWmBVFXYAEZN6q.jpg",
+  "likes": 20,
+  "replies": 4,
+  "ts": "2026-12-12T16:50:12+00:00",
+  "col": "s",
+  "sum": "Lily Ray shares an audit site that cut thin and scaled pages in mid-2025. Its Google visibility in Sistrix has recovered, but she says the chart now looks more like GSC impressions than clicks, because AIOs and AI Mode cut deeply into the comparison site's traffic.",
+  "themes": [
+   "traffic",
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JShehata/status/2131790435115012181",
+  "name": "John Shehata",
+  "sub": "JShehata",
+  "avatar": "https://pbs.twimg.com/profile_images/1613288843549069313/zzpZruqJ_bigger.jpg",
+  "text": "GA4 now shows AI Overviews and AI Mode clicks. Mind three limits.\n\nGoogle added a Generative AI report to Google Analytics. Link your Search Console property and you get impressions, clicks and CTR for each page in AI Overviews and AI Mode, by country and device.\n\nBefore you",
+  "img": "https://pbs.twimg.com/media/HZWkGmQboAAnFsu.jpg",
+  "likes": 0,
+  "replies": 2,
+  "ts": "2026-12-12T16:37:01+00:00",
+  "col": "g",
+  "sum": "John Shehata lists three limits of the new GA4 Generative AI report. The metrics do not combine with sessions, users or key events, the data starts on May 18, 2026, and Discover's AI features are missing, so he still pulls those from the Search Console API.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/177pc/status/2131782869672743371",
+  "name": "Pratyush Choudhury (PC)",
+  "sub": "177pc",
+  "avatar": "https://pbs.twimg.com/profile_images/2131098214304747520/VqXYKWyM_bigger.jpg",
+  "text": "once i put this out, i spoke to a lot of founders building in this space & operators who've built some of these backend systems. from those conversations, 30% doesn't necessarily hold long term. my read is it settles somewhere between 3% & at best 9-10%\n\nwhy 30% sounds off to me.",
+  "img": "https://pbs.twimg.com/media/HZWMf8bbwAAXCAN.jpg",
+  "likes": 15,
+  "replies": 2,
+  "ts": "2026-12-12T16:06:57+00:00",
+  "col": "s",
+  "sum": "Investor Pratyush Choudhury expects AI agent take rates to settle between 3% and 10%, not the 20% to 30% that Instinct charges. He notes that Google's UCP checkout runs in AI Mode and Gemini with its AP2 payments protocol, and the store stays merchant of record.",
+  "themes": [
+   "agents",
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/sengineland/status/2131781253774864531",
   "name": "Search Engine Land",
   "sub": "sengineland",
@@ -18,6 +122,23 @@
  },
  {
   "kind": "x",
+  "url": "https://x.com/theinformation/status/2131781174993252694",
+  "name": "The Information",
+  "sub": "theinformation",
+  "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_bigger.jpg",
+  "text": "OpenAI's aggressive discounting briefly helped it overtake Anthropic in spending among some business customers in September. \n\nThen Anthropic released its Opus 5.5 model and more than reversed that trend, a sign its models are becoming more cost-effective.\n\nFull story:",
+  "img": null,
+  "likes": 12,
+  "replies": 2,
+  "ts": "2026-12-12T16:00:13+00:00",
+  "col": "t",
+  "sum": "OpenAI's heavy discounts briefly put it ahead of Anthropic in spending among some business customers in September, The Information reports. Anthropic's Opus 5.5 release then more than reversed that trend.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/glenngabe/status/2131766281338552500",
   "name": "Glenn Gabe",
   "sub": "glenngabe",
@@ -30,6 +151,24 @@
   "col": "s",
   "sum": "Cloudflare does not name the partners that get site data from its new 'Share site and page insights' setting, but OpenAI took part in the pilot, Glenn Gabe notes. Cloudflare passes domain-level and page-level data to those partners.",
   "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131754883954905169",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Growth has stalled. Consumer trust is the biggest barrier. Yep -> Meta Is Spending Big to Market Muse. Growth Has Stalled Anyway\n\n\"Meta spent 41% of its ad budget on Muse in Q4. So why is growth plummeting since launch?\"\n\n\"Weekly growth of daily active users fell from 163% in the",
+  "img": null,
+  "likes": 15,
+  "replies": 6,
+  "ts": "2026-12-12T14:15:45+00:00",
+  "col": "t",
+  "sum": "Meta spent 41% of its Q4 ad budget on Muse, yet weekly growth in daily active users fell from 163% in week two to under 1% by week 13, per Sensor Tower data in Adweek. Glenn Gabe agrees that consumer trust is the biggest barrier.",
+  "themes": [
+   "models",
    "agents"
   ]
  },
@@ -98,6 +237,40 @@
   "themes": [
    "traffic",
    "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2131735835158425801",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "This is the big marketing opportunity for 2027.\n\nLook at how many people use LLMs and market to them.\n\nAnd then look at the same for agents.\n\nThe agent opportunity is going to be big in 2027.",
+  "img": "https://pbs.twimg.com/media/HYzuRyObcAA4yqX.jpg",
+  "likes": 52,
+  "replies": 21,
+  "ts": "2026-12-12T13:00:03+00:00",
+  "col": "s",
+  "sum": "Neil Patel calls marketing to the people who use LLMs the big opportunity for 2027. He expects the opportunity in AI agents to grow large next year too.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JespernissenSEO/status/2131734252861424088",
+  "name": "Jesper Nissen",
+  "sub": "JespernissenSEO",
+  "avatar": "https://pbs.twimg.com/profile_images/1960969752693575680/xAzI_327_bigger.jpg",
+  "text": "𝗦𝗰𝗿𝗶𝗯𝗱 𝗶𝘀 𝘀𝘁𝗶𝗹𝗹 𝘀𝘁𝗿𝗼𝗻𝗴 𝗳𝗼𝗿 𝗣𝗮𝗿𝗮𝘀𝗶𝘁𝗲 𝗦𝗘𝗢\n\nThe google november core updated exploded the organic traffic for scribd . com. It went from 70 million to +200 million in monthly traffic.\n\nThe december spam update did correct it, and It got a bump down.",
+  "img": "https://pbs.twimg.com/media/HZVxAXhW4AAdKUd.jpg",
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-12T12:53:46+00:00",
+  "col": "s",
+  "sum": "Jesper Nissen says Scribd's organic traffic rose from 70 million to more than 200 million a month after the November core update. He says the December spam update cut it back only in part, so parasite SEO on Scribd still works for now.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -245,6 +418,22 @@
   "sum": "Google Analytics is rolling out a Generative AI report with AIO and AI Mode impressions, clicks and CTR per page, by country and device, Search Engine Land reports. History starts May 18, 2026, and the AI metrics do not combine with sessions, users or key events.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_here-are-the-top-reasons-ai-agents-dont-share-7537290601243754496-UzxL/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, NP Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Here are the top reasons AI agents DON'T recommend a company. | 13 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-11T23:01:55.424000+00:00",
+  "col": "s",
+  "sum": "An NP Digital study of 150 companies lists why AI agents do not recommend a company, Neil Patel reports. The top reasons are an unclear fit for the request (22%), conflicting information across the web (18%) and too little independent proof of quality (16%).",
+  "themes": [
+   "tracking",
+   "agents"
   ]
  },
  {
@@ -497,6 +686,22 @@
   "sum": "Chris Long finds that AI Mode fan-out searches changed with Hydrogen 4. About 50% include '2026', about 60% use the OR operator, about 4% use site: and about 2% mention Reddit, and many name specific brands.",
   "themes": [
    "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-long-marketing_aeo-tip-use-claude-the-search-console-share-7537175491426799616-B_7Z/",
+  "name": "Chris Long",
+  "sub": "Co-founder, Nectiv",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEf7iyuuMOsyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1696859606064?e=2147483647&v=beta&t=aXra4UyUJSs6shwTwE7K4nEnsm7T2lck5omg5hAy4FE",
+  "text": "AEO Tip: Use Claude + the Search Console API to find the MOST EFFECTIVE content types at driving AI clicks. Templates, case studies and original data tend to win: \n\nSo this is a pretty nice analysis that you can start doing with Search Console's newly introduced AI click data. Now that the data is in the API, I've been having a field day connecting that into Claude Code and having it perform larger-scale data analysis across the data. \n\nOne of the most interesting ways to use the data is to identify the content types that are better at driving AI clicks on your site. You can have Claude go and find the pages that see higher than average clicks + CTR and even compare it to traditional search data. \nWe did this analysis and found that content most likely to result in clicks are:\n\n1. Templates \n2. Case studies\n3. Original research\n4. Comparisons\n\nBig disclaimer: I'm not saying that driving clicks from AI is the end all be all. It's probably more important to shape your brand narrative / recommendation, even if it doesn't result in a click. The early data is definitely showing that AI clicks won't replace traditional search.\n \nHowever, it's worth at least understanding how to drive users from AI search into an on-site experience where possible. The answer appears to be giving users content outside of what the AI answer can solely provide. | 44 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHW23-TnFW5tg/feedshare-shrink_800/B56aJltKttHMAg-/0/1797002669338?e=2147483647&v=beta&t=2M4UyRFk5lI47UsKLi8pLzdKamVwyPxNBX4pfBw77gM",
+  "ts": "2026-12-11T15:24:31.105000+00:00",
+  "col": "g",
+  "sum": "Chris Long connects the new AI click data in the Search Console API to Claude Code to find which content types drive AI clicks. In his analysis, templates, case studies and original data tend to win.",
+  "themes": [
+   "gsc-ai",
+   "content"
   ]
  },
  {
@@ -777,6 +982,24 @@
   "col": "c",
   "sum": "OpenAI opened the ChatGPT Business Hub to more businesses and added more ways to verify them, Barry Schwartz reports with a hat tip to Ethan Lazuk.",
   "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/DylanOlivaGrows/status/2131358353779495098",
+  "name": "Dylan Oliva",
+  "sub": "DylanOlivaGrows",
+  "avatar": "https://pbs.twimg.com/profile_images/2040806234400452608/K9ztkpmC_bigger.jpg",
+  "text": "Google is now punishing websites with areas served in the footer. (Bookmark this)\n\nGoogle just released a spam update. It started December 8th and finished rolling out December 9th, and it applies to every country and every language.\n\nThe update notice doesn't name a tactic. But",
+  "img": "https://pbs.twimg.com/media/HZPKYakXQAAman4.jpg",
+  "likes": 671,
+  "replies": 58,
+  "ts": "2026-12-11T12:00:04+00:00",
+  "col": "g",
+  "sum": "Dylan Oliva links the December spam update to local sites that list the areas they serve in the footer. Google's notice names no tactic, but its spam policies call blocks of city and region names keyword stuffing.",
+  "themes": [
+   "core",
    "local"
   ]
  },
