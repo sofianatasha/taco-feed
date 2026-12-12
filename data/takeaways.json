@@ -6,7 +6,7 @@
   },
   {
    "theme": "core",
-   "text": "Google updated its rater guidelines on Dec. 10, adding fake-date pages, and ranking volatility hit on Dec. 11 before the core update. Glenn Gabe reads the spike as tools catching up to the spam update."
+   "text": "Google updated its rater guidelines on Dec. 10 with sections on fake dates and multipart queries, ahead of the December core update. John Shehata says an old news story is fine but a re-dated one is not."
   },
   {
    "theme": "tracking",
@@ -14,7 +14,7 @@
   },
   {
    "theme": "aimode",
-   "text": "AI Mode now makes up 6.8% of total search, up 400% in a year, per Nectiv and Similarweb. Kevin Indig says the query growth Google reports must come from AI conversations."
+   "text": "Since Hydrogen 4, about 50% of AI Mode fan-out searches include '2026' and about 60% use the OR operator, per Chris Long. He finds that AI Mode now searches many brand names directly."
   },
   {
    "theme": "content",

@@ -3,7 +3,7 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and announced it in GA4 on Dec. 11, though Barry Schwartz cannot see it there yet.",
+   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and is rolling out a GA4 Generative AI report, where the AI metrics do not combine with sessions or key events (Search Engine Land).",
    "Google says 50% of sites in AI features beat Search's overall CTR and Kevin Indig finds 48%, while Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% as total clicks fell 18.0%.",
    "Kevin Indig calls the 48% a 'red herring' because overall traffic still falls, Marco Giordano notes that the API still has no queries or average position, and Glenn Gabe says GSC cannot be the source of truth while bot clicks continue."
   ]
@@ -13,8 +13,8 @@
   "label": "Core, spam and rater updates",
   "lines": [
    "Google finished the December 2026 spam update on Dec. 9, updated its Search Quality Rater Guidelines on Dec. 10 for the first time in about 15 months, and ranking volatility hit hard on Dec. 11 while the preannounced December core update has not started (Barry Schwartz).",
-   "Google calls the rater update minor with seven new pages (Barry Schwartz), Orit Mutznik counts 189 pages against 182 with a new Highly Meets+ rating and checks for multi-part queries, and Filipe Lins Duarte counts 5 spam updates in 2026.",
-   "Lily Ray notes that the guidelines now name fake dates that make old content look new, Glenn Gabe reads the Dec. 11 spike in volatility tools as a late echo of the spam update, and Ben Luong argues that the guidelines matter for SEO while Kristine Schachinger calls them a guide for raters."
+   "Google calls the rater update minor with seven new pages (Barry Schwartz), Orit Mutznik counts 189 pages against 182 with a new Highly Meets+ rating and a section on multipart queries, and Filipe Lins Duarte counts 5 spam updates in 2026.",
+   "Lily Ray notes that the guidelines now name fake dates that make old content look new, John Shehata says an old news story is fine but a re-dated one is not, TJ Robertson says the new pages read like an LLM prompt, and Glenn Gabe reads the Dec. 11 spike in volatility tools as a late echo of the spam update."
   ]
  },
  {
@@ -22,7 +22,7 @@
   "label": "AI Mode and AIOs",
   "lines": [
    "Search Live now shows visual responses with web links worldwide, AI Mode shows a new 'Where to learn more' carousel of website cards (Barry Schwartz via Glenn Gabe), and Peec AI data shows that AIO external links fell back to their earlier rate after a rise in September.",
-   "Liz Reid says queries of more than 15 words have tripled (SEJ), Nectiv and Similarweb put AI Mode at 6.8% of total search, and Romana Kuts finds 8+ word queries up 3.4x in a year across 13 B2B SaaS sites, with a 0.04% CTR even in the top 3.",
+   "Liz Reid says queries of more than 15 words have tripled (SEJ), Nectiv and Similarweb put AI Mode at 6.8% of total search, and Chris Long finds that since Hydrogen 4 about 50% of AI Mode fan-out searches include '2026' and about 60% use the OR operator.",
    "Devesh Khanal sees AIO impressions fall for listicles with 'best' or 'top' in the title while their blue-link rankings hold, and Kevin Indig reads Neon in AI Mode as better answers for paying users that prop up soft ad revenue."
   ]
  },
@@ -49,8 +49,8 @@
   "label": "AI traffic and attribution",
   "lines": [
    "Organic CTR keeps falling as AIOs spread, and UK clicks from AIOs and AI Mode now carry a googsrc=ai-uk tag that GA4 still files under google / organic (Marie Haynes).",
-   "SE Ranking finds that CTR for the #1 result fell from 15.9% to 9.0%, almost all of it on desktop, and SEJ reports that Chewy's AI referrals rose 790% from a small base while its SEO traffic still grew.",
-   "Kevin Indig doubts a Financial Times report that AI agents bring 40% to 50% of Vanguard's traffic, and Neil Patel says AI summaries cut clicks on regular links by about half, which explains traffic that falls while rankings hold."
+   "SE Ranking finds that CTR for the #1 result fell from 15.9% to 9.0%, SEJ reports that Chewy's AI referrals rose 790% from a small base, and Ross Hudgens says 20% of Siege Media's leads now name ChatGPT as their source.",
+   "Marco Giordano warns that many AI visits arrive with no referrer and hide in Direct or Organic Search, and Neil Patel says AI summaries cut clicks on regular links by about half, which explains traffic that falls while rankings hold."
   ]
  },
  {
@@ -77,7 +77,7 @@
   "lines": [
    "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz), ChatGPT ads add Business Agent links and product feeds through the Ads Manager plugin, and Microsoft Ads Copilot audience generation is live in seven markets (Adriaan Dekker).",
    "Piper Sandler finds that 88% of ad buyers see Google Search growth at structural risk from AI (Tae Kim), Stefan Neefischer finds that active US Google Ads advertisers fell 22% in a year, and Semrush says ChatGPT ads run in 89 countries with about 100,000 advertisers.",
-   "Nick Fox of Google tells Fortune that Google is reinventing the ads experience in Search, and Mordy Oberstein and Glenn Gabe say the old ad model does not work for AI Mode."
+   "Nick Fox of Google tells Fortune that Google is reinventing the ads experience in Search, Mordy Oberstein and Glenn Gabe say the old ad model does not work for AI Mode, and Ovais Ahmad says ChatGPT ads have not worked for anyone he knows."
   ]
  },
  {
@@ -93,9 +93,9 @@
   "id": "agents",
   "label": "AI agents and crawlers",
   "lines": [
-   "Anthropic took Claude Duet out of research preview, Google launched 70+ connected apps in Gemini and brought UCP checkout to YouTube Ads, and Perplexity added a headless browser to its Agent API (Aravind Srinivas).",
-   "Profound finds that shoppers who use an AI agent are half as likely to switch brands (Peter Buckley), Ben Moore says agents make up 20% to 25% of Discovered Labs' traffic, and Stripe saw about $20M in agent orders out of $40B over Black Friday weekend (Glenn Gabe).",
-   "Lily Ray found a well-known ecommerce brand with about 400 pages built for AI agents, and Mike King says a brand drops out of AI answers when it blocks the bots that look up pages in real time."
+   "Anthropic took Claude Duet out of research preview, Google launched 70+ connected apps in Gemini, and Cloudflare turns on site data sharing with search and AI services by default on Jan. 15, with OpenAI in the pilot (Glenn Gabe).",
+   "Profound finds that shoppers who use an AI agent are half as likely to switch brands (Peter Buckley), Stripe saw about $20M in agent orders out of $40B over Black Friday weekend (Glenn Gabe), and Christian Rieber finds blocks on AI training bots up from 31.2% to 36.8% across 235 large domains.",
+   "Ben Moore's test of 12 AI agents on 10 fake business sites found that some agents do not run JavaScript, and Mike King says a brand drops out of AI answers when it blocks the bots that look up pages in real time."
   ]
  },
  {
@@ -103,7 +103,7 @@
   "label": "SEO vs GEO debate",
   "lines": [
    "Google said on stage in Zurich that good SEO is good GEO (Clara Soteras), and Danny Sullivan suggests 'AI SEO' as the name.",
-   "Emilia Möller finds that 'SEO' gets about 89,000 monthly Google searches, about 10x more than GEO and AEO together, and Jeremy Moser says marketing VPs now call most GEO offers 'snake oil'.",
+   "Emilia Möller finds that 'SEO' gets about 89,000 monthly Google searches, about 10x more than GEO and AEO together, and Alexander Chukovski saw GEO traffic from Google to a job board grow 9x in 5 months after technical SEO work alone.",
    "Peter Rota now says GEO is more than SEO because LLMs also judge branding, pricing and product, Eli Schwartz says many companies that bought the 'SEO is dying' hype now see LLM visibility growth with no attributable revenue, and Jeremy Moser says about 50% of uSERP's leads come from GEO."
   ]
  },
@@ -111,9 +111,9 @@
   "id": "models",
   "label": "AI model and app news",
   "lines": [
-   "OpenAI released GPT-6.3 Astra on Dec. 11 with a Persistent mode that can work on one request for more than a day, Google released Gemini Transcribe 1, and Time named Anthropic CEO Dario Amodei its Person of the Year (Reuters).",
+   "OpenAI released GPT-6.3 Astra on Dec. 11 with a Persistent mode that can work on one request for more than a day, Google released Gemini Transcribe 1, and Anthropic joins the Nasdaq 100 on Dec. 21 (Reuters).",
    "OpenAI says Astra beats Gemini 4 Neon, Opus 5.5 and Fable 5.2 on Terminal-Bench 4.1 at one-third of Opus's cost per task, and Similarweb puts Claude at 13.2% of gen AI website traffic in November while ChatGPT fell to 55.6%.",
-   "Dan Shipper says Astra fixes most of what the Every team disliked in GPT-6.2, Arvid Kahl warns that OpenAI turns off GPT-5-mini on Dec. 12, and Kevin Indig says the gap between training cutoff and release has about halved in 4 years."
+   "Dan Shipper says Astra fixes most of what the Every team disliked in GPT-6.2, Glenn Gabe shares leaked financials that put OpenAI 42% behind its Q4 goal for its business product, and Arvid Kahl warns that OpenAI turns off GPT-5-mini on Dec. 12."
   ]
  },
  {

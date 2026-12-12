@@ -1,6 +1,270 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/sengineland/status/2131781253774864531",
+  "name": "Search Engine Land",
+  "sub": "sengineland",
+  "avatar": "https://pbs.twimg.com/profile_images/2003163817765638144/55xmWaAT_bigger.png",
+  "text": "Google calls its rater guidelines update \"minor.\"\n\nBut the new multipart query section exists because #Google users search differently now.\n\nThe full change log: searchengineland.com/google-updates…",
+  "img": "https://pbs.twimg.com/media/HZWbwEsXgAAfj7U.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-12T16:00:32+00:00",
+  "col": "g",
+  "sum": "Google calls its rater guidelines update minor, but Search Engine Land notes that the new section on multipart queries exists because people now search differently. SEL published the full change log.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131766281338552500",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Official partners are not disclosed, although OpenAI was part of the pilot. Domain-level and page-level data is passed to partners -> Making sites using Cloudflare easier to find by sending search and AI services site data\n\n\"A new setting, 'Share site and page insights', helps",
+  "img": "https://pbs.twimg.com/media/HZWM4ScXMAA9UAw.png",
+  "likes": 7,
+  "replies": 4,
+  "ts": "2026-12-12T15:01:02+00:00",
+  "col": "s",
+  "sum": "Cloudflare does not name the partners that get site data from its new 'Share site and page insights' setting, but OpenAI took part in the pilot, Glenn Gabe notes. Cloudflare passes domain-level and page-level data to those partners.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131753116953624750",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Detecting AI-generated images? SynthID Detector now checks for C2PA content credentials + Google's Verify AI API is now generally available -> New updates to SynthID Detector\nblog.google/innovation-and…",
+  "img": null,
+  "likes": 5,
+  "replies": 2,
+  "ts": "2026-12-12T14:08:43+00:00",
+  "col": "g",
+  "sum": "Google's SynthID Detector now checks images for C2PA content credentials, and Google's Verify AI API is now generally available, Glenn Gabe reports.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2131749961893118225",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Oh boy -> Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42%\n\n\"The ChatGPT-maker lagged behind on everything from consumer subscriptions to enterprise sales, and was behind",
+  "img": null,
+  "likes": 6,
+  "replies": 4,
+  "ts": "2026-12-12T13:56:11+00:00",
+  "col": "c",
+  "sum": "Leaked financials show that OpenAI missed its Q4 revenue targets in almost every segment in November, Glenn Gabe shares. OpenAI was 42% behind its Q4 goal for its business product.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/MilaChervenkova/status/2131746297161842706",
+  "name": "Mila Chervenkova 🍩",
+  "sub": "MilaChervenkova",
+  "avatar": "https://pbs.twimg.com/profile_images/1701678183605473280/wvIVwkJu_bigger.jpg",
+  "text": "Stop overcomplicating AEO/GEO on your EMDs.\n\nIt’s still SEO.\n\nChatGPT, Gemini and Claude don’t have their own internet. When they search the web, they rely on search indexes, third-party providers and their own crawlers.\n\n3 search engines I’d pay attention to:\n\n→ Google (Gemini",
+  "img": null,
+  "likes": 13,
+  "replies": 7,
+  "ts": "2026-12-12T13:41:37+00:00",
+  "col": "s",
+  "sum": "Mila Chervenkova says AEO and GEO on exact-match domains are still SEO. She notes that ChatGPT, Gemini and Claude rely on search indexes, third-party providers and their own crawlers when they search the web.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_seo-aisearch-googlesearch-ugcPost-7537502640474193920-kycd/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Google used to be a directory. It's becoming a store. You typed a few words, got a list of links and left to shop on someone else's website. Now people ask the full question. Google names a few brands, compares the coverage and lays out the trade-offs. SEO, landing pages and analytics were all built on that handoff. The handoff is shrinking.\n\n#SEO #AISearch #GoogleSearch #DigitalMarketing #NeilPatel | 21 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-12T13:04:29.516000+00:00",
+  "col": "s",
+  "sum": "Neil Patel says Google is changing from a directory into a store. People now ask the full question and Google names a few brands and compares them, so the handoff to other websites shrinks.",
+  "themes": [
+   "traffic",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/ovaisahmad_performancemarketing-digitalmarketing-aiadvertising-share-7537485237920997376-Kp2G/",
+  "name": "Ovais Ahmad",
+  "sub": "Performance Marketing Consultant and Trainer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQE3_go-qMx3yQ/profile-displayphoto-scale_400_400/B4DZzs5s0lGoAg-/0/1773501075566?e=2147483647&v=beta&t=s6d1aGgjWS2gzHfoTHCg9aSCeeYnyCrEfwu6ZhUpa84",
+  "text": "ChatGPT Ads are NOT working for anyone I know. ChatGPT Ads have a problem that Google Ads and Meta for Business never really had\n\nWe have been experimenting with ChatGPT Ads for few clients, and so far, the results are bad\n\nThe targeting, tracking and optimization capabilities are still primitive\n\nBut I think there is a more fundamental problem\n\nThe advertising journey on Google and Meta is very clear\nGoogle: Demand → Search → Click → Purchase\nMeta: Discovery → Desire → Click → Purchase\n\nUsers understand and are accustomed to the role advertising plays on these platforms\n\nOur relationship with Google is largely transactional. We search for something, and Google helps us find relevant information from external sources. \n\nMuch of the results we see revolves around the search query. We don’t mind the sponsored part!\n\nWith ChatGPT, however, users develop a much deeper and more personal connection. They share their problems, ambitions, insecurities and even their financial situations; and we are all aware that the tool has intelligence!\n\nand that changes the Game!\n\nWhen advertising appears within that experience, some users may feel uneasy. Even when ads don't influence the answers, the perception of manipulation can undermine trust\n\nEven advertisers are confused about what the ideal ad format should look like and how it should coexist with AI-generated answers and conversational context\n\nI believe we are currently in the broadband-over-copper-wires era of AI advertising\n\nWe are trying to deliver new technology through an old infrastructure. I am not even sure why OpenAI went with Google Search approach with ChatGPT Ads\n\nWhen fibre arrived, it didn't just make the internet faster. It unlocked entirely new ways of working and doing business\n\nSimilarly, the real potential of ChatGPT Ads may not be unlocked by better targeting, tracking or bidding, but by inventing an entirely new advertising model native to conversational AI\n\nIs ChatGPT Ads working for you? I mean at least breakeven?\n\n#PerformanceMarketing #DigitalMarketing #AIAdvertising #ChatGPTAds | 40 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-12T11:55:20.424000+00:00",
+  "col": "c",
+  "sum": "Ovais Ahmad says ChatGPT ads have not worked for anyone he knows. In his team's tests, targeting, tracking and optimization are still primitive, and he thinks ads inside a personal chat can cost user trust.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Reuters/status/2131718217294860784",
+  "name": "Reuters",
+  "sub": "Reuters",
+  "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_bigger.jpg",
+  "text": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21 reut.rs/4l3xoGm",
+  "img": null,
+  "likes": 97,
+  "replies": 24,
+  "ts": "2026-12-12T11:50:03+00:00",
+  "col": "t",
+  "sum": "Anthropic joins the Nasdaq 100 on Dec. 21, Reuters reports.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_daily-reminder-detect-and-label-your-ai-share-7537474314284236800-8u1v/",
+  "name": "Marco Giordano",
+  "sub": "Independent Web Analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "Daily reminder: detect and label your AI traffic.\n \nAI Assistants in GA4 is not enough and for serious workflows, you need the flexibility of the BigQuery export. \n \nI run it on page_referrer, consented sessions only.\n \n💀 The catch: a good chunk of AI visits arrive with no referrer at all.\n \nSo the query gives you a floor, NOT the total.\n \nPart of that traffic hides in Direct, Unassigned or contributes to Organic Search and no regex will bring it back.\n \nThat's why I never judge AI efforts with GA4 channels only 👀\n \n💡You also have GSC, BWT and 3rd-party tools now.\n \nThe full query and the rest of the method are in my free LLM Measurement Guide, link in the first comment.\n \n📥 If you want to learn more about Web Analytics, subscribe to my newsletter in bio!",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFhzKiCnDhjFg/feedshare-image-high-res/B4EaJp88pfK8AU-/0/1797073914830?e=2147483647&v=beta&t=OCrGr1yJY7dmzRICWsJNFnJpkNlftz5enG6Em5wxAhA",
+  "ts": "2026-12-12T11:11:56.026000+00:00",
+  "col": "s",
+  "sum": "Marco Giordano labels AI traffic by page_referrer in the GA4 BigQuery export. He warns that many AI visits arrive with no referrer and hide in Direct, Unassigned or Organic Search, so his query gives a floor, not a total.",
+  "themes": [
+   "traffic",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RossHudgens/status/2131695766448066837",
+  "name": "Ross Hudgens",
+  "sub": "RossHudgens",
+  "avatar": "https://pbs.twimg.com/profile_images/1880081259830927360/o1XqHNab_bigger.jpg",
+  "text": "@JHTScherck 20% of our leads self report ChatGPT — doubt those are free users — and sounds like it’ll be an open model eventually.",
+  "img": null,
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-12T10:20:50+00:00",
+  "col": "s",
+  "sum": "Ross Hudgens says 20% of Siege Media's leads now name ChatGPT as their source. He doubts that those leads use the free plan.",
+  "themes": [
+   "traffic",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/natzir_google-ha-actualizado-las-quality-rater-guidelines-share-7537433750138351616-XWUL/",
+  "name": "Natzir Turrado",
+  "sub": "Co-founder, AdRanger.io",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQE03Lfkv8b7Lw/profile-displayphoto-scale_400_400/B4EaITPR7gI0Ag-/0/1795619104727?e=2147483647&v=beta&t=vXKvNuUeSTlHBw2rzCkI_ZGY8CuIAWCQtqWcQReX53g",
+  "text": "Google ha actualizado las Quality Rater Guidelines y esta vez se adelantan al core update que ya ha preanunciado. Esto es lo que tienes que saber  👇 \n\n > Cambiar la fecha de un artículo sin tocar el contenido puede llevar a Low o Lowest. Lo he visto en dos clientes, uno lo hizo por error y otro a propósito (sin avisarme), y ese contenido salió bastante tocado. Google lleva años avisando de esto.\n\n > Exagerar lo que hace un producto ya puede ser Low. Antes ese criterio se aplicaba a las credenciales del autor, ahora llega al propio contenido. Es una definición bastante amplia, así que te recomiendo que leeas entre líneas mago del GEO.\n\n > Aparecen las queries multiparte, las que juntan varias ideas en una sola búsqueda, y las guías valoran bien el resultado que las cubre todas en uno solo. Mi lectura es que se parecen mucho a lo que la gente escribe en las experiencias generativas, y Google ya ha dicho que el próximo core update mejorará las preguntas largas y complejas. Por eso trocear el contenido en pedacitos \"para la IA\" es mala idea, como ya conté en el blog.\nY eso no se resuelve con las malditas FAQ o post con las típicas preguntas de People also ask respondidas en serie, van un paso más allá. Recordemos que son Lowest desde enero de 2025... Justo lo que siguen recomendando muchos GEO bros y lo que tengo que borrar cada vez que entro en un proyecto... eso es SPAM de cajón:S\n\n > El Highly Meets+ tiene por fin definición propia.\n\nPersonalmente llevo analizando estas guías desde 2011 y en el post repaso cómo todo esto importa a la hora de entender hacia dónde va Google.\n\nhttps://lnkd.in/dV5bduMg\n\nGoogle ha preanunciado un core update que llegará en breve, ¿estás preparado?",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFb-8nr9gVCHg/feedshare-shrink_800/B4DaJpYDfgGsAk-/0/1797064243418?e=2147483647&v=beta&t=5QHzGmxs0ZCqv19a6OYBgf3o2UYoyZmoMoUm5LyE-HI",
+  "ts": "2026-12-12T08:30:44.780000+00:00",
+  "col": "g",
+  "sum": "Natzir Turrado reads the new rater guidelines. A new date with no content change can now get Low or Lowest, which he saw hurt two sites, and exaggerated product claims can be Low. He says that content cut into small pieces 'for AI' does not fit the new section on multipart queries.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/ramesh-s-bisht_google-has-updated-its-ugc-fresh-data-program-share-7537370588227579904-fuwL/",
+  "name": "Ramesh Singh",
+  "sub": "GM & Head of SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQF2vf-afJSkuw/profile-displayphoto-scale_400_400/B4DaA.VTpEKYAg-/0/1787752168898?e=2147483647&v=beta&t=qO97Dog2v3tpY30QlW4nTFOjE6vtbQ1wCamacBCb6Ts",
+  "text": "Google has updated its UGC Fresh Data Program guidelines. Forums and Q&A sites can now apply without public profile pages for contributors, as long as each post can still be attributed to a distinct contributor. Google also clarified how sites can mark up upvotes and answer counts.\nhttps://lnkd.in/gJvD9gXz\n\nI see a potential win on both sides. For forums, a useful answer from a small community can reach Google faster and have a better chance of being discovered in Search. That’s an opportunity for visibility, not a guarantee.\n\nFor Google, more participating forums mean access to more firsthand answers and discussions. That’s useful for Search, and I can see why Google would also value that kind of data for training AI models. It explicitly included training in its separate Reddit deal. Google hasn’t said that it trains on this program’s feed, though. That’s the distinction I’d want it to clarify.\nhttps://lnkd.in/gd4d69Gf",
+  "img": null,
+  "ts": "2026-12-12T04:19:45.807000+00:00",
+  "col": "g",
+  "sum": "Google updated its UGC Fresh Data Program guidelines, Ramesh Singh reports. Forums and Q&A sites can now apply without public contributor profiles if each post maps to a distinct contributor, and Google clarified the markup for upvotes and answer counts.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rajanpatel/status/2131567794189947307",
+  "name": "Rajan Patel",
+  "sub": "rajanpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1049884491077046273/IPouwYFR_bigger.jpg",
+  "text": "I wanted to play around with a vintage drum machine and show one of my kids what it's like – so I built one in Search 🥁🔊\n\nAI Mode coded a fully functional interactive drum simulator (from scratch!) allowing me to toggle sequence slots, test presets, and mix classic beats in",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2131567744609128448/img/wDqS9Ps_rwq1izmT.jpg",
+  "likes": 21,
+  "replies": 2,
+  "ts": "2026-12-12T01:52:19+00:00",
+  "col": "g",
+  "sum": "Google's Rajan Patel built a working drum machine in AI Mode. From his prompt, AI Mode coded an interactive simulator with sequence slots, presets and classic beats.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/SeoRobertson/status/2131540571734900978",
+  "name": "TJRobertsonSEO",
+  "sub": "SeoRobertson",
+  "avatar": "https://pbs.twimg.com/profile_images/1934282080269328384/SehKw1Zc_bigger.jpg",
+  "text": "Google updated its quality rater guidelines for the first time in 15 months. To me, the new pages read like an LLM prompt, and they go after fake dates on old content and pages that answer only part of a query.\n\ntjrobertson.com/google-quality…",
+  "img": "https://pbs.twimg.com/ext_tw_video_thumb/2131540416889548800/pu/img/h6tPnLh3lq0COMPm.jpg",
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-12T00:04:09+00:00",
+  "col": "g",
+  "sum": "TJ Robertson says the new pages in Google's rater guidelines read like an LLM prompt. He notes that they target fake dates on old content and pages that answer only part of a query.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/seo-ga4-aioverviews-share-7537293539093782528-4IUG/",
+  "name": "Search Engine Land",
+  "sub": "Search marketing news",
+  "avatar": null,
+  "text": "Your AI Overviews clicks are coming to Google Analytics. Your AI Overviews conversions aren't.\n\nGoogle Analytics is rolling out a Generative AI report with impressions, clicks and CTR from AI Overviews and AI Mode, per page, by country and device.\n\nWorth knowing before you promise anyone a dashboard:\n– History starts May 18, 2026\n– The AI metrics don't combine with sessions, users or key events\n\nNot in your account yet? It's rolling out slowly.\n\nHow to find it and what's in it: https://lnkd.in/dzuARsDw\n\n#SEO #GA4 #AIOverviews #GoogleAnalytics",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGoYZYe16obNQ/feedshare-shrink_800/B4DaJnYiY5JEAg-/0/1797030815609?e=2147483647&v=beta&t=kb_Uv0oHRQOKbyt1cVwBkPvz8PRS1gAfTlHrWcroq30",
+  "ts": "2026-12-11T23:13:35.862000+00:00",
+  "col": "g",
+  "sum": "Google Analytics is rolling out a Generative AI report with AIO and AI Mode impressions, clicks and CTR per page, by country and device, Search Engine Land reports. History starts May 18, 2026, and the AI metrics do not combine with sessions, users or key events.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/johnshehata_stop-bumping-the-updated-time-on-stories-share-7537268411358396416-7C-E/",
+  "name": "John Shehata",
+  "sub": "CEO, NewzDash",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGVpp2x64q3FQ/profile-displayphoto-shrink_400_400-alternative/profile-displayphoto-shrink_400_400-alternative/0/1528763278402?e=2147483647&v=beta&t=R3I3LPpwjJMyuAtbdlOcFpBuIdkk2AE0aSWtL-ZvXec",
+  "text": "Stop bumping the \"updated\" time on stories that didn't change.\n\nGoogle's Search Quality Rater Guidelines, updated Dec 10, add a section on pages with outdated content. One example raters should score Low or Lowest: \"Pages with fake dates that trick readers into thinking old content is new.\"\n\nThe part newsrooms should notice: Google lists news articles as pages that don't need updates to do their job. \"Once posted, these types of pages rarely change.\" And: \"Updating a page often does not make a page High Quality.\"\n\nSo an old story isn't a problem. A re-dated old story is. Google's own example is coverage of past Olympics: still useful, as long as readers can tell it's from the past.\n\nDeveloping stories are different. Real updates should carry a new timestamp.\n\nRaters don't decide rankings. Google uses their ratings to check whether its systems work. Read this as the direction Google is heading, not a penalty list.",
+  "img": null,
+  "ts": "2026-12-11T21:33:44.943000+00:00",
+  "col": "g",
+  "sum": "John Shehata notes that Google's Dec. 10 rater guidelines list news articles as pages that rarely need updates. Raters score pages with fake dates as Low or Lowest, so an old story is fine but a re-dated old story is not.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/arvidkahl/status/2131493091697914045",
   "name": "Arvid Kahl",
   "sub": "arvidkahl",
@@ -218,6 +482,21 @@
   "sum": "Google Analytics now shows organic impressions, clicks and CTR from Search AI features when Search Console is linked. Google says it builds on last week's Search Console updates.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-long-marketing_heads-up-seos-hydrogen-4-has-significantly-share-7537179279097450497-zEi5/",
+  "name": "Chris Long",
+  "sub": "Co-founder, Nectiv",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEf7iyuuMOsyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1696859606064?e=2147483647&v=beta&t=aXra4UyUJSs6shwTwE7K4nEnsm7T2lck5omg5hAy4FE",
+  "text": "Heads up SEOs: Hydrogen 4 has significantly changed how AI Mode searches. AI Mode heavily uses freshness, looks for known brands + uses the site:/OR search operators: \n\nSo been doing some analysis on how the Hydrogen 4 model has changed the way that AI Mode performs fan out searches. It looks significantly different than other analysis I've done in the past and wanted to share the results of it quickly: \n\n- It searches the year A TON. About 50% of the searches contained \"2026\" and 6% used \"2025\". So it's heavily using freshness signals to find content\n\n- It's also using the \"OR\" operator a lot. In fact roughly 60% of the searches in the fan out queries use \"OR\" in the fan out query. \n\n- It's searching for a lot of brand names directly. Many searches aren't generic (best call accounting software 2026) and instead look across dedicated brands (\"Calero\" OR \"Avotus\" call accounting software 2026)\n\n- It's starting to use \"site:\" search. About 4% of the fan out queries use the site: operator\n\n- It looks against Reddit. About 2% of the fan out searches reference \"Reddit\". Some are generic searches while other directly perform site search operators against the domain. \n\nSo very interesting to see all the changes that Hydrogen has been making to the fan-out queries. | 24 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGyPX1R4Whb9Q/feedshare-shrink_800/B56aJlwmSgJwAg-/0/1797003570488?e=2147483647&v=beta&t=9TzpIvrD9NAHPsKP8vztDV2G_RpzGTyvo7JnTWWmL88",
+  "ts": "2026-12-11T15:39:34.156000+00:00",
+  "col": "g",
+  "sum": "Chris Long finds that AI Mode fan-out searches changed with Hydrogen 4. About 50% include '2026', about 60% use the OR operator, about 4% use site: and about 2% mention Reddit, and many name specific brands.",
+  "themes": [
+   "aimode"
   ]
  },
  {
@@ -470,6 +749,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/benkarlmoore_i-bought-10-domains-and-built-fake-businesses-share-7537134102488215552-vynm/",
+  "name": "Ben Moore",
+  "sub": "Co-founder & CTO, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEb0IT2oHSKAQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1712613816931?e=2147483647&v=beta&t=qy8X74iiMWCK7HkesUW4MwykodRitrMf12eVQQqQtfE",
+  "text": "I bought 10 domains and built fake businesses to study how Codex, Claude, Muse, Dots, Grokbot and other AI agents complete tasks on the web.\n\nI've been using personal assistants quite a bit recently and fully believe they’ll become one of the primary ways we interact with the internet.\n\nSo I wanted to get a better understanding of the underlying mechanisms around those interactions. The experiment i set up:\n\n1/ Bought a set of $1 domains and built several websites, from e-comm stores selling coffee beans and shoes to SaaS websites\n\n2/ Instrumented each website with analytics, Cloudflare and server logs to capture how agents accessed the site, what resources they loaded and which paths they took\n\n3/ Set up an eval suite across 12 AI systems with specific tasks, e.g. successfully booking a call or purchasing a specific pair of shoes\n\nI let the agents run for ~2 days, collected the data and benchmarked their ability to complete the tasks.\n\nOne of the most interesting things was the variance in the mechanisms they used. \n\nSome agents didn't even execute JavaScript, which got me looking more closely at how website architecture influences task completion, so I started introducing more variables into the test environment:\n\n- Adding API specs\n- Adding llms.txt files\n- Giving agents hints on where to find certain information\n- Making forms entirely dependent on JavaScript\n\nI even added a \"how is your day?\" field to one of the forms to see whether the agents would answer it (they did).\n\nThis was particularly interesting because if an agent is acting as a proxy for a human, this opens a whole new way to measure intent. You could explicitly ask the agent what the underlying intent is and why it's taking a particular action.\n\nWe're putting together the full benchmark across these agents, including task completion rates and the various mechanisms they used. Full report coming Monday. | 15 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-11T12:40:03.213000+00:00",
+  "col": "t",
+  "sum": "Ben Moore built 10 fake business sites and tested 12 AI systems, such as Codex, Claude, Muse and Grokbot, on tasks like booking a call or buying shoes. Some agents did not run JavaScript, so he also tested API specs, llms.txt files and JavaScript-only forms.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/rustybrick/status/2131366241717658010",
   "name": "Barry Schwartz",
@@ -577,6 +871,20 @@
   "sum": "Microsoft Ads Copilot audience generation, which builds an audience from a plain-language description, is now live in Australia, Canada, India, Ireland, New Zealand, Scotland and the UK, Adriaan Dekker reports. US pilot sign-ups are open until January, and it works only with Audience ads for now.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "ChatGPT Business Hub Insights Gets Custom Date Range Selector",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-11T07:21:00-05:00",
+  "col": "b",
+  "sum": "ChatGPT Business Hub Insights now has a custom date range selector, Barry Schwartz reports.",
+  "themes": [
+   "tracking"
   ]
  },
  {
@@ -970,6 +1278,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/chukovski_another-job-board-site-where-i-did-an-seo-share-7536865337322061826-TI6s/",
+  "name": "Alexander Chukovski",
+  "sub": "Job Sites SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQGLSB_n2Qwimg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516544905145?e=2147483647&v=beta&t=i2FRKOETwMqqYAyZxXfz7O7QehhvFFWYCjSEKSwsVWE",
+  "text": "Another job board site where I did an SEO project (taxonomy, structure, technical SEO) and bam - GEO traffic just exploded 9x in the past 5 months. The fun part is that I did this project 9 months ago. \n\nNo further investments in GEO, AIO or whatever, no backlinks, no listicles - just the impact of good technical SEO done right. \n\nThis time with numbers: up 9x, from 92 clicks/week to 863/week. \n\nAnd this is only Google...\n\nYes, good SEO = GEO. ",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQE78kT5nQ-ZGA/feedshare-image-high-res/B4EaJhTFcJHEAg-/0/1796928722995?e=2147483647&v=beta&t=PJbBXVQARy785psc6qRWTwn7PgDaQjm_EK84QjK27Tg",
+  "ts": "2026-12-10T18:52:04.604000+00:00",
+  "col": "s",
+  "sum": "Alexander Chukovski says GEO traffic from Google to a job board grew 9x in 5 months, from 92 to 863 clicks a week, after a technical SEO project he did nine months ago. He did no GEO work, link building or listicles, and says good SEO is GEO.",
+  "themes": [
+   "debate",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/brooke-weller-aeo-optimization_breaking-linkedins-robotstxt-reveals-how-share-7536863055603777536-Uqai/",
   "name": "Brooke Weller",
   "sub": "AI Search Expert, LinkedIn",
@@ -1246,6 +1570,21 @@
   "ts": "2026-12-10T16:05:50+00:00",
   "col": "s",
   "sum": "Cloudflare will extend its page data sharing for AI to every site, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/christian-rieber-214a0445_ich-wei%C3%9F-ihr-habt-alle-schon-drauf-gewartet-ugcPost-7536818791754752001-0vP-/",
+  "name": "Christian Rieber",
+  "sub": "Head of Search & Analytics, ADAC",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQE3lRvDO9L7RA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1726832432178?e=2147483647&v=beta&t=Yl7s0m5r_aX3Y4GMx9S80ytucADW0Tc5xlevSm0QF28",
+  "text": "Ich weiß ihr habt alle schon drauf gewartet, aber jetzt ist das (S̶p̶o̶t̶i̶f̶y̶) AI-Bots Wrapped 2026 da! 😄 Wer sperrt KI-Bots aus und wer lockert 2026?\nIch beobachte seit Dezember 2025 wöchentlich die robots.txt von 235 reichweitenstarken Domains und prüfe, inwieweit diese 13 KI-Bots den Zugriff erlauben*:\n\n📌 86 % der Domain-Bot-Paare haben sich in einem Jahr nicht verändert. Die meisten Betreiber fassen ihre Regeln hinsichtlich AI-Bots nicht an.\n\n🔄 Aus Vollsperren werden teils Teilsperren. Vollsperren sinken von 21,4 % auf 17,2 %, Teilsperren (auf Verzeichnisebene) steigen von 2,4 % auf 8,8 %. Die Gesamtquote steigt leicht von 23,8 % auf 26,0 %. Die Regeln werden granularer, der Markt sucht aber noch nach der passenden Strategie für das jeweilige Geschäftskonzept. \n\n🤖 Training-Crawler bekommen mehr Gegenwind, Grounding-Bots werden etwas mehr freigegeben.\n→ Training-Bots: Im Schnitt waren Dezember 2025 31,2 % der Domains ganz oder teilweise gesperrt, heute 36,8 % (relativ: +18%) ⬆️\n→ Grounding-Bots: von 19,3 % auf 18,2 % (relativ: -6%) ⬇️\nBesonders redaktioneller und UGC-Content wird vom Training ausgeschlossen, aber nicht nur. Grounding-Bots dagegen werden eher erlaubt, zu hoch ist wahrscheinlich die Gefahr, überhaupt nicht mehr auf Google und Co (zumindest in den AI-Features) aufzutauchen.\n\n🧱 Community und Social Media sperren am stärksten. Reddit sperrt alle 13 Bots per robots.txt. Gleichzeitig hat Reddit 2024 Lizenzverträge mit Google und OpenAI geschlossen. Die robots.txt ist hier also keine vollständige Sperre.\n\nAuch spannend: GoogleCOM und GoogleDE haben laut Monitoring im November die robots.txt umgebaut. 41 KI-Crawler (u. a. GPTBot, ClaudeBot, CCBot, Applebot-Extended, Meta-ExternalAgent) stehen jetzt in einer eigenen Gruppe, für die u. a. /search, /maps und /shopping gesperrt sind. Auch Google-Extended darf nicht auf die Suche.\n\nZur Methodik: 235 Domains beobachtet, 177 davon durchgehend für den Jahresvergleich gemessen.  * Die robots.txt ist nur ein Hinweis auf eine technische Sperrung. Das Tool kann nicht prüfen, ob die Zugriffe z. B. über eine Web Application Firewall, Cloudflare etc. blockiert werden, was den \"sicheren\" Weg darstellt.\n\nWelche Änderung hat dich am meisten überrascht? 👇\nLink zum Tool findet ihr in den Kommentaren :)",
+  "img": null,
+  "ts": "2026-12-10T15:47:07.276000+00:00",
+  "col": "s",
+  "sum": "Christian Rieber has tracked the robots.txt rules of 235 large domains for 13 AI bots since December 2025. Full blocks fell from 21.4% to 17.2% and partial blocks rose from 2.4% to 8.8%, while blocks on training bots rose from 31.2% to 36.8%.",
   "themes": [
    "agents"
   ]
