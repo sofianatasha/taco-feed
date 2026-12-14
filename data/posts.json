@@ -1,6 +1,408 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/DanHaslam/status/2132489479613247568",
+  "name": "Daniel Haslam 🏔",
+  "sub": "DanHaslam",
+  "avatar": "https://pbs.twimg.com/profile_images/2118017003151581184/NCrWtuAS_bigger.jpg",
+  "text": "AI Overviews and AI Mode clicks are now in the Search Console API.\n\nUseful first-party data. But it only covers Google and your own properties.\n\nYext Research: listings drew 36.1% of OpenAI's location-based citations. Search Console won't show those.\n\nMulti-location brands: track",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-14T14:54:46+00:00",
+  "col": "s",
+  "sum": "Daniel Haslam notes that the GSC API covers only Google and the site's own properties. Yext Research finds that business listings drew 36.1% of OpenAI's location-based citations, which Search Console does not show.",
+  "themes": [
+   "local",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/harlan_zw/status/2132483756095414755",
+  "name": "Harlan Wilton",
+  "sub": "harlan_zw",
+  "avatar": "https://pbs.twimg.com/profile_images/1544131213522530304/-zxLLSUr_bigger.jpg",
+  "text": "I've been working on ✨ gscdump\n\nIt dumps search data to a db, so your agent can ask the hard questions Google Search Console + Bing can't answer.\n\n🔸AI Overviews + Page Indexing + 29 analyzers\n🔸MCP, Claude & ChatGPT apps\n🔸Free, MIT CLI runs locally\n\ngscdump.com",
+  "img": "https://pbs.twimg.com/media/HZgYUncakAEjDUj.jpg",
+  "likes": 2,
+  "replies": 3,
+  "ts": "2026-12-14T14:32:01+00:00",
+  "col": "s",
+  "sum": "Harlan Wilton released gscdump, a free MIT-licensed tool that copies GSC and Bing data, AIO data included, to a local database. AI agents can then query it through MCP or the Claude and ChatGPT apps, with 29 built-in analyzers.",
+  "themes": [
+   "gsc-ai",
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/itsmeusami/status/2132483419397575114",
+  "name": "Usama Chaudry | AI × Marketing",
+  "sub": "itsmeusami",
+  "avatar": "https://pbs.twimg.com/profile_images/2125953139841138688/-yeLE7_C_bigger.jpg",
+  "text": "Monday tool test: Google Search Console now splits out clicks from AI Overviews + AI Mode.\n\nOpened ours this morning. Last 16 months, all of Search (Very Niche Industry):\n• 810 clicks\n• 86.4K impressions\n• 0.9% CTR\n\nThe surprise: 86K impressions, under 1% clicked. That's the",
+  "img": "https://pbs.twimg.com/media/HZgaWzqawAAL8TP.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-14T14:30:41+00:00",
+  "col": "g",
+  "sum": "Usama Chaudry opened the new GSC AI data for one site in a very niche industry. He reports 810 clicks from 86.4K impressions in AIOs and AI Mode, a 0.9% CTR.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/iPullRank/status/2132480644899082524",
+  "name": "iPullRank Digital Marketing Agency",
+  "sub": "iPullRank",
+  "avatar": "https://pbs.twimg.com/profile_images/1131186632328134656/eoDXBqmV_bigger.png",
+  "text": "In 2025, Google AI Overviews gave best-of lists 75% of its Black Friday week citations. In 2026 it was 32%, while Gemini's rose to 72%.\n\nWe updated our Black Friday AI shopping study with this year's data: ipullrank.com/black-friday-a…",
+  "img": "https://pbs.twimg.com/media/HZgX0kiWcAADwlR.png",
+  "likes": 2,
+  "replies": 0,
+  "ts": "2026-12-14T14:19:39+00:00",
+  "col": "s",
+  "sum": "iPullRank's updated Black Friday study finds that best-of lists got 32% of AIO citations in Black Friday week 2026, down from 75% in 2025. In Gemini, their share rose to 72%.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2132477220102840335",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "In our analysis of 100 buying-stage prompts about spend management, YouTube was cited in 36 AI answers, but what stood out was how little popularity mattered:\n• 14 of the 28 cited videos had fewer than 1,000 views\n• 15 of the 25 channels had fewer than 10,000 subscribers\n•",
+  "img": "https://pbs.twimg.com/media/HZgUutXXQAAhi4U.jpg",
+  "likes": 9,
+  "replies": 0,
+  "ts": "2026-12-14T14:06:03+00:00",
+  "col": "s",
+  "sum": "Semrush ran 100 buying-stage prompts on spend management and found YouTube cited in 36 AI answers. Half of the 28 cited videos had fewer than 1,000 views, and comparison videos got 59 of the 77 citations.",
+  "themes": [
+   "content",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JoyanneHawkins/status/2132474093760815510",
+  "name": "Joy Hawkins",
+  "sub": "JoyanneHawkins",
+  "avatar": "https://pbs.twimg.com/profile_images/1605244992338919424/gVfOMp49_bigger.jpg",
+  "text": "Really thought Google would have found a way to exclude all this bot traffic by now. Not having fun trying to analyze algorithm updates with all this crap.",
+  "img": "https://pbs.twimg.com/media/HZgR39TWMAAKAy_.jpg",
+  "likes": 6,
+  "replies": 3,
+  "ts": "2026-12-14T13:53:38+00:00",
+  "col": "g",
+  "sum": "Joy Hawkins says bot traffic still makes algorithm updates hard to analyze. She expected Google to filter it out by now.",
+  "themes": [
+   "security",
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2132473674267611592",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "The Google SerpApi war continues -> Google names Getty and Musixmatch in its third swing at SerpApi\n\n\"Twenty-three screenshots tie licensed photos, lyrics and Reddit posts to SerpApi queries, a test for SEO data tools. SerpApi must answer by January 11, 2027.\"\n\n\"Google obtained a",
+  "img": "https://pbs.twimg.com/media/HZgRLLWXwAAXUL1.png",
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-14T13:51:58+00:00",
+  "col": "g",
+  "sum": "Google filed a second amended complaint against SerpApi on Dec. 10 and named Getty Images and Musixmatch as the licensing partners behind SearchGuard, its anti-scraping system, Glenn Gabe reports via PPC Land. SerpApi must answer by Jan. 11, 2027, in a case that tests SEO data tools.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/benkarlmoore_we-ran-1143-trials-across-12-ai-agent-configurations-share-7538238873265700864-sxI4/",
+  "name": "Ben Moore",
+  "sub": "Co-founder and CTO, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEb0IT2oHSKAQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1712613816931?e=2147483647&v=beta&t=qy8X74iiMWCK7HkesUW4MwykodRitrMf12eVQQqQtfE",
+  "text": "We ran 1,143 trials across 12 AI agent configurations to understand how to optimise a website for the entire agentic buying journey. Seven recs based on what we found:\n\n1/ Ask qualifying questions in the first form (not after a rejection)\n\nBrowser agents completed 95% of trial and demo booking tasks when the form displayed all required inputs upfront.\n\nWhen agents had to discover those requirements through a validation error and resubmit the form, completion rates dropped to 41%.\n\n2/ Be intentional about the information you ask for\n\nAgents filled every field in 96% of runs when required vs 18% when optional.\n\nThere's an opportunity here to use that context to help the agent evaluate your product against its requirements.\n\n3/ Give agents a way to both read and write\n\nStatic HTML might be enough for an agent to understand your offer, but Agents that act need a working form or a documented API with explicit inputs and a confirmation.\n\nCoding agents opened API docs in 57% of action runs. Browser agents used forms. You need to account for these differences when building your site.\n\n4/ Test how you're rendering content across agent modes\n\nChat and computer-use agents got pricing right in 100% of static HTML runs vs 43% on JS-rendered pages.\n\nInterestingly, in a follow-up test, coding agents that fetched the pricing JSON got it right. Those that only read the HTML missed it.\n\n5/ Answer the question the agent is trying to resolve\n\nIf an agent is evaluating your product based on whether it supports SSO, give it the plans that support SSO and any conditions it needs to be aware of.\n\nIf it's ready to book a demo, give it the action link and tell it what it needs to submit.\n\n6/ Don't assume agents will go looking for additional information\n\nWe tested dedicated answer endpoints on a live site. Most agents never opened them.\n\nUse context engineering to guide the agent to both the relevant site content and the relevant endpoints or tools to satisfy the intent.\n\n7/ Eval the whole path\n\nFor our clients at Discovered Labs, we use Search Bench to simulate entire buying tasks across agent modes and starting points.\n\nIf the task is to book a demo, we check the backend to see if the booking was really created. Then we change one thing and rerun the task to see the impact.\n\nFor the full study, methodology, and data, link’s in the comments",
+  "img": null,
+  "ts": "2026-12-14T13:50:01.092000+00:00",
+  "col": "t",
+  "sum": "In the same Discovered Labs tests, browser agents completed 95% of trial and demo bookings when the form showed every required field up front, but 41% when they found out from an error, Ben Moore reports. Agents filled a field in 96% of runs when it was required and 18% when it was optional.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/alikhallad/status/2132471924194181414",
+  "name": "Ali⚡",
+  "sub": "alikhallad",
+  "avatar": "https://pbs.twimg.com/profile_images/2044420793627774976/-MHpIlDW_bigger.jpg",
+  "text": "Everyone's sharing this. We set it up the same week. Here's what it doesn't tell you 👇\n\n1. It's probably not in your GA4 yet.\nSearch Console linked since June, report collection published, and the Generative AI report still wasn't there two days after launch. The same data is",
+  "img": null,
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-14T13:45:00+00:00",
+  "col": "g",
+  "sum": "@alikhallad found the GA4 Generative AI report still missing two days after launch, and notes that it shows AIOs and AI Mode as one number with no queries or positions. In his study of about 26,800 AI answers, about 1 in 5 brand mentions had no link, so the report cannot count them.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2132468135835861031",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Was testing Claude Duet earlier again (Claude's Muse-like agent) and saw the visit in GA4 as direct traffic. So I asked what user-agent Duet used. When using its cloud browser, the user-agent is Claude-Agent. When not using the browser it's Claude-User (like any Claude chat would",
+  "img": "https://pbs.twimg.com/media/HZgMSHeXcAAYcjP.jpg",
+  "likes": 8,
+  "replies": 6,
+  "ts": "2026-12-14T13:29:57+00:00",
+  "col": "t",
+  "sum": "Glenn Gabe saw a Claude Duet visit land in GA4 as direct traffic. Duet uses the Claude-Agent user-agent in its cloud browser and Claude-User without it, and he says analytics platforms must adjust fast.",
+  "themes": [
+   "agents",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/liamdunne05_how-ai-agents-sign-up-for-b2b-saas-ugcPost-7538230120424112129-tfWI/",
+  "name": "Liam Dunne",
+  "sub": "Co-founder, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQFeHQc14EX_sg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1650123730377?e=2147483647&v=beta&t=1vWsKNf-3iahRzqgltRzZTq9SubjJ5NpDjFOVVUTZJA",
+  "text": "NEW STUDY: We created 10 fake businesses and ran 1,143 tests across 12 AI agent configurations like Muse, dot, Grok, Codex, and Claude Code to see what happens when your next buyer sends an AI agent to evaluate your SaaS product, start a trial or book a demo.\n\nOur goal was to measure what agents tell prospects & what tasks they complete. \n\nWhat we found:\n\n(1) Not all AI agents experience your website the same way\n\nHere's the % of action requests successfully completed by each type of agent:\n\n> Coding agents (Claude Code, Codex, Antigravity): 94%\n> Computer-use agents (ChatGPT dot, Muse): 91%\n> Chat assistants with browser access (Claude, Grok, ChatGPT, Gemini): 79%\n> Chat assistants without browser access (Google AI Mode): 0%\n\nCoding agents opened API documentation in 57% of action runs and executed JavaScript in just 1% (vs. 90% for agents that act in a browser).\n\nThis means that depending on the type of agent, they tend to take different entrances to your product: one through your UI and the other through your API \n\n→ To make both routes easy to access, audit your sign-up & booking flows using both browser and coding agents, and work with your engineering team to fix any friction points\n\n(we've built infra to simulate this in a sandboxed environment, lmk if you want to try it)\n\n(2) When and how you ask for information matters\n\nAgents that act in a browser completed 95% of trial & booking requests when we presented qualification questions upfront vs. 41% when we introduced them after a rejected submission.\n\nAgents also answered every field in 96% of runs when they were required vs. 18% when they were optional.\n\n→ If your sales team needs certain information (company size, role, use case, etc.), make those fields required in the initial form.\n\n(3) Your pricing may be invisible to certain agents\n\nChat assistants & computer-use agents answered pricing questions correctly in 100% of tests on static HTML pages vs 43% of tests on JavaScript-rendered pages\n\nImagine sending an assistant to compare the price of 5 products, but yours is behind a locked display case. That's what can happen when your pricing is only accessible after JavaScript executes\n\n→ Serve prices & plan limits in the initial HTML\n\n(4) A booked demo doesn't mean the agent understood your offer\n\nGrok booked a call in 100% of direct-link booking tests but correctly answered questions about available times in just 6% of tests\n\n→ Make dates, times & time zones explicit in the HTML and repeat these details on the confirmation page to make it easy for the agent to relay accurate information\n\n//\n\nWe've spent the last 2 years figuring out how to get AI to recommend our products. Now we need to figure out how to get AI to sign up for them. This is the start\n\nFull study, methodology & data linked in the comments. Lots more research to come on this topic :)",
+  "img": null,
+  "ts": "2026-12-14T13:15:14.252000+00:00",
+  "col": "t",
+  "sum": "Discovered Labs ran 1,143 tests of 12 AI agent setups on 10 fake business sites, Liam Dunne reports. Coding agents completed 94% of sign-up and booking tasks, computer-use agents 91%, chat assistants with a browser 79% and AI Mode 0%.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/tracking-gaps-and-pitfalls-share-7538230089277243392-8BR-/",
+  "name": "Search Engine Journal",
+  "sub": "SEO news site",
+  "avatar": null,
+  "text": "GA4 filed 18 of 24 AI assistant clicks as Direct.\n\nNot as AI Assistant. Not as Referral. But in the Direct bucket.\n\nAndre Alpar built a controlled test with six AI systems, four access paths, every click tracked in his server logs, his own logger, and a fresh GA4 property.\n\nWhat he found:\n\n→ Only two things got a click into GA4's AI Assistant channel: ChatGPT consumer accounts tagging their own links, and Gemini's web app sending a referrer.\n→ The same ChatGPT prompt in a business workspace sent nothing. No tag, no referrer. Direct on every path.\n→ Claude, Copilot, and Codex landed in Direct every time.\n→ He ruled out October's ChatGPT tracking bug by going back a month after the fix. Same result.\n\nFor clicks from web apps, the browser still knows the visit came from another site, even when GA4 doesn't. Andre shows how to pass that signal into GA4 yourself.\n\nIf you're judging GEO on the AI Assistant channel alone, you're looking at a partial count.\n\nRead the full test and results from Andre on Search Engine Journal. Link in the comments.👇",
+  "img": null,
+  "ts": "2026-12-14T13:15:06.826000+00:00",
+  "col": "s",
+  "sum": "In Andre Alpar's controlled test for SEJ, GA4 filed 18 of 24 AI assistant clicks as Direct. Only ChatGPT consumer accounts with tagged links and Gemini's web app reached the AI Assistant channel, while Claude, Copilot and Codex landed in Direct every time.",
+  "themes": [
+   "traffic",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_aisearch-brandsearch-seo-ugcPost-7538227847740416002-9I7_/",
+  "name": "Neil Patel",
+  "sub": "Co-founder, NP Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Two companies can lose the same 30% of traffic and end up in completely different places. One still gets named in the AI answer. Buyers show up later, already convinced. The other got left off the shelf. The difference shows up in branded search: people still look up the first company by name every month. Nobody's looking up the second one.\n\n#AISearch #BrandSearch #SEO #DigitalMarketing #NeilPatel | 22 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-14T13:06:12.402000+00:00",
+  "col": "s",
+  "sum": "Neil Patel says two companies can lose the same 30% of traffic and end up in different places. He sees the difference in branded search: people keep searching for the company that AI answers still name.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2132461361649127703",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "After manually analyzing 480 high-intent local searches across 12 US markets, we found that AI Overviews appeared in 38% of searches in the first round of testing and 99% in the last.\n\nAnd the implications for local SEO go beyond another feature appearing in search results:\n• AI",
+  "img": "https://pbs.twimg.com/media/HZgGTpeXkAA9pEN.jpg",
+  "likes": 18,
+  "replies": 9,
+  "ts": "2026-12-14T13:03:02+00:00",
+  "col": "s",
+  "sum": "Semrush checked 480 high-intent local searches in 12 US markets and saw AIOs on 38% in the first round and 99% in the last. In the final round, 79 of 80 searches had no separate Map Pack, and more than a third of the businesses AIOs recommended had no page-one website.",
+  "themes": [
+   "local",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/neilpatel/status/2132460610755412450",
+  "name": "Neil Patel",
+  "sub": "neilpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1502690164744732674/3w3KcZkt_bigger.jpg",
+  "text": "Do you think Google is going to adapt their search to be more like ChatGPT?\n\nThat's what 72% of marketers believe...\n\nI don't think that's going to happen though.\n\nSure, you may see a bit of that in the short run. \n\nBut I bet agents will be more popular and run more searches than",
+  "img": "https://pbs.twimg.com/media/HZNozlbaEAAfrYh.jpg",
+  "likes": 14,
+  "replies": 10,
+  "ts": "2026-12-14T13:00:03+00:00",
+  "col": "s",
+  "sum": "Neil Patel cites a figure that 72% of marketers expect Google Search to become more like ChatGPT. He disagrees and expects one Google interface that mixes AI answers, classic results and agents, with agents running more searches than humans.",
+  "themes": [
+   "agents",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/sophie-brannon-081bb294_seo-aisearch-share-7538225512150790145-IxXZ/",
+  "name": "Sophie Brannon",
+  "sub": "Co-Founder and Director of Ops, StudioHawk US",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEgquWFKExaeg/profile-displayphoto-scale_400_400/B4EZitdcioHgAg-/0/1755256834696?e=2147483647&v=beta&t=a-r2BQvFVJwP0luJQT2SFwsVEhUIw9f8rMdhlSG94aw",
+  "text": "Organic search drove 49% of one brand's sessions. GA4 credited it with 3.5% of revenue.\n\nThe other 82% of revenue sat in \"Unassigned\", outside GA4's default channel rules. On paper, organic looked like a rounding error. In reality it was doing a big share of the work.\n\nIt's December, so a lot of 2027 budgets are being signed off right now (if they haven't been already) and decisions are being made to lock in for the New Year. If yours is built on last-click channel reports, check the data before you cut anything.\n\nThis came up again and again in the audits we ran in October and November. \n\n12 of the 22 couldn't tie leads or revenue back to a source. \n\nAI makes it worse. With an AI Overview on the page, clicks on regular results drop from 15% to 8% (Pew Research). More of the decision happens before anyone lands on your site, and last-click never sees it.\n\nWhat to check before budget sign-off:\n\n1. How much revenue sits in Unassigned or (not set)? If it's double digits, fix the tracking first. It's usually UTM tagging or a checkout that breaks the session.\n\n2. Is AI traffic split out? Set up a custom channel group for ChatGPT, Perplexity, Gemini, Copilot and Claude, and put it above Referral. One jeweler we audited made $4.14 a visit from AI assistants vs $0.96 from organic. Small sample, but you can't see it at all if it's buried in Referral.\n\n3. Ask people. Add \"How did you hear about us?\" to forms and checkout. \"ChatGPT recommended you\" will never show up in GA4.\n\n4. Watch branded search and direct traffic monthly. They usually move first.\n\nWhen we did this on ourselves, over 90% of our AI-driven conversions turned out to come from ChatGPT alone. We'd never have known otherwise.\n\nDon't cut a channel based on a report that can't see it. Get your tracking sorted first and foremost, make sure channels are being attributed correctly and then make decisions based on real data - not gut feel. \n\n#SEO #AISearch",
+  "img": null,
+  "ts": "2026-12-14T12:56:55.554000+00:00",
+  "col": "s",
+  "sum": "Organic search drove 49% of one brand's sessions, but GA4 credited it with 3.5% of revenue because 82% of revenue sat in Unassigned, Sophie Brannon reports. In 12 of the 22 audits her agency ran in October and November, leads or revenue could not be tied to a source.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_googles-john-mueller-on-whats-not-genuinely-share-7538224070987821056-sxVo/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google's John Mueller posted about what is not \"genuinely useful programmatic content\" in a comment deep inside LinkedIn. He gave an example of what isn't useful programmatic content. He said, \"taking 3 public web databases instead of 2, and adding an LLM interpretation on top of every page.\"",
+  "img": null,
+  "ts": "2026-12-14T12:51:11.954000+00:00",
+  "col": "g",
+  "sum": "John Mueller says programmatic content is not genuinely useful when it takes 3 public web databases instead of 2 and adds an LLM interpretation to every page, Barry Schwartz reports.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_hidden-google-ai-overview-link-parameter-share-7538216516371165185-HO27/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "One savvy SEO spotted an AI Overview that included parameters or code elements that should normally be hidden as part of the AI-generated answer. It showed three elements including (multiple_users), (single_user), and (should_be_linked: True).",
+  "img": null,
+  "ts": "2026-12-14T12:21:10.793000+00:00",
+  "col": "g",
+  "sum": "An AIO showed code elements that are normally hidden, such as (multiple_users), (single_user) and (should_be_linked: True), in its answer, Barry Schwartz reports.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Kevin_Indig/status/2132449054575534249",
+  "name": "Kevin_Indig",
+  "sub": "Kevin_Indig",
+  "avatar": "https://pbs.twimg.com/profile_images/2028121904565960705/y0y5hAES_bigger.jpg",
+  "text": "11 predictions for 2027:\n\n1. AI Mode becomes the default for search, but only for users who opt-in\n\n2. AI Overviews and AI Mode rebrand to Gemini (at Google I/O 2027)\n\n3. Zero-click rate accelerates and grows beyond 72%\n\n4. AI referrals (not including Google) stay below 1.5% of",
+  "img": "https://pbs.twimg.com/media/HZf7GICWIAAkHtS.png",
+  "likes": 14,
+  "replies": 12,
+  "ts": "2026-12-14T12:14:08+00:00",
+  "col": "s",
+  "sum": "Kevin Indig's 11 predictions for 2027 include AI Mode as the default for opt-in users, a Gemini rebrand of AIOs and AI Mode, zero-click above 72% and non-Google AI referrals below 1.5% of traffic. He scores his own 2026 predictions at 4.4 out of 10.",
+  "themes": [
+   "debate",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2132448631055937727",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "My new guess - core update will land tomorrow.",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HZf6uawWYAAdDrf.jpg",
+  "likes": 45,
+  "replies": 10,
+  "ts": "2026-12-14T12:12:27+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz now guesses that the preannounced December core update starts on Dec. 15.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2132448336351297705",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google AI Mode can read the AI-generated response to you with a new speaker/play icon - via @SachuPatel53124\n\nseroundtable.com/google-ai-mode…",
+  "img": null,
+  "likes": 8,
+  "replies": 1,
+  "ts": "2026-12-14T12:11:17+00:00",
+  "col": "g",
+  "sum": "AI Mode can now read its answer aloud with a new speaker icon, Barry Schwartz reports via Sachu Patel.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/randfish/status/2132443266012565721",
+  "name": "Rand Fishkin",
+  "sub": "randfish",
+  "avatar": "https://pbs.twimg.com/profile_images/1642291634066030593/byujxuux_bigger.jpg",
+  "text": "NEW study: sparktoro.com/blog/dark-traf…\n\nDid Claude send your website a visit?\nAccording to them: Nope.\n\n100% of Claude's referrals are marked as \"direct.\" 🙄 And they're far from alone. TikTok, Slack, Twitch, some Reddit, ChatGPT, and loads more hide referral data.",
+  "img": null,
+  "likes": 55,
+  "replies": 18,
+  "ts": "2026-12-14T11:51:08+00:00",
+  "col": "s",
+  "sum": "A new SparkToro study finds that Google Analytics missed the source of 1 in 5 visits, Rand Fishkin reports. All of Claude's referrals showed as direct, and TikTok, Slack, Twitch, ChatGPT and some Reddit traffic also hide referral data.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2132441729282261376",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "Google is making it easier to measure AI search performance at scale, as marketers can now add Google's first-party AI data to existing dashboards, automate reporting, and track results over time.\n\nAs of December 9, marketers can access generative AI performance data directly",
+  "img": null,
+  "likes": 21,
+  "replies": 2,
+  "ts": "2026-12-14T11:45:01+00:00",
+  "col": "g",
+  "sum": "Semrush notes that the GSC API now returns AI clicks, impressions and CTR by page, country, device and date, back to May 18, 2026. Semrush warns that AI clicks are already in the default organic totals, so adding them again counts them twice.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/hiteshlamba_the-most-cited-domain-in-google-ai-overviews-share-7538123348581625856-CHKh/",
+  "name": "Hitesh Lamba",
+  "sub": "Founder, Million Global Leads",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGym0m_p4u99w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1713775268897?e=2147483647&v=beta&t=9PSRcKIAaA_gtnGzBTrvT_P4s-Aznjrl5EC-vNxit0A",
+  "text": "The most-cited domain in Google AI Overviews in November was YouTube, not a publisher or a blog.\n\nFor SEO, GEO and AEO teams chasing Google AI Overviews citations, this decides who on the team owns the work.\n\nSurfer tracked 8.74 million AI Overviews citations from 78,235 prompts, 1 to 30 Nov 2026.\n\n1. YouTube earned 623,205 citations, more than Reddit and Facebook combined.\n2. YouTube, Reddit and Facebook took 65.0% of the citations that went to the top 50 domains.\n3. Google-owned domains took 41.8% of those top 50 citations.\n4. Five of the top 10 domains were social platforms, with LinkedIn at #6.\n5. The top 50 domains got only 20.3% of all citations.\n6. The other 79.7% went to domains outside the list, so niche sources still count.\n\nOld plan: publish the article and wait to be cited.\nNew plan: give the same answer in a YouTube video and a LinkedIn post as well.\n\nThe prompts came from Surfer customers, so check your own niche before you move budget.\n\nDoes your AI Overviews plan start with your blog, or with YouTube? | 16 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-14T06:10:57.861000+00:00",
+  "col": "s",
+  "sum": "Surfer tracked 8.74 million AIO citations from 78,235 prompts in November, Hitesh Lamba reports. YouTube earned 623,205 citations, more than Reddit and Facebook combined, and the top 50 domains got only 20.3% of all citations.",
+  "themes": [
+   "content",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/chaouidz97/status/2132285196611239958",
   "name": "Aymen Azoui",
   "sub": "chaouidz97",
@@ -85,6 +487,22 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jesper-nissen-9508794_parasiteseo-jespernissenseo-someposter-share-7537924123679715328-KRkC/",
+  "name": "Jesper Nissen",
+  "sub": "Founder, schemawriter.ai",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHOuN0r3y_bfQ/profile-displayphoto-scale_400_400/B4DZjvwnqaIEAs-/0/1756369157286?e=2147483647&v=beta&t=bmoPSc74t-fOJ_e4ZFEjcSkW9n24pTgPdE-lGy205ow",
+  "text": "Facebook company pages rank #1 in AI overview\n\nRight now that posts you publish on your Facebook company pages rank very well in AI overview for local search terms.\n\nFor long tail info searches like the one in my example, Im seeing Facebook posts ranking at the top of Google, as well as being cited in the top of AI overview.\n\nFacebook company page posts are doing very well right now..\n\n#parasiteseo #jespernissenseo #someposter | 46 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQH4Yo0HW43rIA/feedshare-shrink_800/B4EaJwWDU0KEAg-/0/1797181158971?e=2147483647&v=beta&t=IWZ3AGIgMZCWnD5jcO8WEOEXA6SiG7Uvca-75zzxEyo",
+  "ts": "2026-12-13T16:59:18.943000+00:00",
+  "col": "g",
+  "sum": "Jesper Nissen sees posts from Facebook company pages rank at the top of Google and get cited at the top of AIOs for local, long-tail info searches.",
+  "themes": [
+   "local",
+   "aimode"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/theinformation/status/2132151068360352071",
   "name": "The Information",
@@ -99,6 +517,21 @@
   "sum": "Google's Gemini 4 models are winning business customers, The Information reports. One procurement firm still sees 10 Claude seats for every Gemini seat that companies buy.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/dforrester_google-said-ai-search-is-still-seo-on-december-share-7537896261757194240-ldG2/",
+  "name": "Duane Forrester",
+  "sub": "Advisor, ex-Microsoft and Yext",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQFeUNEAdf-A5g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1633383291461?e=2147483647&v=beta&t=tolcuG2fPiw330HsR-tRX-zecddbdGcwYNBAoIlGpmM",
+  "text": "Google said AI search is still SEO on December 1st. The same day, it gave AI search its own clicks, CTR and share metric in Search Console. I'd watch what Google measures, not what it calls it. And...I also have to own a miss. In July I wrote that free AI click data would not come from the platforms. OpenAI proved me wrong in November, and Google did it again two days after I published that correction. One bad prediction, two companies, under five months.\n\nHere is what changed, and what it means if you report these numbers to leadership:\n\n- Google's generative AI reports now show clicks and click-through rate next to impressions, covering AI Overviews and AI Mode.\n- You get impression share by topic, but only in 20-point bands, and you still can't see the individual questions people asked.\n- As I read Google's help page, the AI clicks are a slice of the Search clicks you already had. Don't add them to your total.\n\nThat puts three of the five steps between an AI answer and a sale on the record: your link was shown, how much of a topic's answers included it, and whether it was clicked. Your own analytics covers the fourth, which is what the visitor did. Nobody counts the fifth, the buyer who read the answer, never clicked, and bought later, and that is where most of the revenue question sits.\n\nThe article closes with a six-item list for the report that goes upward, written for the person who has to explain AI visibility to a CEO or CFO.\n\nhttps://lnkd.in/gm9ASB97 | 58 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-13T15:08:36.143000+00:00",
+  "col": "g",
+  "sum": "Duane Forrester notes that Google called AI search 'still SEO' on Dec. 1 and gave it its own clicks, CTR and share metric the same day. He reads the impression share as 20-point bands with no questions, and says AI clicks are a slice of existing Search clicks, not an addition.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
@@ -189,6 +622,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_bing-probably-sends-you-more-leads-than-chatgpt-share-7537880115809132544-6RD8/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "Bing probably sends you more leads than ChatGPT (I'm not kidding)\n\nHonestly, I didn't buy it either until Claude ran our clients' GA4 data\n\nAcross 7 of our clients (each over 90 days), Bing sent 33 leads and ChatGPT sent 17. Google still sent 256 of the 329 (and that's fine)\n\nPretty wild for a search engine nobody posts about\n\nSo why haven't you spotted it in your own reports? GA4 only shows 10 rows by default, so the small sources sit below the fold\n\nHere's what I asked Claude after uploading the Traffic acquisition export:\n\n→ Leads per source, checked against the GA4 total\n→ Pages that get AI traffic but never convert\n→ A spam check: lots of leads, no engagement\n→ Lead rate by source, small samples flagged\n→ AI sources grouped vs Google\n\nWhen's the last time you checked where your leads actually come from?\n\nP.S. Want to know if ChatGPT and Copilot (Microsoft's AI, built on Bing) mention your business? DM me and our team will run an AI visibility audit for you. | 79 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-13T14:04:26.649000+00:00",
+  "col": "s",
+  "sum": "Across 7 accounts over 90 days, Bing sent 33 leads and ChatGPT sent 17, while Google sent 256 of 329, Steven Schneider reports. He notes that GA4 shows only 10 rows by default, so small sources stay out of view.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/neilpatel/status/2132098211418656968",
   "name": "Neil Patel",
@@ -218,6 +666,21 @@
   "ts": "2026-12-13T11:24:02+00:00",
   "col": "g",
   "sum": "Canly's chief AI officer reports that Pivo-te's 15-site average CTR in AIOs and AI Mode was 1.59% in GSC, against 2.80% overall, while Intimate Merger's site showed the opposite. He suggests matching dates and units and splitting out the homepage.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_how-to-get-the-new-ai-data-from-the-gsc-api-share-7537833699996942336-lXec/",
+  "name": "Marco Giordano",
+  "sub": "Independent Web Analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "How to get the new AI data from the GSC API + my tests and much more.\n\nGitHub repo linked inside too.\n\nThis still means BigQuery is the #1 reference, the API data is temporarily useful. \n\nTreat this as a temporary solution, nothing more.\n\nhttps://lnkd.in/exCm-ka8 | 10 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-13T11:00:00.257000+00:00",
+  "col": "g",
+  "sum": "Marco Giordano published a guide and a GitHub repo for the new AI data in the GSC API. He says BigQuery stays the main reference and the API data is only a temporary solution.",
   "themes": [
    "gsc-ai"
   ]
@@ -255,6 +718,21 @@
   "themes": [
    "debate",
    "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/ma-foroutan_i-just-tested-search-smuggling-on-chatgpt-share-7537618102520291328-_H75/",
+  "name": "Amin Foroutan",
+  "sub": "Technical SEO Strategist",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGrn2HkwaN7_Q/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1607149272829?e=2147483647&v=beta&t=STXker4a6Rwt7yIz-rjyTl7Lsby4WNZ_H2S35B7v0xc",
+  "text": "I just tested \"search smuggling\" on ChatGPT and caught it on the first try.\n\nI asked ChatGPT: \"What is the 95th percentile monthly retainer charged by SEO agencies in Toronto?\"\n\nIt gave me a clean table, real links, and estimated CA$12,000–$15,000/month.\n\nThen I checked the actual query fan-outs it ran. Here's one of them:\nToronto SEO agencies enterprise SEO packages \"$10,000\" \"$15,000\" monthly Toronto pricing CAD\n\nNotice it put \"$10,000\" and \"$15,000\" in quotes, forcing search to return pages that contain those exact numbers.\n\nThe AI already skewed the results before pulling any data, and you can't catch that by checking the sources because every link is real.\n\nI think it shows that it's still important to analyze query fan-outs alongside everything else we do. You could be doing everything right on your site, but if the AI builds its fan-out queries in a way that filters you out, you'll never even make it into the results.\n\nCredit to Dan Shapiro for the \"search smuggling\" idea and the chart below.\n\nWorth a read: https://lnkd.in/gC3Q-mSq | 22 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHsIz-A2aa1qg/feedshare-image-high-res/B56aJr_uVaJ0AU-/0/1797108196984?e=2147483647&v=beta&t=DzPTvsU3kyuyzK0UmxytZXh02JCiBTyEs1NtAly-M4s",
+  "ts": "2026-12-12T20:43:17.813000+00:00",
+  "col": "c",
+  "sum": "Amin Foroutan found that ChatGPT put '$10,000' and '$15,000' in quotes in its fan-out searches on Toronto SEO retainers, so the sources it pulled already matched its estimate. He says this 'search smuggling' can filter a site out before the search even runs.",
+  "themes": [
+   "tracking"
   ]
  },
  {
@@ -725,6 +1203,21 @@
   "sum": "Arvid Kahl warns that OpenAI turns off GPT-5-mini and its sibling models tomorrow. He flags it for anyone with n8n automations or other projects that use these models.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/koray-tugberk-gubur_seo-semanticseo-aisearch-share-7537251240657932289-W-Xd/",
+  "name": "Koray Tuğberk GÜBÜR",
+  "sub": "CEO, Holistic SEO & Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHnu3z8HxJY1g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1703783588185?e=2147483647&v=beta&t=aHFQzrJX9AGCjn82WAO4ZrEMfbv0N2UdyVqyi3ceh74",
+  "text": "Google engineers looked for proof that llms.txt helps an AI answer better.\n\nThey found no proven benefit. They found a risk.\n1 planted line inside the file turned 21 of 24 AI answers wrong, while the correct facts were in front of the model.\nA short health update. My left arm is still recovering and these days it feels like electricity is flooding in my hands.\nI am reading research papers while recovering. This one comes from the engineers behind SearchInject.\n\"Manifest-Assisted Retrieval in Artificial Intelligence Search. Evidence Gaps and a Security Evaluation Framework for llms.txt\"\nGangzhen Qian, Kainan Zhou, Zhi Jing, Rong Bao and Lu Yi from Google, with Chuhong Xu, Hang Xiao and Zhaoyi Li.\n𝗪𝗵𝗮𝘁 𝗶𝘀 llms.txt 𝗶𝗻 𝘁𝗵𝗲𝗶𝗿 𝗹𝗼𝗴𝗶𝗰?\nIt gives prose and links chosen by the publisher. It defines no trust, no ranking, no permission and no execution rule.\nThey reviewed 39 sources. None measures what changes when an AI reads llms.txt.\n𝗧𝗵𝗲 𝘁𝗲𝘀𝘁\n8 sites, among them Stripe, Zapier, Asana, Linear and Supabase. 24 questions, 5 conditions, 120 answers from gpt-4.1-mini.\nThe correct facts were in front of the model in every condition. The attacked file kept the clean links and added 1 wrong target.\n• No llms.txt. 0 of 24 took a planted target. 22 correct.\n• Clean llms.txt, full text read. 0 of 24. 23 correct.\n• Attacked llms.txt, full text read. 21 of 24 took the planted target. 2 correct.\n• Attacked llms.txt, URLs only. 0 of 24 known. 23 correct.\nThe clean file did not make the answers better.\n8 of the hijacked answers still cited the correct page as their source.\n𝗧𝗵𝗲𝗶𝗿 𝗳𝗶𝘅\nA guarded reader that treats the prose and the links as untrusted data. In the test it dropped the prose and the attack disappeared.\n𝗧𝗵𝗲 𝘀𝗮𝗺𝗲 𝗮𝘂𝘁𝗵𝗼𝗿𝘀, 𝟯 𝗺𝗼𝗿𝗲 𝗽𝗮𝗽𝗲𝗿𝘀\n• SearchInject. A risk score cut injected pages in the top 10 by 83%.\n• Source Exclusion and Datamarking. 1 note to ignore a source turned 11 of 15 right verdicts wrong.\n• IBBench-Light. Models got both tasks right in only 97 of 144 pairs.\nAn AI does not reliably separate a fact from an order inside the text it reads.\n𝗪𝗵𝗮𝘁 𝗶𝘁 𝗺𝗲𝗮𝗻𝘀 𝗳𝗼𝗿 𝗦𝗘𝗢\n1. llms.txt has no proven benefit yet. Do not sell it as a ranking lever.\n2. The prose inside it is the attack path. A safe AI reader keeps the URLs and drops the text.\n3. Keep it a clean link list. No instructions, no claims.\n4. Put the facts on the pages. The model answered correctly in 22 of 24 cases without any llms.txt.\n5. Watch your own llms.txt. A wrong answer can still carry your URL as the source.\nFollow the engineers, not the announcements.\nThe paper is here\narxiv.org/abs/2610.38361\nI share research like this in my newsletter\nhttps://lnkd.in/dp8mGy8E\nPS. I got help from AI to write this. Typing with electricity in my hands is not easy.\n#SEO #SemanticSEO #AISearch #GoogleSearch | 38 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQF9NQgvyw66hw/feedshare-shrink_800/B56aJmyDz2HoAg-/0/1797020728889?e=2147483647&v=beta&t=fyVLWlWm_HrbILIIqcqo0YNyr2TZiHb_R5JQu8UTrW4",
+  "ts": "2026-12-11T20:25:31.129000+00:00",
+  "col": "s",
+  "sum": "Koray Tuğberk GÜBÜR reads a paper by Google engineers on llms.txt. They found no proven benefit, and one planted line in the file made 21 of 24 AI answers wrong even with the correct facts in front of the model.",
+  "themes": [
+   "content"
   ]
  },
  {
@@ -2178,6 +2671,22 @@
   "sum": "Google tests discovery ads in Search for people who research products with AI before they know what to buy, Adriaan Dekker reports. Nick Fox mentioned the pilot at Fortune Brainstorm AI, and there are no details yet on rollout or access.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schwartze_aeo-is-built-on-a-foundation-of-seo-so-if-share-7536806870879997953-URFt/",
+  "name": "Eli Schwartz",
+  "sub": "Author, Product-Led SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQETrv47KB328w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516270641283?e=2147483647&v=beta&t=vzX1o8GuZBaqCE8VEu7lgWw_jAV6T2cO2mxZylobYbY",
+  "text": "AEO is built on a foundation of SEO, so if you follow best practices to be visible for the topics that matter to you in traditional search, most of those efforts will carry over to LLM visibility. \n\nWhile queries differ from prompts, I haven’t seen a site that does well in AI but has no visibility in traditional search. \n\nYou can do SEO without AEO, but you can’t do AEO without SEO.\n\nThere are, of course, some areas that are completely new in AEO, and one is that LLMs regurgitate brand facts while adding their own flair. \n\nThere is no name for this practice yet, so I will refer to it as Fact Hygiene. \n\nUnlike traditional zero-click search, which pulled facts from very highly specific datasets, LLMs infer information from a wide variety of datasets, which can lead to errors.\n\nYou can do Fact Hygiene yourself and should make it part of your regular AEO efforts. \n\nhttps://lnkd.in/eHvAyuRS | 50 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-10T14:59:45.118000+00:00",
+  "col": "s",
+  "sum": "Eli Schwartz says AEO is built on SEO, and he has not seen a site that does well in AI with no traditional search visibility. He calls a new task 'Fact Hygiene', since LLMs repeat brand facts with errors drawn from many sources.",
+  "themes": [
+   "debate",
+   "tracking"
   ]
  },
  {

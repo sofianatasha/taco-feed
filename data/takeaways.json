@@ -6,7 +6,7 @@
   },
   {
    "theme": "core",
-   "text": "Google updated its rater guidelines on Dec. 10 with sections on fake dates and multipart queries, ahead of the December core update. John Shehata says an old news story is fine but a re-dated one is not."
+   "text": "Google's Dec. 10 rater guidelines flag fake dates, and Barry Schwartz guesses the December core update starts Dec. 15. John Shehata says an old news story is fine but a re-dated one is not."
   },
   {
    "theme": "tracking",
@@ -18,11 +18,11 @@
   },
   {
    "theme": "content",
-   "text": "Listicles fell from 83% to 12% of AIO citations for 'best AEO agency' searches, per Steve Toth. Devesh Khanal sees AIO impressions drop for 'best' and 'top' titles while blue-link rankings hold."
+   "text": "Best-of lists fell from 75% to 32% of AIO Black Friday citations, per iPullRank. Devesh Khanal sees AIO impressions drop for 'best' and 'top' titles while blue-link rankings hold."
   },
   {
-   "theme": "security",
-   "text": "Bots have clicked Google results since Oct. 31 and GSC counts those clicks, per Morningscore data reported by Barry Schwartz. Glenn Gabe says GSC cannot be the source of truth if this continues."
+   "theme": "traffic",
+   "text": "GA4 filed 18 of 24 AI assistant clicks as Direct in Andre Alpar's test. SparkToro finds Google Analytics missed the source of 1 in 5 visits, and Rand Fishkin says all Claude referrals show as direct."
   }
  ]
 }

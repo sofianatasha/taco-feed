@@ -12,7 +12,7 @@
   "id": "core",
   "label": "Core, spam and rater updates",
   "lines": [
-   "Google finished the December 2026 spam update on Dec. 9, updated its Search Quality Rater Guidelines on Dec. 10 for the first time in about 15 months, and ranking volatility hit hard on Dec. 11 while the preannounced December core update has not started (Barry Schwartz).",
+   "Google finished the December 2026 spam update on Dec. 9, updated its Search Quality Rater Guidelines on Dec. 10 for the first time in about 15 months, and ranking volatility hit hard on Dec. 11 while the preannounced December core update has not started, though Barry Schwartz now guesses that it starts on Dec. 15.",
    "Google calls the rater update minor with seven new pages (Barry Schwartz), Orit Mutznik counts 189 pages against 182 with a new Highly Meets+ rating and a section on multipart queries, and Filipe Lins Duarte counts 5 spam updates in 2026.",
    "Lily Ray notes that the guidelines now name fake dates that make old content look new, John Shehata says an old news story is fine but a re-dated one is not, TJ Robertson says the new pages read like an LLM prompt, and Glenn Gabe reads the Dec. 11 spike in volatility tools as a late echo of the spam update."
   ]
@@ -21,7 +21,7 @@
   "id": "aimode",
   "label": "AI Mode and AIOs",
   "lines": [
-   "AI Mode shows a new 'Where to learn more' carousel of website cards (Barry Schwartz), Glenn Gabe spots a large AI Mode ad that reads almost like part of the answer, and the Google Search app will soon get tabs and an upgraded AI Mode (Glenn Gabe).",
+   "AI Mode can now read answers aloud and shows a 'Where to learn more' carousel of website cards, one AIO showed hidden code elements such as (should_be_linked: True) (Barry Schwartz), and Glenn Gabe spots a large AI Mode ad that reads almost like part of the answer.",
    "Liz Reid says queries of more than 15 words have tripled (SEJ), Nectiv and Similarweb put AI Mode at 6.8% of total search, and Chris Long finds that since Hydrogen 4 about 50% of AI Mode fan-out searches include '2026' and about 60% use the OR operator.",
    "Wil Reynolds finds that about two-thirds of the brands Google recommends after a follow-up question never showed in the first answer, which he says makes prompt tracking harder, and Neil Patel says most searchers do not know the difference between Search, AIOs and Gemini."
   ]
@@ -31,8 +31,8 @@
   "label": "Content that earns visibility",
   "lines": [
    "Google says AIOs and AI Mode run on its core ranking systems and that Search ignores llms.txt, and Microsoft's Dec. 9 GEO update says content must now give facts an AI agent can trust to make a decision (Krishna Madhavan).",
-   "Steve Toth finds that listicles fell from 83% to 12% of AIO citations for 'best AEO agency' searches while YouTube rose to 31%, and AirOps data shared by Josh Spilker shows vendor citations to 'best' and 'alternatives' pages up 45% in ChatGPT but down 35% in AIOs.",
-   "Cyrus Shepard says small sites that win show firsthand experience and original information, Glenn Gabe reads Google's docs as a push for foundational SEO over 'AEO/GEO hacks', and Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles."
+   "Steve Toth finds that listicles fell from 83% to 12% of AIO citations for 'best AEO agency' searches, iPullRank finds that best-of lists fell from 75% to 32% of AIO citations in Black Friday week, and Surfer counts YouTube as the most-cited domain in AIOs in November with 623,205 citations (Hitesh Lamba).",
+   "John Mueller says programmatic pages that add an LLM interpretation on top of public databases are not genuinely useful, Cyrus Shepard says small sites that win show firsthand experience and original information, and Lily Ray finds that Google and ChatGPT mostly ignore self-promoting listicles."
   ]
  },
  {
@@ -49,7 +49,7 @@
   "label": "AI traffic and attribution",
   "lines": [
    "Organic CTR keeps falling as AIOs spread, and UK clicks from AIOs and AI Mode now carry a googsrc=ai-uk tag that GA4 still files under google / organic (Marie Haynes).",
-   "SE Ranking finds that CTR for the #1 result fell from 15.9% to 9.0%, SEJ reports that Chewy's AI referrals rose 790% from a small base, and Ross Hudgens says 20% of Siege Media's leads now name ChatGPT as their source.",
+   "SparkToro finds that Google Analytics missed the source of 1 in 5 visits (Rand Fishkin), Andre Alpar's SEJ test finds that GA4 filed 18 of 24 AI assistant clicks as Direct, and Steven Schneider counts 33 leads from Bing against 17 from ChatGPT across 7 accounts.",
    "Lily Ray shows a comparison site whose Google visibility recovered after an audit while AIOs and AI Mode cut deeply into its traffic, and Neil Patel says AI summaries cut clicks on regular links by about half, which explains traffic that falls while rankings hold."
   ]
  },
@@ -58,7 +58,7 @@
   "label": "Local SEO and AI",
   "lines": [
    "GBP owners can now add Facebook Messenger chat (Darren Shaw), OpenAI opened the ChatGPT Business Hub to more businesses, and Olivier de Segonzac finds ChatGPT prototypes for its own reviews of local businesses.",
-   "Darren Shaw saw a bakery climb from an average rank of 21.4 to 1.2 after 164 mostly negative reviews, and Loren Baker finds that ChatGPT shows Home Slice Pizza at 4.4 stars from Yelp against 4.7 from 11,177 Google reviews.",
+   "Semrush saw AIOs on 99% of 480 high-intent local searches in its last round, up from 38%, with no separate Map Pack in 79 of 80, and Darren Shaw saw a bakery climb from an average rank of 21.4 to 1.2 after 164 mostly negative reviews.",
    "Joy Hawkins says AI tools send B2C local businesses about 2% of their Google traffic and warns that one suspended account can remove every location it owns, and Darren Shaw says forum results for a prompt show where AI looks for business mentions."
   ]
  },
@@ -68,7 +68,7 @@
   "lines": [
    "Morningscore finds that bots have clicked Google results since Oct. 31 and that GSC counts those clicks (Barry Schwartz), and Barry Schwartz reads Fortinet's drop out of Google Search as a likely 403 error.",
    "Google updated its docs on crawl errors, HTTP status codes and sitemaps (Barry Schwartz), and Jan-Willem Bobbink traced a 16% drop in organic clicks after a migration to a much heavier HTML template.",
-   "Ryan Jones checks the CDN for 403 errors or blocked Google IPs before he suspects a penalty, and Mark Williams-Cook notes that the GSC URL Inspection tool reports only the final URL in a redirect chain."
+   "Joy Hawkins says bot traffic still makes algorithm updates hard to analyze, Ryan Jones checks the CDN for 403 errors or blocked Google IPs before he suspects a penalty, and Mark Williams-Cook notes that the GSC URL Inspection tool reports only the final URL in a redirect chain."
   ]
  },
  {
@@ -94,8 +94,8 @@
   "label": "AI agents and crawlers",
   "lines": [
    "Anthropic took Claude Duet out of research preview, Google launched 70+ connected apps in Gemini, and Cloudflare turns on site data sharing with search and AI services by default on Jan. 15, with OpenAI in the pilot (Glenn Gabe).",
-   "Profound finds that shoppers who use an AI agent are half as likely to switch brands (Peter Buckley), Stripe saw about $20M in agent orders out of $40B over Black Friday weekend (Glenn Gabe), and Christian Rieber finds blocks on AI training bots up from 31.2% to 36.8% across 235 large domains.",
-   "Ben Moore's test of 12 AI agents on 10 fake business sites found that some agents do not run JavaScript, and Mike King says a brand drops out of AI answers when it blocks the bots that look up pages in real time."
+   "Discovered Labs' 1,143 tests find that coding agents completed 94% of sign-up and booking tasks while AI Mode completed none (Liam Dunne), Profound finds that shoppers who use an AI agent are half as likely to switch brands (Peter Buckley), and Christian Rieber finds blocks on AI training bots up from 31.2% to 36.8% across 235 large domains.",
+   "Glenn Gabe says analytics platforms must adjust fast after Claude Duet visits showed in GA4 as direct, Ben Moore advises showing every required field in the first form because browser agents then completed 95% of bookings against 41%, and Mike King says a brand drops out of AI answers when it blocks the bots that look up pages in real time."
   ]
  },
  {
@@ -104,7 +104,7 @@
   "lines": [
    "Google said on stage in Zurich that good SEO is good GEO (Clara Soteras), and Danny Sullivan suggests 'AI SEO' as the name.",
    "Emilia Möller finds that 'SEO' gets about 89,000 monthly Google searches, about 10x more than GEO and AEO together, and Alexander Chukovski saw GEO traffic from Google to a job board grow 9x in 5 months after technical SEO work alone.",
-   "Jono Alderson argues that most SEO strategies only work while competitors have weak sites, Lily Ray says the AEO checks in a viral '$8k a month' post are basic setup work, and Jeremy Moser says about 50% of uSERP's leads come from GEO."
+   "Eli Schwartz says AEO cannot work without SEO, Jono Alderson argues that most SEO strategies only work while competitors have weak sites, and Lily Ray says the AEO checks in a viral '$8k a month' post are basic setup work."
   ]
  },
  {
