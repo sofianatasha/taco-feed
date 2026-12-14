@@ -4,7 +4,7 @@
   "label": "GSC AI clicks report",
   "lines": [
    "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1, opened the data in the Search Console API on Dec. 9 and is rolling out a GA4 Generative AI report, where the AI metrics do not combine with sessions or key events (Search Engine Land).",
-   "Google says 50% of sites in AI features beat Search's overall CTR and Kevin Indig finds 48%, while Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% as total clicks fell 18.0%.",
+   "Google says 50% of sites in AI features beat Search's overall CTR and Kevin Indig finds 48%, while Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% as total clicks fell 18.0%, and Pivo-te's 15-site average puts AI CTR at 1.59% against 2.80% overall.",
    "Kevin Indig calls the 48% a 'red herring' because overall traffic still falls, Robert Niechciał notes that the data has no queries, no average position and one combined AIO and AI Mode number, and Chris Long finds that templates, case studies and original data earn the most AI clicks."
   ]
  },
@@ -21,9 +21,9 @@
   "id": "aimode",
   "label": "AI Mode and AIOs",
   "lines": [
-   "Search Live now shows visual responses with web links worldwide, AI Mode shows a new 'Where to learn more' carousel of website cards (Barry Schwartz via Glenn Gabe), and Peec AI data shows that AIO external links fell back to their earlier rate after a rise in September.",
+   "AI Mode shows a new 'Where to learn more' carousel of website cards (Barry Schwartz), Glenn Gabe spots a large AI Mode ad that reads almost like part of the answer, and the Google Search app will soon get tabs and an upgraded AI Mode (Glenn Gabe).",
    "Liz Reid says queries of more than 15 words have tripled (SEJ), Nectiv and Similarweb put AI Mode at 6.8% of total search, and Chris Long finds that since Hydrogen 4 about 50% of AI Mode fan-out searches include '2026' and about 60% use the OR operator.",
-   "Devesh Khanal sees AIO impressions fall for listicles with 'best' or 'top' in the title while their blue-link rankings hold, and Kevin Indig reads Neon in AI Mode as better answers for paying users that prop up soft ad revenue."
+   "Wil Reynolds finds that about two-thirds of the brands Google recommends after a follow-up question never showed in the first answer, which he says makes prompt tracking harder, and Neil Patel says most searchers do not know the difference between Search, AIOs and Gemini."
   ]
  },
  {
@@ -104,7 +104,7 @@
   "lines": [
    "Google said on stage in Zurich that good SEO is good GEO (Clara Soteras), and Danny Sullivan suggests 'AI SEO' as the name.",
    "Emilia Möller finds that 'SEO' gets about 89,000 monthly Google searches, about 10x more than GEO and AEO together, and Alexander Chukovski saw GEO traffic from Google to a job board grow 9x in 5 months after technical SEO work alone.",
-   "Peter Rota now says GEO is more than SEO because LLMs also judge branding, pricing and product, Eli Schwartz says many companies that bought the 'SEO is dying' hype now see LLM visibility growth with no attributable revenue, and Jeremy Moser says about 50% of uSERP's leads come from GEO."
+   "Jono Alderson argues that most SEO strategies only work while competitors have weak sites, Lily Ray says the AEO checks in a viral '$8k a month' post are basic setup work, and Jeremy Moser says about 50% of uSERP's leads come from GEO."
   ]
  },
  {
