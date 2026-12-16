@@ -1,28 +1,28 @@
 {
  "items": [
   {
-   "theme": "gsc-ai",
-   "text": "A page went from 0 to 314 GSC AI impressions after Rus Madrigal added it to a GBP, with no AIO citation. Sanwal Zia calls December a bad month to judge AI clicks."
-  },
-  {
    "theme": "core",
-   "text": "The December core update had not started by late Dec. 15, and Glenn Gabe says it could be very big. Marie Haynes reads the rater guidelines as a push toward 'do' queries and fresh results."
+   "text": "Google said on Dec. 16 that the December core update began on Dec. 2, with the spam update inside it, and preannounced a January 2027 core update. Glenn Gabe calls the late notice 'off'."
   },
   {
    "theme": "tracking",
-   "text": "Of the 300 URLs in Google's top 3 for 100 B2B SaaS prompts, ChatGPT cited 1 and AIOs cited 114, per SerpCite. Will Leatherman says rankings still predict AIOs but say almost nothing about ChatGPT."
+   "text": "Google now asks signed-out users to sign in past page 3, which caps rank trackers at 30 results per keyword, DataForSEO says. Ray Grieselhuber sees another step to limit access to Google's index."
   },
   {
-   "theme": "creators",
-   "text": "Insights in Search Profiles went live worldwide with clicks, impressions, top posts and follower growth across Search and Discover, says Google's Robby Stein. Aprilynne Alter notes creators now see which searches lead to their content."
+   "theme": "gsc-ai",
+   "text": "The GA4 Generative AI report is now live with GSC's AIO and AI Mode clicks. Jeremy Moser finds that a citation adds only 1% CTR for pages already in the top 3."
+  },
+  {
+   "theme": "aimode",
+   "text": "Self-promotional 'best software' lists fell from 37% to 2% of AIO links since June, Lily Ray finds. Google's Rajan Patel confirmed the quality work, and Glenn Gabe calls AIO spam a short-term strategy."
   },
   {
    "theme": "content",
-   "text": "Recommendations on other sites matter more than own-site citations, Moz concludes from 10,000 prompts. Hicham Souilmi reports that 54% of pages ChatGPT cited had a direct-answer passage, against 22% of skipped pages."
+   "text": "Recommendations on other sites matter more than citations of a brand's own site, Moz finds across 10,000 prompts. Cyrus Shepard says small sites that beat big brands share firsthand experience and original content."
   },
   {
-   "theme": "traffic",
-   "text": "GA4 filed 18 of 24 AI assistant clicks as Direct in Andre Alpar's test. SparkToro finds Google Analytics missed the source of 1 in 5 visits, and Rand Fishkin says all Claude referrals show as direct."
+   "theme": "local",
+   "text": "AIOs showed on 99% of high-intent local searches in Semrush's last round, up from 38% in its first. Joy Hawkins says AI tools send B2C local businesses about 2% of their Google traffic."
   }
  ]
 }

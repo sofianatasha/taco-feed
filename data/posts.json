@@ -1,6 +1,1097 @@
 [
  {
   "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133339952419045824",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google preannounced the January 2027 core update which focuses on improving how its systems evaluate content, including freshness, especially when people ask longer, more complex questions\n\nseroundtable.com/google-preanno…",
+  "img": null,
+  "likes": 9,
+  "replies": 4,
+  "ts": "2026-12-16T23:14:14+00:00",
+  "col": "g",
+  "sum": "Google preannounced a January 2027 core update, Barry Schwartz reports. Google says it improves how its systems evaluate content, including freshness, especially for longer, more complex questions.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Reuters/status/2133314991931478430",
+  "name": "Reuters",
+  "sub": "Reuters",
+  "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_bigger.jpg",
+  "text": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says reut.rs/4ArjZfi",
+  "img": null,
+  "likes": 77,
+  "replies": 18,
+  "ts": "2026-12-16T21:35:03+00:00",
+  "col": "t",
+  "sum": "Anthropic is in talks for $17 billion in financing to buy Nvidia chips, Reuters reports.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/spreadjam/status/2133311168949387403",
+  "name": "jam",
+  "sub": "spreadjam",
+  "avatar": "https://pbs.twimg.com/profile_images/2119650345140006912/y5R7msRt_bigger.png",
+  "text": "Google has been changing its search algorithm for the last 2 weeks and only told us today.\n\nbut this is the first major Google update where we can actually track website traffic we're gaining/ losing from its AI answers.\n\non December 1st, Google started giving website owners",
+  "img": null,
+  "likes": 79,
+  "replies": 10,
+  "ts": "2026-12-16T21:19:52+00:00",
+  "col": "g",
+  "sum": "Jam notes that this is the first major Google update where site owners can track the traffic they gain or lose from AI answers, because GSC added AI clicks on Dec. 1.",
+  "themes": [
+   "core",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7539070254287577088-lmSB/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google Ads can now turn your existing images and videos into multi-format ads.\n\nIn Asset Studio you can:\ncreate lifestyle images from one to three product photos and a prompt\nanimate static images into 5 or 10 second videos\ngenerate video ads from a landing page or ad group, with music and English voiceovers\n\nFor YouTube, you can trim existing footage to 6, 10, 15 seconds or a custom length. In Demand Gen, vertical videos can also become horizontal and square versions.\n\nWatch out: video enhancements are on by default in your campaign settings. Controls exist per campaign type.\n\nGoogle says Gemini helped advertisers create over 1.5 billion creative assets in Q3 2026.\n\nVia Search Engine Land.\n\n#news",
+  "img": null,
+  "ts": "2026-12-16T20:53:37.774000+00:00",
+  "col": "g",
+  "sum": "Google Ads Asset Studio now turns existing images and videos into multi-format ads, Adriaan Dekker reports via Search Engine Land. Video enhancements are on by default, and Google says Gemini helped create over 1.5 billion creative assets in Q3 2026.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133303482639622209",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search is now forcing users to login after page 3 of the search results, which breaks more SEO tools\n\nseroundtable.com/google-search-…",
+  "img": null,
+  "likes": 89,
+  "replies": 4,
+  "ts": "2026-12-16T20:49:19+00:00",
+  "col": "g",
+  "sum": "Google Search now asks users to sign in to see results past page 3, Barry Schwartz reports. The change breaks more SEO tools.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Google/status/2133291707957416059",
+  "name": "Google",
+  "sub": "Google",
+  "avatar": "https://pbs.twimg.com/profile_images/2042749771337564160/AgOFPEL3_bigger.jpg",
+  "text": "Meet Gemini Live Duplex 1, our first full-duplex model that can see, listen, and talk at the same time.\n\nIt launches alongside Gemini Live 1, our upgraded real-time voice model across 70+ languages, taking #1 and #3 on @ArtificialAnlys's Speech-to-Speech Index 🧵",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133286571512107009/img/gK5GFckJ2unxnJxo.jpg",
+  "likes": 2098,
+  "replies": 83,
+  "ts": "2026-12-16T20:02:32+00:00",
+  "col": "g",
+  "sum": "Google launched Gemini Live Duplex 1, its first full-duplex model that can see, listen and talk at the same time, with Gemini Live 1 in 70+ languages. They rank #1 and #3 on Artificial Analysis's Speech-to-Speech Index.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/kaleighf/status/2133290990597251103",
+  "name": "Kaleigh Moore",
+  "sub": "kaleighf",
+  "avatar": "https://pbs.twimg.com/profile_images/2128931774751297536/s82VhqKr_bigger.jpg",
+  "text": "B2B brands are starting to pay creators for something that has nothing to do with views: getting their product recommended by ChatGPT (and other AI tools.)\n\nI spent 4 months trying to figure out whether it works. I interviewed creators, agency founders, and in-house marketers,",
+  "img": "https://pbs.twimg.com/media/HZr3r5CXEAAJc-k.jpg",
+  "likes": 2,
+  "replies": 4,
+  "ts": "2026-12-16T19:59:41+00:00",
+  "col": "s",
+  "sum": "B2B brands now pay creators to get their products recommended by ChatGPT and other AI tools, Kaleigh Moore says. She spent 4 months on whether it works and interviewed creators, agency founders and in-house marketers.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/YoungbloodJoe/status/2133283047252348953",
+  "name": "Joe Youngblood - SEO, Futurology, AI, Marketing",
+  "sub": "YoungbloodJoe",
+  "avatar": "https://pbs.twimg.com/profile_images/540234095809155072/nGPztj66_bigger.png",
+  "text": "A Google Core Update hit impacts both organic SERPs and Generative AI it would seem. \n\nThese are from a new client's account.",
+  "img": "https://pbs.twimg.com/media/HZrxjooW8AAPLi_.jpg",
+  "likes": 4,
+  "replies": 0,
+  "ts": "2026-12-16T19:28:07+00:00",
+  "col": "g",
+  "sum": "Joe Youngblood shares data from a new client's account that suggests a core update hit cuts both organic SERP traffic and generative AI performance.",
+  "themes": [
+   "core",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133279881299460411",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Multiple international versions of @Tripadvisor sites are seeing big visibility growth on Google in recent months, including with the December core update we just learned has been rolling out for 2 weeks already, lol",
+  "img": "https://pbs.twimg.com/media/HZruhpBWgAACFPJ.jpg",
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-16T19:15:32+00:00",
+  "col": "g",
+  "sum": "Lily Ray sees big Google visibility growth for multiple international Tripadvisor sites in recent months, including during the December core update.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Reuters/status/2133272287134564611",
+  "name": "Reuters",
+  "sub": "Reuters",
+  "avatar": "https://pbs.twimg.com/profile_images/1874154135869616128/nJDmubGJ_bigger.jpg",
+  "text": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement reut.rs/4lQM77N",
+  "img": null,
+  "likes": 37,
+  "replies": 5,
+  "ts": "2026-12-16T18:45:22+00:00",
+  "col": "g",
+  "sum": "Google will pay $1 billion and let schools opt out of AI Mode in an FTC settlement, Reuters reports.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133262145408176285",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "This is weird but makes sense given the swings I’ve been seeing the last 2 weeks!",
+  "img": null,
+  "likes": 48,
+  "replies": 6,
+  "ts": "2026-12-16T18:05:04+00:00",
+  "col": "g",
+  "sum": "Lily Ray says the Dec. 2 start explains the ranking swings she has seen over the last 2 weeks.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2133260520551592229",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "An update on Google ranking data in Semrush\n\nSince December 16  Google asks signed-out users to sign in before it shows results after page 3. Try it yourself: open an incognito window, search for anything, and click through to page 4.\n\nWe see it on our end too: this affects every",
+  "img": null,
+  "likes": 157,
+  "replies": 7,
+  "ts": "2026-12-16T17:58:36+00:00",
+  "col": "s",
+  "sum": "Semrush confirms that since Dec. 16 Google asks signed-out users to sign in before it shows results after page 3. Semrush sees the change on its end too.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/yildirimsertbas/status/2133257662519541779",
+  "name": "Yıldırım Sertbas",
+  "sub": "yildirimsertbas",
+  "avatar": "https://pbs.twimg.com/profile_images/2064284031189983232/xR-ixKBB_bigger.jpg",
+  "text": "Google says the December core update started Dec 2. The spam update ran Dec 8-9, inside it.\n\nSo anyone who blamed a drop on the spam update, me included, may have the wrong cause.\n\nBefore you fix anything, check whether your drop started Dec 2 or Dec 8.",
+  "img": null,
+  "likes": 0,
+  "replies": 1,
+  "ts": "2026-12-16T17:47:15+00:00",
+  "col": "g",
+  "sum": "Yıldırım Sertbas notes that the Dec. 8-9 spam update ran inside the core update, so drops that he and others blamed on spam may have another cause. He checks whether a drop started on Dec. 2 or Dec. 8.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/timsoulo/status/2133257095721910338",
+  "name": "Tim Soulo 🇺🇦",
+  "sub": "timsoulo",
+  "avatar": "https://pbs.twimg.com/profile_images/1757758819134836736/LJevsZAx_bigger.jpg",
+  "text": "The adoption rate of @Ahrefs MCP has been absolutely insane this year. We're seeing ~1K new users per day (and this number keeps growing).\n\nAlmost 500K requests per day on average.  🤯\n\nPersonally, I have nearly a dozen vibe-coded apps that run on @Ahrefs data.\n\nBut nothing beats",
+  "img": "https://pbs.twimg.com/media/HZpEywBbAAA8mzK.png",
+  "likes": 26,
+  "replies": 8,
+  "ts": "2026-12-16T17:45:00+00:00",
+  "col": "s",
+  "sum": "Ahrefs' MCP gets about 1K new users a day and almost 500K requests a day on average, Tim Soulo says.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2133251137083965951",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "Has Google run overlapping updates before? \nHave they announced an update after it had already been rolling out?\n\nI asked my algo update MCP and the answer to both is yes!\n\n▪️The October 2023 Spam update ran from Oct 4-20 and a core update ran Oct 5-19.\n▪️The March 2024 Core",
+  "img": "https://pbs.twimg.com/media/HZrTGJOW0AAdGbo.jpg",
+  "likes": 12,
+  "replies": 2,
+  "ts": "2026-12-16T17:21:19+00:00",
+  "col": "g",
+  "sum": "Marie Haynes asked her algo update MCP: Google has run overlapping updates before and has announced updates after they started. In October 2023, a spam update ran Oct. 4 to 20 and a core update ran Oct. 5 to 19.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/claudeai/status/2133249367868092649",
+  "name": "Claude",
+  "sub": "claudeai",
+  "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_bigger.jpg",
+  "text": "Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.\n\nWe've also added new redlining capabilities in Word, and faster deck building in PowerPoint.\n\nRead more: claude.com/resources/arti…",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133247236393906176/img/qy6kOqm5N3nu9RmC.jpg",
+  "likes": 7107,
+  "replies": 379,
+  "ts": "2026-12-16T17:14:17+00:00",
+  "col": "t",
+  "sum": "Claude for Outlook is now generally available on all paid plans, next to Claude for Excel, PowerPoint and Word. Anthropic also added redlining in Word and faster deck building in PowerPoint.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2133249176612041076",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "@BrantTedeschi @lilyraynyc Almost every site that has first page rankings gets visits from raterhub. \n\nThe raters are given two sets of results - the current rankings and the proposed rankings (either with changes engineers have proposed or with changes to ranking systems). Then they are asked which",
+  "img": null,
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-16T17:13:32+00:00",
+  "col": "g",
+  "sum": "In a reply to Brant Tedeschi and Lily Ray, Marie Haynes says almost every site with first-page rankings gets visits from raterhub. Raters see the current rankings next to proposed rankings from engineers' changes and judge between them.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/perplexity_ai/status/2133248476440117552",
+  "name": "Perplexity",
+  "sub": "perplexity_ai",
+  "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_bigger.jpg",
+  "text": "We're releasing Hydra 1 Flash, an open-weight research model trained with asynchronous multi-agent reinforcement learning (RL).\n\nIt generalizes to legal research without further training, ranking #1 among open-weight models on Legal Research Bench v2.\n\nperplexity.ai/hub/blog/hydra…",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133248439182077952/img/oZxPNPj2zHGGnlLQ.jpg",
+  "likes": 743,
+  "replies": 48,
+  "ts": "2026-12-16T17:10:45+00:00",
+  "col": "t",
+  "sum": "Perplexity released Hydra 1 Flash, an open-weight research model trained with multi-agent reinforcement learning. It ranks #1 among open-weight models on Legal Research Bench v2.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/dataforseo/status/2133247581224595628",
+  "name": "dataforseo",
+  "sub": "dataforseo",
+  "avatar": "https://pbs.twimg.com/profile_images/1628047456188485632/-rDuitbg_bigger.jpg",
+  "text": "Starting today, Google doesn't show results past page 3 unless you sign in.\n\nSERP API (Google Organic, Web Mode):\n→ max 30 results per keyword\n→ depth above 30: capped\n→ unreturned pages: no charge\n\nFull update with all the details: l.dataforseo.com/3VQfGMl",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HZrRU9HXoAAOqMi.jpg",
+  "likes": 114,
+  "replies": 6,
+  "ts": "2026-12-16T17:07:11+00:00",
+  "col": "s",
+  "sum": "DataForSEO's Google Organic SERP API now returns at most 3 pages, or 30 results per keyword, because Google no longer shows signed-out users results past page 3. It does not charge for pages it cannot return.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/theinformation/status/2133244707798941904",
+  "name": "The Information",
+  "sub": "theinformation",
+  "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_bigger.jpg",
+  "text": "Exclusive: OpenAI executives have discussed going public in the spring, after Anthropic's shares climbed 56% above their IPO price. \n\nAn offering would be the third trillion-dollar-plus IPO in less than a year and would spotlight growing questions about OpenAI's losses.\n\nFull",
+  "img": null,
+  "likes": 49,
+  "replies": 7,
+  "ts": "2026-12-16T16:55:46+00:00",
+  "col": "c",
+  "sum": "OpenAI executives have discussed an IPO in the spring, after Anthropic's shares climbed 56% above their IPO price, The Information reports.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2133244415946662175",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "What the…Google just announced that they released the December Core update on December 2…and it will finished 1-2 weeks from now.\n\nThis is super confusing because the December Spam Update rolled out from Dec 8-9, so they overlapped.\n\nThey told us in their preannouncement that",
+  "img": "https://pbs.twimg.com/media/HZrOZoNW4AA_7Qr.jpg",
+  "likes": 85,
+  "replies": 19,
+  "ts": "2026-12-16T16:54:37+00:00",
+  "col": "g",
+  "sum": "Marie Haynes calls the late notice confusing, because the December spam update ran on Dec. 8 and 9, inside the core update rollout.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/google-december-2026-core-update-rollout/601825/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google's December Core Update Rolling Out. It Started On Dec. 2",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-16T16:53:11+00:00",
+  "col": "b",
+  "sum": "Matt G. Southern reports for SEJ that Google's December core update has rolled out since Dec. 2, two weeks before Google confirmed it.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/juan-gonzalez-villa_surrealista-cuesta-creerlo-google-preanunci%C3%B3-share-7539009064815595520-yDCa/",
+  "name": "Juan González Villa",
+  "sub": "Founder, Agencia USEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHxRwBI4qra9w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1702054113199?e=2147483647&v=beta&t=-ki8fmdpDfRAMUk85DlrYSYZ1miPLXF23HtUs1NzSzI",
+  "text": "Surrealista, cuesta creerlo. Google preanunció este Core Update en noviembre porque les obligaba la ley del Reino Unido. Pero resulta que al hacer el verdadero lanzamiento no dijeron nada, y ahora nos lo comunican dos semanas después. Como el hackeo de Redsys... 🙈",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQH0OlHGnF4Ffg/feedshare-image-high-res/B4EaJ_wyy0HEAU-/0/1797439827470?e=2147483647&v=beta&t=8M72Hp6P4cZgx8_xUJtyDs4a-ZWlidIJogp4S84QgFM",
+  "ts": "2026-12-16T16:50:29.067000+00:00",
+  "col": "g",
+  "sum": "Juan González Villa says Google preannounced the December core update in November because UK law required it, then said nothing at the real launch and told the public two weeks later.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133243293018599454",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "You can't make this stuff up. The December core update started on December 2nd. They just didn't tell us it was rolling out. Something seems off with this. Sure, we've seen volatility but not core update-like yet. Stay tuned.",
+  "img": null,
+  "likes": 62,
+  "replies": 10,
+  "ts": "2026-12-16T16:50:09+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe says it 'seems off' that the December core update started on Dec. 2 with no notice. He has seen volatility, but not core update-like movement yet.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/phuclh93/status/2133242049080205441",
+  "name": "Phuc Le",
+  "sub": "phuclh93",
+  "avatar": "https://pbs.twimg.com/profile_images/1604051571834339328/_jBd465n_bigger.png",
+  "text": "Google's AI shows your pages. Do people click?\n\nNext SEO Utils version: an AI Search page in the Search Console tool. AI Overviews and AI Mode clicks and impressions beside your web figures, by page, country, device and day, and a flag for pages AI shows but few click.",
+  "img": "https://pbs.twimg.com/media/HZrMUULaQAA-TU8.jpg",
+  "likes": 1,
+  "replies": 0,
+  "ts": "2026-12-16T16:45:12+00:00",
+  "col": "s",
+  "sum": "The next SEO Utils version adds an AI Search page to its Search Console tool, Phuc Le says. It shows AIO and AI Mode clicks and impressions by page, country, device and day, and flags pages that AI shows but few click.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/googlesearchc/status/2133241588738617709",
+  "name": "Google Search Central",
+  "sub": "googlesearchc",
+  "avatar": "https://pbs.twimg.com/profile_images/1326578374085472256/zBYZNAJN_bigger.jpg",
+  "text": "On December 2 we released the December 2026 core update. We expect this will be complete in 1-2 weeks from now. We'll update our ranking release history page when the rollout is complete: status.search.google.com/incidents/AXrq…",
+  "img": null,
+  "likes": 766,
+  "replies": 93,
+  "ts": "2026-12-16T16:43:23+00:00",
+  "col": "g",
+  "sum": "Google says it released the December 2026 core update on Dec. 2 and told the public on Dec. 16. Google expects the rollout to finish in 1 to 2 more weeks.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2133232805584773378",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google AI Overviews Linked Product Pages Ahead Of Lists In 64 Searches. via @MattGSouthern: hubs.li/Q04J3QfM0\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZrD7n7WcAA7Dpn.jpg",
+  "likes": 4,
+  "replies": 2,
+  "ts": "2026-12-16T16:08:29+00:00",
+  "col": "g",
+  "sum": "Google's AIOs linked product pages ahead of lists in 64 searches, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2133232057387999675",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google’s Quality Rater Guidelines Update Is Not Minor As Claimed – 4 Changes Compared. via @marie_haynes: hubs.li/Q04J3Pwf0\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZrDQHBXQAAiGVJ.jpg",
+  "likes": 6,
+  "replies": 1,
+  "ts": "2026-12-16T16:05:30+00:00",
+  "col": "g",
+  "sum": "Marie Haynes writes for SEJ that Google's rater guidelines update is not as minor as Google claimed, and compares 4 changes.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/GoogleAI/status/2133231268032651678",
+  "name": "Google AI",
+  "sub": "GoogleAI",
+  "avatar": "https://pbs.twimg.com/profile_images/2057682346074058752/zTpu89C1_bigger.jpg",
+  "text": "Today we’re introducing Gemini Titanium — our most advanced dedicated frontier cybersecurity model, built for the hardest dual-use and defensive security tasks.\n\nTitanium helps defenders find and fix critical vulnerabilities faster. We’re starting to roll out the model across",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133231090470895616/img/edtgwmttP-kiNo5s.jpg",
+  "likes": 3490,
+  "replies": 93,
+  "ts": "2026-12-16T16:02:22+00:00",
+  "col": "g",
+  "sum": "Google introduced Gemini Titanium, its most advanced frontier cybersecurity model. It helps defenders find and fix critical vulnerabilities faster.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133230003118567519",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Remember Google's latest quarterly earnings where they said they couldn't monetize AI Mode as much as traditional results? Well, expanding across countries will help increase total ad revenue in Gen-AI -> Google Brings Ads To AI Mode & AI Overviews In Brazil & Mexico\n\n\"It was",
+  "img": null,
+  "likes": 10,
+  "replies": 2,
+  "ts": "2026-12-16T15:57:20+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe recalls that Google said in its last earnings it could not monetize AI Mode as well as classic results. He says ads in AI Mode in more countries will raise Google's total ad revenue from gen AI.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-16T15:48:00-05:00",
+  "col": "b",
+  "sum": "Google Search now requires a sign-in to see results beyond page 3, Barry Schwartz reports. This affects SEO tools that track queries past the first 30 results.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/florian-schilling-a2b292224_seo-aisearch-googleanalytics-share-7538991703446220800-OiZB/",
+  "name": "Florian Schilling",
+  "sub": "SEO Specialist, GreenMediaPay",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQG0VZnE4c0XXQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1727688346371?e=2147483647&v=beta&t=c6mKUHKv04YndHQnZ68rXfASrHCd9l7j3kmo0ug3fyw",
+  "text": "AI Overviews and AI Mode clicks are now in Google Analytics, and the report is off by default.\n\nOn 10 December 2026 Google added a Generative AI report to GA4. It shows impressions, clicks and CTR from AI Overviews and AI Mode for each page, from a linked Search Console property. Data starts on 18 May 2026 and reaches GA4 48 hours after Search Console collects it.\n\nThree things I would do this week:\n\n1. Publish the collection first. Link a Search Console property to a GA4 web data stream (Editor role in Analytics, verified ownership in Search Console), then publish it from Library. The report does not appear until you do.\n\n2. Compare AI CTR with your overall CTR. Use the same dates in Search Console's Search results report, and that figure already counts AI Overviews and AI Mode clicks; GA4 shows the AI numbers unmerged with sessions.\n\n3. Pull it through the API if you report in dashboards. The Search Analytics API now takes a scope parameter set to generativeAi for web, webMultimodal and discover, so you can schedule it instead of exporting CSVs. The AI rows carry no average position or query breakdown.\n\nWhat I would not do: read a small AI click count as proof AI search sends no traffic. You are measuring clicks on Google's AI surfaces only; AI query groups and impression share still live in Search Console Insights.\n\nOff-page SEO is where that visibility is earned: AI answers quote pages that credible sites link to. At GreenMediaPay we build links to the pages we want cited, then let the reporting confirm it.\n\n#SEO #AISearch #GoogleAnalytics #SearchConsole #LinkBuilding",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFd6ZRMpx8wZw/feedshare-shrink_1280/B4DaJ_hANmHkAM-/0/1797435688075?e=2147483647&v=beta&t=OJPJ5hu0xVKrLulx1W6J1Vfli__mu4Z8IcEKFf11ock",
+  "ts": "2026-12-16T15:41:29.794000+00:00",
+  "col": "g",
+  "sum": "Florian Schilling notes that the GA4 Generative AI report is off by default: it shows only after a linked Search Console collection is published from the Library. Its data starts on May 18, 2026 and reaches GA4 48 hours after Search Console collects it.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_does-anybody-click-on-the-links-that-google-share-7538981883804536832-FD22/",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "Does anybody click on the links that Google cites in its AI Overviews?\n \nTurns out these citations have a measly 1% click-through rate according to new research by Andy Crestodina.\n \nThat might sound bad, but Andy actually says that this number is higher than he expected, given that AI Overviews provide the answers then and there, and there’s not much need for searchers to click on anything.\n \nAndy also found that click-through rate depends on the intent of the searcher:\n \n- specific service pages, manuals, and support docs have a 2.5% CTR\n- home pages, core service pages, and original research get 2%\n- generic articles and AI slop gets 0.4% (shocking)\n- and pages about general topics, definitions, and how-to’s have a 0.3% CTR\n \nTL;DR: If you want to get clicks from AI Overviews, focus on more commercially-oriented pages and answer specific, high-intent questions that searchers might be asking.\n \nClaire and I discuss Andy’s research and more interesting local AI topics on today’s podcast episode:\n \n- Peer Pressure, AI, and the Ruin of Google’s SERPs: Why Search is So Bad Now (Miriam Ellis)\n- Find forums with this secret search parameter (Cyrus Shepard)\n- Stuck in the “No More Ways to Verify” Google Business Profile Doom Loop (Tim Capper)\n- The best way to track AI prompts (Tim Soulo)\n- The Case for the Maximalist Homepage (and how to add a “Brand Manifest” for AI bots) (Andy Crestodina)\n- AI Visibility Ladder Study (Everett Sizemore)\n \nFind the full episode on YouTube, Apple Podcasts, and Spotify!",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQFKMh-tT-CSkg/feedshare-shrink_800/B56aJ_YEpmGgAg-/0/1797433347585?e=2147483647&v=beta&t=IczNbtup6rf2qbkcpJnvGmeT5bN2fgqdhwgnupy2NvI",
+  "ts": "2026-12-16T15:02:28.609000+00:00",
+  "col": "s",
+  "sum": "Darren Shaw shares Andy Crestodina's research: AIO citations get about a 1% CTR. Service pages, manuals and support docs get 2.5%, home and core service pages 2%, generic articles 0.4% and definitions or how-tos 0.3%.",
+  "themes": [
+   "gsc-ai",
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aswinshok/status/2133213994064171421",
+  "name": "Aswin Ashok",
+  "sub": "aswinshok",
+  "avatar": "https://pbs.twimg.com/profile_images/2126726909761650688/-BJoxB2r_bigger.jpg",
+  "text": "New study from the agency Foxglove, reported by Abondance: on Google France, AI Overviews (the AI answer box at the top of Google) now show up for 91% of the keywords it tracks, up from 23% in late August.\n\nThe study followed 10,713 keywords daily, mostly for e-commerce sites.",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-16T14:53:44+00:00",
+  "col": "s",
+  "sum": "AIOs now show for 91% of the keywords that agency Foxglove tracks on Google France, up from 23% in late August, Aswin Ashok reports via Abondance. The study followed 10,713 keywords daily, mostly for ecommerce sites.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133207079439495395",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google is bringing ads to AI Overviews and AI Mode for searchers in Brazil and Mexico - via Google's @edantaylor\n\nseroundtable.com/google-ads-ai-…",
+  "img": null,
+  "likes": 29,
+  "replies": 7,
+  "ts": "2026-12-16T14:26:15+00:00",
+  "col": "g",
+  "sum": "Google is bringing ads to AIOs and AI Mode for searchers in Brazil and Mexico, Barry Schwartz reports via Google's Dan Taylor.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2133201921313841395",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026. via @MattGSouthern: hubs.li/Q04J2WDb0\n\n#seonews  #Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZqn18nWAAAmE6y.jpg",
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-16T14:05:45+00:00",
+  "col": "s",
+  "sum": "Google sent a smaller share of verified bot traffic in 2026, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/jakezward/status/2133199215341752716",
+  "name": "Jake Ward",
+  "sub": "jakezward",
+  "avatar": "https://pbs.twimg.com/profile_images/1945104357462056961/CKvMooKj_bigger.jpg",
+  "text": "Founders and marketers: you need to create a \"{your own brand} alternatives\" page on YOUR site right now.\n\nI'm shocked by how many tech companies I speak to that spend $10,000s on SEO yet still don't have this page (and are literally handing customers to their competitors).",
+  "img": null,
+  "likes": 41,
+  "replies": 18,
+  "ts": "2026-12-16T13:55:00+00:00",
+  "col": "s",
+  "sum": "Jake Ward says many tech companies that spend $10,000s on SEO still have no '{brand} alternatives' page on their own site, which hands customers to competitors.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133195289313919127",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Yes, Google can algorithmically deindex sites (completely). My latest post covers an important topic for larger-scale sites that have a programmatic component. I have seen this more and more over the past year and decided to cover the topic, including a detailed case study -> And",
+  "img": "https://pbs.twimg.com/media/HZqhza5WIAApa1D.png",
+  "likes": 22,
+  "replies": 12,
+  "ts": "2026-12-16T13:39:24+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe confirms that Google can algorithmically deindex whole sites. His new post covers the risk for larger sites with a programmatic part, with a detailed case study.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/raygrieselhuber_google-has-started-requiring-logins-for-page-share-7538960231192547328-SqtC/",
+  "name": "Ray Grieselhuber",
+  "sub": "Founder and CEO, DemandSphere",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQF9ZYYGov9u9g/profile-displayphoto-scale_400_400/B56Z0luVnSIMAg-/0/1774454397884?e=2147483647&v=beta&t=2-FniSRDI-AgjtzsA4h1KCWF_1FpABpSBiws6LHKtNM",
+  "text": "Google has started requiring logins for page 4+ in the SERPs, effectively blocking SERP analytics from going any deeper than the top 3 pages. \n\nMost of the important insights happen in the top 2-3 pages anyway, although it is yet another step in their efforts to limit access to their index on behalf of competing AI firms.\n\nWe’ll provide more in this in coming days. | 12 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-16T13:36:26.224000+00:00",
+  "col": "s",
+  "sum": "Ray Grieselhuber says the page 4 login wall stops SERP analytics past the top 3 pages. He says most insights sit in the top 2 to 3 pages, but sees another step by Google to limit access to its index for competing AI firms.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133193698863452242",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Search volatility is still pretty heated - maybe Google is testing core update related changes before releasing the December core update? Maybe?  Weekend story at seroundtable.com/google-pre-cor…",
+  "img": "https://pbs.twimg.com/media/HZqgWptXsAAQX-n.png",
+  "likes": 29,
+  "replies": 12,
+  "ts": "2026-12-16T13:33:05+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz reported heated Google ranking volatility on the morning of Dec. 16, hours before Google said the December core update had run since Dec. 2.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/jmoserr/status/2133192943599042748",
+  "name": "Jeremy Moser",
+  "sub": "jmoserr",
+  "avatar": "https://pbs.twimg.com/profile_images/2097659595221004288/EZozSJ4E_bigger.jpg",
+  "text": "🚨 Google released AI Overview click data. We pulled it for 83 client sites and 2,263 cited keywords. 🚨 \n\nGetting cited looks like a 74% CTR lift. Look only at pages already ranking in the top three and the lift is 1%...\n \nNot 74%. One percent.\n \nOn December first, Google Search",
+  "img": "https://pbs.twimg.com/media/HZqfqxtX0AEPLXL.jpg",
+  "likes": 10,
+  "replies": 9,
+  "ts": "2026-12-16T13:30:05+00:00",
+  "col": "s",
+  "sum": "Jeremy Moser pulled the new GSC AIO click data for 83 sites and 2,263 cited keywords. A citation looks like a 74% CTR lift, but for pages that already rank in the top 3 the lift is 1%.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133186979227467791",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Like I've said a thousand times, Google will not sit and let sites spam the heck out of AIOs and AI Mode. It will eventually catch up... And it's doing that now. Spamming AIOs and AI Mode (and ChatGPT, Claude, etc.) is not a long-term strategy...",
+  "img": null,
+  "likes": 34,
+  "replies": 9,
+  "ts": "2026-12-16T13:06:23+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe says Google will not let sites spam AIOs and AI Mode, and that it is catching up now. He calls spam in AIOs, AI Mode, ChatGPT or Claude a short-term strategy.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133185672257118673",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "And remember, AI visibility tools are dropping tracking of Copilot due to Microsoft's terms. So there's a large blind spot if these numbers are correct -> Microsoft Copilot Surpasses 80 Million Weekly Users\n\n\"Microsoft previously said in July that it had over 30 million paid",
+  "img": "https://pbs.twimg.com/media/HZqY8hLXcAAd0Du.jpg",
+  "likes": 5,
+  "replies": 6,
+  "ts": "2026-12-16T13:01:11+00:00",
+  "col": "t",
+  "sum": "Microsoft Copilot passed 80 million weekly users while AI visibility tools drop Copilot tracking under Microsoft's terms, Glenn Gabe notes. He calls that a large blind spot.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aimbelo/status/2133184220457508971",
+  "name": "Aim Belo",
+  "sub": "aimbelo",
+  "avatar": "https://pbs.twimg.com/profile_images/2124972445752758272/HzfLooYS_bigger.jpg",
+  "text": "Google's AI features showed my web app 7.46K times in 3 months.\n\nThey sent 129 clicks.\n\nSame web app, last 3 months:\n• Google's AI features: 1.7% CTR\n• Google Search overall: 5.4% CTR (4.21K clicks, 77.5K impressions)\n\nSo when Google's AI shows my site, people click about 3x",
+  "img": "https://pbs.twimg.com/media/HZqXsv7XwAA-wHI.jpg",
+  "likes": 0,
+  "replies": 1,
+  "ts": "2026-12-16T12:55:25+00:00",
+  "col": "g",
+  "sum": "Aim Belo's web app got 7.46K impressions and 129 clicks from Google's AI features in 3 months. That is a 1.7% CTR, against 5.4% for Google Search overall.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133184206205325712",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "This should be interesting. I've heard the comparison to nuclear weapons before (several times) -> US state AGs sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek, and Moonshot over “ultrahazardous activity”, seeking to halt new advanced AI models (comparing them to",
+  "img": "https://pbs.twimg.com/media/HZqXsAGXYAA-lA7.png",
+  "likes": 1,
+  "replies": 2,
+  "ts": "2026-12-16T12:55:22+00:00",
+  "col": "s",
+  "sum": "US state attorneys general sue OpenAI, Anthropic, Google, Meta, SpaceX, Alibaba, DeepSeek and Moonshot over 'ultrahazardous activity' and seek to halt new advanced AI models, Glenn Gabe reports.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/JespernissenSEO/status/2133181254950404265",
+  "name": "Jesper Nissen",
+  "sub": "JespernissenSEO",
+  "avatar": "https://pbs.twimg.com/profile_images/1960969752693575680/xAzI_327_bigger.jpg",
+  "text": "Parasite SEO is ruling page one, and Google cant stop it\n\nCheck out this screenshot for an affiliate search term. All results are free or paid parasites...\n\nGoogle just deployed the November core update, that accidentally boosted parasite SEO for Google sites to an extreme level.",
+  "img": "https://pbs.twimg.com/media/HZqVC8WWUAAia9_.jpg",
+  "likes": 14,
+  "replies": 4,
+  "ts": "2026-12-16T12:43:38+00:00",
+  "col": "g",
+  "sum": "Jesper Nissen shows an affiliate SERP where every page one result is a free or paid parasite page. He says the November core update accidentally boosted parasite SEO on Google sites to an extreme level.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133180669794672694",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Ads updated its RSA docs to say up to one callout, site name, or domain URL can now serve as a headline and Google AI may even move it to the start of your description\n\nseroundtable.com/google-ads-cal…",
+  "img": null,
+  "likes": 7,
+  "replies": 7,
+  "ts": "2026-12-16T12:41:18+00:00",
+  "col": "g",
+  "sum": "Google Ads updated its RSA docs: up to one callout, site name or domain URL can now serve as a headline, and Google AI may move it to the start of the description, Barry Schwartz reports.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133178164696289686",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google Merchant Center new automated AI-generated short titles feature\n\nseroundtable.com/google-merchan…",
+  "img": null,
+  "likes": 1,
+  "replies": 1,
+  "ts": "2026-12-16T12:31:21+00:00",
+  "col": "g",
+  "sum": "Google Merchant Center added an automated Short titles feature that uses AI to write shorter product titles, Barry Schwartz reports.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133172848407478639",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "The Google Analytics Generative AI report is now live showing you AI Mode and AI Overview click data and more\n\nseroundtable.com/google-analyti…",
+  "img": null,
+  "likes": 52,
+  "replies": 13,
+  "ts": "2026-12-16T12:10:14+00:00",
+  "col": "g",
+  "sum": "The GA4 Generative AI report is now live, Barry Schwartz reports. It shows AI Mode and AIO click data and more.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-december-2026-core-update-42666.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google December 2026 Core Update Began Rolling Out Two Weeks Ago",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-16T11:40:00-05:00",
+  "col": "b",
+  "sum": "Google started the preannounced December 2026 core update on Dec. 2 and did not say so until Dec. 16, Barry Schwartz reports. Google first announced the update on Nov. 24, the day the November core update finished.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RossHudgens/status/2133162670128058800",
+  "name": "Ross Hudgens",
+  "sub": "RossHudgens",
+  "avatar": "https://pbs.twimg.com/profile_images/1880081259830927360/o1XqHNab_bigger.jpg",
+  "text": "Good GEO can’t stop category decline.\n\nA way to identify this would be to look at non-branded search volume changes as a proxy.\n\nThat “November core update” might be rapid demand changes in your industry unfolding, too.",
+  "img": null,
+  "likes": 7,
+  "replies": 5,
+  "ts": "2026-12-16T11:29:47+00:00",
+  "col": "s",
+  "sum": "Ross Hudgens says good GEO cannot stop category decline. He uses non-branded search volume as a proxy, since a 'November core update' drop can also be fast demand change in an industry.",
+  "themes": [
+   "traffic",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/feed/update/urn:li:activity:7538927737705631745/",
+  "name": "Jairo Guerrero",
+  "sub": "Co-founder, Organic Hackers",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHZ7lCcC784HA/profile-displayphoto-shrink_400_400/B4EZTgdBGVGgAg-/0/1738932491057?e=2147483647&v=beta&t=Yn92VkI5qS2hKjr7ibvlOOa7qGlVpX3N10ty9FmwRAU",
+  "text": "One of our eCommerce clients barely grew their traffic this year (+5% YoY). Their revenue, though, grew 3x. What we did was\n\n\n- 80% of the site content gone\n- Internal links added automatically\n- Product page mobile layout upgraded\n- Merchant center feed data enriched\n- All content rendered on server\n- On-page copy upgrades\n- Faster site experience\n- Mobile navigation\n\nThis looks like basic SEO because it is.\n\nI keep seeing strong brands bleeding profit because they haven't covered the basics, yet they keep jumping ahead and skipping critical steps.\n\nWhich of these 8 fundamentals are you skipping?\n\nIf you want a second pair of eyes on your store's foundation before Q1, send me a DM. | 65 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGamV8OTVWiFQ/feedshare-shrink_800/B4EaJ.m0xVKwAg-/0/1797420437722?e=2147483647&v=beta&t=NJbxJDp13x7JaGAVGPp3HNnyMiyfkQV8D4rRWnf3XBw",
+  "ts": "2026-12-16T11:27:19.173000+00:00",
+  "col": "s",
+  "sum": "Jairo Guerrero's ecommerce client grew traffic 5% this year while revenue grew 3x. His team removed 80% of the site's content, automated internal links, enriched the Merchant Center feed and moved rendering to the server.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/SERPalerts/status/2133155821454536729",
+  "name": "SERP Alert ⚡️",
+  "sub": "SERPalerts",
+  "avatar": "https://pbs.twimg.com/profile_images/2122870813821149185/0Co1PlGL_bigger.jpg",
+  "text": "Heads up: Google has now officially made the full switch to the new side bar across the primary search experience as of today.\n\nIt was previously showing consistently only in incognito, now it is showing across all logged in/not logged in experiences.\n\nThis new integration makes",
+  "img": "https://pbs.twimg.com/media/HZp9BGQaYAECKVl.jpg",
+  "likes": 3,
+  "replies": 1,
+  "ts": "2026-12-16T11:02:34+00:00",
+  "col": "g",
+  "sum": "Google now shows its new sidebar across the main search experience for signed-in and signed-out users, SERP Alert reports. Before, it showed consistently only in incognito.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/growth_engines/status/2133153839536853265",
+  "name": "Growth Engines",
+  "sub": "growth_engines",
+  "avatar": "https://pbs.twimg.com/profile_images/1778812530590113792/vO7YqLiJ_bigger.png",
+  "text": "Our AEO measurement guide appeared in Google's AI answers 16,100 times since mid-May. It got 7 clicks.\n\nSearch Console now shows clicks from AI Overviews and AI Mode. Appearing in the answer is not the click.\ngo.growth-engines.com/aiclicks-x",
+  "img": "https://pbs.twimg.com/media/HZp8Dq5W0AAT1j3.jpg",
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-16T10:54:42+00:00",
+  "col": "g",
+  "sum": "Growth Engines' AEO measurement guide showed in Google's AI answers 16,100 times since mid-May and got 7 clicks, the new GSC data shows.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/fernandoangulo_the-future-of-seo-ugcPost-7538915257386323969-F1Ee/",
+  "name": "Fernando Angulo",
+  "sub": "Senior Market Research Manager, Semrush",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGiuMrY0VOiLw/profile-displayphoto-scale_400_400/B4DZzieOBlGwAk-/0/1773326102263?e=2147483647&v=beta&t=4WU-4ObM54CEG5oHSFpO1Bog9n1FxFWFFz9XSdehzrY",
+  "text": "An analysis by Semrush found that 31% of senior SEO job listings already mention AI.\n\nAs more routine tasks become automated, knowing how to verify findings, prioritize opportunities, and turn data into business decisions will become even more valuable.\n\nWorth considering when planning your professional development for 2027.\n\nhttps://shr.bi/5SikBH0J",
+  "img": null,
+  "ts": "2026-12-16T10:37:43.633000+00:00",
+  "col": "s",
+  "sum": "A Semrush analysis finds that 31% of senior SEO job listings already mention AI, Fernando Angulo reports.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/thinkingslow_6-months-ago-we-published-a-dedicated-faq-ugcPost-7538913325091430400-GeaE/",
+  "name": "Ryan Law",
+  "sub": "Director of Content Marketing, Ahrefs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQErblXdpKvwjA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516875108595?e=2147483647&v=beta&t=Uhr4UGUEvDSQfz_3PCfhwN0HIITcBlsa7fMLkFQVdY8",
+  "text": "~6 months ago we published a dedicated FAQ page on the Ahrefs website. it very quickly became the most cited page on the entire Ahrefs domain for the prompts we tracked.\n\nour premise was simple: there are important questions that people and AI agents have about Ahrefs that aren't directly answered anywhere on our website. if we put them all on a single page, we could theoretically improve our AI visibility.\n\nmy colleague Mateusz shortlisted these questions from our customer support team and common mistakes and misapprehensions in AI responses. he then wrote simple question-answer pairs with direct, concise answers and published them on a dedicated FAQ page.\n\nthe FAQ page covers common questions about Ahrefs positioning, who Ahrefs is right for, about our pricing and plan structures, our core products and their features.\n\nfor the prompts we were tracking, the FAQ page very quickly became THE primary source cited in AI answers, even overtaking our pricing pages and homepage. the AI responses showed better product comprehension, and fewer misapprehensions and mistakes about our product.\n\nbut i really don't think there's anything magical about an FAQ page. i think there are simply important questions that people and AI agents often have about businesses that don't have their own dedicated resource or answer within a traditional SaaS website.\n\nit's also a chicken-and-egg situation: we were effectively creating answers tailored to the questions we were asking. but the prompts we tracked were derived from real recurring customer questions, and it's clear that creating a dedicated page of answers really can favourably influence AI responses very quickly.\n\ntl:dr: i think it was a worthwhile experiment. the FAQ is still live and we plan to keep it that way.\n\nMateusz is working on a full write-up of this experiment but in the meantime you can check out our FAQ page here: https://ahrefs.com/faq | 47 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-16T10:30:02.938000+00:00",
+  "col": "s",
+  "sum": "Ahrefs' dedicated FAQ page quickly became the most cited page on its domain for the prompts it tracks, Ryan Law says. The team took questions from customer support and from mistakes in AI answers and wrote short, direct answers.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/mannupaaji/status/2133146990037160417",
+  "name": "Manu Arora",
+  "sub": "mannupaaji",
+  "avatar": "https://pbs.twimg.com/profile_images/1417752099488636931/cs2R59eW_bigger.jpg",
+  "text": "ChatGPT is now the 3rd biggest traffic source for Aceternity UI (ui.aceternity.com). 16k visitors in 30 days, right behind direct and google.\n\nwhat worked:\n- build what people actually search for\n- match how people prompt, like \"liquid glass component\" (18k visitors)\n-",
+  "img": "https://pbs.twimg.com/media/HZp1zW_bQAArxEX.jpg",
+  "likes": 60,
+  "replies": 12,
+  "ts": "2026-12-16T10:27:29+00:00",
+  "col": "c",
+  "sum": "ChatGPT is now the third biggest traffic source for Aceternity UI, with 16K visitors in 30 days behind direct and Google, Manu Arora says. He credits pages that match how people prompt, such as 'liquid glass component' (18K visitors).",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/brodieseo/status/2133124926123004006",
+  "name": "Brodie Clark",
+  "sub": "brodieseo",
+  "avatar": "https://pbs.twimg.com/profile_images/2037129177095430150/YIQ9kp1q_bigger.jpg",
+  "text": "New Research: GA4 couldn't identify the source of 21.3% of sessions in this new study. And if you're measuring AI Search traffic, there's an important note related to Claude.\n\nThe team had volunteers click links across 22 platforms, then compared where each visit really came from",
+  "img": "https://pbs.twimg.com/media/HZphpN7aMAAyyF1.jpg",
+  "likes": 32,
+  "replies": 14,
+  "ts": "2026-12-16T08:59:48+00:00",
+  "col": "s",
+  "sum": "In a new study, GA4 could not identify the source of 21.3% of sessions, Brodie Clark reports. Volunteers clicked links across 22 platforms, and he flags an important note about Claude for AI search traffic.",
+  "themes": [
+   "traffic",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/jakezward/status/2133121613067358265",
+  "name": "Jake Ward",
+  "sub": "jakezward",
+  "avatar": "https://pbs.twimg.com/profile_images/1945104357462056961/CKvMooKj_bigger.jpg",
+  "text": "A masterclass in how to use SEO to build a product empire:\n\nCanva has acquired TENS of MILLIONS of users through search + now they have the leverage to compete with the biggest names in AI.\n\nHere's how they did it:\n\n> built 1,000s of programmatic landing pages targeting keywords",
+  "img": "https://pbs.twimg.com/media/HZpeY5OW4AAKr0m.jpg",
+  "likes": 14,
+  "replies": 19,
+  "ts": "2026-12-16T08:46:38+00:00",
+  "col": "s",
+  "sum": "Jake Ward breaks down how Canva got tens of millions of users through search, starting with thousands of programmatic landing pages, and now uses that reach to compete with the biggest names in AI.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/harpreetchatha_/status/2133088060334317899",
+  "name": "Harpreet",
+  "sub": "harpreetchatha_",
+  "avatar": "https://pbs.twimg.com/profile_images/1800995453733060608/-Q2-5VKT_bigger.jpg",
+  "text": "Another great example of GEO / AEO just being SEO recycled.\n\nPeople Inc are selling sponsored content to help brands show up in AI Search.\n\nNow if People Inc had anyone in their organization who knew what happened to news publishers that sold sponsored articles (parasite seo) in",
+  "img": "https://pbs.twimg.com/media/HZpARuSaoAAc-Nr.jpg",
+  "likes": 10,
+  "replies": 9,
+  "ts": "2026-12-16T06:33:19+00:00",
+  "col": "s",
+  "sum": "Harpreet Chatha calls People Inc's sale of sponsored content for AI search proof that GEO is recycled SEO. He points to what happened to news publishers that sold sponsored articles (parasite SEO).",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rajanpatel/status/2133076534881812786",
+  "name": "Rajan Patel",
+  "sub": "rajanpatel",
+  "avatar": "https://pbs.twimg.com/profile_images/1049884491077046273/IPouwYFR_bigger.jpg",
+  "text": "@lilyraynyc @dataforseo Yes, lots of changes over the course of the year to improve here. Really proud of what the team accomplished and where we're headed next year.",
+  "img": null,
+  "likes": 15,
+  "replies": 1,
+  "ts": "2026-12-16T05:47:31+00:00",
+  "col": "g",
+  "sum": "In a reply to Lily Ray's study, Google's Rajan Patel, VP of Engineering for Search, says Google made lots of changes over the year to improve AIOs here. He is proud of the team's work and where it is headed next year.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133040923982332194",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "The composition of Google's AI Overview citations for B2B queries is changing.\n\nI used @dataforseo (US data) to compare 64 \"best software\" searches in Google's AI Overviews in June 2026 vs. December 2026, like \"best CRM for small business\" and \"best payroll software.\" Then I",
+  "img": "https://pbs.twimg.com/media/HZoTS1EXoAApQ-z.jpg",
+  "likes": 125,
+  "replies": 41,
+  "ts": "2026-12-16T03:26:00+00:00",
+  "col": "g",
+  "sum": "Lily Ray used DataForSEO to compare 64 'best software' searches in AIOs in June and December 2026. Self-promotional vendor listicles fell from 37% of AIO links to 2%, and vendor product pages gained.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2133015670270902738",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically. via @MattGSouthern: hubs.li/Q04J1FQZ0\n\n#business #ChatGPT #SEO",
+  "img": "https://pbs.twimg.com/media/HZn-cuGWwAAdEjy.jpg",
+  "likes": 2,
+  "replies": 1,
+  "ts": "2026-12-16T01:45:39+00:00",
+  "col": "c",
+  "sum": "A ChatGPT Business Hub guide says agents can publish automatically, Matt G. Southern reports for SEJ.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2132998811505021417",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "I’m getting countless ads about automating the SEO strategy that “used to take you 60 hours but now you can do it in 1 hour with AI SEO” 🤦‍♀️\n\nThis should go without saying… but that type of SEO is very likely to burn down your site after a few months, or not help much at all.",
+  "img": null,
+  "likes": 101,
+  "replies": 32,
+  "ts": "2026-12-16T00:38:40+00:00",
+  "col": "s",
+  "sum": "Lily Ray sees countless ads that promise to cut a 60-hour SEO strategy to 1 hour with 'AI SEO'. She says that type of SEO is very likely to burn down a site after a few months, or not help much.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/marketingmilica/status/2132979518415544755",
+  "name": "Milica Jovanović",
+  "sub": "marketingmilica",
+  "avatar": "https://pbs.twimg.com/profile_images/1911051339250937856/evJgqOtH_bigger.jpg",
+  "text": "Google Search Console started showing clicks from AI Overviews and AI Mode on Dec 1.\n\nA first read from Connectica, across 25 small business sites: a median 15.6% of their Google clicks now come through AI answers.\n\nAbout 1 in 6.",
+  "img": null,
+  "likes": 2,
+  "replies": 6,
+  "ts": "2026-12-15T23:22:00+00:00",
+  "col": "s",
+  "sum": "Milica Jovanović shares a first read from Connectica across 25 small business sites: a median 15.6% of their Google clicks now come through AI answers, about 1 in 6.",
+  "themes": [
+   "gsc-ai",
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
   "url": "https://x.com/claudeai/status/2132962348159676551",
   "name": "Claude",
   "sub": "claudeai",
@@ -118,6 +1209,21 @@
   "themes": [
    "tracking",
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_this-bakery-got-flooded-with-bad-google-reviews-ugcPost-7538698183678308353-3GBQ/",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "This Bakery Got Flooded With Bad Google Reviews… And Somehow Ranked #1\n\nLast month, a bakery in New York City called “RYE by MARTIN AUER” went viral for selling a single loaf of bread for 60 dollars. Needless to say, it got a bunch of hate online, and a bunch of negative Google reviews.\n\nSo, naturally, as a local SEO, I set up a ranking grid for it to see what would happen. After a month of tracking, here are the results and my analysis. | 15 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-15T20:15:09.228000+00:00",
+  "col": "s",
+  "sum": "Darren Shaw tracked a New York City bakery on a ranking grid for a month after a $60 loaf drew a flood of negative Google reviews. The bakery still ranked #1, which makes him ask whether negative reviews hurt local rankings.",
+  "themes": [
+   "local"
   ]
  },
  {
@@ -502,7 +1608,9 @@
   "ts": "2026-12-15T13:43:55+00:00",
   "col": "s",
   "sum": "The New York Times expanded its commercial deal with Google to include an AI content agreement, Glenn Gabe reports. He lists it as one more AI content deal.",
-  "themes": []
+  "themes": [
+   "models"
+  ]
  },
  {
   "kind": "x",
@@ -1068,7 +2176,7 @@
   "col": "t",
   "sum": "Perplexity asks its software vendors to patch new security flaws within hours, The Information reports. Its security chief says the company saw what looked like AI agents make hundreds of attempts per hour to break into its systems.",
   "themes": [
-   "security"
+   "agents"
   ]
  },
  {
@@ -3260,7 +4368,7 @@
   "col": "g",
   "sum": "Gus Pelogia saw a new inline banner on Google Search with links to a page about 'Manage Search Services Personalization'. He thinks it is a first step toward personalization in Google Search next year.",
   "themes": [
-   "core"
+   "tracking"
   ]
  },
  {
@@ -6171,7 +7279,7 @@
   "col": "t",
   "sum": "Anthropic will stop users from developing new or improved code-breaking methods, Reuters reports.",
   "themes": [
-   "security"
+   "models"
   ]
  },
  {
@@ -7963,7 +9071,7 @@
   "col": "g",
   "sum": "Google Trends is retiring Classic Explore, Matt G. Southern reports, and explains what replaces it.",
   "themes": [
-   "models"
+   "tracking"
   ]
  },
  {
