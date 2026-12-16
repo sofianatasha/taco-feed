@@ -1,5 +1,52 @@
 [
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-brings-ads-to-ai-mode-ai-overviews-share-7538972754197303296-f_hW/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Dan Taylor, Vice President, Global Ads at Google, announced this morning that Google is bringing ads to AI Overviews and AI Mode for searchers in Brazil and Mexico. This is part of Google's efforts to expand ads for its AI search experiences to more users, in more countries.",
+  "img": null,
+  "ts": "2026-12-16T14:26:11.941000+00:00",
+  "col": "g",
+  "sum": "Google is bringing ads in AI Overviews and AI Mode to searchers in Brazil and Mexico, Barry Schwartz reports, as Dan Taylor, VP of Global Ads at Google, announced on Dec. 16.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chris-long-marketing_big-seo-news-listicles-arent-nearly-effective-ugcPost-7538970980241674242-gg2s/",
+  "name": "Chris Long",
+  "sub": "Co-founder, Nectiv",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEf7iyuuMOsyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1696859606064?e=2147483647&v=beta&t=aXra4UyUJSs6shwTwE7K4nEnsm7T2lck5omg5hAy4FE",
+  "text": "Big SEO News: Listicles aren't nearly effective as they used to be. Google's fan out queries now search DIRECTLY for brands + use commercial pages in 45% of responses:\n\nSo saw this post from Lily Ray this morning and it couldn't have been more perfect timing. She used DataForSEO to analyze the composition of AI Overviews across different content types. She found owned listicles saw significant drops from 37% to 2%. Third party listicles also dropped. Google is now citing WAY more product and homepages.\n\nGoogle actually commented on it and said they have made a lot of improvements. To me, the fan-out queries are the source of this.\n\nTo me this perfectly aligns with that we have been seeing. When Google released Hydrogen, it significantly changed the way it searches. Previously, the bulk of Google's fan out queries were generic searches - starting from scratch. Things like \"best crm 2026\", \"best crm 2026 reviews\". Last week I did an analysis on this and the outputs Lily Ray connect very well to the new types of searches we're seeing.\n\nNow when you look at fan out queries - it's MUCH more brand heavy. It will search directly for \"HubSpot\", \"Zoho\" and query variants directly in the fan-out queries. They've also significantly increased the use of using the \"OR\" operator - which now shows up in nearly 50% of B2B fan out search.\n\nIf you've been paying attention, this is exactly how ChatGPT performs fan-out search when Suganthan Mohanadasan performed his analysis. Google has changed the logic/structure of theirs to match this.",
+  "img": null,
+  "ts": "2026-12-16T14:19:08.997000+00:00",
+  "col": "g",
+  "sum": "Chris Long ties Lily Ray's DataForSEO finding, where owned listicles fell from 37% to 2% of AI Overview citations, to a change in Google's fan-out queries. He sees them now search brands like HubSpot and Zoho directly and use the OR operator in nearly 50% of B2B fan-out searches, much like ChatGPT.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_6-of-our-clients-43-leads-came-from-chatgpt-share-7538966429111566336-HVmO/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "6 of our client's 43 leads came from ChatGPT and Claude in 90 days.\n\nBut Claude cites in only 55% of answers. This is where it looks:\n\nMuck Rack (a PR software company) tracked 25M+ links that ChatGPT, Claude, and Gemini cited for everyday consumer questions.\n\nClaude's 5 most-cited sites:\n\n→ PubMed Central (research)\n→ Wikipedia (reference)\n→ Quora (questions and answers)\n→ ScienceDirect (research)\n→ NerdWallet (advice)\n\nWhen Claude does cite, it lists about 13 sources per answer (ChatGPT lists about 5).\n\nIt cited Reddit 0 times and YouTube 0 times.\n\nI only use Claude, so this one was personal.\n\nSo I put them on one sheet, with what a B2B site can do for each type.\n\nThe client from the top is a specialty tax firm. Since Carbon, our agentic SEO software, took over their content, it publishes answers to their buyers' questions on their own site.\n\nWhen people ask AI how to do something, it leans on brand-owned pages like those (per Muck Rack).\n\nSave this if your buyers ask Claude for advice.\n\nP.S. Want to know if ChatGPT and Google's AI mention your business? DM me and our team will run an AI visibility audit for you.",
+  "img": null,
+  "ts": "2026-12-16T14:01:03.923000+00:00",
+  "col": "t",
+  "sum": "Muck Rack tracked 25M+ links that ChatGPT, Claude and Gemini cited, and Claude cited sources in only 55% of answers, Steven Schneider reports. When it does cite, Claude lists about 13 sources per answer against about 5 for ChatGPT, led by PubMed Central, Wikipedia and Quora, with no Reddit or YouTube.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
   "name": "Search Engine Journal",
@@ -14,6 +61,21 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-search-volatility-is-still-pretty-share-7538959679603847168-540X/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google Search volatility is still pretty heated - maybe Google is testing core update related changes before releasing the December core update? Maybe? Weekend story at https://lnkd.in/ggCKk9_x",
+  "img": null,
+  "ts": "2026-12-16T13:34:14.715000+00:00",
+  "col": "g",
+  "sum": "Google Search volatility is still high on Dec. 16, Barry Schwartz reports. He wonders if Google is testing changes for the December core update before it starts.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
   "name": "Search Engine Journal",
@@ -25,6 +87,161 @@
   "sum": "Roger Montti argues that AIOs reward freshness on evergreen topics, not only on news. One of his articles ranked #1 in Classic Search but was missing from the AIO, and less than 24 hours later it showed in the AIO too. Google's AI SEO guidance says to keep facts current and change a page's date only after substantial changes.",
   "themes": [
    "content",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/liamdunne05_uncomfortable-truth-about-aeoseo-net-new-ugcPost-7538954963968962561-GhUf/",
+  "name": "Liam Dunne",
+  "sub": "Co-founder, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQFeHQc14EX_sg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1650123730377?e=2147483647&v=beta&t=1vWsKNf-3iahRzqgltRzZTq9SubjJ5NpDjFOVVUTZJA",
+  "text": "Uncomfortable truth about AEO/SEO: net new content isn’t always better.\n\nWe’ve generated 100,000s of conversions for B2B SaaS clients and found that sometimes content refreshes are a better use of time. Here’s how you can do them using our Page Action Matrix.\n\n1// Establish the page's intended job\n\nPick a commercially important page (e.g. a product, integration or alternatives page) and map out the keywords you want to rank for in Google and the buyer questions you want the page to be cited for in LLMs\n\nFor a Salesforce integration page, it might be:\n\n- SEO: \"Salesforce CRM integration\", \"Salesforce two-way integration\"\n- AEO: \"Which tools integrate with Salesforce and allow me to sync deal records without creating duplicates?\"\n\n2// Assess performance across both channels\n\n- For SEO, pull the URL into Google Search Console and check clicks, impressions and avg. position for your target keywords, plus page-level conversions where available.\n\n- For AEO, run your prompts across the LLMs your buyers use and look at how frequently that URL is cited, for which questions, and which other URLs appear.\n\n> Caveat: because LLMs are non-deterministic, i'd start with 10 runs per prompt per LLM in fresh chats to get some directional data (you'll need a much larger sample size to reliably measure small differences in performance)\n\n3// Assign an action to the page (using our Page Action Matrix)\n\n* Strong SEO + strong AEO → Defend\n* Strong SEO + weak AEO → Improve AEO\n* Weak SEO + strong AEO → Improve SEO\n* Weak SEO + weak AEO → Overhaul\n\n4// Execute based on the diagnosis\n\n- Defend: Keep the information up to date and monitor performance\n\n- Improve AI search: use our CITABLE framework (linked below) to optimise the page for LLM retrieval. Keep what’s performing on Google\n\n- Improve SEO: check whether there's a mismatch with search intent, an indexing issue, weak internal linking, etc. before rewriting content that's already working in LLMs\n\n- Overhaul: reassess the purpose of the page, the buyer intent it's supposed to satisfy and what's preventing it from performing across both channels\n\nWhichever action you take, reassess performance later using the same keywords & prompts once your changes have had time to take effect.\n\nIf you run into issues, lmk",
+  "img": null,
+  "ts": "2026-12-16T13:15:30.420000+00:00",
+  "col": "s",
+  "sum": "Liam Dunne says a content refresh can beat new content and shares a Page Action Matrix. Each page gets an SEO check in GSC and an AEO check from about 10 runs of buyer prompts per LLM, then a label: defend, improve AEO, improve SEO or overhaul.",
+  "themes": [
+   "content",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-merchant-center-ai-generated-short-share-7538943821200535552-yGq8/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google Merchant Center has added a new Short titles feature that uses AI to make your provided titles fit other formats. \"Google can automatically add short titles to help improve your performance on visual surfaces like YouTube and Discover, where longer titles often get cut off,\" Google wrote. via Yash Mandlesha and Vaija Kolhe",
+  "img": null,
+  "ts": "2026-12-16T12:31:13.777000+00:00",
+  "col": "g",
+  "sum": "Google Merchant Center added a Short titles feature that uses AI to shorten product titles for visual surfaces like YouTube and Discover, where long titles get cut off, Barry Schwartz reports.",
+  "themes": [
+   "ads",
+   "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/peterrota_we-spent-over-year-preparing-for-a-website-share-7538943359470514176-M4zZ/",
+  "name": "Peter Rota",
+  "sub": "Senior Technical SEO Manager",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGohlkWHt-A3Q/profile-displayphoto-scale_400_400/B4EaGHWO.JJEAg-/0/1793272120253?e=2147483647&v=beta&t=pGcZqR-M5HX09bz9rddeGakhddjdgcgXRZLXqA61OsQ",
+  "text": "We spent over year preparing for a website migration.\n\nThree months later, we're still down 25.81% clicks.\n\nAnd this is the part of SEO migrations I rarely see anyone talk about.\n\nWhat happens after the migration when things go wrong.\n\nFor me it's been been creating 32 Jira tickets in a matter of two months.\n\nThese tickets have largely focused on:\n\n→ Fixing JavaScript issues\n→ Fixing internal linking issues\n→ Adding back title tags that weren't carried over during the migration\n→ Setting up missing redirects from the old site\n\nBeyond that, I've been heavily digging into our crawl logs to find things how old URLs didn't have redirects set up from the old version of the site to the new one.\n\nTo implement all these tickets, I estimate it will take a year plus to do.\n\nPersonally, I don't know if we'll ever see a full recovery of the site.\n\nBut, I'm doing my best to clean up the site.\n\nOne of the most frustrating parts of all this is that instead of making improvements to grow the site, I'm spending my time fixing it.\n\nWho here has overfocused on what happens before the SEO migration and not thought about what happens after?",
+  "img": null,
+  "ts": "2026-12-16T12:29:23.692000+00:00",
+  "col": "s",
+  "sum": "Three months after a site migration that took over a year to prepare, Peter Rota's site is still down 25.81% in clicks. He has filed 32 Jira tickets for JavaScript, internal links, lost title tags and missing redirects, and expects the fixes to take a year or more.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7538934362625609728-9iCC/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Bing is testing a light grey underline on sitelinks in sponsored ads.\n\nWhen you hover over a sitelink, the underline gets more prominent. That makes the link easier to spot as clickable.\n\nIt looks like part of a series of Bing sitelink design tests, after the white arrows and the blue hover highlight.\n\nNo word yet on how widely the test is running.\n\nVia Search Engine Watch.\n\n#news",
+  "img": null,
+  "ts": "2026-12-16T11:53:38.677000+00:00",
+  "col": "t",
+  "sum": "Bing is testing a light grey underline on sitelinks in sponsored ads that gets stronger on hover, Adriaan Dekker reports via Search Engine Watch. It follows earlier Bing sitelink tests with white arrows and a blue hover highlight.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_here-is-what-i-usually-remove-from-my-ga4-share-7538922161516826624-Y3BS/",
+  "name": "Marco Giordano",
+  "sub": "Independent Web Analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "Here is what I usually remove from my GA4 data because I know it's botted or garbage.\n\nP.S. Always do it in your warehouse and NEVER alter the original data, you never know.\n\nMy list based on testing:\n\n👉 China/Singapore traffic if Direct and engagement is very low (or just 1 page)\n👉 add specific screen sizes or devices (easier to detect bots)\n👉 clearly suspicious referrers (e.g. trafficheap is one)\n\nThen, you can also inspect some artificial patterns like a given client ID coming back but only visiting the homepage...\n\nor maybe having abnormal engagement, either super low or super high.\n\n💡 There are more creative ways to block some bots from polluting your traffic, for sure.\n\nIn most cases you have to fix it AFTER it happens.\n\nWhich is exactly why you need to store your data and model it properly.\n\n📥 If you want to learn Web Analytics, subscribe to my newsletter in bio!",
+  "img": null,
+  "ts": "2026-12-16T11:05:09.706000+00:00",
+  "col": "s",
+  "sum": "Marco Giordano removes likely bot traffic from GA4 data in his warehouse, never in the raw data: China and Singapore Direct visits with very low engagement, certain screen sizes or devices, and suspicious referrers. He also checks odd patterns, like a client ID that only returns to the homepage.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_ecommerce-seo-organic-traffic-dropped-dont-share-7538920794337255425-1o4m/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO Consultant for eCommerce",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGSiso6wAF5Gw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1728237344723?e=2147483647&v=beta&t=AgPzmRERCCUJMVeLnoBG94_yy7mxoQ4Z-pnX2qeiEuI",
+  "text": "Ecommerce SEO: Organic traffic dropped? Don't blame Google yet\n\nOrganic traffic drops and the first reaction is usually: \"Google update.\"\n\nIn ecommerce, most drops I see are seasonal, measurement problems, or caused by a change on the site.\n\nBefore anything else, segment: brand vs non-brand, page type, device, country.\n\nThen go through the questions in order:\n\nDid the same drop happen last year?\n\nCompare year over year, not month over month.\n\nIf so, it's seasonality. Nothing is broken.\n\nDo Search Console clicks show the same drop as analytics?\n\nIf GSC is stable and GA4 is down, it's a tracking issue: consent mode, tags, checkout or domain changes.\n\nDid impressions hold while clicks fell?\n\nSame visibility, lower CTR: the SERP changed.\n\nAI Overviews, Shopping blocks or ads pushed you down.\n\nIs the drop concentrated on pages you changed?\n\nStock removals, redirects, a migration, new templates or filters.\n\nCheck the release log and crawl those pages.\n\nDid indexed pages or crawl stats change?\n\nLook for robots.txt blocks, server errors, rendering issues and parameter URLs.\n\nDoes it line up with a confirmed Google update?\n\nCompare the pages that gained with yours, page type by page type.\n\nIf none of these explain it, a competitor simply did better.\n\nCheck what changed on their pages: content, assortment, prices, reviews and links.\n\nThe checklist is in the infographic. Save it for the next time a dashboard turns red.\n\n📩 I share ecommerce SEO/GEO strategies at searchind(.)com/newsletter/",
+  "img": null,
+  "ts": "2026-12-16T10:59:43.745000+00:00",
+  "col": "s",
+  "sum": "Simone Parodi says most ecommerce traffic drops come from seasonality, tracking problems or site changes, not Google updates. Her checklist compares year over year, GSC clicks against GA4, and impressions against clicks, then checks changed pages and crawl stats before it blames an update.",
+  "themes": [
+   "traffic",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7538919289962225664-A3KJ/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Shopping ads in Google AI Mode now show your website's favicon.\n\nThey appear at the bottom of the AI Mode answer, including in the Shopping ads carousel. Earlier this year Google started showing favicons on Shopping ads in regular search. AI Mode now seems to follow.\n\nThis was seen in some results. No word yet on how wide the rollout is.\n\nVia Search Engine Watch.\n\n#news",
+  "img": null,
+  "ts": "2026-12-16T10:53:45.074000+00:00",
+  "col": "g",
+  "sum": "Shopping ads in Google AI Mode now show the advertiser's favicon, also in the Shopping ads carousel at the bottom of the answer, Adriaan Dekker reports via Search Engine Watch. It was seen in some results, with no word yet on how wide the rollout is.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7538904160448962561-Gd2z/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google Ads' Brand Report is now open to all advertisers.\n\nIt brings reach, frequency and cost efficiency together across several campaigns in one view.\n\nIt replaces Cross Media Reach (XMR) and Unique Reach Analytics (URA).\n\nYou can break results down by:\nage and gender\ndevice\nlocation\nad format\n\nWatch out: Brand Report was announced before, so this is a wider rollout, not a new report.\n\nVia PPC News Feed.\n\n#news",
+  "img": null,
+  "ts": "2026-12-16T09:53:37.917000+00:00",
+  "col": "g",
+  "sum": "Google Ads' Brand Report is now open to all advertisers, Adriaan Dekker reports via PPC News Feed. It shows reach, frequency and cost efficiency across several campaigns in one view and replaces Cross Media Reach and Unique Reach Analytics.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jbobbink_i-still-see-geo-guides-telling-you-to-refresh-share-7538895180167430144-Hm9s/",
+  "name": "Jan-Willem Bobbink",
+  "sub": "Enterprise international SEO and GEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF_bu77PFv_1g/profile-displayphoto-shrink_400_400/B4EZVtCEyjGYAg-/0/1741291015723?e=2147483647&v=beta&t=mEjwx1TD7CjeRY5C0NxuOPH2k9BfBla7cO4T4xCkKmc",
+  "text": "I still see GEO guides telling you to refresh the publishing date for AI. I watched that exact tactic cost two clients pages this week.\n\nBetween 11 and 15 December, two of my clients and several of their competitors had pages deindexed, and the pages that disappeared had one thing in common: a date in the text that told readers and bots the content was new while the content itself had not changed, in some cases backed up by a matching dateModified value in the structured data.\n\nThe timing made me look closer because on 10 December Google published new rater guidelines with a section on outdated content that lists pages with fake dates that trick readers into thinking old content is new among its Low and Lowest examples. The previous version only noted that some sites always show the current date, without telling raters how to rate them. Other SEOs in the community confirmed seeing movements and crawling behavioures pointing in this direction.\n\nRaters do not move rankings and the December spam update had already finished on 9 December, so I cannot prove a cause, and some pages with fake dates on the same sites are still indexed, which means I do not know where the threshold sits. What I can say is that the pattern lines up with what Google now tells its raters to look for and the various core updates rolling out and algorithm updates happening on the fly.\n\nThe tactic of updating dates on your page spread because it works in a lab. In a 2025 study from Waseda University, researchers added fake publication dates to unchanged passages, and seven models, GPT-4o among them, promoted the newer dates so strongly that the average year in the top 10 moved forward by up to 4,78 years. AI Overviews and AI Mode can only cite pages that Google keeps in its index, though, so a trick that wins the reranking test can still take you out of the pool that gets reranked.\n\nThe same guidelines also remove the fear behind the trick: an old page can still rate High or Highest when it is clear that it is not being updated, when it gives visitors enough context not to confuse past information with current facts, and when it met that standard when it was published.\n\nWith both clients I am now restoring the original publication dates, showing an updated date only when the content changed in a way a reader would notice, keeping the visible date and dateModified identical, and adding context to older pages instead of pretending they are new. Lets see what happens, happy optimizing!",
+  "img": null,
+  "ts": "2026-12-16T09:17:56.851000+00:00",
+  "col": "g",
+  "sum": "Jan-Willem Bobbink saw pages deindexed for two clients and some competitors between Dec. 11 and 15, all with a date in the text that made unchanged content look new. Google's Dec. 10 rater guidelines list fake dates as Low quality. He can't prove a cause and is restoring the original dates.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/davidkonitzny_9-internal-labels-leaking-from-googles-ai-ugcPost-7538892018366959616-S5dm/",
+  "name": "David Konitzny",
+  "sub": "GEO Researcher, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFo48OP-Aa6_g/profile-displayphoto-scale_400_400/B4EZ9wE1jkH8Ak-/0/1784291745465?e=2147483647&v=beta&t=HEN65RKo23s63cE66-RBmfI_gaR7W9DscwJMN25YzmE",
+  "text": "𝗚𝗼𝗼𝗴𝗹𝗲𝘀 𝗔𝗜 𝗢𝘃𝗲𝗿𝘃𝗶𝗲𝘄𝘀 𝘀𝗲𝗲𝗺 𝘁𝗼 𝗹𝗮𝗯𝗲𝗹 𝗵𝗼𝘄 𝗺𝘂𝗰𝗵 𝗳𝗼𝗿𝘂𝗺 𝘂𝘀𝗲𝗿𝘀 𝗮𝗴𝗿𝗲𝗲 𝘄𝗶𝘁𝗵 𝗲𝗮𝗰𝗵 𝗼𝘁𝗵𝗲𝗿 ⁉️\n\nSEO Observer first spotted these internal labels in a Google AI Overview, with strings like multiple_users, single_user and should_be_linked: True appearing alongside source links.\nBarry Schwartz reported on the discovery at Search Engine Roundtable.\n\nI checked our Peec AI data, and its not a one-off.\n\n📈 6,972 AI Overview and AI Mode answers this month contain at least one of these labels. Thats only about 0.02% of answers, but it shows up every day. And there are more labels than the three in the original post.\n\n𝗚𝗼𝗼𝗴𝗹𝗲 𝘀𝗲𝗲𝗺𝘀 𝘁𝗼 𝗮𝘁𝘁𝗮𝗰𝗵 𝗮 𝗳𝗶𝗲𝗹𝗱 𝘁𝗼 𝗳𝗼𝗿𝘂𝗺 𝗮𝗻𝗱 𝘀𝗼𝗰𝗶𝗮𝗹 𝘀𝗼𝘂𝗿𝗰𝗲𝘀 𝘁𝗵𝗮𝘁 𝗿𝗲𝗰𝗼𝗿𝗱𝘀 𝗵𝗼𝘄 𝗺𝗮𝗻𝘆 𝗽𝗲𝗼𝗽𝗹𝗲 𝗯𝗮𝗰𝗸 𝗮 𝗰𝗹𝗮𝗶𝗺:\n→ mixed_opinions: people in the thread disagree (2,884 answers)\n→ multiple_users: several people make the same point (1,704)\n→ single_user: only one person says it (1,556)\n→ consensus: people broadly agree (819)\n→ agreement_level: the name of the field itself leaks too (367)\n\n77% of these labels sit next to Reddit, followed by Facebook and smaller forums.\nmixed_opinions is the most Reddit-heavy at 86%. single_user leans most on other forums (11%).\n\n👉 𝗟𝗶𝗻𝗸 𝗶𝗻𝘀𝘁𝗿𝘂𝗰𝘁𝗶𝗼𝗻𝘀\nThe second group tells the model what to do with a search result:\n→ should_be_linked: marks a result for an inline link, mostly vendor, service and directory pages (749)\n→ link_prompt_content: an instruction on how to link a result (52)\n→ link_usefulness_summary: a short note on what a linked page offers (47)\n→ where_to_link and is_destination_candidate: where the link goes (\"top\") and whether a site counts as a destination, plus a reference to \"rules\" (7)\n\n𝗪𝗵𝗮𝘁 𝗱𝗼𝗲𝘀 𝘁𝗵𝗶𝘀 𝗺𝗲𝗮𝗻?\n👉 Forum sources seem to get a consensus score. For brands, it likely matters whether several people in a Reddit thread say the same thing about you, not just that you get mentioned.\n\n👉 Disagreement shows up in the answer. With mixed_opinions, the AI Overview can show both sides, so a split thread about your brand can end up right in the answer.\n\n👉 Linking is decided per result. Flags and short notes decide whether a page gets an inline link, sometimes even where it goes (\"top\").\n\n⚠️ What we dont know: the meaning of each label is inferred from its name and the examples. The data doesnt show whether the labels affect ranking or only how the answer is worded.\n\nThe carousel walks through every label with a real example from our data.",
+  "img": null,
+  "ts": "2026-12-16T09:05:23.019000+00:00",
+  "col": "g",
+  "sum": "In Peec AI data, David Konitzny found 6,972 AI Overview and AI Mode answers this month with leaked internal labels, about 0.02% of answers. Labels like mixed_opinions and consensus seem to score how much forum users agree, mostly next to Reddit, and should_be_linked seems to pick results for inline links.",
+  "themes": [
    "aimode"
   ]
  },
@@ -72,6 +289,22 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/stevetothjr_llms-cant-taste-coffee-so-how-why-did-5-share-7538780703816302593-cY5g/",
+  "name": "Steve Toth",
+  "sub": "AI SEO for B2B SaaS",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFWlV1i7oFd0g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718257613514?e=2147483647&v=beta&t=JekFQBiLnyQ6qvjw-l3j36YegVbm4xLbjYs8SyXj4DY",
+  "text": "LLMs can't taste coffee. So how why did 5 LLM all recommend the same drip coffee maker?\n\nI asked 5 AIs which coffee maker brews the best-tasting cup. 5 out of 5 picked the same one:\n\nThe Fellow Aiden. Not the more popular Moccamaster.\n\nAn LLM has to reason from the facts it can find. Fellow tied every feature back to flavor.\nI broke this down with @Edward Sturm on The Edward Show, along with 2 more tactics for 2027:\n\n1. Record HAR files of your AI chats\n→ You see the full fetched vs. cited pool, not just the answer\n→ We caught Google AI Mode loading my entire year of search history into one chat\n\n2. Run a fake-brand test\n→ Build 2 HTML pages: one with your reasoning info, one with your competitor's\n→ Drop them into ChatGPT or Claude in a temporary chat with memory off\n→ Add facts to your page until the LLM flips its pick\n\n3. Find AI Mode journeys hiding in Search Console\n→ Look for pronoun queries like \"where are they located?\"\n→ Filter out your brand name\n→ What's left are follow-ups from real multi-turn AI Mode conversations\n\nThe big takeaway:\n\nRanking isn't the whole game anymore. In data I published, listicles fell from 83% of citations in early 2026 to 12% in December.\n\nYou win the claim by giving the LLM a reason.\n\n\"We tested this button 50,000 times\" beats saying \"we're the best\" a million times.\n\nWatch the full episode with me and Edward Sturm: https://lnkd.in/gy3UYRp5",
+  "img": null,
+  "ts": "2026-12-16T01:43:03.562000+00:00",
+  "col": "s",
+  "sum": "Steve Toth says 5 of 5 LLMs picked the Fellow Aiden as the best-tasting coffee maker because Fellow ties every feature to flavor. He suggests recording HAR files of AI chats, running a fake-brand test, and finding AI Mode follow-up queries in Search Console through pronoun queries.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
   "name": "Search Engine Journal",
@@ -83,6 +316,22 @@
   "sum": "OpenAI's Business Hub setup guide now says an eligible agent goes live three days after it is ready when Publish automatically is on, Matt G. Southern reports. When a business is claimed, Business Hub builds the agent from its website and any connected product feed.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_your-customer-asks-ai-one-question-the-ai-share-7538764576956313600-oWCD/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Your customer asks AI one question. The AI runs many searches.\n\nSomeone types: \"Best accounting software for a dental practice.\"\n\nBehind the scenes, the AI doesn't search that phrase once. It breaks it into smaller questions, like:\n\n→ Dental accounting software\n→ Works with practice software\n→ HIPAA-safe bookkeeping\n→ Reviews from office managers\n\nThen it pulls passages from across the web and writes one answer. Only the pages that answer one of those hidden questions get cited.\n\nThis is called query fan-out. Google uses it in AI Mode, and ChatGPT and Perplexity do something similar.\n\nThe catch: you can rank #1 for \"accounting software\" and still never show up. The AI never searched for that.\n\nSo the job has changed. Rank for the questions behind the question.\n\nWhere to start:\n\nTake your best-selling product or service.\n\nList every follow-up a buyer would ask before choosing: price, setup, compliance, integrations, reviews, etc.\n\nGive each one its own clear, direct answer on your site.\n\nYou don't need more content. You need content that answers the sub-questions.",
+  "img": null,
+  "ts": "2026-12-16T00:38:58.619000+00:00",
+  "col": "s",
+  "sum": "Neil Patel explains query fan-out: AI Mode, ChatGPT and Perplexity split one question into smaller searches and cite only pages that answer one of them. He suggests listing every follow-up a buyer asks, such as price, setup and integrations, and answering each one on the site.",
+  "themes": [
+   "content",
+   "aimode"
   ]
  },
  {

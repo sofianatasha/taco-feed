@@ -12,9 +12,9 @@
   "id": "core",
   "label": "Core, spam and rater updates",
   "lines": [
-   "Google finished the December 2026 spam update on Dec. 9 and updated its Search Quality Rater Guidelines on Dec. 10 for the first time in about 15 months, and the preannounced December core update had still not started late on Dec. 15.",
+   "Google finished the December 2026 spam update on Dec. 9 and updated its Search Quality Rater Guidelines on Dec. 10 for the first time in about 15 months, and the preannounced December core update had still not started on Dec. 16, while Barry Schwartz still sees heated ranking volatility.",
    "Orit Mutznik counts 189 pages against 182 with a new Highly Meets+ rating, Roger Montti (SEJ) reports a new framework for multi-part queries, Lily Ray shares nearly 100 self-promotional listicles that dropped in the November 26 update, and Glenn Gabe finds 18 million indexed Facebook Answers URLs.",
-   "Marie Haynes reads the guidelines as a push toward 'do' queries, fresh results and low ratings for mildly misleading pages, Dries de Gelder notes that they flag the fake freshness dates many GEO playbooks recommend, and Glenn Gabe says the December core update could be very big."
+   "Marie Haynes reads the guidelines as a push toward 'do' queries, fresh results and low ratings for mildly misleading pages, Dries de Gelder notes that they flag the fake freshness dates many GEO playbooks recommend, Jan-Willem Bobbink saw pages with fake fresh dates deindexed for two clients between Dec. 11 and 15, and Glenn Gabe says the December core update could be very big."
   ]
  },
  {
@@ -75,7 +75,7 @@
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google Ads exact and phrase match can now serve in AIOs and AI Mode (Barry Schwartz), Google is testing Highlighted Answers ads inside AI Mode lists (Łukasz Gawin), and ChatGPT is testing ads with two product carousels under its answers (Adriaan Dekker).",
+   "Google is bringing ads in AIOs and AI Mode to Brazil and Mexico, and exact and phrase match can now serve there (Barry Schwartz), Google is testing Highlighted Answers ads inside AI Mode lists (Łukasz Gawin), and ChatGPT is testing ads with two product carousels under its answers (Adriaan Dekker).",
    "Piper Sandler finds that 88% of ad buyers see Google Search growth at structural risk from AI (Tae Kim), Semrush says ChatGPT ads run in 89 countries with about 100,000 advertisers, and Google now says pay-per-lead PMax has only a monthly cap of daily budget x 30.4 (Virginia Buechel).",
    "Nick Fox of Google tells Fortune that Google is reinventing the ads experience in Search, Łukasz Gawin warns that a report that counts every brand in an AI Mode list as organic would credit an ad, and Microsoft's Ads Liaison asks why advertisers want Copilot ad metrics split out (Barry Schwartz)."
   ]
