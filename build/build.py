@@ -3,7 +3,7 @@
 Reads the data files and writes index.html only. It never writes posts.json.
 The page shows the last KEEP_DAYS days, grouped by calendar week (Monday to Sunday, ART).
 """
-import json, os, sys
+import json, os, re, sys
 from datetime import datetime, timezone, timedelta
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -117,6 +117,31 @@ for it in items:
         continue
     takeaways.append({"theme": th or None, "text": text})
 takeaways = takeaways[:MAX_TAKE]
+
+# Source links: every person or report named in a topic line or takeaway links to its post,
+# written as [name](https://...). Warn on names of feed authors that are not inside a link.
+LINK = re.compile(r"\[([^\]]+)\]\((https://[^\s)]+)\)")
+def _clean(n):
+    return re.sub(r"[^\w .'\-]", "", n, flags=re.UNICODE).strip()
+people = {_clean(p["name"]) for p in posts if p.get("kind") in ("x", "li")}
+BRAND = re.compile(r"\b(Google|Search|Microsoft|Bing|OpenAI|Analytics|Ads|News|Journal|Land|Roundtable|Media|Labs|Digital|Marketing|Agency)\b")
+people = {n for n in people if " " in n and len(n) > 5 and not BRAND.search(n)}
+unlinked = []
+texts = [(t["id"], l) for t in themes if not t["archived"] for l in t.get("lines", [])]
+texts += [("takeaway", k["text"]) for k in takeaways]
+for where, text in texts:
+    bare = LINK.sub("", text)
+    names = sorted(n for n in people if re.search(r"\b" + re.escape(n) + r"\b", bare))
+    if not LINK.search(text):
+        unlinked.append(f"{where}: no source link: {text[:70]}")
+    for n in names:
+        unlinked.append(f"{where}: '{n}' has no link")
+if unlinked:
+    print(f"LINK CHECK: {len(unlinked)} problem(s). Link each name or report to its source post, then rebuild:")
+    for u in unlinked:
+        print("  - " + u)
+else:
+    print("LINK CHECK: ok, every named person and report links to its source")
 
 dump = lambda o: json.dumps(o, ensure_ascii=False)
 data = (f"const COLS={dump(cols)};\nconst THEMES={dump(themes)};\nconst TAKE={dump(takeaways)};\n"
