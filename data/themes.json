@@ -3,7 +3,7 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1 and opened the data in the Search Console API on Dec. 9, Semrush and Synup now import the page-level data, and Barry Schwartz still did not see the new GA4 Generative AI report in his account on Dec. 15.",
+   "Google added clicks, CTR and AI query groups for AIOs and AI Mode to GSC on Dec. 1 and opened the data in the Search Console API on Dec. 9, Semrush and Synup now import the page-level data, and Barry Schwartz reports that the GA4 Generative AI report is live for most users on Dec. 16.",
    "Google says 50% of sites in AI features beat Search's overall CTR and Kevin Indig finds 48%, Amsive's review of 270 domains finds AI's share of web search clicks up from 11.6% to 14.4% as total clicks fell 18.0%, and Rus Madrigal saw a test page go from 0 to 314 AI impressions after he added it to a GBP Website field.",
    "Kevin Indig calls the 48% a 'red herring' because overall traffic still falls, Rus Madrigal asks if the report counts GBP links because no AIO cited his page, and Sanwal Zia calls December a bad month to judge AI clicks because the data overlaps the spam update and the coming core update."
   ]

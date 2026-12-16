@@ -1,5 +1,91 @@
 [
  {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-16T14:00:45+00:00",
+  "col": "b",
+  "sum": "Google's share of verified bot traffic on Cloudflare fell from 37% in January to 26% in November, Matt G. Southern reports from Cloudflare's 2026 Year in Review. Meta and Anthropic grew their verified bot traffic, and search crawlers tripled their share over the year.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-16T13:16:20+00:00",
+  "col": "b",
+  "sum": "Roger Montti argues that AIOs reward freshness on evergreen topics, not only on news. One of his articles ranked #1 in Classic Search but was missing from the AIO, and less than 24 hours later it showed in the AIO too. Google's AI SEO guidance says to keep facts current and change a page's date only after substantial changes.",
+  "themes": [
+   "content",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ads-callouts-site-names-urls-42775.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Ads Can Use Callouts, Site Names Or URLs As RSA Headlines",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-16T07:41:00-05:00",
+  "col": "b",
+  "sum": "Google's RSA help docs now say that one callout, site name or domain URL can serve as a headline, Barry Schwartz reports. Google AI may also move that asset to the start of the description when it predicts better performance.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-16T07:21:00-05:00",
+  "col": "b",
+  "sum": "Google's Rajan Patel appears to confirm that Google improved the quality of AIO answers over the past year, with far fewer self-promoting vendor listicles, Barry Schwartz reports. Lily Ray's DataForSEO data shows that the mix of sites AIOs cite for B2B queries is changing.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Analytics Search Console Generative AI Report Now Live",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-16T07:08:00-05:00",
+  "col": "b",
+  "sum": "The Search Console Generative AI report is now live in Google Analytics for most, if not all, users, Barry Schwartz reports. It sits under the Search Console section of the reports sidebar and shows how a site performs in AI Mode and AIOs.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-16T01:40:40+00:00",
+  "col": "b",
+  "sum": "OpenAI's Business Hub setup guide now says an eligible agent goes live three days after it is ready when Publish automatically is on, Matt G. Southern reports. When a business is claimed, Business Hub builds the agent from its website and any connected product feed.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/claudeai/status/2132962348159676551",
   "name": "Claude",
