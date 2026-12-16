@@ -53,6 +53,8 @@ button{font:inherit;color:inherit}
 .tag:hover{border-color:var(--muted)}
 .tag.on{background:var(--chipOn);color:var(--chipOnInk);border-color:var(--chipOn)}
 .take .tag{margin-left:4px}
+.overview a.src{color:var(--accent);text-decoration:none;font-weight:600}
+.overview a.src:hover{text-decoration:underline}
 .tags{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 6px}
 .deck{display:flex;gap:12px;padding:12px 16px 16px;overflow-x:auto;height:calc(100vh - 150px);min-height:560px}
 .col{flex:0 0 360px;background:var(--col);border:1px solid var(--line);border-radius:14px;display:flex;flex-direction:column;min-height:0;overflow:hidden}
@@ -126,6 +128,8 @@ const PAL=["#1d9bf0","#f91880","#00ba7c","#7856ff","#ff7a00","#e0245e","#0a66c2"
 const hue=s=>PAL[[...s].reduce((a,c)=>a+c.charCodeAt(0),0)%PAL.length];
 const ini=s=>s.split(/\s+/).filter(w=>/[A-Za-z]/.test(w[0]||"")).map(w=>w[0]).join("").slice(0,2).toUpperCase();
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// Topic lines and takeaways may hold [name](https://source) links to the post or report they cite.
+const md=s=>esc(s).replace(/\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g,(m,t,u)=>`<a class="src" href="${u}" target="_blank" rel="noopener">${t}</a>`);
 const fmt=n=>n>=1000?(n/1000).toFixed(n>=10000?0:1)+"K":String(n);
 const TM=Object.fromEntries(THEMES.map(t=>[t.id,t]));
 const WK=Object.fromEntries(WEEKS.map(w=>[w.i,w]));
@@ -196,9 +200,9 @@ function slot(){
   if(t){
     const back=TAKE.length?`<button class="crumb" data-back>Key takeaways</button><span class="sep" aria-hidden="true">›</span>`:"";
     const clear=TAKE.length?"":`<button class="clr" data-back title="Clear" aria-label="Clear">×</button>`;
-    ov.innerHTML=`<div class="ovh"><div class="ovt">${back}<h3>${esc(t.label)} <span class="c">${t.n}</span></h3></div>${clear}${fold}</div><ol class="brief">${(t.lines||[]).map(l=>`<li>${esc(l)}</li>`).join("")}</ol>`;
+    ov.innerHTML=`<div class="ovh"><div class="ovt">${back}<h3>${esc(t.label)} <span class="c">${t.n}</span></h3></div>${clear}${fold}</div><ol class="brief">${(t.lines||[]).map(l=>`<li>${md(l)}</li>`).join("")}</ol>`;
   }else{
-    ov.innerHTML=`<div class="ovh"><div class="ovt"><h3>Key takeaways</h3></div>${fold}</div><ol class="take">${TAKE.map(k=>{const th=k.theme&&TM[k.theme]; return `<li>${esc(k.text)}${th?" "+tag(th.id,th.label+" · "+th.n):""}</li>`;}).join("")}</ol>`;
+    ov.innerHTML=`<div class="ovh"><div class="ovt"><h3>Key takeaways</h3></div>${fold}</div><ol class="take">${TAKE.map(k=>{const th=k.theme&&TM[k.theme]; return `<li>${md(k.text)}${th?" "+tag(th.id,th.label+" · "+th.n):""}</li>`;}).join("")}</ol>`;
   }
 }
 const mq=window.matchMedia("(max-width:700px)");

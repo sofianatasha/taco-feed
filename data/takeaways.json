@@ -2,27 +2,27 @@
  "items": [
   {
    "theme": "core",
-   "text": "Google said on Dec. 16 that the December core update began on Dec. 2, with the spam update inside it, and preannounced a January 2027 core update. Glenn Gabe calls the late notice 'off'."
+   "text": "[Google said](https://x.com/googlesearchc/status/2133241588738617709) on Dec. 16 that the December core update began on Dec. 2, with the spam update inside it, and [preannounced](https://x.com/rustybrick/status/2133339952419045824) a January 2027 core update. [Glenn Gabe](https://x.com/glenngabe/status/2133243293018599454) says the late notice 'seems off'."
   },
   {
    "theme": "tracking",
-   "text": "Google now asks signed-out users to sign in past page 3, which caps rank trackers at 30 results per keyword, DataForSEO says. Ray Grieselhuber sees another step to limit access to Google's index."
+   "text": "Google now asks signed-out users to sign in past page 3, which caps rank trackers at 30 results per keyword, [DataForSEO](https://x.com/dataforseo/status/2133247581224595628) says. [Ray Grieselhuber](https://www.linkedin.com/posts/raygrieselhuber_google-has-started-requiring-logins-for-page-share-7538960231192547328-SqtC/) sees another step to limit access to Google's index."
   },
   {
    "theme": "gsc-ai",
-   "text": "The GA4 Generative AI report is now live with GSC's AIO and AI Mode clicks. Jeremy Moser finds that a citation adds only 1% CTR for pages already in the top 3."
+   "text": "The GA4 Generative AI report is now live with GSC's AIO and AI Mode clicks ([Barry Schwartz](https://x.com/rustybrick/status/2133172848407478639)). [Jeremy Moser](https://x.com/jmoserr/status/2133192943599042748) finds that a citation adds only 1% CTR for pages already in the top 3."
   },
   {
    "theme": "aimode",
-   "text": "Self-promotional 'best software' lists fell from 37% to 2% of AIO links since June, Lily Ray finds. Google's Rajan Patel confirmed the quality work, and Glenn Gabe calls AIO spam a short-term strategy."
+   "text": "Self-promoting 'best software' listicles fell from 37% to 2% of AIO citations since June, [Lily Ray](https://x.com/lilyraynyc/status/2133040923982332194) finds. Google's [Rajan Patel](https://x.com/rajanpatel/status/2133076534881812786) credits the year's quality work, and [Glenn Gabe](https://x.com/glenngabe/status/2133186979227467791) calls AI answer spam a short-term tactic."
+  },
+  {
+   "theme": "creators",
+   "text": "Insights in Search Profiles went live worldwide on Dec. 15, says Google's [Robby Stein](https://x.com/rmstein/status/2132885088316821633). [Aprilynne Alter](https://x.com/AprilynneAlter/status/2132955402396668137) notes creators now see which searches lead to their content."
   },
   {
    "theme": "content",
-   "text": "Recommendations on other sites matter more than citations of a brand's own site, Moz finds across 10,000 prompts. Cyrus Shepard says small sites that beat big brands share firsthand experience and original content."
-  },
-  {
-   "theme": "local",
-   "text": "AIOs showed on 99% of high-intent local searches in Semrush's last round, up from 38% in its first. Joy Hawkins says AI tools send B2C local businesses about 2% of their Google traffic."
+   "text": "Recommendations on other sites matter more than own-site citations, [Moz](https://x.com/Moz/status/2132542900089090531) concludes from 10,000 prompts. [Hicham Souilmi](https://x.com/hichamsouilmi/status/2132565333764690275) reports that 54% of pages ChatGPT cited had a direct-answer passage, against 22% of skipped pages."
   }
  ]
 }
