@@ -1,5 +1,19 @@
 [
  {
+  "kind": "blog",
+  "url": "https://openai.com/index/global-post-election-report",
+  "name": "OpenAI",
+  "sub": "openai.com",
+  "title": "Global post-election report",
+  "logo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "ts": "2026-12-17T17:00:00+00:00",
+  "col": "c",
+  "sum": "OpenAI says ChatGPT answered nearly 15 million election questions with live AP vote counts and 20M+ voter registration questions with Democracy Works data. For news, ChatGPT picks web sources by relevance to the question and by signals of quality and reliability.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/JoyanneHawkins/status/2133585871076982824",
   "name": "Joy Hawkins",
@@ -536,6 +550,20 @@
   "sum": "Nishu notes that the generative AI features card in the GSC Insights report now groups AI searches into topics and shows how often AI answers linked the site. It shows only groups with 100+ impressions and is still rolling out.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-merchant-center-shipping-advanced-cost-table-increases-42699.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Merchant Center Shipping Advanced Cost Table Increased",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-17T07:31:00-05:00",
+  "col": "b",
+  "sum": "Google Merchant Center's advanced cost table for shipping now holds up to 50 rows and 50 columns, up from 25 rows and 10 columns, Barry Schwartz reports. Google points merchants that need more to the Merchant API.",
+  "themes": [
+   "ads"
   ]
  },
  {
@@ -1271,6 +1299,20 @@
   "sum": "Google says it released the December 2026 core update on Dec. 2 and told the public on Dec. 16. Google expects the rollout to finish in 1 to 2 more weeks.",
   "themes": [
    "core"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Providing schools and parents controls for AI products",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-16T16:16:00+00:00",
+  "col": "g",
+  "sum": "Google says K-12 schools worldwide can choose a version of Search with no AIOs, AI Mode or Lens in the coming months, and parents can do the same through Family Link. The change follows an agreement with the FTC. Google also pilots Guided Learning for homework in AIOs and AI Mode.",
+  "themes": [
+   "aimode"
   ]
  },
  {
