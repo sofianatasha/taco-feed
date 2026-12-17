@@ -2,15 +2,15 @@
  "items": [
   {
    "theme": "core",
-   "text": "[Google said](https://x.com/googlesearchc/status/2133241588738617709) on Dec. 16 that the December core update began on Dec. 2, with the spam update inside it, and [preannounced](https://x.com/rustybrick/status/2133339952419045824) a January 2027 core update. [Glenn Gabe](https://x.com/glenngabe/status/2133243293018599454) says the late notice 'seems off'."
+   "text": "Google's December core update began Dec. 2, and a [January update](https://x.com/rustybrick/status/2133339952419045824) targets freshness. [Glenn Gabe](https://x.com/glenngabe/status/2133565740737265961) sees most movement on Dec. 4-5 across about 1,500 sites. [Amy Lynch](https://www.linkedin.com/posts/amy-lynch-24669712_google-hasnt-even-finished-rolling-out-the-ugcPost-7539293016285691904-iWVU/) ties the notices to UK CMA rules."
   },
   {
    "theme": "tracking",
-   "text": "Google now asks signed-out users to sign in past page 3, which caps rank trackers at 30 results per keyword, [DataForSEO](https://x.com/dataforseo/status/2133247581224595628) says. [Ray Grieselhuber](https://www.linkedin.com/posts/raygrieselhuber_google-has-started-requiring-logins-for-page-share-7538960231192547328-SqtC/) sees another step to limit access to Google's index."
+   "text": "Google says its sign-in wall past page 3 targets spam and scraping ([Android Authority](https://x.com/AndroidAuth/status/2133538961821966708)). It caps rank trackers at 30 results, and Moz's [Jonathan Berthold](https://www.linkedin.com/posts/jonathanberthold_google-is-now-gating-results-past-page-3-share-7539016724109635584-yuyn/) says a #35 ranking can vanish from reports overnight."
   },
   {
    "theme": "gsc-ai",
-   "text": "The GA4 Generative AI report is now live with GSC's AIO and AI Mode clicks ([Barry Schwartz](https://x.com/rustybrick/status/2133172848407478639)). [Jeremy Moser](https://x.com/jmoserr/status/2133192943599042748) finds that a citation adds only 1% CTR for pages already in the top 3."
+   "text": "Three agency studies put AIOs and AI Mode at 10.9% to 16.5% of the median site's Google clicks ([Ahmad Bukhari](https://x.com/Ahmadbukhari/status/2133555409776742910)). [Jeremy Moser](https://x.com/jmoserr/status/2133192943599042748) finds that a citation adds only 1% CTR for top 3 pages."
   },
   {
    "theme": "aimode",
@@ -22,7 +22,7 @@
   },
   {
    "theme": "content",
-   "text": "Recommendations on other sites matter more than own-site citations, [Moz](https://x.com/Moz/status/2132542900089090531) concludes from 10,000 prompts. [Hicham Souilmi](https://x.com/hichamsouilmi/status/2132565333764690275) reports that 54% of pages ChatGPT cited had a direct-answer passage, against 22% of skipped pages."
+   "text": "ChatGPT reads one passage of up to 200 words per page, and two in three pages it retrieves are never cited, [Martin Aberastegue](https://x.com/Xyborg/status/2133541649003253862) finds. [Moz](https://x.com/Moz/status/2132542900089090531) concludes that recommendations on other sites matter more than own-site citations."
   }
  ]
 }
