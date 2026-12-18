@@ -1,5 +1,35 @@
 [
  {
+  "kind": "blog",
+  "url": "https://ppc.land/google-to-let-japans-online-pharmacies-bid-on-prescription-drug-keywords/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google to let Japan's online pharmacies bid on prescription drug keywords",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-18T22:15:56+01:00",
+  "col": "b",
+  "sum": "Google will update its Ads healthcare policy in January 2027. Certified online pharmacies and telemedicine providers in Japan can then target keywords with prescription drug terms. Google will also clarify its rules for over-the-counter drugs.",
+  "themes": [
+   "health",
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Introducing Gemini Helium",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-18T16:00:00+00:00",
+  "col": "g",
+  "sum": "Google launched Gemini Helium, a faster and cheaper model. Google says it matches Gemini Hydrogen's top intelligence score with over 40% fewer output tokens. It is live in the Gemini app and Google Search.",
+  "themes": [
+   "models",
+   "aimode"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/rustybrick/status/2133929852512166353",
   "name": "Barry Schwartz",
@@ -222,6 +252,21 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Gemini Helium Now On Google AI Mode For Subscribers",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-18T11:45:00-05:00",
+  "col": "b",
+  "sum": "AI Mode now offers Gemini Helium to Google AI Pro and Ultra subscribers, Barry Schwartz reports. Google's Robby Stein says the model connects searchers to fresh information and more relevant links.",
+  "themes": [
+   "aimode",
+   "models"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/semrush/status/2133884989875900783",
   "name": "Semrush",
@@ -270,6 +315,48 @@
   "sum": "Ahrefs explains what changes in its Google rankings data after Google limited logged-out users to three pages of results on Dec. 16. It says the limit affects every SERP data provider, including the ones Ahrefs uses.",
   "themes": [
    "tracking"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://openai.com/index/introducing-gpt-live-1-2",
+  "name": "OpenAI",
+  "sub": "openai.com",
+  "title": "Introducing GPT-Live-1.2 with full-duplex video",
+  "logo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "ts": "2026-12-18T08:00:00+00:00",
+  "col": "c",
+  "sum": "ChatGPT voice now runs on GPT-Live-1.2, which can listen, speak and see at the same time. Users can share live video or their phone screen. It is the default voice model on the Plus, Pro, Business and Enterprise plans.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-products-how-to-style-section-42791.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Product Details With How To Style Section",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-18T07:51:00-05:00",
+  "col": "b",
+  "sum": "Google is testing a 'How to style' section in the product panel for free listings. Sachin Patel saw four to five AI-generated images, each tagged with related items that open more products. Barry Schwartz could not reproduce it.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google December 2026 Core Update Has Completed Rolling Out",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-18T05:35:00-05:00",
+  "col": "b",
+  "sum": "The December core update finished on Dec. 18 at 5:09 am ET after 16 days. Barry Schwartz saw a lot of ranking volatility from around Dec. 11. Site owners can now send Google feedback on the update through a form.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -322,6 +409,35 @@
   "themes": [
    "tracking",
    "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://openai.com/index/market-beyond-your-means",
+  "name": "OpenAI",
+  "sub": "openai.com",
+  "title": "Market beyond your means",
+  "logo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "ts": "2026-12-18T00:00:00+00:00",
+  "col": "c",
+  "sum": "OpenAI launched ChatGPT for Marketing. Its Marketing plugin uses a team's customer research and brand guidelines to draft briefs, emails, ads and videos. It also connects to tools such as Ahrefs, Profound and SurveyMonkey.",
+  "themes": [
+   "models",
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-schedules-a-third-core-update-in-three-months-this-time-on-freshness/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google schedules a third core update in three months, this time on freshness",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-17T23:28:34+01:00",
+  "col": "b",
+  "sum": "Google named January 2027 for its next core update but gave no start date and no rollout length. PPC Land notes that Google posted the notice about an hour before the UK notice rules began to apply.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -413,6 +529,21 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://ppc.land/youtube-cited-in-30-of-google-ai-overviews-up-from-9-scrunch-finds/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "YouTube cited in 30% of Google AI Overviews, up from 9%, Scrunch finds",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-17T21:51:18+01:00",
+  "col": "b",
+  "sum": "AIOs cited YouTube in 30% of answers in November 2026, up from 9% a year ago, Scrunch finds across 18 industries. Facebook rose from 6% to 21% and Reddit from 12% to 23%. News publishers fell from about 14% to 7% of citations among the most-cited sites.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
   "kind": "x",
   "url": "https://x.com/theinformation/status/2133668659297919336",
   "name": "The Information",
@@ -444,6 +575,20 @@
   "sum": "Lily Ray sees several sites whose organic rankings drop across the board while they do better in AIOs. She asks if others see AIO citations move differently from rankings.",
   "themes": [
    "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/newsweek-sues-openai-on-behalf-of-publishers-left-without-a-licensing-deal/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Newsweek sues OpenAI on behalf of publishers left without a licensing deal",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-17T20:10:18+01:00",
+  "col": "b",
+  "sum": "Newsweek sued OpenAI over the use of publishers' articles to build and run its AI products. It asks the court for a class action that covers newspapers, magazines and other periodicals. No court has ruled on the claims.",
+  "themes": [
+   "models"
   ]
  },
  {
