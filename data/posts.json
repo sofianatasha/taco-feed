@@ -1,5 +1,589 @@
 [
  {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133929852512166353",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Martin Splitt has left Google after 8 years at the company - he is loved and was a big asset to Google\n\nseroundtable.com/martin-splitt-…",
+  "img": null,
+  "likes": 10,
+  "replies": 3,
+  "ts": "2026-12-18T14:18:17+00:00",
+  "col": "g",
+  "sum": "Martin Splitt has left Google after 8 years, Barry Schwartz reports. He calls Splitt a big asset to Google.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133924777932816563",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "If you were interested in my latest post about Google deindexing sites algorithmically, I just published a companion YouTube video covering the post (and the case study of a site that dropped from 352K urls indexed to just one in a short period of time). \n\nI also cover the",
+  "img": "https://pbs.twimg.com/media/HZ05Kz6WgAAg9o1.jpg",
+  "likes": 7,
+  "replies": 0,
+  "ts": "2026-12-18T13:58:08+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe published a video on how Google deindexes sites algorithmically. It covers a site that dropped from 352K indexed URLs to one in a short time.",
+  "themes": [
+   "core",
+   "security"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133921574227263945",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "The Google December 2026 update completed earlier this morning - it was a 16 day roll out - more info at seroundtable.com/google-decembe…",
+  "img": "https://pbs.twimg.com/media/HZ02W-pXQAAnKl2.jpg",
+  "likes": 8,
+  "replies": 1,
+  "ts": "2026-12-18T13:45:24+00:00",
+  "col": "g",
+  "sum": "The Google December 2026 core update finished on the morning of Dec. 18 after a 16-day rollout, Barry Schwartz reports.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133920053972107295",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "120 days left on the existing partnership between Google and Reddit. TBD what happens after that, with “conversations ongoing.”\n\nWhat would the SERP even look like without the Google/Reddit partnership in place? Almost hard to remember what it was like before at this point.",
+  "img": null,
+  "likes": 13,
+  "replies": 8,
+  "ts": "2026-12-18T13:39:21+00:00",
+  "col": "s",
+  "sum": "Lily Ray asks what the SERP would look like without the Google and Reddit partnership. The current deal has 120 days left, with conversations ongoing.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133915788478177759",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Get your popcorn out :) An update from Reddit about its data licensing agreement with Google.\n\n\"We're about to enter a final 120-day period under the existing agreement. The terms of the agreement remain in effect during that window, and Google will continue to pay Reddit.\"",
+  "img": "https://pbs.twimg.com/media/HZ0v7G8XoAAfmOa.png",
+  "likes": 18,
+  "replies": 1,
+  "ts": "2026-12-18T13:22:24+00:00",
+  "col": "s",
+  "sum": "Reddit says its data licensing agreement with Google is about to enter a final 120-day period, Glenn Gabe reports. The terms stay in effect and Google keeps paying Reddit during that time.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133912872950337723",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "I shared recently that coupon codes are starting to show up in AI Overviews and how that can be very bad for coupon sites... Well, last night I was in user-mode and not SEO-mode and looked for a coupon code right before checking out. \n\nThe coupon sites I visited (two of them)",
+  "img": "https://pbs.twimg.com/tweet_video_thumb/HZ0uckCWoAAOPaX.jpg",
+  "likes": 6,
+  "replies": 5,
+  "ts": "2026-12-18T13:10:49+00:00",
+  "col": "g",
+  "sum": "Coupon codes are starting to show up in AIOs, Glenn Gabe reports. He says this can be very bad for coupon sites.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133906663908528551",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "In the next episode of \"Days Of Our Scraping\", Google dropped its lawsuit against SerpApi... just days after filing a second amended complaint. I wonder what happened over the past few days...",
+  "img": null,
+  "likes": 7,
+  "replies": 1,
+  "ts": "2026-12-18T12:46:09+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe notes that Google dropped the SerpApi lawsuit just days after it filed a second amended complaint.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133905530536009810",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google updated the About location groups and GBP link filtering help document (first time in over a year)...\n\nseroundtable.com/google-ads-upd…",
+  "img": null,
+  "likes": 6,
+  "replies": 1,
+  "ts": "2026-12-18T12:41:39+00:00",
+  "col": "g",
+  "sum": "Google updated its help document on location groups and GBP link filtering for the first time in over a year, Barry Schwartz reports.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133903922800509150",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google abruptly dropped its lawsuit against SerpApi after multiple setbacks\n\nseroundtable.com/google-drops-l…",
+  "img": null,
+  "likes": 15,
+  "replies": 0,
+  "ts": "2026-12-18T12:35:15+00:00",
+  "col": "g",
+  "sum": "Google abruptly dropped its lawsuit against SerpApi after multiple setbacks, Barry Schwartz reports.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133902933016084853",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "New Google Business Profiles API v1alpha\n\nseroundtable.com/google-busines…",
+  "img": null,
+  "likes": 7,
+  "replies": 0,
+  "ts": "2026-12-18T12:31:19+00:00",
+  "col": "g",
+  "sum": "Google has a new v1alpha version of the Google Business Profiles API, Barry Schwartz reports.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133900412084162840",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Google AI Mode testing time-stamping your query/prompt - via @b4k_khushal\n\nseroundtable.com/google-ai-mode…",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-18T12:21:18+00:00",
+  "col": "g",
+  "sum": "Google AI Mode is testing a time stamp on the searcher's prompt, Barry Schwartz reports via Khushal.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/rustybrick/status/2133897893471830251",
+  "name": "Barry Schwartz",
+  "sub": "rustybrick",
+  "avatar": "https://pbs.twimg.com/profile_images/1433030583144390668/FKJ9JkUA_bigger.jpg",
+  "text": "Logo management for Google Business Profile order online links\n\nseroundtable.com/google-local-o…",
+  "img": null,
+  "likes": 5,
+  "replies": 1,
+  "ts": "2026-12-18T12:11:18+00:00",
+  "col": "g",
+  "sum": "Google Business Profile now has logo management for order online links, Barry Schwartz reports.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/Marie_Haynes/status/2133897089260142982",
+  "name": "Marie Haynes",
+  "sub": "Marie_Haynes",
+  "avatar": "https://pbs.twimg.com/profile_images/1957228632415297537/fl2YY2tU_bigger.jpg",
+  "text": "The December core update that you knew was coming but didn't know was happening has now finished rolling out.\n\nKeep in mind a spam update rolled out during this core update and a January Core update is coming.\n\nMerry Christmas from Google!",
+  "img": null,
+  "likes": 28,
+  "replies": 6,
+  "ts": "2026-12-18T12:08:06+00:00",
+  "col": "g",
+  "sum": "Marie Haynes notes that the December core update is done, that a spam update ran during it, and that a January core update is coming.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2133884989875900783",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "ChatGPT citations to Semrush's knowledge base have more than doubled since July 2026. And we're seeing the same shift across the industry: AI is citing help and support documentation more often than listicles and forums.\n\nIf your knowledge base is up to date and accurately",
+  "img": "https://pbs.twimg.com/media/HZ0VFwhXIAAYJ_V.jpg",
+  "likes": 30,
+  "replies": 7,
+  "ts": "2026-12-18T11:20:01+00:00",
+  "col": "c",
+  "sum": "ChatGPT citations to Semrush's knowledge base have more than doubled since July 2026. Semrush says AI now cites help and support docs more often than listicles and forums.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/googlesearchc/status/2133867685780107377",
+  "name": "Google Search Central",
+  "sub": "googlesearchc",
+  "avatar": "https://pbs.twimg.com/profile_images/1326578374085472256/zBYZNAJN_bigger.jpg",
+  "text": "The rollout was complete as of December 18, 2026.",
+  "img": null,
+  "likes": 178,
+  "replies": 13,
+  "ts": "2026-12-18T10:11:16+00:00",
+  "col": "g",
+  "sum": "Google says the December 2026 core update rollout was complete as of Dec. 18, 2026.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/ahrefs/status/2133859773737013625",
+  "name": "Ahrefs",
+  "sub": "ahrefs",
+  "avatar": "https://pbs.twimg.com/profile_images/2052670158984880134/ZeS1GEGu_bigger.jpg",
+  "text": "Google rankings in Ahrefs: what's changing\n\nOn December 16, Google began limiting logged-out users to three pages of search results. Open page four and you'll get a \"Sign in to continue\" prompt.\n\nThis affects every SERP data provider in the industry, including those we use.\n\nWhat",
+  "img": "https://pbs.twimg.com/media/HZz3tUlWwAA5O2T.jpg",
+  "likes": 119,
+  "replies": 14,
+  "ts": "2026-12-18T09:39:49+00:00",
+  "col": "s",
+  "sum": "Ahrefs explains what changes in its Google rankings data after Google limited logged-out users to three pages of results on Dec. 16. It says the limit affects every SERP data provider, including the ones Ahrefs uses.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133763242212069548",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "This is an example of what I mean: @ahrefs shows Reddit's AI Overview citations growing in the last month, while projected organic traffic is declining over the same period\n\nIs it G showing more links per answer in AIO? Or a greater decoupling between AIO citations/ranking URLs?",
+  "img": "https://pbs.twimg.com/media/HZymNPJWQAAmfyy.jpg",
+  "likes": 28,
+  "replies": 14,
+  "ts": "2026-12-18T03:16:15+00:00",
+  "col": "g",
+  "sum": "Lily Ray shows Ahrefs data where Reddit's AIO citations grew in the last month while its projected organic traffic fell. She asks if Google shows more links per AIO or if citations and rankings are decoupling.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133754888404304081",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "In today's edition of \"AI Overviews accidentally gives away how it works,\" look: a real life fan-out query in the wild 😆",
+  "img": "https://pbs.twimg.com/media/HZyemlgWkAAyehM.jpg",
+  "likes": 78,
+  "replies": 5,
+  "ts": "2026-12-18T02:43:03+00:00",
+  "col": "g",
+  "sum": "Lily Ray found an AIO that shows a real fan-out query to the searcher by accident.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sengineland/status/2133714610633257114",
+  "name": "Search Engine Land",
+  "sub": "sengineland",
+  "avatar": "https://pbs.twimg.com/profile_images/2003163817765638144/55xmWaAT_bigger.png",
+  "text": "Wikipedia ranks 25th for mentions on Google AI Mode in the UK.\n\nOn Gemini: 657th. Same prompts.\n\nWhy one platform's numbers say little about the next, from @semrush's year-end study: ai-visibility-index.semrush.com/downloads/revi…",
+  "img": "https://pbs.twimg.com/media/HZxVBuVWwAAGtG9.jpg",
+  "likes": 5,
+  "replies": 2,
+  "ts": "2026-12-18T00:03:00+00:00",
+  "col": "s",
+  "sum": "Wikipedia ranks 25th for mentions in Google AI Mode in the UK but 657th in Gemini for the same prompts, Search Engine Land reports from Semrush's year-end study.",
+  "themes": [
+   "tracking",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/CyrusShepard/status/2133692657293771173",
+  "name": "Cyrus SEO",
+  "sub": "CyrusShepard",
+  "avatar": "https://pbs.twimg.com/profile_images/2107302110866063360/UmdziLzu_bigger.jpg",
+  "text": "Google updated its Rater Guidelines and it's perfectly the definition of \"non-commodity\" content\n\nTo earn \"Highly Meets\" a page must now have at least 1 of the following:\n\n1) Expert knowledge\n2) Fun/engaging content\n3) Original content or reporting\n4) Unique personal",
+  "img": "https://pbs.twimg.com/media/HZxlEHSbsAAJTRt.jpg",
+  "likes": 122,
+  "replies": 32,
+  "ts": "2026-12-17T22:35:46+00:00",
+  "col": "g",
+  "sum": "Cyrus Shepard reads Google's updated rater guidelines as a definition of non-commodity content. He says a page now needs at least one trait such as expert knowledge, fun or engaging content, or original reporting to earn Highly Meets.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aleyda/status/2133687444834836730",
+  "name": "Aleyda Solis 🕊️",
+  "sub": "aleyda",
+  "avatar": "https://pbs.twimg.com/profile_images/1803039284108083200/i0blVR4I_bigger.jpg",
+  "text": "👀 Highlights from @Cloudflare  Radar 2026 Year in Review 👇\n\n* Bot requests outnumber human request : Bot requests outnumber human requests.6 in 10 web page requests across Cloudflare's network came from bots, when filtered by HTML. Human traffic grew by 27%, while automated",
+  "img": "https://pbs.twimg.com/media/HZxhYuZXIAAygJ-.jpg",
+  "likes": 27,
+  "replies": 7,
+  "ts": "2026-12-17T22:15:03+00:00",
+  "col": "s",
+  "sum": "Aleyda Solis shares highlights from Cloudflare Radar's 2026 review. Bots made 6 in 10 web page requests across Cloudflare's network, while human traffic grew by 27%.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133685580013949437",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "I spoke and wrote a lot about pagination beginning in 2019…. Looks like the recommendation to keep paginated URLs indexable also helps with AI search 😅\n\nMy 2019 article (updated last year):\n\namsive.com/insights/seo/h…",
+  "img": null,
+  "likes": 34,
+  "replies": 11,
+  "ts": "2026-12-17T22:07:38+00:00",
+  "col": "s",
+  "sum": "Lily Ray says the advice to keep paginated URLs indexable, which she has written about since 2019, also seems to help with AI search.",
+  "themes": [
+   "content",
+   "security"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/nichepursuits/status/2133684663386362234",
+  "name": "Spencer Haws",
+  "sub": "nichepursuits",
+  "avatar": "https://pbs.twimg.com/profile_images/1707792300674588673/nonvl9jX_bigger.jpg",
+  "text": "During the week of Black Friday, our ROAS from Meta ads was 6.15 on average. (We made $6.15 in sales for every $1 spent).\n\nHowever, I also spent $500 on ChatGPT ads. The result? 0 sales.\n\nMeta/Google are still the king of ads.  In my experience, ChatGPT ads was a bust.",
+  "img": "https://pbs.twimg.com/media/HZwnpTha8AA90Pm.png",
+  "likes": 20,
+  "replies": 13,
+  "ts": "2026-12-17T22:04:00+00:00",
+  "col": "c",
+  "sum": "Niche Pursuits spent $500 on ChatGPT ads in Black Friday week and got 0 sales. Its Meta ads returned $6.15 for every $1 spent in the same week.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/aleyda/status/2133683256629289454",
+  "name": "Aleyda Solis 🕊️",
+  "sub": "aleyda",
+  "avatar": "https://pbs.twimg.com/profile_images/1803039284108083200/i0blVR4I_bigger.jpg",
+  "text": "💰 The evolution of Listings -in particular, product pages- cited in AI Mode and ChatGPT vs Articles in the last 3 months for shopping related prompts I'm tracking in the US for top retailers - there's a clear evolution to better cite PDPs in both, especially in AI Mode 👀",
+  "img": "https://pbs.twimg.com/media/HZxdmGBWsAA1qcV.jpg",
+  "likes": 26,
+  "replies": 12,
+  "ts": "2026-12-17T21:58:24+00:00",
+  "col": "s",
+  "sum": "Aleyda Solis tracks US shopping prompts for top retailers. Over the last 3 months, AI Mode and ChatGPT moved toward citing product pages over articles, especially AI Mode.",
+  "themes": [
+   "content",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/theinformation/status/2133668659297919336",
+  "name": "The Information",
+  "sub": "theinformation",
+  "avatar": "https://pbs.twimg.com/profile_images/1747484907163516928/d_K3Z_hH_bigger.jpg",
+  "text": "Microsoft left its paid Copilot seat count out of its October earnings report after disclosing it in each of the previous three quarters. \n\nThe Information learned that Microsoft 365 Copilot ended September with about 38 million paid seats, up 15% from June, its slowest growth",
+  "img": null,
+  "likes": 23,
+  "replies": 6,
+  "ts": "2026-12-17T21:00:24+00:00",
+  "col": "t",
+  "sum": "Microsoft 365 Copilot ended September with about 38 million paid seats, The Information reports. That is up 15% from June, its slowest growth since Microsoft began to report the number.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133663132317077604",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Anyone else noticing AI Overview citations starting to move a bit differently from other rankings in Google organic search? \n\nI’m now seeing several examples where the site’s rankings are dropping across the board but doing better in AIO. 👀",
+  "img": null,
+  "likes": 61,
+  "replies": 34,
+  "ts": "2026-12-17T20:38:26+00:00",
+  "col": "g",
+  "sum": "Lily Ray sees several sites whose organic rankings drop across the board while they do better in AIOs. She asks if others see AIO citations move differently from rankings.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/mblumenthal/status/2133640172814442691",
+  "name": "Mike Blumenthal",
+  "sub": "mblumenthal",
+  "avatar": "https://pbs.twimg.com/profile_images/1906029445305012224/7tT5jGRU_bigger.jpg",
+  "text": "OpenAI, which recently created the ability for a business to claim their profile, is now sending weekly discovery/click-through data reports in an effort to engage the smb and sell them ads",
+  "img": "https://pbs.twimg.com/media/HZw2XywXUAAY710.png",
+  "likes": 4,
+  "replies": 8,
+  "ts": "2026-12-17T19:07:12+00:00",
+  "col": "c",
+  "sum": "OpenAI now sends businesses with a claimed ChatGPT profile weekly reports on discovery and click-throughs, Mike Blumenthal says. He sees it as a way to engage small businesses and sell them ads.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/semrush/status/2133625411082850372",
+  "name": "Semrush",
+  "sub": "semrush",
+  "avatar": "https://pbs.twimg.com/profile_images/2032094582213627906/KHSAmydp_bigger.jpg",
+  "text": "Quick update on the Google sign-in wall situation 👇\nOrganic Research is back up and collecting data as of today, starting with 15 databases: US, UK, Canada, Australia, France, India, Germany, Spain, Netherlands, Brazil, Italy, Japan, UAE, Mexico, and Sweden.\nWe’re ramping things",
+  "img": null,
+  "likes": 96,
+  "replies": 4,
+  "ts": "2026-12-17T18:08:33+00:00",
+  "col": "s",
+  "sum": "Semrush says Organic Research collects data again as of Dec. 17, after Google's sign-in wall. It starts with 15 databases, including the US, UK, Canada and Australia.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/claudeai/status/2133624240683589660",
+  "name": "Claude",
+  "sub": "claudeai",
+  "avatar": "https://pbs.twimg.com/profile_images/1950950107937185792/QOfEjFoJ_bigger.jpg",
+  "text": "You can now talk rather than type in almost any app on your computer with quick write.\n\nHold a shortcut and speak, or ask Claude to draft a reply for you.\n\nTurn it on in the Claude desktop app. In beta on Free, Pro, Max, and Ultra.",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133621360421113856/img/TxoQzerUuZf50vhV.jpg",
+  "likes": 23407,
+  "replies": 1210,
+  "ts": "2026-12-17T18:03:54+00:00",
+  "col": "t",
+  "sum": "Claude's desktop app now has quick write. Users hold a shortcut and speak to type in almost any app. It is in beta on Free, Pro, Max and Ultra.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133621977403289867",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "We are getting closer to the movie Surrogates. Agents will be calling people *using your phone number* :) -> OpenAI is testing phone calling for ChatGPT dots with a small group of users, and a new setting to verify phone numbers could lead to broader availability.\n\n\"When ChatGPT",
+  "img": "https://pbs.twimg.com/media/HZwl4MQW8AEnGrJ.jpg",
+  "likes": 5,
+  "replies": 4,
+  "ts": "2026-12-17T17:54:54+00:00",
+  "col": "c",
+  "sum": "OpenAI is testing phone calls for ChatGPT dots with a small group of users, Glenn Gabe reports. A new setting to verify phone numbers could lead to a broader launch.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/MordyOberstein/status/2133619631352946940",
+  "name": "Mordy Oberstein",
+  "sub": "MordyOberstein",
+  "avatar": "https://pbs.twimg.com/profile_images/1823356809962233856/ZSedLx-q_bigger.jpg",
+  "text": "Data in @SERanking is not impacted across the entire toolset by Google’s change to having to be signed in past page 3 \n\nOf course times are wonky so if you do see something indicative in your data please let us know (keep in mind there’s a Google update running 🤣🫠)",
+  "img": null,
+  "likes": 0,
+  "replies": 0,
+  "ts": "2026-12-17T17:45:35+00:00",
+  "col": "s",
+  "sum": "Mordy Oberstein says Google's sign-in change past page 3 does not affect SE Ranking's data across its toolset.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/lilyraynyc/status/2133618544604512696",
+  "name": "Lily Ray 😏",
+  "sub": "lilyraynyc",
+  "avatar": "https://pbs.twimg.com/profile_images/1935460090821189632/UvkORAsU_bigger.jpg",
+  "text": "Google's recent changes to citations in AI Overviews are leading to major ranking fluctuations.. this is what it looks like for an affected SEO agency site that previously held top positions within AIO citations (via @ahrefs):\n\nNote that these citations aren't always tied 100% to",
+  "img": "https://pbs.twimg.com/media/HZwiTfMW0AAAEA6.jpg",
+  "likes": 46,
+  "replies": 25,
+  "ts": "2026-12-17T17:41:16+00:00",
+  "col": "g",
+  "sum": "Google's recent changes to AIO citations cause major ranking fluctuations, Lily Ray says. She shows an SEO agency site that held top positions in AIO citations before.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/perplexity_ai/status/2133618005741645871",
+  "name": "Perplexity",
+  "sub": "perplexity_ai",
+  "avatar": "https://pbs.twimg.com/profile_images/2009310641165660160/XArF3_Ib_bigger.jpg",
+  "text": "Introducing Perplexity for Engineering.\n\nPerplexity is now a coding agent across local dev environments, remote machines, and the cloud.\n\nIt orchestrates frontier models and persistent Teammates from a single workspace.",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133617952310403072/img/G_S5FlHWFOy4--_l.jpg",
+  "likes": 1897,
+  "replies": 202,
+  "ts": "2026-12-17T17:39:07+00:00",
+  "col": "t",
+  "sum": "Perplexity launched Perplexity for Engineering, a coding agent that works on local machines, remote machines and in the cloud.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/glenngabe/status/2133610161272959061",
+  "name": "Glenn Gabe",
+  "sub": "glenngabe",
+  "avatar": "https://pbs.twimg.com/profile_images/1939273879274287104/XDnMSJi5_bigger.jpg",
+  "text": "Very interesting to see! Google's AIOs and/or AI Mode hallucinated a subdomain on Mike's site and reported on the impressions in GSC. LOL. Check your Gen-AI reporting... you never know what you are going to find. :)",
+  "img": null,
+  "likes": 20,
+  "replies": 17,
+  "ts": "2026-12-17T17:07:57+00:00",
+  "col": "g",
+  "sum": "The GSC generative AI report showed impressions for a subdomain that does not exist on the Analytics Edge site, Glenn Gabe reports. He later said that he might be the cause himself.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://openai.com/index/global-post-election-report",
   "name": "OpenAI",
@@ -11,6 +595,58 @@
   "sum": "OpenAI says ChatGPT answered nearly 15 million election questions with live AP vote counts and 20M+ voter registration questions with Democracy Works data. For news, ChatGPT picks web sources by relevance to the question and by signals of quality and reliability.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sengineland/status/2133598898165850457",
+  "name": "Search Engine Land",
+  "sub": "sengineland",
+  "avatar": "https://pbs.twimg.com/profile_images/2003163817765638144/55xmWaAT_bigger.png",
+  "text": "Amazon blocks OpenAI's crawlers in robots.txt.\n\nIt's also buying Black Friday ads inside ChatGPT. Block the AI crawlers, buy the AI ads.\n\nSmart or contradictory?",
+  "img": null,
+  "likes": 12,
+  "replies": 11,
+  "ts": "2026-12-17T16:23:12+00:00",
+  "col": "c",
+  "sum": "Amazon blocks OpenAI's crawlers in robots.txt and also buys Black Friday ads inside ChatGPT, Search Engine Land notes.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/RossHudgens/status/2133595894683435358",
+  "name": "Ross Hudgens",
+  "sub": "RossHudgens",
+  "avatar": "https://pbs.twimg.com/profile_images/1880081259830927360/o1XqHNab_bigger.jpg",
+  "text": "Traffic isn't coming back. Stop budgeting like it will.\n\n“I'm recommending to clients that you have to account for the fact that traffic's not gonna come back. It's not gonna be restored to the levels that it was in the past.” - @gaetano_nyc \n\n“I also think that you should not",
+  "img": "https://pbs.twimg.com/amplify_video_thumb/2133594638606893056/img/wgDNTZyDs8T3Wbia.jpg",
+  "likes": 49,
+  "replies": 14,
+  "ts": "2026-12-17T16:11:16+00:00",
+  "col": "s",
+  "sum": "Ross Hudgens quotes Gaetano (@gaetano_nyc), who recommends that companies plan for traffic that does not return to its past levels.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "x",
+  "url": "https://x.com/sejournal/status/2133594554548867232",
+  "name": "SearchEngineJournal®",
+  "sub": "sejournal",
+  "avatar": "https://pbs.twimg.com/profile_images/2026045893024096256/LmcENam1_bigger.jpg",
+  "text": "Google Now Counts The Clicks From AI Answers – I Said It Wouldn’t. via @DuaneForrester: hubs.li/Q04Jbl920\n\n#Google #SEO",
+  "img": "https://pbs.twimg.com/media/HZwM8OSXcAAH_xR.jpg",
+  "likes": 6,
+  "replies": 2,
+  "ts": "2026-12-17T16:05:56+00:00",
+  "col": "g",
+  "sum": "Duane Forrester writes for SEJ that Google now counts the clicks from AI answers, which he had said it would not do.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
