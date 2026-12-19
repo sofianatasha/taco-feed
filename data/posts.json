@@ -1,6 +1,49 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "OpenAI says agents, not chat, now make 76% of its enterprise AI output",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T11:16:40+01:00",
+  "col": "b",
+  "sum": "OpenAI says agents made 76% of its enterprise AI output in November 2026, up from 3% a year earlier. PPC Land notes that the figure counts output tokens, which OpenAI says do not directly measure business value.",
+  "themes": [
+   "models",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-shopping-portfolios-inherit-lower-roas-targets-from-january-18/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google Shopping portfolios inherit lower ROAS targets from January 18",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T11:02:48+01:00",
+  "col": "b",
+  "sum": "From Jan. 18, 2027, Shopping campaigns in a portfolio bid strategy will take on its Smart Bidding Exploration setting, PPC Land reports via Search Engine Land. Bids can then aim for a return 5% to 30% below target.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/gemini-helped-make-1-5bn-google-ad-assets-in-q3-up-more-than-sevenfold/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Gemini helped make 1.5bn Google ad assets in Q3, up more than sevenfold",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T10:44:12+01:00",
+  "col": "b",
+  "sum": "Google says Gemini helped advertisers generate over 1.5 billion creative assets in Q3 2026, up more than 7x in a year. Its December tips page covers eight creative tools, and PPC Land finds that most of them are not new.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/google-to-let-japans-online-pharmacies-bid-on-prescription-drug-keywords/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -12,6 +55,21 @@
   "themes": [
    "health",
    "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/muse-sessions-end-in-purchases-85-less-often-than-human-ones-clarity-finds/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Muse sessions end in purchases 85% less often than human ones, Clarity finds",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-18T21:42:38+01:00",
+  "col": "b",
+  "sum": "Microsoft Clarity now detects visits from Meta's Muse agent. In 10M+ Muse sessions on about 109,000 sites, purchases occurred 85% less often than in human sessions, while availability checks occurred 225% more often.",
+  "themes": [
+   "agents",
+   "traffic"
   ]
  },
  {
@@ -327,6 +385,20 @@
   "ts": "2026-12-18T08:00:00+00:00",
   "col": "c",
   "sum": "ChatGPT voice now runs on GPT-Live-1.2, which can listen, speak and see at the same time. Users can share live video or their phone screen. It is the default voice model on the Plus, Pro, Business and Enterprise plans.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://openai.com/index/how-we-built-intelligent-ui",
+  "name": "OpenAI",
+  "sub": "openai.com",
+  "title": "How we built Intelligent UI in ChatGPT",
+  "logo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "ts": "2026-12-18T08:00:00+00:00",
+  "col": "c",
+  "sum": "OpenAI explains how ChatGPT builds an interface for a single answer, such as a diagram or a small tool. A new response format replaces Markdown's limit to text and basic formatting.",
   "themes": [
    "models"
   ]
