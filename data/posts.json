@@ -44,6 +44,48 @@
  },
  {
   "kind": "blog",
+  "url": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Amazon ads with AI-made people need a California label from January 1",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T10:34:50+00:00",
+  "col": "b",
+  "sum": "From Jan. 1, 2027, California requires a clear disclosure in ads that prominently use AI-made people, PPC Land reports. Amazon Ads updated its help page on Dec. 17 to cover California as well as New York.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/house-democrats-want-ai-agents-to-say-up-front-whose-side-theyre-on/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "House Democrats want AI agents to say up front whose side they're on",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T09:53:30+00:00",
+  "col": "b",
+  "sum": "House Democrats published an AI Bill of Rights on Dec. 16, PPC Land reports. It says AI agents must disclose conflicts of interest and bots need permission to scrape content. It has no bill text yet.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/japan-made-apple-and-google-ask-users-to-pick-a-browser-about-4-switched/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Japan made Apple and Google ask users to pick a browser. About 4% switched",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T09:18:16+00:00",
+  "col": "b",
+  "sum": "Japan's competition regulator told Google to report in detail on AIOs and AI Mode in its next compliance report, PPC Land reports. In its survey, roughly 4% of people who saw the browser or search engine choice screens switched from their default.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/google-to-let-japans-online-pharmacies-bid-on-prescription-drug-keywords/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -661,6 +703,21 @@
   "sum": "Newsweek sued OpenAI over the use of publishers' articles to build and run its AI products. It asks the court for a class action that covers newspapers, magazines and other periodicals. No court has ruled on the claims.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.nearmedia.co/local-services-ads-move-to-performance-max-what-you-lose-and-what-to-fix-first-near-memo-ep-287/",
+  "name": "Near Media",
+  "sub": "nearmedia.co",
+  "title": "Local Services Ads Move to Performance Max: What You Lose, and What to Fix First",
+  "logo": "https://www.google.com/s2/favicons?domain=nearmedia.co&sz=128",
+  "ts": "2026-12-17T19:40:46+00:00",
+  "col": "b",
+  "sum": "Local Services Ads are moving into Performance Max. Ryan Steinolfson tells Near Memo that advertisers lose manual bidding, reporting history and free missed calls. He ranks a fast answer on the phone above reviews and radius.",
+  "themes": [
+   "local",
+   "ads"
   ]
  },
  {
@@ -2478,6 +2535,21 @@
   "sum": "Google's share of verified bot traffic on Cloudflare fell from 37% in January to 26% in November, Matt G. Southern reports from Cloudflare's 2026 Year in Review. Meta and Anthropic grew their verified bot traffic, and search crawlers tripled their share over the year.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
+  "name": "Cloudflare",
+  "sub": "blog.cloudflare.com",
+  "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.cloudflare.com&sz=128",
+  "ts": "2026-12-16T14:00:00+00:00",
+  "col": "s",
+  "sum": "Cloudflare finds that 32 of every 100 requests from named crawlers in November 2026 got an answer the crawler already had. A third of search crawlers' requests are redundant, against 17% for training crawlers.",
+  "themes": [
+   "agents",
+   "security"
   ]
  },
  {
