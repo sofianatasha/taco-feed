@@ -1,6 +1,91 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/post-and-courier-and-48-other-publishers-sue-microsoft-and-openai/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Post and Courier and 48 other publishers sue Microsoft and OpenAI",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-20T23:45:56+01:00",
+  "col": "b",
+  "sum": "Forty-nine local and specialty news publishers, led by The Post and Courier, sued Microsoft and OpenAI on Dec. 16 over the use of their articles in ChatGPT and Copilot. Their law firm, Platkin LLP, now represents over 800 outlets in the case, PPC Land reports.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/duckduckgo-asks-to-see-googles-79-page-search-licence-before-the-judge-rules/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "DuckDuckGo asks to see Google's 79-page search licence before the judge rules",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-20T23:29:48+01:00",
+  "col": "b",
+  "sum": "DuckDuckGo asked Judge Amit Mehta on Dec. 18 to let rivals read the full license for Google's search results and text ads before he rules on it. DuckDuckGo says Google's positions on privacy, click data and ads in mobile apps would leave the remedy with few takers.",
+  "themes": []
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/muse-chat-summaries-head-to-instagram-with-ads-no-earlier-than-march-31/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Muse chat summaries head to Instagram, with ads no earlier than March 31",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-20T22:53:30+01:00",
+  "col": "b",
+  "sum": "Meta's Muse agent can now share a summary of a user's chats with Instagram and Facebook through a new Interests connector, PPC Land reports. Meta says it will not use the summary to personalize ads before March 31.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/clarity-forecasts-100x-agentic-commerce-by-2027-and-gives-no-baseline/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Clarity forecasts 100x agentic commerce by 2027 and gives no baseline",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-20T22:43:27+01:00",
+  "col": "b",
+  "sum": "Microsoft Clarity predicts that agentic commerce will grow 100x by the end of 2027 but gives no baseline, PPC Land reports. Clarity says its forecast of AI traffic at 10% to 20% of site visits is not yet reached, and the latest share it cites is still under 1% from 2025.",
+  "themes": [
+   "agents",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/googles-mueller-says-over-60-of-his-site-traffic-arrives-with-no-source/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google's Mueller says over 60% of his site traffic arrives with no source",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-20T22:35:47+01:00",
+  "col": "b",
+  "sum": "Google's John Mueller says more than 60% of visits to some of his sites show up as direct traffic, in episode 116 of Search Off the Record. He and Martin Splitt explain why Search Console clicks rarely match analytics, and Mueller says there is no exact data.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-20T14:02:00-05:00",
+  "col": "b",
+  "sum": "A Google Cloud blog post says far fewer people click through to see the source when AI answer engines summarize a page. Barry Schwartz notes that Google had called earlier studies of click loss flawed.",
+  "themes": [
+   "traffic",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/half-the-ad-markets-new-money-goes-to-social-media-warc-figures-show/",
   "name": "PPC Land",
   "sub": "ppc.land",
