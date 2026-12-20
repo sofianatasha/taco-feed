@@ -1,6 +1,20 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/half-the-ad-markets-new-money-goes-to-social-media-warc-figures-show/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Half the ad market's new money goes to social media, WARC figures show",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-19T11:45:01+01:00",
+  "col": "b",
+  "sum": "WARC Media expects global ad spend to grow 12.5% to $1.35 trillion in 2026, PPC Land reports. Social takes just over half of the new money, and WARC sees Google's ad growth slow from 14.7% in 2026 to 6.7% in 2028.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/openai-says-agents-not-chat-now-make-76-of-its-enterprise-ai-output/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -112,6 +126,35 @@
   "themes": [
    "agents",
    "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+  "name": "The Verge",
+  "sub": "theverge.com",
+  "title": "ChatGPT's Skydive voice control is now on Windows",
+  "logo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=128",
+  "ts": "2026-12-18T18:04:00+00:00",
+  "col": "c",
+  "sum": "OpenAI brought Skydive, its voice control tool for computers, to the ChatGPT desktop app for Windows, The Verge reports. Plus and Business Standard users can try it for one hour per week until Jan. 2.",
+  "themes": [
+   "models",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seerinteractive.com/insights/technical-seo-mcp",
+  "name": "Seer Interactive",
+  "sub": "seerinteractive.com",
+  "title": "Is Your AI Technical SEO Tool Checking Its Work? 2 Questions to Ask After an Audit",
+  "logo": "https://www.google.com/s2/favicons?domain=seerinteractive.com&sz=128",
+  "ts": "2026-12-18T18:00:00+00:00",
+  "col": "b",
+  "sum": "Seer Interactive lists false alarms from AI technical SEO audits. In one audit its tools flagged a mobile problem on 2,910 pages, but bot protection had served the tool an access-denied page and the live pages were fine.",
+  "themes": [
+   "security"
   ]
  },
  {
@@ -471,6 +514,20 @@
   "sum": "The December core update finished on Dec. 18 at 5:09 am ET after 16 days. Barry Schwartz saw a lot of ranking volatility from around Dec. 11. Site owners can now send Google feedback on the update through a form.",
   "themes": [
    "core"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://digiday.com/media-buying/omnicom-media-and-consultancy-credera-dig-into-consumer-shift-and-marketer-reactions-to-agents/",
+  "name": "Digiday",
+  "sub": "digiday.com",
+  "title": "Omnicom Media and consultancy Credera dig into consumer shift and marketer reactions to agents",
+  "logo": "https://www.google.com/s2/favicons?domain=digiday.com&sz=128",
+  "ts": "2026-12-18T05:01:00+00:00",
+  "col": "b",
+  "sum": "Omnicom Media and Credera find that 56% of consumers are interested in an agentic AI assistant, Digiday reports. 55% prefer to limit its role to information and recommendations.",
+  "themes": [
+   "agents"
   ]
  },
  {
@@ -1506,6 +1563,21 @@
   "sum": "Neil Patel reads Google's guidance as proof that AEO and GEO are still SEO for Google, since AIOs and AI Mode use the same ranking systems and Google says to skip llms.txt and content chunking. He adds that ChatGPT and Perplexity pick their sources their own way.",
   "themes": [
    "debate"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://digiday.com/media/media-briefing-google-zero-ai-licensing-consolidation-2026-in-review/",
+  "name": "Digiday",
+  "sub": "digiday.com",
+  "title": "Media Briefing: Google Zero, AI licensing, consolidation – 2026 in review",
+  "logo": "https://www.google.com/s2/favicons?domain=digiday.com&sz=128",
+  "ts": "2026-12-17T05:01:00+00:00",
+  "col": "b",
+  "sum": "Publishers such as Condé Nast and Time modeled a future with no Google search traffic in 2026, Digiday reports. It says the new AI click data in GSC helps publishers weigh AI visibility against the content access they give Google.",
+  "themes": [
+   "traffic",
+   "gsc-ai"
   ]
  },
  {
