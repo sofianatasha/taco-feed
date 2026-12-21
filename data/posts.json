@@ -1428,7 +1428,8 @@
   "col": "g",
   "sum": "Lily Ray shows Ahrefs data where Reddit's AIO citations grew in the last month while its projected organic traffic fell. She asks if Google shows more links per AIO or if citations and rankings are decoupling.",
   "themes": [
-   "aimode"
+   "aimode",
+   "content"
   ]
  },
  {
@@ -1629,7 +1630,8 @@
   "col": "g",
   "sum": "Lily Ray sees several sites whose organic rankings drop across the board while they do better in AIOs. She asks if others see AIO citations move differently from rankings.",
   "themes": [
-   "aimode"
+   "aimode",
+   "content"
   ]
  },
  {
@@ -2811,7 +2813,7 @@
   "col": "s",
   "sum": "B2B brands now pay creators to get their products recommended by ChatGPT and other AI tools, Kaleigh Moore says. She spent 4 months on whether it works and interviewed creators, agency founders and in-house marketers.",
   "themes": [
-   "creators"
+   "content"
   ]
  },
  {
@@ -3368,7 +3370,7 @@
   "sum": "Darren Shaw shares Andy Crestodina's research: AIO citations get about a 1% CTR. Service pages, manuals and support docs get 2.5%, home and core service pages 2%, generic articles 0.4% and definitions or how-tos 0.3%.",
   "themes": [
    "gsc-ai",
-   "local"
+   "content"
   ]
  },
  {
@@ -3937,8 +3939,7 @@
   "col": "g",
   "sum": "Google Merchant Center added a Short titles feature that uses AI to shorten product titles for visual surfaces like YouTube and Discover, where long titles get cut off, Barry Schwartz reports.",
   "themes": [
-   "ads",
-   "creators"
+   "ads"
   ]
  },
  {
@@ -4913,7 +4914,6 @@
   "col": "s",
   "sum": "Kaleigh Moore read 20+ studies on how creators shape what ChatGPT, Claude, Perplexity, Gemini and Google cite. She notes that most come from AI visibility tool vendors and keeps their caveats in her summary.",
   "themes": [
-   "creators",
    "content"
   ]
  },
@@ -5112,7 +5112,6 @@
   "sum": "LLM Pulse's AI Mode health tracker for Dec. 9 to 15 puts nih.gov in 32.6% of health answers, then samhsa.gov 7.8%, mayoclinic.org 5.0%, jamanetwork.com 4.2% and clevelandclinic.org 3.2%. Its FAQ still cites older numbers, so use the table.",
   "themes": [
    "health",
-   "tracking",
    "aimode"
   ]
  },
