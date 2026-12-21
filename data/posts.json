@@ -1,6 +1,93 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/german-top-court-sends-laions-5-85bn-image-dataset-case-to-eu-judges/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "German top court sends LAION's 5.85bn-image dataset case to EU judges",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-21T21:20:22+01:00",
+  "col": "b",
+  "sum": "Germany's top civil court asked the EU's top court how far the data mining exceptions for AI training datasets reach. PPC Land says the answer will shape whether a plain-language opt-out in website terms can stop AI dataset builders.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/seven-uk-departments-clear-civil-servants-to-use-ai-agents/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Seven UK departments clear civil servants to use AI agents",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-21T21:11:30+01:00",
+  "col": "b",
+  "sum": "GOV.UK received 2.8 million visits from AI assistants between July and September 2026, four times the number a year earlier, PPC Land reports. UK departments plan to test 'agent-ready' tools in 2027.",
+  "themes": [
+   "traffic",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-ai-overviews-double-to-54-8-of-us-desktop-searches-comscore-finds/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google AI Overviews double to 54.8% of US desktop searches, Comscore finds",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-21T20:58:28+01:00",
+  "col": "b",
+  "sum": "AIOs showed on 54.8% of US desktop Google searches in September 2026, double the 27.4% of a year earlier, Comscore finds. ChatGPT reached 117 million US visitors that month, Gemini 37 million and Claude 15 million.",
+  "themes": [
+   "aimode",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/amazon-lets-instinct-in-three-months-after-shutting-muse-out/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Amazon lets Instinct in, three months after shutting Muse out",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-21T20:52:52+01:00",
+  "col": "b",
+  "sum": "The Instinct texting assistant can now show US users product picks from Amazon's Alexa for Shopping. Checkout stays on Amazon, and PPC Land notes that Amazon has not said how sponsored listings apply to those picks.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.anthropic.com/news/claude-opus-5-6",
+  "name": "Anthropic",
+  "sub": "anthropic.com",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "logo": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+  "ts": "2026-12-21T18:00:00+00:00",
+  "col": "t",
+  "sum": "Anthropic launched Claude Opus 5.6 and Claude Sonnet 5.6 at the same prices as the 5.5 models. Anthropic says Opus 5.6 reads sources more deeply and checks its work more, and Sonnet 5.6 is now the default on the Free plan.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "OpenAI Updates Ad Policy: Won't Show Ads For Sensitive Health, Legal, Or Financial Issues",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-21T17:40:00-05:00",
+  "col": "b",
+  "sum": "OpenAI now says ChatGPT will not show ads next to sensitive health, legal or financial content, even when the question is general. Routine questions, such as how to file a tax return, can still carry ads.",
+  "themes": [
+   "ads",
+   "health"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
   "name": "Google",
   "sub": "blog.google",
@@ -215,6 +302,20 @@
  },
  {
   "kind": "blog",
+  "url": "https://www.seroundtable.com/commerce-audiences-policy-update-42800.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Commerce Audiences Policy Update - January 18",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-21T07:05:00-05:00",
+  "col": "b",
+  "sum": "From Jan. 18, 2027, ads on Google properties that use Commerce Audiences must send users to the commerce partner's domains. Google says the policy formalizes existing requirements, and the product is not available in the EEA, Switzerland or the UK.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/after-a-1bn-ftc-deal-eff-wants-googles-ai-off-switch-for-everyone/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -361,6 +462,20 @@
   "sum": "Forty-nine local and specialty news publishers, led by The Post and Courier, sued Microsoft and OpenAI on Dec. 16 over the use of their articles in ChatGPT and Copilot. Their law firm, Platkin LLP, now represents over 800 outlets in the case, PPC Land reports.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/ad-heavy-sites-drive-15-fewer-sales-jounce-finds-in-chrome-data/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Ad-heavy sites drive 15% fewer sales, Jounce finds in Chrome data",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-20T23:36:06+01:00",
+  "col": "b",
+  "sum": "Sites at or above the 80th percentile for ad count drove 15% fewer sales for advertisers, Jounce Media finds across 40,000 domains. The study uses the ad-load metrics that Chrome added to CrUX in September.",
+  "themes": [
+   "ads"
   ]
  },
  {
