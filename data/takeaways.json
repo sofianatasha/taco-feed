@@ -6,7 +6,7 @@
   },
   {
    "theme": "tracking",
-   "text": "Google says its sign-in wall past page 3 targets spam and scraping ([Android Authority](https://x.com/AndroidAuth/status/2133538961821966708)). It caps rank trackers at 30 results, and Moz's [Jonathan Berthold](https://www.linkedin.com/posts/jonathanberthold_google-is-now-gating-results-past-page-3-share-7539016724109635584-yuyn/) says a #35 ranking can vanish from reports overnight."
+   "text": "DataForSEO and AccuRanker show ranks past #30 again after Google's sign-in wall, while Ahrefs stays at the top 30 ([Amitabh Shukla](https://www.linkedin.com/posts/eamitabh_google-built-a-wall-at-result-30-dataforseo-share-7540635924292857857-za53/)). [Eli Schwartz](https://www.linkedin.com/posts/schwartze_google-now-blocks-rank-trackers-from-going-share-7539657158317985792-sNGq/) says rankings that deep are far from revenue."
   },
   {
    "theme": "gsc-ai",
@@ -18,11 +18,11 @@
   },
   {
    "theme": "traffic",
-   "text": "A Google Cloud blog post says far fewer people click through to see the source in AI answers. [Barry Schwartz](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) says this confirms what publishers and SEOs have said since AIOs launched."
+   "text": "Google removed a Cloud post that said far fewer people click through to sources in AI answers ([PPC Land](https://ppc.land/google-pulls-cloud-post-saying-far-fewer-people-click-through-to-sources/)). [Barry Schwartz](https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html) says it confirmed what publishers and SEOs have said since AIOs launched."
   },
   {
    "theme": "content",
-   "text": "ChatGPT reads one passage of up to 200 words per page, and two in three pages it retrieves are never cited, [Martin Aberastegue](https://x.com/Xyborg/status/2133541649003253862) finds. [Moz](https://x.com/Moz/status/2132542900089090531) concludes that recommendations on other sites matter more than own-site citations."
+   "text": "Product pages are now ChatGPT's most cited page type, with 39% of citations against about a fifth in July. [Kevin Indig](https://www.linkedin.com/posts/kevinindig_product-pages-are-now-chatgpts-most-cited-share-7540747466254516224-8NHG/) says this fits ChatGPT's growing use of site: searches on brands' own domains."
   }
  ]
 }
