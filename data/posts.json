@@ -1,5 +1,19 @@
 [
  {
+  "kind": "blog",
+  "url": "https://blog.google/products/marketingplatform/analytics/google-trends-ask-advisor/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Spot market shifts faster with Google Trends in Ask Advisor",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-21T17:00:00+00:00",
+  "col": "g",
+  "sum": "Ask Advisor in Google Analytics now pulls Search interest data from Google Trends into its chat. Google says users can ask if Search interest in their category fell while their organic traffic dropped. The feature is in beta for English-language properties.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/darrenshawwhitespark_its-local-marketers-favorite-time-of-year-share-7540794481512726530-mc_B/",
   "name": "Darren Shaw",
