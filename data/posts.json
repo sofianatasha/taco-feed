@@ -1,6 +1,150 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/cookies-that-only-count-visitors-intrude-on-privacy-top-german-court-finds/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Cookies that only count visitors intrude on privacy, top German court finds",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T14:55:00+01:00",
+  "col": "b",
+  "sum": "Germany's top civil court says a tool that only counts visitors still needs consent to store data on their devices, unless a legal exception applies, PPC Land reports. An anonymized IP address does not change that. The court left open whether pure audience counting can be exempt.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/mistral-5-is-free-to-run-until-revenue-passes-1bn/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Mistral 5 is free to run, until revenue passes $1bn",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T10:20:32+01:00",
+  "col": "b",
+  "sum": "Mistral released previews of Mistral 5 Nano and Flash as open-weight models, PPC Land reports. Companies with group revenue above $1 billion a year, and firms that sell access to models, need a separate license.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/nyt-and-ziff-davis-say-chatgpt-copied-their-work-48-000-times/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "NYT and Ziff Davis say ChatGPT copied their work 48,000 times",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T09:16:20+01:00",
+  "col": "b",
+  "sum": "News publishers asked a US judge to rule that ChatGPT infringes copyright when it copies articles into search answers, PPC Land reports. The publishers estimate more than 48,000 cases. The figure is their own extrapolation, and the court has not ruled.",
+  "themes": [
+   "models",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/cloudflares-340-data-centers-learn-to-count-together/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Cloudflare's 340 data centers learn to count together",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T08:54:59+01:00",
+  "col": "b",
+  "sum": "Cloudflare can now apply one request limit across all of its 340+ data centers, PPC Land reports. Before, bots could spread requests over many cities and stay under each local limit. The feature is in early access for some Enterprise customers.",
+  "themes": [
+   "agents",
+   "security"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-holiday-update-hits-42813.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Examples Of Sites Getting Hit By Google Search Holiday Updates",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-22T07:41:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz collects X posts from site owners and SEOs with graphs of steep drops after the November and December updates. One site fell from 1.4M impressions to almost zero. Many of the posts blame AI pages published at scale.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "WSJ: Google Is Testing New Ad Formats In AI Search Including AI-Answer Ads",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-22T07:31:00-05:00",
+  "col": "b",
+  "sum": "Google is testing ad placement within AI answers to lift click-through rates, The Wall Street Journal reports via Barry Schwartz. A planned test called Intentional Discovery adds a conversational Sponsored section to AIOs and AI Mode, with a Gemini explanation of why the product fits.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ads-lead-intent-scores-42819.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Ads - Lead Intent Scores",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-22T07:15:00-05:00",
+  "col": "b",
+  "sum": "Google Ads is piloting Lead Intent Scores, Barry Schwartz reports. The feature uses Google AI signals to label incoming leads by intent and to filter out spam and unqualified leads.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-share-of-voice-100-42809.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google On Why Share Of Voice Doesn't Add Up To 100%",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-22T07:11:00-05:00",
+  "col": "b",
+  "sum": "Google explains why Share of Voice in Merchant Center's AI performance insights does not total 100%, Barry Schwartz reports. The brand figure is its own share, but the competitor figure is an average across competitors.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/samsung-kills-its-news-app-and-points-3-3m-uk-readers-to-google/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Samsung kills its news app and points 3.3m UK readers to Google",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-21T22:50:55+01:00",
+  "col": "b",
+  "sum": "Samsung closed its Samsung News app on Dec. 21 and told users to switch to Google Discover, PPC Land reports. The app had 3.3 million users in the UK in November.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/anthropic-will-block-claude-from-ai-research-it-still-does-itself/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Anthropic will block Claude from AI research it still does itself",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-21T22:02:13+01:00",
+  "col": "b",
+  "sum": "Anthropic said on Dec. 18 that its next Claude Opus model will refuse to help with research on how large language models are first trained, PPC Land reports. Everyday coding and ad recommendation models are not the target. Nvidia and Hugging Face's CEO objected.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/german-top-court-sends-laions-5-85bn-image-dataset-case-to-eu-judges/",
   "name": "PPC Land",
   "sub": "ppc.land",
