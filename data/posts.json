@@ -1,6 +1,75 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/opera-renews-with-google-through-2027-the-us-has-to-wait/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Opera renews with Google through 2027. The US has to wait",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T21:58:22+01:00",
+  "col": "b",
+  "sum": "Opera will keep Google Search in its browsers outside the US through 2027, PPC Land reports. Search and related queries made 36% of Opera's revenue last quarter. The US contract is still unsigned, and a court ruling limits such deals to one year.",
+  "themes": []
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/asked-about-ai-doctors-pushing-supplements-uk-answers-on-chatbots/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Asked about AI \"doctors\" pushing supplements, UK answers on chatbots",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T21:45:22+01:00",
+  "col": "b",
+  "sum": "The UK government has made no specific assessment of AI-made 'doctors' who promote supplements, PPC Land reports. Baroness Merron told the House of Lords that people should not rely on AI chatbots for diagnosis or medical advice.",
+  "themes": [
+   "health"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google puts five Southeast Asian countries on its medicine ad list",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T21:35:30+01:00",
+  "col": "b",
+  "sum": "Google's policy page now lets drug makers advertise over-the-counter medicines in Indonesia, Malaysia, Singapore, Thailand and Vietnam, PPC Land reports. The list grew from 28 to 33 locations. Google certification still applies, and Vietnam also requires LegitScript certification.",
+  "themes": [
+   "health",
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/thirteen-eu-states-float-ai-pay-for-creators-thirteen-groups-say-ask-first/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Thirteen EU states float AI pay for creators. Thirteen groups say ask first",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T21:30:37+01:00",
+  "col": "b",
+  "sum": "Thirteen EU governments asked the European Commission to look at a new right to payment when AI output competes with human work, PPC Land reports. Thirteen trade bodies, including IFPI and the Motion Picture Association, call such a levy 'the wrong response'.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-ads-lets-advertisers-bin-its-ai-written-copy-in-bulk/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google Ads lets advertisers bin its AI-written copy in bulk",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-22T21:14:56+01:00",
+  "col": "b",
+  "sum": "A Google Ads help page explains how to remove AI-generated assets from several Search and Performance Max campaigns at once, PPC Land reports. Another Google help page still says bulk removal is not possible.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/cookies-that-only-count-visitors-intrude-on-privacy-top-german-court-finds/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -11,6 +80,21 @@
   "sum": "Germany's top civil court says a tool that only counts visitors still needs consent to store data on their devices, unless a legal exception applies, PPC Land reports. An anonymized IP address does not change that. The court left open whether pure audience counting can be exempt.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-console-mcp-42834.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Search Console MCP Leaked",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-22T13:40:00-05:00",
+  "col": "b",
+  "sum": "SEOs found an official Google Search Console MCP server that Google has not announced, Barry Schwartz reports. Christian Amling tested it and got clicks, impressions, CTR and position, plus AIO and AI Mode data by day and page. Amling says AI data by search query returns an error.",
+  "themes": [
+   "gsc-ai",
+   "security"
   ]
  },
  {
@@ -55,6 +139,21 @@
   "themes": [
    "agents",
    "security"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ads-pmax-pay-per-lead-goals-negative-keywords-42816.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Ads Bringing Negative Keyword Lists To PMax Pay-Per-Lead Goals",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-22T07:51:00-05:00",
+  "col": "b",
+  "sum": "Google is exploring account-level negative keyword lists for Performance Max with pay-per-lead goals, Barry Schwartz reports. Ginny Marvin of Google says these campaigns do not support negative keywords today. They target local searches by the job types in the connected GBP.",
+  "themes": [
+   "ads",
+   "local"
   ]
  },
  {
@@ -364,6 +463,20 @@
   "sum": "Google now says some businesses with age-restricted products, such as alcohol, cannabis or weapons, must keep an eligible storefront to be listed on Search and Maps, Barry Schwartz reports. They can't operate only as service-area businesses.",
   "themes": [
    "local"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+  "name": "Anthropic",
+  "sub": "anthropic.com",
+  "title": "Piloting a speed limit on AI self-improvement",
+  "logo": "https://www.google.com/s2/favicons?domain=anthropic.com&sz=128",
+  "ts": "2026-12-21T12:00:00-05:00",
+  "col": "t",
+  "sum": "Anthropic held a new frontier model back from AI capabilities research for 14 days as a pilot. In early results, 0.3% of the model's usage went to that research, against roughly 12% for the previous frontier model in its first 14 days.",
+  "themes": [
+   "models"
   ]
  },
  {
