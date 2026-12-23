@@ -2,27 +2,27 @@
  "items": [
   {
    "theme": "gsc-ai",
-   "text": "AIOs and AI Mode now bring 10.9% to 16.5% of the median site's Google clicks in three agency studies ([Ahmad Bukhari](https://x.com/Ahmadbukhari/status/2133555409776742910)). [Jeremy Moser](https://x.com/jmoserr/status/2133583372484047345) says AIOs give back only some of the clicks they take."
+   "text": "SEOs found an unannounced Google Search Console MCP server with AIO and AI Mode data by day and page ([Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-42834.html)). Christian Amling, who tested it, says AI data by search query returns an error."
   },
   {
    "theme": "core",
-   "text": "Google's December core update ran from Dec. 2 to Dec. 18, and a [January update](https://x.com/rustybrick/status/2133339952419045824) will target freshness ([Barry Schwartz](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html)). [Mordy Oberstein](https://x.com/MordyOberstein/status/2133567518346281436) thinks both updates are more about what AIOs cite than organic rankings."
-  },
-  {
-   "theme": "content",
-   "text": "Self-promoting listicles fell from 37% to 2% of 'best software' AIO citations since June, while vendor product pages gained ([Lily Ray](https://x.com/lilyraynyc/status/2133040923982332194)). [Chris Long](https://www.linkedin.com/posts/chris-long-marketing_big-seo-news-listicles-arent-nearly-effective-ugcPost-7538970980241674242-gg2s/) ties the drop to fan-out queries that now search brands directly."
+   "text": "Google's December core update finished on Dec. 18, and a January update will focus on freshness ([Barry Schwartz](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html)). [Marie Haynes](https://x.com/Marie_Haynes/status/2133344556733059271) says that focus aligns with the latest rater guidelines."
   },
   {
    "theme": "tracking",
-   "text": "Google now asks signed-out users to sign in past page 3, but DataForSEO and AccuRanker show ranks past #30 again ([Amitabh Shukla](https://www.linkedin.com/posts/eamitabh_google-built-a-wall-at-result-30-dataforseo-share-7540635924292857857-za53/)). [Eli Schwartz](https://www.linkedin.com/posts/schwartze_google-now-blocks-rank-trackers-from-going-share-7539657158317985792-sNGq/) says rankings that deep are far from revenue."
+   "text": "Google's sign-in wall limited rank trackers to the top 30, but DataForSEO and AccuRanker show deeper ranks again ([Amitabh Shukla](https://www.linkedin.com/posts/eamitabh_google-built-a-wall-at-result-30-dataforseo-share-7540635924292857857-za53/)). Shukla expects Google to block the workaround again."
   },
   {
-   "theme": "ads",
-   "text": "Google is testing ads inside AI answers to lift click-through rates ([The Wall Street Journal, via Barry Schwartz](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html)). [Glenn Gabe](https://x.com/glenngabe/status/2133230003118567519) expects ads in AI Mode in more countries to raise Google's gen AI ad revenue."
+   "theme": "content",
+   "text": "Product pages are now ChatGPT's most cited page type with 39% of citations ([Kevin Indig](https://www.linkedin.com/posts/kevinindig_product-pages-are-now-chatgpts-most-cited-share-7540747466254516224-8NHG/)). [Lily Ray](https://x.com/lilyraynyc/status/2133040923982332194) finds that self-promoting vendor listicles fell from 37% to 2% of 'best software' AIO citations."
   },
   {
    "theme": "agents",
-   "text": "Google Cloud deleted a post that told sites to serve llms.txt and Markdown to AI crawlers ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_google-took-down-the-post-shocking-sarcasm-share-7540595193192861696-i_LZ/)). [Mark Williams-Cook](https://www.linkedin.com/posts/markseo_edit-google-cloud-appear-to-have-deleted-share-7540454922555924480-t_Hj/) says it contradicts what Google Search has said for months."
+   "text": "Google Cloud deleted a post that told sites to serve llms.txt and Markdown to AI crawlers ([Elie Berreby](https://www.linkedin.com/posts/berreby_breaking-news-google-cloud-deleted-their-share-7540604683346669568--Lap/)). [Mark Williams-Cook](https://www.linkedin.com/posts/markseo_edit-google-cloud-appear-to-have-deleted-share-7540454922555924480-t_Hj/) says it contradicts what Google Search has said for months."
+  },
+  {
+   "theme": "ads",
+   "text": "Google is testing ads within AI answers ([The Wall Street Journal, via Barry Schwartz](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html)). [Łukasz Gawin](https://www.linkedin.com/posts/%C5%82ukasz-gawin-a738a8160_google-is-testing-ads-that-look-like-ai-answers-share-7538602929000357888-Y1Cd/) warns that a report that counts every brand in an AI Mode list as organic would credit an ad."
   }
  ]
 }

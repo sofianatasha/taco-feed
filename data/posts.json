@@ -122,8 +122,7 @@
   "col": "b",
   "sum": "News publishers asked a US judge to rule that ChatGPT infringes copyright when it copies articles into search answers, PPC Land reports. The publishers estimate more than 48,000 cases. The figure is their own extrapolation, and the court has not ruled.",
   "themes": [
-   "models",
-   "traffic"
+   "models"
   ]
  },
  {
@@ -1169,7 +1168,7 @@
   "sum": "AI Mode can answer paid and free users with different models, Juan González Villa explains. Subscribers can choose Helium, Neon or Carbon, and free users cannot. González Villa recommends a free account for audits of AI Mode visibility.",
   "themes": [
    "aimode",
-   "models"
+   "tracking"
   ]
  },
  {
@@ -1448,7 +1447,8 @@
   "col": "s",
   "sum": "Lily Ray asks what the SERP would look like without the Google and Reddit partnership. The current deal has 120 days left, with conversations ongoing.",
   "themes": [
-   "aimode"
+   "aimode",
+   "content"
   ]
  },
  {
@@ -1465,7 +1465,8 @@
   "col": "s",
   "sum": "Reddit says its data licensing agreement with Google is about to enter a final 120-day period, Glenn Gabe reports. The terms stay in effect and Google keeps paying Reddit during that time.",
   "themes": [
-   "aimode"
+   "aimode",
+   "content"
   ]
  },
  {
@@ -2621,7 +2622,8 @@
   "col": "g",
   "sum": "Google told publishers who lose Google Discover traffic to adapt, Barry Schwartz reports via Nicola Agius.",
   "themes": [
-   "creators"
+   "creators",
+   "traffic"
   ]
  },
  {
