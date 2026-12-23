@@ -1,6 +1,511 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google's easiest ad campaign now comes with a forwarding address",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-23T22:06:25+01:00",
+  "col": "b",
+  "sum": "Google's help pages now say Smart campaigns 'have been upgraded to Performance Max' and send new advertisers there, PPC Land reports. Existing Smart campaigns still run, and Google gives no end date.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/openai-rations-gpt-ada-but-chatgpt-already-has-a-critical-cyber-model/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-23T22:01:29+01:00",
+  "col": "b",
+  "sum": "OpenAI offers its new GPT-Ada model only to invited companies and gives it its highest cybersecurity risk rating, PPC Land reports. GPT-6.3 Astra, which paying ChatGPT users already have, carries the same rating.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/tyler-einberger_ive-been-fine-tuning-my-server-side-tracking-share-7541609501184118784-uSMR/",
+  "name": "Tyler Einberger",
+  "sub": "President, Momentic",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQG1p54qNINhPw/profile-displayphoto-scale_400_400/B56aCOXw88GcAg-/0/1789094990619?e=2147483647&v=beta&t=8MajOc0gyE26rp979zWVyDEvVoc9XtVXbevf3_2Q6fg",
+  "text": "I've been fine tuning my server-side tracking over the past month, and something interesting I'm seeing is a hard number of how many AI referrals are missing in my GA4 data.\n\nGA4 is missing attribution on 78.2% of likely human + AI-referred website sessions.",
+  "img": null,
+  "ts": "2026-12-23T21:03:41.411000+00:00",
+  "col": "s",
+  "sum": "GA4 misses attribution on 78.2% of likely human sessions referred by AI, Tyler Einberger finds after a month of work on server-side tracking for Einberger's own data.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aleyda_announcing-the-seofomo-ai-search-optimization-share-7541604870554988545-J9yJ/",
+  "name": "Aleyda Solís",
+  "sub": "Founder, Orainti",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHPEQZlcpVkYQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718713124298?e=2147483647&v=beta&t=7mp4PS1QRho1LsuaVAngTVDRZdO7gF5nFEfgFNZC9XQ",
+  "text": "📣 Announcing The SEOFOMO AI Search Optimization Prioritization Calculator: You've identified your AI search visibility gaps... but where should you invest first to address them?  I've created a new free tool to help you with it 👇\n\nShould you prioritize improving your own content, fixing technical issues, optimizing your presence on third-party sites, investing in digital PR or social media? This is something I've been working on when developing AI search optimization roadmaps across different types of sites, industries and markets.\n\nThe calculator allows you to:\n\n* Identify what to optimize: Choose from 14 usual AI search scenarios to see what to check, what to test, who to involve and how to measure it.\n* Prioritize your optimization opportunities: Compare them based on business value, relative demand, the extent of your visibility gaps, supporting evidence and implementation effort.\n* Assess what's feasible with your available resources: Specify your internal capacity and external budget to identify which initiatives you can realistically implement.\n* Generate your AI search optimization roadmap: Get a prioritized list of actions with their rationale, owners, success metrics and review dates that you can export and share.\n\nIt's free, there's no registration required and your data stays in your browser! \n\nCheck it out: checklists(.)seofomo(.)co/ai-search-prioritization/ | 10 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGewCceg256yQ/feedshare-shrink_800/B4EaKkpqjYIYAg-/0/1798058715948?e=2147483647&v=beta&t=xSUPzcWgiM9h-blL6pGtWOlTJmBcK_YVkJ0DTu2h7bU",
+  "ts": "2026-12-23T20:45:17.383000+00:00",
+  "col": "s",
+  "sum": "Aleyda Solís released a free calculator that ranks AI search work by business value, visibility gaps, evidence and effort. It covers 14 common scenarios and exports a roadmap.",
+  "themes": [
+   "tracking",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541591896737968128-SWBq/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google is reportedly planning a test of a new AI ad format called Intentional Discovery.\n\nIt would put conversational sponsored sections inside AI Overviews and AI Mode. Gemini explains why your product fits the query and suggests follow-up questions. The goal is to reach people before they have picked a product or brand.\n\nTwo measurement tests are also reportedly coming:\nview-through credit when someone sees an AI search ad, doesn't click, but buys later\nreporting that compares ad performance in AI results against traditional Search\n\nToday there is no dedicated reporting for AI Mode or AI Overviews placements. Nothing has been confirmed by Google yet, and no dates were given.\n\nSpotted by Hana Kobzová, via Search Engine Land.\n\n#news",
+  "img": null,
+  "ts": "2026-12-23T19:53:44.184000+00:00",
+  "col": "g",
+  "sum": "Google reportedly plans two measurement tests for AI search ads, Adriaan Dekker notes. One gives view-through credit when a person sees an ad and buys later. The other compares ads in AI results with ads in traditional Search.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/localseoguide_yesterday-our-site-got-hammered-by-a-new-share-7541583972334686209-KEqV/",
+  "name": "Andrew Shotland",
+  "sub": "SEO and AI consultant, Local SEO Guide",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQHu7kbo5Oj_6Q/profile-displayphoto-scale_400_400/B56ZjLIx.tG4Ag-/0/1755754734669?e=2147483647&v=beta&t=HHvoNjv-55gk67GhR05uxBnhHzdh6mfmI9mcjisU_FY",
+  "text": "Yesterday our site got hammered by a new bot from Epochal. After digging into it, I feel like I have discovered SEO plutonium by accident.  \n\nEpochal allows you to \"Search the live web with Live Search APIs or simulate any past date with Time Portal APIs.”  \n\nIn English, this means it has snapshots of web pages over time. I probably don't have to explain to most of you why this is valuable for SEO/AI visibility work.  It's like the Internet Archive on MCP steroids.  \n\nFor SEOs, this means you can correlate page changes to ranking changes without spending half the afternoon pecking around the Internet Archive waiting for pages to load.\n\nhttps://lnkd.in/gfyA_M6a | 19 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T19:22:14.859000+00:00",
+  "col": "s",
+  "sum": "A new bot from Epochal crawled Andrew Shotland's site heavily. Epochal sells live search APIs and dated snapshots of web pages, and Shotland says SEOs can use them to match page changes to ranking changes.",
+  "themes": [
+   "tracking",
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/lily-ray-44755615_new-free-public-ai-search-dashboard-alert-share-7541578342559514624-LuxJ/",
+  "name": "Lily Ray",
+  "sub": "Founder, Algorythmic; VP, SEO and AI Search, Amsive",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHubTQsuaQJew/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1667424638143?e=2147483647&v=beta&t=j8odOT7Jk9J37XFGjpbmoSo9rSN6ttB9S_X9dlE1HjQ",
+  "text": "New free & public AI search dashboard alert!\n\nI needed a place to go to see a monthly roundup of which U.S. websites are seeing the most organic traffic from Google Search, along with the most citations in AI Overviews, AI Mode and ChatGPT. I also wanted to see which sites saw the largest month-over-month AI citation increases on each of these platforms.\n\nSo I built a dashboard that does all of this on my consultancy website (Algorythmic), and I'm excited to share the page with you all.\n\nThe new page includes:\n\n- The top 25 U.S. sites by estimated Google organic traffic, AI Overview citations, AI Mode citations and ChatGPT citations\n- The 25 monthly \"winners\" for each of the 4: the sites with the largest increases since last month\n- A search box and category filter on every table\n- A short list of what changed this month, plus my own take on it (updated it monthly)\n- The full methodology, so you can see how each number is calculated\n\nA few things that stood out to me in the first month of data (pulled halfway through this month, so Nov 17 to Dec 17, 2026):\n\n- YouTube's ChatGPT citations grew 61%, which I found interesting, since I was under the impression that ChatGPT was blocked from seeing  YouTube videos (so is it purely going off metadata for this?)\n- 9 of the 25 biggest ChatGPT winners are .gov sites (!!)\n- Reddit's AI Overview citations grew 25%, and social and forum sites are 9 of the 25 biggest winners in AI Overviews. This is interesting because other Ahrefs data shows Reddit's projected organic traffic has dropped over the past few months.\n\nAll of the data comes from Ahrefs, pulled and built into the tables with Letaido, the AI agent platform by Ahrefs. The traffic numbers are Ahrefs' estimates, and \"citations\" counts the AI responses where a page from the site was cited as a source in the answer.\nThis page will be updated monthly.\n\n(Disclosure: I'm part of Ahrefs' creator program, which gives me the Letaido credits I used to build this dashboard. The commentary is my own.)\n\nLink in comments! | 17 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHInJDIVBELnw/feedshare-shrink_800/B56aKkRikBGgAo-/0/1798052391605?e=2147483647&v=beta&t=G8dGjPdIzjbk4fq65KKe_AUIJ2KmFXgN8904gJIIPv0",
+  "ts": "2026-12-23T18:59:52.616000+00:00",
+  "col": "s",
+  "sum": "Lily Ray launched a free dashboard of the top US sites by Google traffic and by citations in AIOs, AI Mode and ChatGPT. In its first month, YouTube's ChatGPT citations grew 61% and Reddit's AIO citations grew 25%.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simodepth96_its-cool-that-google-search-console-announced-share-7541575685052489729-AHG3/",
+  "name": "Simone De Palma",
+  "sub": "Technical SEO Manager",
+  "avatar": null,
+  "text": "It's cool that Google Search Console announced low-key an MCP connection, but it pulls from their API. \n\nThat means row limits, anonymised queries quietly missing, and every answer rebuilt from scratch, with no history, no joins and no single definition of \"average position\". \nIt's a chat window on a sample.\n\nIn the meantime, Google Cloud added property graphs in Dataform, enabling a YAML file to turn your data marts into a graph:\n🔹 Pages, queries and properties (website, YouTube, Instagram) become nodes\n🔹 Impressions become the edges between them\n🔹 Clicks, CTR and avg position are defined once, not copy-pasted into every mart and Data Studio source\n\nI am now testing cross-channel gaps, for instance looking at non-brand queries where the website ranks but a Social Platform (Instagram or YT) doesn't, or the reverse\n\nBut this makes the case for inspecting your topic cluster definitions from pages that share the same queries (without writing a mess of self-joins), e.g,\n\nHere's the announcement\n\nhttps://lnkd.in/e3yW5XJW\n\n\n",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGuv55Z2G5dcQ/feedshare-shrink_800/B4EaKkPHv2HEAk-/0/1798051757646?e=2147483647&v=beta&t=0EPMxxT2Ld4dA8WOEH74X1g8ldEKsYfutgKk4BUFYh4",
+  "ts": "2026-12-23T18:49:19.017000+00:00",
+  "col": "g",
+  "sum": "Simone De Palma calls the Search Console MCP server 'a chat window on a sample'. It pulls from the GSC API, so row limits and missing anonymized queries still apply.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/seo-geo-aisearch-share-7541566411974889472-kTce/",
+  "name": "Search Engine Land",
+  "sub": "Search industry news",
+  "avatar": null,
+  "text": "ChatGPT cited 55% fewer pages per answer in one week. Brand mentions went up 4%.\n\nThat was the week starting August 25. If your citations dropped then, your content may not have been the reason.\n\nKevin Indig calls this citation churn: an AI engine changes the pages it cites, while brand mentions barely move. He analyzed about 210 million prompt runs from HubSpot's AI Search Sensor and found other big swings:\n\n– ChatGPT, June 16: cited pages per answer up 80%, mentions down 5%\n– Gemini, June 25: cited pages per answer down 47%, mentions down 14%\n\nOn ChatGPT, Gemini and Perplexity, citations moved more from week to week than brand mentions did.\n\nSee what to track so the next swing doesn't send you rewriting pages that are fine: https://lnkd.in/eBYha5rS\n\n#SEO #GEO #AISearch #ChatGPT",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEGx3E0n04LqQ/feedshare-shrink_800/B4EaKkGsQiIYAo-/0/1798049547637?e=2147483647&v=beta&t=MK7PJvMUrztmAEp2P0DP2eBzPniIt99RaNJOU-QRZtY",
+  "ts": "2026-12-23T18:12:28.143000+00:00",
+  "col": "c",
+  "sum": "ChatGPT cited 55% fewer pages per answer in the week of August 25, while brand mentions rose 4%. Kevin Indig calls this citation churn after a study of about 210 million prompt runs.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541531491403571202-5qTo/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Ads in Google AI Overviews now come with a description.\n\nSomeone searching for cushions saw three ads under an AI Overview heading. Each had a clickable link and a one-line description underneath.\n\nGoogle already showed ads with descriptions in AI Mode. This is the first time the extra line shows up in AI Overviews.\n\nNo word yet on a wider rollout or on how the descriptions are created.\n\nVia Search Engine Watch.\n\n#news",
+  "img": null,
+  "ts": "2026-12-23T15:53:42.430000+00:00",
+  "col": "g",
+  "sum": "Ads in AIOs now show a one-line description, Adriaan Dekker reports via Search Engine Watch. Ads in AI Mode already had one. Google has not said if the change will roll out widely.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541531470515929088-dq74/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google's AI campaign translation tool now supports 32 languages instead of 10.\n\nGoogle also renamed it from AI campaign localization tool to AI campaign translation tool in its help documentation.\n\nThe original 10 were Dutch, French, French (Canada), German, Italian, Polish, both Portuguese variants and both Spanish variants.\n\nNew additions include Arabic, Hindi, Japanese, Korean, Simplified and Traditional Chinese, Turkish, Thai, Swedish, Danish and Norwegian, plus a long list of Eastern European languages.\n\nThe documentation doesn't mention any change in how the tool works beyond the language list.\n\nVia Barry Schwartz, Search Engine Roundtable.\n\n#news",
+  "img": null,
+  "ts": "2026-12-23T15:53:37.450000+00:00",
+  "col": "g",
+  "sum": "Google's AI campaign translation tool now supports 32 languages, up from 10, Adriaan Dekker reports via Barry Schwartz. Google also changed its name from localization tool to translation tool.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541523910064873472-Jf9A/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Ask Advisor is coming to Google Ads in beta.\n\nIt's an assistant that helps you build campaigns, check performance and troubleshoot faster. Final approval stays with you.\n\nWhat Google shows it doing:\ndraft a new Performance Max campaign from your account, so you can review every setting before publishing\nexplain the context behind budget or bidding recommendations before you apply them\nanswer plain-language questions like how campaigns performed week over week, instead of setting report filters\n\nThe beta is for English-language Google Ads accounts. Features are described as launching soon, no exact rollout date yet.\n\nSpotted by Google Ads.\n\n#news",
+  "img": null,
+  "ts": "2026-12-23T15:23:34.898000+00:00",
+  "col": "g",
+  "sum": "Ask Advisor is coming to Google Ads in beta for English-language accounts, Adriaan Dekker reports. It drafts campaigns, explains recommendations and answers questions about performance. The advertiser keeps final approval.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/darrenshawwhitespark_have-you-heard-of-the-term-dark-traffic-share-7541523526294454272-Z6RM/",
+  "name": "Darren Shaw",
+  "sub": "Founder, Whitespark",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGPRN78FYknrA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1685132735631?e=2147483647&v=beta&t=UqYA3gtwvph8Yb0r_rahU1g5IkXAz_R8M-wzWwu2sag",
+  "text": "Have you heard of the term “dark traffic”?\nIt refers to website traffic where GA4 can’t see the referring source, so it puts it under “direct”. There are 5 surprising platforms that GA4 won’t show you traffic from:\n \n- Claude (!!!)\n- TikTok\n- Slack\n- Twitch\n- Vimeo\n \nBasically, if a visitor to your website comes from any of these sources, GA4 won’t report on it.\n \nI’m most bothered about not being able to see Claude traffic. Potential conspiracy? Perhaps Google doesn’t want to show how many people are using one of their top competitors?\n \nClaire Carlile 🦭 and I discuss this awesome study from Amanda Natividad & Steve Lamar in our last podcast episode of the year, as well as:\n \n- Find similar options in AI Mode (Claudia Tomina - ring the 🔔)\n- 5 Ways Smaller Sites Can Rank Big on Google (Cyrus Shepard)\n- Add some friction back to your life (Nic Haralambous)\n- Why Google Ads Location Extensions Show Up as Organic GBP Traffic (Dana DiTomaso)\n- Local SEO in 2027: What Works Now, and What Doesn't (Joy Hawkins & Edward Sturm)\n \nFind the full episode on YouTube, Apple Podcasts, and Spotify! | 21 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQEID-VbpNVrdQ/feedshare-shrink_800/B56aKjfrosKsAg-/0/1798039321369?e=2147483647&v=beta&t=t7sGHDIaA72H_z2_-v8GgFIgrDgdiBuh9gJvhfDX7WQ",
+  "ts": "2026-12-23T15:22:03.400000+00:00",
+  "col": "g",
+  "sum": "GA4 files visits from Claude, TikTok, Slack, Twitch and Vimeo under direct traffic, Darren Shaw notes from a study by Amanda Natividad and Steve Lamar. The missing Claude visits bother Shaw the most.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541516390097297408-HwVO/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Merchant Center for Agencies now has an AI Insights page.\n\nIt shows how all your clients' brands perform across Google's generative AI surfaces, in one portfolio view.\n\nWhat you can do:\nfilter and sort by date range, country and product category\ncheck each client's share of voice against competitors\nexpand a client row to see their top high-traffic categories\nopen detailed AI performance insights reports per client\n\nNo word yet on rollout limits.\n\nSpotted by Hana Kobzová, via PPC News Feed.\n\n#news",
+  "img": null,
+  "ts": "2026-12-23T14:53:41.998000+00:00",
+  "col": "g",
+  "sum": "Merchant Center for Agencies now has an AI Insights page, Adriaan Dekker reports via Hana Kobzová. It compares each brand's share of voice in Google's AI surfaces with its competitors, in one view.",
+  "themes": [
+   "tracking",
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/joyhawkins_how-is-google-doing-battling-fake-reviews-share-7541507363393142784-6pm2/",
+  "name": "Joy Hawkins",
+  "sub": "Local SEO expert",
+  "avatar": null,
+  "text": "How is Google doing battling fake reviews? This review seller managed to leave almost 300 reviews for lawyers all over Florida without getting flagged. 🙄 | 18 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T14:17:49.864000+00:00",
+  "col": "g",
+  "sum": "One review seller left almost 300 Google reviews for lawyers across Florida without a flag, Joy Hawkins reports.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aleyda_seo-christmas-has-come-early-with-a-leaked-share-7541498709918765056-dGr3/",
+  "name": "Aleyda Solís",
+  "sub": "Founder, Orainti",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHPEQZlcpVkYQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718713124298?e=2147483647&v=beta&t=7mp4PS1QRho1LsuaVAngTVDRZdO7gF5nFEfgFNZC9XQ",
+  "text": "🎁 SEO Christmas has come early with a leaked official Google Search Console MCP discovered by Christian Amling and shared by Barry Schwartz that I've tested and works like a charm (I've installed and using now with Claude desktop), also including AI search performance data allowing to blend your search console data much more easily and accelerate your organic search performance analysis! \n\nLink in comments with Barry's coverage and main steps to take 👇 | 27 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFIrhW4vb5CjQ/feedshare-shrink_800/B4EaKjJHOEIIAg-/0/1798033405886?e=2147483647&v=beta&t=PaSefAt2I6s4pmeN0JyzTOdg-IDixVu7u1qpr4oLt8M",
+  "ts": "2026-12-23T13:43:26.715000+00:00",
+  "col": "g",
+  "sum": "Aleyda Solís tested the unannounced Search Console MCP server in Claude desktop and says it works well. It includes the AI search performance data.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/michaelforgie_claiming-your-chatgpt-business-hub-doesnt-share-7541494948731465729-Qqrf/",
+  "name": "Mike Forgie",
+  "sub": "AI and search optimization for local businesses",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFFl9BiP3Iv1Q/profile-displayphoto-scale_400_400/B56aKekekyHQAg-/0/1797956693724?e=2147483647&v=beta&t=n9NuwBa4-i0Exaglw9O3NV4VnVQUorBOtWB9-rAm1Es",
+  "text": "Claiming your ChatGPT Business Hub doesn't matter.\n\nEveryone is rushing to set up their ChatGPT Business Hub, and that's fine.\n\nBut a lot of the same owners haven't touched their Google Business Profile in a year. Their Facebook page still shows old hours. And their Bing listing exists, but nobody ever claimed it.\n\nThat last one isn't a guess. We checked 958 New Jersey small businesses on Bing. 92% had a listing. Only 1 in 4 had claimed it.\n\nAI assistants build their answers from sources like these. If they're stale, a brand-new ChatGPT listing sits on top of old information.\n\nThe order I'd go in:\n\n1. Google Business Profile: hours, categories, services, photos, reviews answered.\n2. Bing Places: claim it and simply sync it with Google.\n3. ChatGPT Business Hub: claim it and fill it out.\n4. Facebook, Yelp, Angi and the other directories that matter for your industry and location: clean them up and claim them. I'd put this at 3, but I know you'd skip it anyway.\n\nYes, ChatGPT's profile matters. But only about 7% of ChatGPT conversations show any intent to buy. Your other neglected profiles are doing more damage.\n\nAnyway, my ChatGPT Business Hub is finally showing me data again after it disappeared for no reason. How is yours doing? | 21 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T13:28:29.978000+00:00",
+  "col": "s",
+  "sum": "Mike Forgie checked 958 New Jersey small businesses on Bing. 92% had a listing, but only 1 in 4 had claimed it. Forgie ranks GBP and Bing Places ahead of the ChatGPT Business Hub.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-ads-is-not-blocking-ai-agents-yet-share-7541485563946844160--38s/",
+  "name": "Barry Schwartz",
+  "sub": "Owner, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "For the past couple of weeks, rumors have circulated that Google Ads has blocked, or will block, AI agents, agentic browsers, and other automated AI methods used to run ad campaigns. It is not true, but Google did send out emails about these being prohibited for use with Google Ad Manager, Search Ads 360 and more Google Platform Programs. via Julie Friedman Bacchini Thomas Eccel Jeromy Sonne",
+  "img": null,
+  "ts": "2026-12-23T12:51:12.471000+00:00",
+  "col": "g",
+  "sum": "Google Ads is not blocking AI agents, Barry Schwartz clarifies. The January 2027 policy on unauthorized agents covers Google Ad Manager, Search Ads 360 and other Google platform programs.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_this-totally-reminds-me-of-pre-penguin-days-share-7541484447574102016-Xtsd/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI search consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "This totally reminds me of Pre-Penguin days... I mean, there are publishers selling AI visibility and doing interviews about that in various publications for the world to read. It's 100% site reputation abuse.\n\nAnd it's like they forgot selling visibility like that violates Google's guidelines, can result in a manual action, and will probably result in some algorithmic action like Penguin 2026 I've been talking about.\n\nSo wake up people, like I said yesterday, there is NO WAY Google will continue to let publishers spam their way to stronger AI visibility. They even documented \"inauthentic mentions\" several times over the past few months. Hello....",
+  "img": null,
+  "ts": "2026-12-23T12:46:46.307000+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe calls publishers that sell AI visibility '100% site reputation abuse' and compares it to the days before Penguin. Gabe expects manual actions and probably an algorithmic action from Google.",
+  "themes": [
+   "content",
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-content-marketing-in-competitive-share-7541483044185206785-_zcF/",
+  "name": "Barry Schwartz",
+  "sub": "Owner, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google's John Mueller said that content marketing alone isn't enough for a new website to rank well in a competitive niche. He wrote on Bluesky that this new site needs to \"show that the value to the web persists past the content marketing.\" | 17 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T12:41:11.713000+00:00",
+  "col": "g",
+  "sum": "Content marketing alone is not enough for a new site to rank in a competitive niche, John Mueller says via Barry Schwartz. Mueller says a site must stand out on its own over time.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_googles-next-spam-target-ai-visibility-share-7541480653565988864-82mN/",
+  "name": "Barry Schwartz",
+  "sub": "Owner, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Soon, we will have a new or updated Google site reputation abuse policy to address publishers and websites that sell AI visibility by piggybacking on the reputation of their domains. Mark Stenberg from Adweek wrote that The Atlantic is selling AI visibility advertising as a new product.  via Lily Ray Glenn Gabe and more ",
+  "img": null,
+  "ts": "2026-12-23T12:31:41.745000+00:00",
+  "col": "g",
+  "sum": "Barry Schwartz expects a new or updated Google site reputation abuse policy for publishers that sell AI visibility. Adweek reports that The Atlantic now sells branded content built to surface in AI answers.",
+  "themes": [
+   "content",
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/freddiechatt_google-search-console-now-has-its-own-mcp-share-7541473177600864256-to-i/",
+  "name": "Freddie Chatt",
+  "sub": "Ecommerce SEO consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFGvsLwHS76kA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1693816100948?e=2147483647&v=beta&t=NYJZsehO8c4BSZHwv4tB7H1UBDlB8IxyzD4ROFX76jc",
+  "text": "🚨Google Search Console now has its own MCP server. 🚨\n\nGoogle hasn't announced it yet. SEOs spotted it over the last few weeks, and it's free to use.\n\nConnect it to Claude and you can ask questions about your site in plain English. The answers come straight from your Search Console data, so there's no CSV export and no paid connector in between.\n\nIf you run an ecommerce site, these are the questions I'd start with:\n1. Which collection pages lost the most non-branded clicks compared to last month?\n2. Which product pages are getting clicks from Google's AI features, and which only get impressions?\n3. Where are a product page and a collection page both showing up for the same search?\n4. Which pages sit in positions 5 to 15 with plenty of impressions and hardly any clicks?\n5. How did clicks to my sale pages move hour by hour on Boxing Day?\n\nYou could answer most of these before, with a few exports and an hour in a spreadsheet. Now it's one question, then a follow-up when the answer looks odd.\n\nIt helps with big catalogues too. The Search Console interface stops at 1,000 rows. This can pull up to 25,000 in one request.\n\nTo set it up, you need a Google Cloud project, an OAuth client and this address added as a custom connector in Claude.\n\nWhat would you ask it first? | 35 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQH50PBuoAC2lQ/feedshare-shrink_800/B4EaKix5HjG0Ag-/0/1798027318191?e=2147483647&v=beta&t=GM26hqC3VCJeCYGqhctMsWQ58AVubfJn1ROMa2CnTWI",
+  "ts": "2026-12-23T12:01:59.336000+00:00",
+  "col": "g",
+  "sum": "Freddie Chatt lists questions that ecommerce sites can put to the new Search Console MCP server, such as which product pages get clicks from AI features. It returns up to 25,000 rows per request, against 1,000 in the GSC interface.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/anastasia-kotsiubynska_in-december-i-got-a-few-requests-to-help-share-7541460838512107520-AQ6r/",
+  "name": "Anastasia Kotsiubynska",
+  "sub": "SEO, SE Ranking",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQGsHsB3XlLOCg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1523438221341?e=2147483647&v=beta&t=Iqt9tSyERWz5EKYrjGpgwM9aw-iisOgNL5s3FzJJQMM",
+  "text": "In December, I got a few requests to help with product websites after they dropped during the November 2026 core update.\n\nSo, here are the two main patterns I saw myself and found documented by others in the industry:\n\n✅ Pattern 1: scaled, templated content (programmatic SEO)\n\nOne site I audited added so many template-built pages that they outgrew every other part of the site: around 40% of all pages came from one template, more than any other type of page. Around 60% of the templated pages had fewer than two clicks in 90 days, and those pages didn't bring leads anyway. There were also programmatic translations of other pages, with many broken templates.\n\nThe drop didn't stay in that section – the whole domain fell. Glenn Gabe documented the same: a site with thousands of generic/templated pages lost rankings for over 22,000 queries.\n\n👉 Programmatic content at a large scale seems to be one of the main risk factors in core updates.\n\n✅ Pattern 2: generic, bloated blog content that makes up a big share of your site\n\nOn another site, blog traffic dropped by around 50%, while product pages held up much better. \n\nThe content wasn't programmatic or scaled, but a big part of the blog was over-\"SEO'd\" with no added value. These posts were bloated and often followed an old SEO skeleton (a \"What is\" & \"Why it's important\" sections and so on), with no proof or added value; the main content was hidden under all that SEO generic content. Many posts also had \"fake\" updates: a new date, but the same old content.\n\nMarie Haynes reviewed over 30 sites and saw many lose blog traffic while their most important service pages improved. The blog content was usually well written, just commodity and bloated: pages that opened with \"What is X?\" background and buried the useful part many scrolls down did worse.\n\nOther documented cases point to the same patterns with blog vs product pages: across 70 client sites, TJ Digital saw blog clicks fall 13% while product pages gained 6%. Lily Ray shared six sites where content and template folders dropped fast while the main product and brand pages held.\n\n👉 Blog content seemed to drop more in this update, while product pages stayed more stable.\n\n👉 Don't create generic blog content with a bloated structure, no added value or proof.\n\n* Meanwhile, spammy link building is still a risk in any core update, too.\n\nSo, if your site dropped:\n\n1. Check for templated and scaled pages, and whether they bring any business value in the first place.\n2. Audit the blog, then clean up and update the content. This also matters for the January 2027 core update, which Google says \"focuses on improving how our systems evaluate content, including  ❗freshness\".\n\n💜 If your site is good after both recent updates, that's good news! But be careful with scaling content, and invest in your product pages.\n\nHave you worked with sites that dropped in the November or December core update? What patterns did you see? | 24 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFEdns2o2Bluw/feedshare-shrink_800/B4EaKimqlKG0Ak-/0/1798024375011?e=2147483647&v=beta&t=ow1ZAtAwMwYZadNXSb7DXncTubs2fqB2J0GYehjuvjo",
+  "ts": "2026-12-23T11:12:57.468000+00:00",
+  "col": "s",
+  "sum": "Anastasia Kotsiubynska sees two patterns in product sites that dropped in the November core update: large sets of template pages and bloated blogs. On one site, about 40% of pages came from one template, and the whole domain fell.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/david-carrasco-pamies_mark-williams-cook-ha-abierto-gratis-los-ugcPost-7541458980469129217-1661/",
+  "name": "David Carrasco Pamies",
+  "sub": "Founder, Magnify",
+  "avatar": null,
+  "text": "Mark Williams-Cook ha abierto gratis los datos de AlsoAsked sobre People Also Ask. Puedes ver cada cuánto sale la caja en Google y cuántas de sus respuestas son AI Overviews, por país y por idioma, y descargarte el CSV o el gráfico.\n \nhttps://lnkd.in/dQGqjbsg\n \nEn septiembre, Mark ya avisó de lo que venía. Con 19,2 millones de PAA en inglés, el 97% de las respuestas eran AI Overviews y que lo más probable era acabar cerca del 100%.\n\nEl 3% libre era su táctica anti monopolio. Que no me digan a mí...\n \nVeamos el spanish. He puesto juntos España, México, Argentina, Colombia, Perú y Bolivia (es la imagen).\n \nLa curva es casi la misma en los seis. En España, los AI Overviews eran alrededor del 5% de las respuestas de PAA en abril y el 97% en septiembre. En lo que va de diciembre pasan del 99%. Bolivia iba algo por detrás hasta julio y en agosto ya había alcanzado al resto.\n \nComo apunte: Ese 99% es sobre las respuestas que salen dentro de People Also Ask, no sobre todas las búsquedas de Google. Y son búsquedas hechas en AlsoAsked, que supongo que tiran más a pregunta que las de cualquiera un martes por la tarde.\n\nLos miércoles son para ChatGPT.\n \nAun así, tener esto por país y en español, sin montarte tu propio rastreo, me parece un regalazo. Sirve para enseñárselo a un cliente que pregunta por qué ya no ve su párrafo en esa caja. O para mirar si tu mercado va al ritmo de los demás antes de copiar conclusiones sacadas en inglés.\n \nGracias, Mark. Ya tengo entretenimiento para la sobremesa de Navidad.",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHymCgd_rKxEw/feedshare-shrink_800/B4DaKik.tRHYAk-/0/1798023933225?e=2147483647&v=beta&t=0ab9ikV3rBBg4g8Fd7l242QYG6sqeoxxnvWahinEXgA",
+  "ts": "2026-12-23T11:05:34.476000+00:00",
+  "col": "g",
+  "sum": "AIOs made up about 5% of People Also Ask answers in Spain in April and more than 99% so far in December, David Carrasco Pamies finds in AlsoAsked data. The figure covers only answers inside the People Also Ask box.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/brodieclark_big-seo-news-google-now-has-its-own-mcp-ugcPost-7541457346242404352-N4iv/",
+  "name": "Brodie Clark",
+  "sub": "Independent SEO consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEmg43NLyajtA/profile-displayphoto-scale_400_400/B4EZ0H7THFHYAk-/0/1773954481059?e=2147483647&v=beta&t=DKwquaUwrwa_s9sAn4CqlkG7Rq60pu5d6nJmGWnxGWk",
+  "text": "Big SEO News: Google now has its own MCP server for Search Console. That means you can chat with your GSC data in Claude, for free.\n\nNo exports. No third-party connectors. Just connect directly and get an answer from your live GSC data.\n\nI got it up and running today with a bit of troubleshooting in Claude, and here's what stands out to me:\n\n• AI features: pull performance for Google's generative AI features on their own\n• Branded vs non-branded: split your traffic without writing any regex\n• Hourly data: dig into the last 10 days, hour by hour\n• Scale: up to 25,000 rows per request (the GSC interface stops at 1,000)\n• Discover, News, Image and Video data too\n\nSo you can ask things like:\n\n• \"Which pages lost the most non-branded clicks this month, and which queries drove it?\"\n• \"Which of my pages get the most visibility in AI features?\"\n\nNow, the catch. The setup steps doing the rounds didn't quite work for me in Claude. Here are the 3 changes to make:\n\n1. Create a \"Web application\" OAuth client, not \"Desktop app\"\n2. Add this redirect URI: https://claude(dot)ai/api/mcp/auth_callback\n3. Using Google Workspace? Set your audience to \"Internal\" and skip publishing the app\n\nThen add this as a custom connector in Claude, along with your client ID and secret: https://searchconsole(dot)googleapis(dot)com/mcp\n\nIt's still early (there's no URL inspection or sitemap data yet), but in my opinion, this makes GSC data a lot more accessible for those who aren't using 3rd party tools (note: you could already chat with your GSC data using the SERP Lens MCP).\n\nTry the above and let me know how you go! Link in the comments to the original article with some additional details via Barry Schwartz. | 22 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQFWSIji0DABhQ/feedshare-shrink_800/B56aKijfawHwAg-/0/1798023542817?e=2147483647&v=beta&t=J2Z6bS3usEdunu7Bsj98FkSYbp5RRaChA5lPppRd2Xc",
+  "ts": "2026-12-23T10:59:04.846000+00:00",
+  "col": "g",
+  "sum": "Brodie Clark connected Claude to the Search Console MCP server and lists what it returns: AI features data, a branded and non-branded split, and hourly data for the last 10 days. Clark says the setup needed three changes to work in Claude.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/markseo_holiday-gift-alsoasked-has-opened-up-ugcPost-7541444781093199872-8aTo/",
+  "name": "Mark Williams-Cook",
+  "sub": "Founder, AlsoAsked",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGPBXY4DDk12g/profile-displayphoto-scale_400_400/B4EZ7c.eYQKcAg-/0/1781823827484?e=2147483647&v=beta&t=wS5kgO6qdrUz8hw-gT49du8qMC98Q5_OzHD9d9VmY0A",
+  "text": "🎁 Holiday gift: AlsoAsked has opened up all its live data, so anyone can compare how often PAAs are appearing by country or language over time, including how often AIOs appear. So much interesting data in here!\n\nFirst question: WHAT does Google have against Balkan languages, cc Iva Jovanovic, Eva Mermingi, Krešimir Ćorluka, Yordan Dimitrov?!\n\nMight be helpful next time you're doing some research Glenn Gabe / Lily Ray, or if you want to check data for a story Barry Schwartz.\n\nYou can easily export CSV of data, or charts. Enjoy! https://lnkd.in/eGMzyXs9 | 21 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T10:09:09.081000+00:00",
+  "col": "g",
+  "sum": "AlsoAsked opened its live data for free, Mark Williams-Cook announces. Anyone can see how often People Also Ask shows by country and language, and how often the answers are AIOs.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/washingtons-plan-for-policing-ai-the-laws-it-already-has/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Washington's plan for policing AI: the laws it already has",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-23T09:28:20+01:00",
+  "col": "b",
+  "sum": "A White House memo of Dec. 22 tells federal agencies to police AI with existing laws, PPC Land reports. It creates no new rules. Exaggerated claims about AI products are among the harms it names.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kateshvchnk_google-just-published-ard-a-new-open-standard-share-7541421776690634752-nGJk/",
+  "name": "Kateryna Shevchenko",
+  "sub": "COO, DataForSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHzKKmYnQSwlw/profile-displayphoto-scale_400_400/B4DZkJZeH_IcAo-/0/1756799296712?e=2147483647&v=beta&t=LHuhkHwzns4zlOCodDAngGu_sxtygQ9nogMJBBJPV4I",
+  "text": "Google JUST published ARD, a NEW OPEN standard that lets AI agents find the tools and services they need ON THEIR OWN: a company puts ONE FILE on its site, and nobody has to connect each tool by hand !!! \n\n(Google co-wrote it with Microsoft, Cisco and others, and it comes with a companion AI Catalog 🤩) \n\nSo what actually changed❓ \n\nBefore, Google knew which websites exist because it crawls them. \n(AI agents had no standard way to do that.)\n\nSome registries existed, but they were locked into separate marketplaces, so connecting an agent to a service usually meant hardcoding it by hand :/ \n\nNOW it works like this: \n→ A company puts one file on its site: /.well-known/ard.json \n→ The file lists its agents, tools and MCP servers \n→ Agents and agent finders read it and find those resources ON THEIR OWN \n→ Chrome Lighthouse can already check if the file is built right \n\nThink robots.txt and sitemap, but for agents. \n\nThere is a trust part too. The file can carry signatures, so a finder can check who is really behind an agent. \n\nWhat do you think: will you set it up? 👇 | 39 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQE3mDkUF2nBjA/feedshare-shrink_800/B4EaKiDIWHIsAg-/0/1798015061450?e=2147483647&v=beta&t=0B6l62mKkDe67MdJUCvoEM8l6QDNUrlkMpcJtvz4AiA",
+  "ts": "2026-12-23T08:37:44.404000+00:00",
+  "col": "g",
+  "sum": "Google co-wrote ARD, an open standard that lets AI agents find a company's tools and services from one file on its site, Kateryna Shevchenko reports. Microsoft, Cisco and others took part, and Chrome Lighthouse can already check the file.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/alvaro-pena-de-luna_google-ha-abierto-search-console-a-la-ia-share-7541412374973648896-rl-X/",
+  "name": "Álvaro Peña de Luna",
+  "sub": "Co-CEO and Head of SEO and AI, iSocialWeb",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQF927nrClAevw/profile-displayphoto-scale_400_400/B4DZiJJcaCGsAo-/0/1754647615098?e=2147483647&v=beta&t=p8f8li3i_f2x7T33wWq08I9lv6zG1t_L8R1T5mnRr2s",
+  "text": "Google ha abierto Search Console a la IA y no lo ha anunciado.\n\nLe he preguntado qué sabe hacer. Contesta.\n\nLa dirección es suya, funciona y no aparece en su lista de conexiones oficiales, actualizada el 17 de diciembre. Tampoco en las novedades del buscador.\n\nSin iniciar sesión te dice qué ofrece. Son dos cosas.\n\nLa lista de tus webs en Search Console.\nY tus clics, impresiones, CTR y posición, por búsqueda, página, país, dispositivo y día.\n\nTambién separa las búsquedas con tu marca de las que no la llevan. Y lo que pasa en las respuestas con IA de Google.\n\nPara ver tus datos sí hay que entrar con tu cuenta. Y las dos funciones son de solo lectura.\n\nLo que cambia para una empresa.\n\nHasta ahora, lo habitual para que una IA mirase tu tráfico era exportar un archivo o conectar un programa de otra empresa. El archivo tiene un problema que conté la semana pasada: no dice qué búsqueda lleva a qué página, y la IA lo adivina. Por aquí puede pedir las dos cosas juntas.\n\nLo que no hace.\n\nNo comprueba si una página está indexada. No mira los sitemaps. Y quien ya la ha conectado cuenta que los datos de la IA salen por página y por día, no por pregunta. En qué preguntas te nombra hay que medirlo aparte, que es lo que hacemos con Mencoro.\n\nDos avisos si alguien lo va a montar en tu empresa.\n\nAl no estar anunciada, Google puede cambiarla o quitarla cuando quiera. Para probar, sí. Para colgar de ella el informe de cada mes, todavía no.\n\nY hay dos permisos posibles: uno solo lee y el otro también gestiona. Elige el de lectura.\n\nLa IA te dirá rápido qué ha bajado. Por qué ha bajado y qué hacer sigue siendo SEO.\n\nEn el primer comentario te dejo la dirección y cinco preguntas para pegar.\n\n¿Qué le preguntarías tú primero?",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQE0drojskaKuA/feedshare-shrink_1280/B4DaKh6l9LHkAI-/0/1798012821577?e=2147483647&v=beta&t=45THVjR2xyQoZ3JTkFL9A8tjdWe6ewPkgala_buXSns",
+  "ts": "2026-12-23T08:00:22.860000+00:00",
+  "col": "g",
+  "sum": "Álvaro Peña de Luna says the Search Console MCP server is read-only and has no index checks or sitemaps. Peña de Luna warns that Google can change or remove it at any time, because Google has not announced it.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/ramesh-s-bisht_now-this-is-where-google-search-is-getting-share-7541371820734783488-kMCj/",
+  "name": "Ramesh Singh",
+  "sub": "GM and Head of SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQF2vf-afJSkuw/profile-displayphoto-scale_400_400/B4DaA.VTpEKYAg-/0/1787752168898?e=2147483647&v=beta&t=qO97Dog2v3tpY30QlW4nTFOjE6vtbQ1wCamacBCb6Ts",
+  "text": "Now this is where Google Search is getting interesting!\n\nGoogle is rolling out Connected Apps in AI Mode and Gemini in India, bringing eight popular apps directly into the search conversation.\n\n• Bigbasket, Swiggy Instamart and Zepto for grocery shopping.\n• Urban Company for home and personal care services.\n• Canva and Adobe for designing.\n• YouTube Music for playlists.\n• Calm for meditation, initially in AI Mode.\n\nFor example, while searching for a recipe in AI Mode, you simply tag @Zepto or @bigbasket, build your grocery cart with live local pricing, modify items through follow-up queries and proceed to the partner app for payment.\n\nThe rollout starts in English on Android and iOS, with optional account linking.\n\nFrom an SEO perspective, I see this as a significant shift in the search journey. Google is moving beyond helping users find information towards helping them complete tasks.\n\nEarlier, users searched, compared websites and visited them before making a decision. Now, much of this journey might happen within a single conversation.\n\nThis also raises an important question for businesses. Will ranking organically and getting recommended in AI answers be enough, or will integrating directly with AI platforms become equally important for customer acquisition?\n\nI believe the next phase of search optimisation will increasingly involve product and platform integrations, alongside SEO, AEO and GEO.\n\nSource: https://lnkd.in/g_pawBy5",
+  "img": null,
+  "ts": "2026-12-23T05:19:13.976000+00:00",
+  "col": "g",
+  "sum": "Google is rolling out Connected Apps in AI Mode and Gemini in India with eight apps, such as Zepto, Swiggy Instamart and Canva, Ramesh Singh reports. Users can build a grocery cart in AI Mode and pay in the store's own app.",
+  "themes": [
+   "aimode",
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_if-youre-rewriting-your-service-pages-for-share-7541367243193032704-qank/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "If you're rewriting your service pages for ChatGPT, I'd pause (one client's data says why)\n\nHere's the split from Bing Webmaster Tools\n\nAn accounting firm's blog posts and guides got cited 4,592 times in 3 months. The service and team pages? 407\n\nOuch (sorry, service pages)\n\nSo why does that happen? Well, people ask AI questions, and the blog is where we answer them. A service page mostly says \"here's what we do, book a call\"\n\nTo be fair, that's a total by page type (it doesn't count how many pages of each type the site has)\n\nIf I were planning content this week, I'd:\n\n→ Leave sales pages alone, they still close\n→ Link each post to the service it leads to\n→ Answer buyer questions on the blog first\n\nWhich page on your site do you think AI cites the most?\n\nP.S. Want to know which of your pages ChatGPT and Copilot cite? DM me and our team will run an AI visibility audit for you. | 55 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T05:01:02.605000+00:00",
+  "col": "s",
+  "sum": "An accounting firm's blog posts and guides got 4,592 AI citations in 3 months in Bing Webmaster Tools, Steven Schneider reports. Its service and team pages got 407. The totals do not adjust for how many pages of each type the site has.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_reminder-google-quietly-added-a-new-set-share-7541344778123399168-YQN3/",
+  "name": "Simone Parodi",
+  "sub": "SEO consultant for ecommerce",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "Reminder: Google quietly added a new set of Merchant Center attributes\n\nThey're called conversational attributes, and they exist for one reason: to feed your products into AI-driven surfaces like AI Mode in Search.  \n \nHere's what you can now submit:  \n \n→ Question and answer - FAQs straight in your feed (\"Does it support Bluetooth?\")  \n \n→ Document link - manuals, assembly guides, spec sheets (PDF)  \n \n→ Related product - accessories, required parts, \"often bought with\"  \n \n→ Item group title + Variant option - clean variant structure AI can actually parse  \n \n→ Popularity rank - how a product performs vs the rest of your catalog  \n \nA few things that make this a low-risk, high-upside move:  \n \nThey're optional and won't affect the approval status of your existing products.  \nYou can push them through a supplemental feed; no need to touch your primary data source.  \nIf the info already lives in description, product_highlight, or product_detail, you don't duplicate it.  \n \nFeed optimization used to be about getting approved and ranking in Shopping.  \n \nNow it's also about being machine-readable for AI answers.  \n \nThe brands that structure their product data for conversational retrieval will be the ones AI surfaces actually cite and recommend.  \n \nThis is \"GEO\" at the feed level. And the spec is already live.  \n \nCorrelate post: https://lnkd.in/dB3beUzw",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQH8N8R5RekYpw/feedshare-shrink_800/B4DaKg9HKKHkAg-/0/1797996704992?e=2147483647&v=beta&t=VhdClSr3UNon5X3sy0WC0_WvYlUcE7BSDGKSP2kb-qc",
+  "ts": "2026-12-23T03:31:46.515000+00:00",
+  "col": "g",
+  "sum": "Merchant Center now takes conversational attributes for AI surfaces such as AI Mode, Simone Parodi notes. They include questions and answers, document links, related products and popularity rank. They are optional and do not affect product approval.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aleyda_which-3rd-party-sites-types-gained-lost-share-7541265490720051200-v_u-/",
+  "name": "Aleyda Solís",
+  "sub": "Founder, Orainti",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHPEQZlcpVkYQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718713124298?e=2147483647&v=beta&t=7mp4PS1QRho1LsuaVAngTVDRZdO7gF5nFEfgFNZC9XQ",
+  "text": "👀 Which 3rd-party sites types gained & lost AI citation influence in 2026? I analyzed 6K cited websites across 50 topics in ecommerce, SaaS, finance, travel and real estate in the US, UK and Spain, comparing January vs. November 2026, using Similarweb AI search data for ChatGPT, Gemini and Claude combined, and there have been important shifts: \n\n🔴 The biggest decreases:\n* Editorial publications and comparison articles went from 34.6% to 11.4% of citation influence.\n* Social media, communities and video platforms went from 22% to 4.2%.\n\n🟢 The biggest increases: \n* Other brands, vendors and service providers increased from 9% to 21.9%\n* Retailers, marketplaces and aggregators went from 13.3% to 21%\n* Data, tools and comparison platforms from 3.5% to 11.1%\n* Authorities, research and reference sites from 7.7% to 13.2%\n\nDoes this mean you should stop investing in digital PR and social media? Of course not! There's more to take into account... and I'll be sharing many more insights from a comprehensive research I've done, including: \n\n* Which brands won and lost AI search visibility across top industries and markets\n* How much citation sources changed locally vs. globally\n* How often brands increased visibility while their own sites lost citation influence\n* Whether higher AI search visibility actually translated into more AI traffic\n* Where to prioritize your AI search optimization efforts in 2027\n\nSubscribe to the free SEOFOMO newsletter to avoid missing out: seofomo(.)co 🙌 | 69 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEPYt06f4jXhA/feedshare-image-high-res/B4EaKf1AKxHEAU-/0/1797977801711?e=2147483647&v=beta&t=jOjji2tm9dC-mF7IAV8PXKVlJVJikgQrg6rYlrIZX_M",
+  "ts": "2026-12-22T22:16:42.925000+00:00",
+  "col": "s",
+  "sum": "Editorial and comparison articles fell from 34.6% to 11.4% of AI citation influence between January and November, Aleyda Solís finds across 6,000 cited sites. Other brands and vendors rose from 9% to 21.9%.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/opera-renews-with-google-through-2027-the-us-has-to-wait/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -69,6 +574,36 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marie-haynes_google-research-just-published-a-really-interesting-share-7541239340354486272-Hsho/",
+  "name": "Marie Haynes",
+  "sub": "SEO and AI consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHq6Ewa6-N8Uw/profile-displayphoto-scale_400_400/B4EZi6dOIwHoAg-/0/1755474880414?e=2147483647&v=beta&t=5KxMc537diJjCbU3BWcOKXHQUVW-b2Iq4WxTR8bKANY",
+  "text": "Google Research just published a really interesting post that could be a big clue for how Google eventually reports on conversational AI Mode queries.\n\nTo protect user privacy, Google has always hidden queries unless enough people search the exact same phrase. That worked fine when thousands of people typed \"running shoes.\" With AI search, people type long, personal prompts that almost never repeat word for word, so those old privacy filters end up hiding a huge chunk of real search volume.\n\nNormally, you'd solve that by turning queries into vector embeddings and clustering them mathematically. Google says that approach loses nuance, misses new trends, and turns to mush when you add privacy noise.\n\nSo instead, Google built a new system for AI performance insights in Google Merchant Center that skips vector clustering and works directly in plain text with LLMs:\n   \n1. It pulls out core keywords and situational clues from queries, adds a bit of random noise to the counts, and drops anything rare or personally identifying.\n\n2. Using only those privacy-safe terms, an LLM builds a topic tree focused on the \"why\" (like \"preparing for a marathon\" or \"furnishing a small apartment\") instead of the \"what\" (like \"sneakers\").\n\n3. Lightweight classifiers then sort hundreds of millions of Shopping queries into those topics at scale.\n\nIt's not in Search Console yet and it's not a ranking update, but it shows how Google is actually solving conversational query reporting while protecting privacy (and it's a good reminder to make sure our Main Content helps with the real-life situation behind a search, not just product nouns).\n\nFull post here: https://lnkd.in/gidhDCDC | 14 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-22T20:32:48.192000+00:00",
+  "col": "g",
+  "sum": "Google Research explains how Merchant Center groups long AI searches into topics while it protects privacy. Marie Haynes sees a clue to how Google may one day report conversational AI Mode queries. The system is not in GSC.",
+  "themes": [
+   "aimode",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "name": "OpenAI",
+  "sub": "openai.com",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "logo": "https://www.google.com/s2/favicons?domain=openai.com&sz=128",
+  "ts": "2026-12-22T19:00:00+00:00",
+  "col": "c",
+  "sum": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra. It adds company screeners, more precise financial search and new data from LSEG and Grata Intelligence.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://ppc.land/cookies-that-only-count-visitors-intrude-on-privacy-top-german-court-finds/",
   "name": "PPC Land",
@@ -80,6 +615,68 @@
   "sum": "Germany's top civil court says a tool that only counts visitors still needs consent to store data on their devices, unless a legal exception applies, PPC Land reports. An anonymized IP address does not change that. The court left open whether pure audience counting can be exempt.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_from-claudias-article-5-things-google-says-share-7541151838935625728-3Tap/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI search consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "From Claudia's article: 5 things Google says you can skip: \n*You don’t need llms.txt or any other special machine-readable file to appear in Google’s generative AI search. \n*Structured data isn’t required either, and there’s no special http://schema.org\n markup to add. It still helps with eligibility for rich results in regular Search. \n*You don’t need to break content into tiny pieces. Google says its systems can understand multiple topics on a page and show the relevant part. Paragraphs, sections, and clear headings are for people. \n*You don’t need to rewrite content for AI systems or chase every long-tail variation, because the systems understand synonyms and general meaning. \n*Seeking inauthentic mentions “isn’t as helpful as it might seem.” The deck says the generative AI features depend on both the core ranking systems and the spam systems.  \n\nAnd the summary slide closed with tip 10:  *Good SEO is good “GEO/AEO.” A footnote added that the tips generally apply to Gemini, too, since Gemini is grounded in Google Search. \n\nAlso, check out the part below in Marie's share about Agents. | 11 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-22T14:45:06.228000+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe shares five things Google says sites can skip for AI search, from Claudia Tomina's article. They include llms.txt, special markup and content cut into tiny pieces. Google's deck also says good SEO is good GEO.",
+  "themes": [
+   "local",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/nathangotch_i-dont-know-who-does-seo-at-amazon-but-share-7541148453557596160-1vdY/",
+  "name": "Nathan Gotch",
+  "sub": "CEO, Rankability",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQHOxXdAAX6RQw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1651848439583?e=2147483647&v=beta&t=F9znwDX1y5OaPu-Z9ikRc1sedCVm4Ib_K3R9TNOHuEU",
+  "text": "I don't know who does SEO at Amazon, but I'm really confused by something.\n\nHere's the situation:\n\n> Amazon dominates Google for \"white elephant gifts\"\n\n> The page that dominates is /white-elephant-gifts/s?k=white+elephant+gifts\n\n> But /white-elephant-gifts/ is a 404\n\nAnd there is no canonical tag.\n\nWhat am I missing here?\n\nP.S. This is a widespread thing on Amazon. | 121 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHK6waonrYZag/feedshare-shrink_800/B4EaKeKjvKG8Ag-/0/1797949898432?e=2147483647&v=beta&t=EjR4wr1VVVKCQ_lBsMbNU8qaQS6fedUojm-xi9CWjdA",
+  "ts": "2026-12-22T14:31:39.091000+00:00",
+  "col": "s",
+  "sum": "Amazon dominates Google for 'white elephant gifts' with an internal search URL, while the parent folder returns a 404 and the page has no canonical tag, Nathan Gotch finds. Gotch says the pattern is widespread on Amazon.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_so-is-google-handling-that-directory-on-ugcPost-7541141148174831616-5TKo/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI search consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "So, is Google handling that directory on CNN differently from the other parts of the site? It did drop heavily when I wrote about \"The Nightmare on Affiliate Street\" back in the fall of 2024, but it has rebounded (just not to where it was then) -> CNN Underscored Receives Early Present During Holiday Season\n\n\"According to the Skydance-owned news network, CNN Underscored posted its best performance in three years, with year-over-year revenue growth during this critical period. It outperformed on all key metrics, beating its targets: Earnings were up 173%, page views rose 172%, and click-through rate increased 32%, up 2 points year over year.\"\n\nhttps://lnkd.in/guQr3VUw",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHZCNpc7VyDMA/feedshare-image-high-res/B56aKeD6bBI4AU-/0/1797948155846?e=2147483647&v=beta&t=vqgOKSWpFdYFTqCUCSR29zilG1rRQ1uUECBdrZhlF7E",
+  "ts": "2026-12-22T14:02:37.352000+00:00",
+  "col": "g",
+  "sum": "CNN Underscored's page views rose 172% in the holiday season, Glenn Gabe reports from an article on CNN's results. The section dropped heavily in fall 2024 and has since rebounded, but not to its earlier level.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marie-haynes_danny-sullivan-recommended-not-showing-an-share-7541137376790691840-z2Xk/",
+  "name": "Marie Haynes",
+  "sub": "SEO and AI consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHq6Ewa6-N8Uw/profile-displayphoto-scale_400_400/B4EZi6dOIwHoAg-/0/1755474880414?e=2147483647&v=beta&t=5KxMc537diJjCbU3BWcOKXHQUVW-b2Iq4WxTR8bKANY",
+  "text": "Danny Sullivan recommended \"not showing an agent something different than what you'd show a person,\" which contradicts the Google Cloud article (now taken down) which recommended creating separate markdown versions of your pages for agents.\n\n\"He expects agent-specific practices to emerge inside Google’s guidelines. What he doesn’t expect to be acceptable is showing an agent something different from what you’d show a person. I asked about data that reaches an agent through MCP and never appears in search, and he said that part is still being worked out.\"\n\nAlso, I found it interesting how he shared that Gemini in the app does a different type of query fanout than Gemini in AI Mode.\n\nGreat interview by Claudia Tomina:\n\nhttps://lnkd.in/g5fhGCPi | 11 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-22T13:47:38.184000+00:00",
+  "col": "g",
+  "sum": "Google's Danny Sullivan recommends against showing an agent something different from what a person sees, Marie Haynes notes from Claudia Tomina's interview. Sullivan also says the Gemini app and AI Mode use different types of query fan-out.",
+  "themes": [
+   "agents",
+   "local"
   ]
  },
  {
@@ -95,6 +692,84 @@
   "themes": [
    "gsc-ai",
    "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/drishtigupta99_technicalseo-aivisibility-ecommerceseo-share-7541132462957948929-oX8c/",
+  "name": "Drishti Gupta",
+  "sub": "Senior SEO Analyst, Botpresso",
+  "avatar": null,
+  "text": "Meta's Muse doesn't click your filters. It figures out their URLs.\n\nOver 14 days, around 85% of Muse sessions on one Bulgarian retail website recorded zero clicks in Microsoft Clarity.\nBut zero clicks didn't mean zero activity.\n\nAcross ~570 zero-click sessions, 12% started on internal search results and 14% ended there.\nFor the sessions that started there, Muse went straight to a search URL rather than through the site's search box. It used three URL formats: /search/?q=, /search/?query= and /catalogsearch/result/?q=.\n\nI investigated one session more closely.\n\nThe apparent task: Check whether a LEGO Speed Champions set was available across physical stores.\n\nMuse loaded 25 pages. Only 1 of 24 transitions followed a link on the previous page.\n\nA human would use the filter panel. Muse constructed URLs and tested parameters until they worked:\nbrand=lego ✗ → marka=lego ✓\nseria ✗ → seriya ✓\nIt then reused the working parameters across store pages.\n\nAI agents may not navigate websites the way people do. They can construct their own routes to reach the information they need.\n\nClick data alone won't tell us the whole story.\n\nBackground: Microsoft Clarity (https://lnkd.in/d_6p7s8y) | Botify (https://lnkd.in/dcQdAnma)\n\n#TechnicalSEO #AIVisibility #EcommerceSEO | 10 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGsbEV5fg7_zQ/feedshare-shrink_800/B4DaKd8Ax3JYAg-/0/1797946084751?e=2147483647&v=beta&t=kBc9gAIYWRN0IKiacRtugVJQG1ualwcRpQaPXKwCOOw",
+  "ts": "2026-12-22T13:28:06.635000+00:00",
+  "col": "t",
+  "sum": "About 85% of Meta Muse sessions on one Bulgarian retail site had zero clicks in Microsoft Clarity over 14 days, Drishti Gupta finds. In one session, Muse loaded 25 pages and followed a link only once. It built the filter URLs itself.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_google-has-always-said-it-would-experiment-share-7541125695629025280-0kFG/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI search consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "Google has always said it would experiment with ads within the AI answer, even 'sponsored parts of answer'. Also, check the part below about \"Intentional Discover\" ads -> Google is testing changes to AI Overviews and AI Mode to boost ad click-throughs, including experimenting with ad placement within AI Overviews answers  \n\n\"Google is planning a confidential test of Intentional Discovery, a new ad product that helps brands reach people seeking more-general advice, before they know which brand or product they want, according to a Google slide deck viewed by The Wall Street Journal.\"\n\n\"The new offering places a conversational Sponsored section inside AI Overviews and AI Mode answers, with a Gemini-powered AI explanation of why an advertiser’s product fits a user’s query. For instance, if someone is looking to buy new headphones, the text might note that a particular model of earbuds is highly rated. The AI response also suggests follow-up questions to help guide users toward a purchase.\"\n\n\"It is also exploring how much of the ad should be in Google’s voice versus the advertiser’s, the people said.\"",
+  "img": null,
+  "ts": "2026-12-22T13:01:13.178000+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe quotes The Wall Street Journal on Intentional Discovery, a planned Google ad test. It puts a Sponsored section inside AIOs and AI Mode, where Gemini explains why a product fits the search.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/gunterjohannes_if-your-geo-strategy-for-2027-is-focused-share-7541123657398398977-UU7-/",
+  "name": "Gunter Johannes",
+  "sub": "SEO and AI search strategist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGh6g1vpnXsOw/profile-displayphoto-scale_400_400/B4DaFEk1oJH8Ag-/0/1792151872566?e=2147483647&v=beta&t=SMTfzKwtXFp-D-rC-Ci3gkk5rZwrEQqNdAbi68XZ6yU",
+  "text": "If your GEO strategy for 2027 is focused primarily on getting your website cited by ChatGPT, you might be measuring the wrong thing.\n\nI've been reviewing LLM Pulse's State of GEO 2027 report alongside recent research from Ahrefs, Semrush, Growth Memo and Momentic.\n\nA few findings stood out:\n• 63% of cited domains changed between consecutive weeks. (LLM Pulse, State of GEO 2027)\n• 96% of AI citations pointed to third-party websites. (LLM Pulse, State of GEO 2027)\n• Brands with 10x more web mentions typically received 3.7x more AI mentions. (Ahrefs, analysis of 260 million AI prompts)\n• Only 15.2% of 1,094 studied ChatGPT topic categories had a clear brand leader. (Semrush & Growth Memo)\n• AI can cite your website without mentioning or recommending your business. (Momentic & Semrush)\n\nThese findings reinforce something I've been discussing for some time: AI visibility extends well beyond your own website.\n\nIt's the combination of topical authority, entity consistency, expert-led content, customer reviews, industry publications and independent brand mentions that I call the \"Circle of Truth.\"\n\nGoing into 2027, I'd focus on five things:\nBuilding brand authority beyond your website.\nEstablishing clear and consistent entity information.\nCreating content across the entire buyer journey.\nMeasuring visibility across multiple AI platforms.\nTracking brand mentions, recommendations and citations as separate metrics.\n\nTraditional SEO remains an important foundation, but ranking well and being consistently recommended by AI are two different outcomes.\nFor me, the real measure of GEO success is whether a brand becomes a recurring, credible recommendation across the topics that matter to its business.",
+  "img": null,
+  "ts": "2026-12-22T12:53:07.226000+00:00",
+  "col": "s",
+  "sum": "Gunter Johannes sums up recent GEO studies. LLM Pulse finds that 63% of cited domains changed from one week to the next and that 96% of AI citations pointed to third-party sites.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/kevinindig_didnt-have-capital-one-buying-cars-dot-com-ugcPost-7541119105278603264-ih1z/",
+  "name": "Kevin Indig",
+  "sub": "Growth Advisor",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQH0W3jJfrJmjg/profile-displayphoto-shrink_400_400/B4EZOTOTj8HkAk-/0/1733341823286?e=2147483647&v=beta&t=IDdleMo-nAqe1J2FVY2Xa5NdoiL7zfPvugowmlLIj1M",
+  "text": "Didn't have Capital One buying Cars dot com on my bingo card!\n\nSince SEO is a core part of the business, I dug into the landscape shift that probably drove part of the decision to sell.\n\nTwo datapoints stand out:\n1/ The team behind the site did a great job in growing Google visibility (blue links) by +30% between February and October.\n\nCars consistently outperforms the industry average (mean) by 45-120%.\n\nCEO Tobias Hartmann mentioned that in the Q3'26 earnings:\n“These are long-term marketplace differentiators and key to sustaining our high brand recognition among car shoppers. Case in point, Q3 organic traffic volume grew year over year, and organic traffic as a percent of total traffic was at its highest level in nearly two years. For dealers and OEMs, we continue to advance product innovations such as VIN- and lead-specific intelligence and AI solutions to drive more car sales.”\n\nBut then came the November Core Update and seemingly wiped out all the gains. I think the timing of the update is more coincidence that causation. Which brings me to point 2:\n\n2/ That drop in blue links went hand-in-hand with a split in AI visibility (data: Growth Intelligence Index).\n\nCitations in AI Mode fell alongside classic organic rankings, while citations in Google's AI Overviews spiked.\n\nAt the same time, brand mentions climbed across the board:\n+113% in AI Overviews\n+19% in ChatGPT\n+4.2% in AI Mode\n\nHere's why that shift matters for the business:\n\nCars.com makes a big share of its revenue by selling leads to dealers. Classic blue links send high-intent shoppers straight to a listing page where they convert. AI mentions and citations do a different job: they build brand recall, not click volume.\n\nGetting named in an AI answer doesn't pay the bills the way a high-intent click does.\n\nSo, my take: this was a smart time to sell. Turning a lead-gen marketplace into an AI-era brand isn't impossible, but it's a slow, expensive pivot. Cars.com likely just exited near its highest valuation in years. | 56 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQH3G0xDgb2l9g/feedshare-shrink_800/B4EaKdv3OoGUAg-/0/1797942899928?e=2147483647&v=beta&t=RKqJrvpyft3Da57G3VgYO1L934RLFH_VA8ElDAtiZPQ",
+  "ts": "2026-12-22T12:35:01.916000+00:00",
+  "col": "s",
+  "sum": "Cars.com grew its Google visibility by 30% from February to October, then lost the gains in the November core update, Kevin Indig reports. AI Mode citations fell too, but AIO citations jumped and brand mentions in AIOs rose 113%.",
+  "themes": [
+   "core",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/thinkingslow_traffic-explorer-ugcPost-7541095230075457536-98U1/",
+  "name": "Ryan Law",
+  "sub": "Director of Content Marketing, Ahrefs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQErblXdpKvwjA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516875108595?e=2147483647&v=beta&t=Uhr4UGUEvDSQfz_3PCfhwN0HIITcBlsa7fMLkFQVdY8",
+  "text": "want to see which of your competitor's blog posts perform the best on LinkedIn? or which niche communities and newsletters they sponsor?\n\nor which of their research studies drove the most traffic?\n\nwe just launched one of our BIGGEST new products: Traffic Explorer.\n\nnow you can go beyond organic search, and estimate almost any website’s performance across other crucial online channels: AI, social, paid ads, display, email, newsletters, referrals, and direct. with this data you can:\n\n- track down the niche communities and newsletters sending the most traffic to your competitors\n\n- find a site's most popular research studies, announcements, and free tools, from every channel, not just search\n\n- see which landing pages competitors are spending their ad budget on\n\n- estimate how much traffic AI search sends any website, and which assistants (ChatGPT, Claude, Gemini, Perplexity) send the most\n\n- see which pages win in Bing, Brave, and DuckDuckGo, the indexes behind many AI assistants\n\n- find partners, podcasts, and places to run ads by spotting the sites your audience already visits\n\n- reverse engineer a competitor's product by seeing which features get the most visits\n\n- and, of course, find your competitors' hottest social content\n\ni've been getting to grips with Traffic Explorer. here are seven of my favorite use cases: https://lnkd.in/eC8td6vy | 20 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-22T11:00:09.624000+00:00",
+  "col": "s",
+  "sum": "Ahrefs launched Traffic Explorer, Ryan Law reports. It estimates a site's traffic from AI, social, paid ads, email, referrals and direct, and shows which AI assistants send the most visits.",
+  "themes": [
+   "traffic"
   ]
  },
  {
@@ -138,6 +813,37 @@
   "themes": [
    "agents",
    "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/davidkonitzny_browsing-multiple-options-ugcPost-7541053554904457218-Z63h/",
+  "name": "David Konitzny",
+  "sub": "GEO Researcher, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFo48OP-Aa6_g/profile-displayphoto-scale_400_400/B4EZ9wE1jkH8Ak-/0/1784291745465?e=2147483647&v=beta&t=HEN65RKo23s63cE66-RBmfI_gaR7W9DscwJMN25YzmE",
+  "text": "I found a hidden template in Google’s AI Overviews. 🔍\n\nWhile analyzing AI Overview responses in Peec AI, I came across something interesting: the underlying template and its formatting rules.\n\nThe template is called \"Browsing Multiple Options\".\n\nHere's how it's structured:\n\n👉 One bold recommendation up front, with a short lead-in sentence\n👉 Its own heading element instead of Markdown headings\n👉 One block per brand, starting with \"Attribute: Value\" bullets\n👉 A side-by-side comparison table\n\nAnd it's likely just one of many. Google seems to use different templates for different types of queries. This one appears when people compare options, such as \"X alternatives\".\n\nWhat does this mean?\nGoogle doesn't just list brands. It breaks them down into specific attributes like price or \"best for\" and compares them directly.\n\nMake sure your own pages clearly communicate these attributes. Otherwise, Google may fill the gaps with information from other sources.\n\nSwipe through to see the full template. 👉 | 11 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E1FAQF_atdsGnOA6A/feedshare-document-cover-images_480/B4EaKc0HXyJcBE-/0/1797927238587?e=2147483647&v=beta&t=NRSL5We0SeHIo9Tp2aqajru9mxYWpAfIpqKGui54PgU\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQF_atdsGnOA6A/feedshare-document-cover-images_480/B4EaKc0HXyJcBE-/1/1797927238587?e=2147483647&v=beta&t=CXHhlHSBjk4dmk2qMYwFcm-F9ggIOg9hYgiib1llUKs\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7541053554904457218\",\"height\":480,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-22T08:14:33.489000+00:00",
+  "col": "g",
+  "sum": "David Konitzny found a hidden AIO template called 'Browsing Multiple Options'. It gives one bold recommendation, then a block per brand with attributes, then a comparison table. Konitzny says it appears for searches such as 'X alternatives'.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aleyda_how-google-discover-changed-in-2026-youtube-share-7541053360070627328-Ij22/",
+  "name": "Aleyda Solís",
+  "sub": "Founder, Orainti",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHPEQZlcpVkYQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718713124298?e=2147483647&v=beta&t=7mp4PS1QRho1LsuaVAngTVDRZdO7gF5nFEfgFNZC9XQ",
+  "text": "How Google Discover Changed in 2026: YouTube Conquers the Americas, Europe Still Belongs to the Web and the Top News Domains Are Shifting 👇 A comprehensive research by Clara Soteras Acosta with Marfeel data: \n\n* The big story of the year is video. YouTube has become a major player in the Discover feed in the Americas, while in Europe websites still dominate. And alongside YouTube, X and Threads have become surprisingly important in some countries.\n\n* Video (YouTube) is everywhere in the US feed, and the language doesn’t matter, as Spanish-language content in the US shows. Websites went from 73% of the English feed in January to 23% in November, and from 93% to 29% in Spanish.\n\n* Discover is becoming much more local and specialised and the data confirms it : United Kingdom: tabloids down, local and specialist media up. \n\nRead it all - link in comments 👀 | 48 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFgb0t4Z5Vqow/feedshare-image-high-res/B4EaKc0Ei8H0AU-/0/1797927225849?e=2147483647&v=beta&t=DcfMIxETcGxC7YHpKLBlNygWrDtizBnSKL7j92iv5go",
+  "ts": "2026-12-22T08:13:47.037000+00:00",
+  "col": "g",
+  "sum": "YouTube now leads much of the US Discover feed, Aleyda Solís reports from Clara Soteras Acosta's study of Marfeel data. Websites fell from 73% of the English feed in January to 23% in November. In Europe, websites still dominate.",
+  "themes": [
+   "creators"
   ]
  },
  {
@@ -214,6 +920,36 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aivisibilityindex-aisearch-geo-share-7540951668209774592-bVqG/",
+  "name": "Search Engine Land",
+  "sub": "Search industry news",
+  "avatar": null,
+  "text": "Being mentioned in an AI answer and being cited as its source are two different results.\n\nSemrush's year-end AI Visibility Index study puts numbers on the gap. On ChatGPT in the US:\n– Honda is mentioned about 9 times as often as it's cited, Ford about 7 times\n– Walmart and Zillow go the other way, cited more often than they're mentioned\n– Wikipedia is cited 68 times as often as it's mentioned\n\nAcross five markets, product and service brands get 25% to 30% of mentions among the top 50 sites, but only 4% to 7% of citations. Community, video, reference and publisher sites hold 55% to 70% of them.\n\nThe study's rule of thumb: the typical top-100 site gets 6 to 10 citations per 10 mentions on ChatGPT, and 1 or 2 on Gemini.\n\nCitation benchmarks by platform and industry, across five markets: https://lnkd.in/eR2M5XYQ\n\n#AIVisibilityIndex #AISearch #GEO #SEO | 44 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHBGR6B_PG6Og/feedshare-shrink_800/B4EaKbXljxIsAg-/0/1797902981669?e=2147483647&v=beta&t=2mvDXymXljcmB6LjQF0zcyjmr47_KHTamE4vb0v4L4k",
+  "ts": "2026-12-22T01:29:41.808000+00:00",
+  "col": "s",
+  "sum": "AI mentions and AI citations are two different results, Semrush's year-end AI Visibility Index shows. On ChatGPT in the US, Honda is mentioned about 9 times as often as it is cited. Wikipedia is cited 68 times as often as it is mentioned.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_google-is-starting-to-gain-traction-against-share-7540914670715527168-L20d/",
+  "name": "Neil Patel",
+  "sub": "Co-founder, NP Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Google is starting to gain traction against ChatGPT.\n\nThere was a time when people were shifting from Google to ChatGPT, but it is starting to go the other way.\n\nLook at how it has changed over the last 3 years. | 96 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-21T23:02:40.918000+00:00",
+  "col": "g",
+  "sum": "Neil Patel says Google is starting to gain ground against ChatGPT, after a time when people moved from Google to ChatGPT. Patel shares a chart of the last three years.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://ppc.land/samsung-kills-its-news-app-and-points-3-3m-uk-readers-to-google/",
   "name": "PPC Land",
@@ -271,6 +1007,22 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_a-response-from-google-bold-parts-from-me-share-7540884268391075840-phLV/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI search consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "A response from Google (bold parts from me):\n“This post was written by our Cloud Networking team for customers focused on specific AI agent crawling use cases, but it was framed too broadly and didn’t reflect Google Search’s guidance,” a Google spokesperson told TechCrunch. “Search drives significant traffic to millions of websites, and our Search Relations team publishes official advice for site owners. We removed the post to avoid confusion, and we’re sorry for the editorial lapse.”",
+  "img": null,
+  "ts": "2026-12-21T21:01:52.439000+00:00",
+  "col": "g",
+  "sum": "Google told TechCrunch that its Cloud post on AI crawlers 'didn't reflect Google Search's guidance', Glenn Gabe reports. Google called it an editorial lapse and removed the post to avoid confusion.",
+  "themes": [
+   "agents",
+   "traffic"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://ppc.land/google-ai-overviews-double-to-54-8-of-us-desktop-searches-comscore-finds/",
   "name": "PPC Land",
@@ -297,6 +1049,36 @@
   "sum": "The Instinct texting assistant can now show US users product picks from Amazon's Alexa for Shopping. Checkout stays on Amazon, and PPC Land notes that Amazon has not said how sponsored listings apply to those picks.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_yet-another-example-of-a-disavow-file-that-share-7540867482006224896-5qLp/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI search consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "Yet another example of a disavow file that never should have been submitted. 1K+ domains picked up as \"toxic\" from a third-party tool. Site owner was like, I think I'll just delete it. Yep, good move. | 23 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHFxIx8OjGf3Q/feedshare-shrink_800/B56aKaLBCxKAAk-/0/1797882909144?e=2147483647&v=beta&t=VW8NR5vY-gP9RArQAHYZkP-2HGTp-UCFP-b9ToQT_LM",
+  "ts": "2026-12-21T19:55:10.253000+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe shows a disavow file with 1,000+ domains that a third-party tool marked as toxic. Gabe says the file never should have been submitted and backs the site owner's plan to delete it.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/lily-ray-44755615_there-was-an-interesting-pattern-stemming-ugcPost-7540847793238605826-oekZ/",
+  "name": "Lily Ray",
+  "sub": "Founder, Algorythmic; VP, SEO and AI Search, Amsive",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHubTQsuaQJew/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1667424638143?e=2147483647&v=beta&t=j8odOT7Jk9J37XFGjpbmoSo9rSN6ttB9S_X9dlE1HjQ",
+  "text": "There was an interesting pattern stemming from the December Core Update (yes, the one that rolled out simultaneously with the December spam update and very shortly after the November Core Update). The data below comes from the SISTRIX US Visibility Index, and I double-checked each trend in Ahrefs:\n\n*The (continued) rise in search visibility for UGC & community engagement sites*\n\nWhile Reddit itself dropped in overall visibility (via organic rankings), several other UGC sites saw big increases this time around.\n\nSistrix shows Reddit is down about 20% since December 1, and about 30% since before the November Core Update. Ahrefs shows the same trend, with estimated US organic traffic down about 12% and 20% over the same periods.\n\nAt the same time, since December 1, Sistrix shows Yelp up 55%, Last.fm 51%, Discogs 21%, YouTube 20% and Letterboxd 16%. Ahrefs supports the same trend for all 5.\n\nSome of this is a rebound: Yelp and YouTube both lost ground during the November Core Update, then bounced back.\n\nLooking at the keywords behind those gains, as one example - Letterboxd now appears on page 1 for film titles and actor names where it wasn't ranking at the end of November, like \"Twin Peaks.\" Last.fm is showing the same trend for artist names. In each case, a community/UGC site earned a new spot next to Wikipedia, IMDb and the official sites.\n\nThe sites gaining appear to be the ones where users contribute valuable UGC and first-hand insights like a review, a rating, a translation from a native speaker, a song or a video. I think this gives us a big clue about the type of information that is helpful for Google to surface (and is another way to combat the flood of AI-generated content) - real insights from real people (the \"E\" for experience in E-E-A-T). While Reddit is usually thought of as the be-all and end-all platform for UGC, I believe this core update suggests Google is looking for it in a lot more places than Reddit alone.\n\n(Also worth noting that the NY Times just announced it's buying Letterboxd for $330 million, which I see as another example of this same trend.)\n\nOf course - this is *not new* - and has been a broader trend since Google announced that it would be changing search to give better visibility to \"Hidden Gems\" in 2023 (which I wrote about a ton in 2023/2024). \n\nSince then, forums and UGC have surged across many sites, with Reddit being the most visible example. It's clear that UGC adds a lot of value to Google's results, and I would imagine this becomes even more true with searchers asking longer, more detailed, more personalized questions. | 91 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQFkW5L7OAnQqQ/feedshare-shrink_800/B56aKZ5G92JgAg-/0/1797878215106?e=2147483647&v=beta&t=K3adq6mA4sAsIs6Ro8a1qbpIh8T8dhgKxUMVn1BVCP4",
+  "ts": "2026-12-21T18:36:56.085000+00:00",
+  "col": "s",
+  "sum": "Several community sites gained in the December core update while Reddit fell about 20%, Lily Ray finds in SISTRIX data. Yelp rose 55%, Last.fm 51% and YouTube 20% since Dec. 1. Part of the Yelp and YouTube gain is a rebound.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -338,6 +1120,21 @@
   "ts": "2026-12-21T17:00:00+00:00",
   "col": "g",
   "sum": "Ask Advisor in Google Analytics now pulls Search interest data from Google Trends into its chat. Google says users can ask if Search interest in their category fell while their organic traffic dropped. The feature is in beta for English-language properties.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/seo-aisearch-google-share-7540819091637342208-IVu2/",
+  "name": "Search Engine Land",
+  "sub": "Search industry news",
+  "avatar": null,
+  "text": "For the past couple of years, Google has called AI click-loss studies flawed. Then a Google blog said \"far fewer people click through to see the source.\"\n\nThat Google Cloud post, now removed, also said the web's contract with crawlers \"is breaking.\" Why that's awkward for Google:\n– It lines up with the click studies Google pushed back on\n– It cuts against Google's argument in the Penske Media lawsuit that no such contract exists\n\nSEL's read: one team at Google not talking to the others. The same post even recommended LLMs.txt, which Google Search says it ignores.\n\nThe post, side by side with what Google Search has said: https://lnkd.in/e6vEyXcP\n\nHas Google's mixed messaging on AI clicks changed how you report traffic?\n\n#SEO #AISearch #Google #GEO | 18 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFhw9UIOS_GKg/feedshare-shrink_800/B4EaKZfAZLGUAg-/0/1797871372150?e=2147483647&v=beta&t=_ohGWxzW9dNNMRsl4M6xBLFrZfIo5fIw6Xu353z569Y",
+  "ts": "2026-12-21T16:42:53.090000+00:00",
+  "col": "g",
+  "sum": "The deleted Google Cloud post weakens Google's position on AI click loss, Search Engine Land says. It matches the click studies that Google disputed, and it cuts against Google's argument in the Penske Media lawsuit.",
   "themes": [
    "traffic"
   ]
@@ -1212,6 +2009,21 @@
   "sum": "From Jan. 15, Cloudflare will tell search and AI services by default if a page exists, if it loads, when it changed and how much interest it gets, Krunal Shah explains. It does not share page text or visitor data, and sites can turn it off under Agent Readiness.",
   "themes": [
    "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/muhammadnazimseoexpert_seo-googleupdates-searchconsole-share-7539932904047661056-iqC3/",
+  "name": "Muhammad Nazim",
+  "sub": "SEO Manager",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFfmiZLRDLmJw/profile-displayphoto-scale_400_400/B4DaFODT7sHsAk-/0/1792310855447?e=2147483647&v=beta&t=okDiLex7nV3GfdfM0WaRlrR_Anzld6Xn1hZHhyZ0bLM",
+  "text": "A quiet first week of a core update proves nothing.\nGoogle says the December core update started on 2 December. One agency tracking 707 keywords across 63 client sites saw almost nothing for the first ten days. Its volatility index sat between 4.42 and 5.26 from 4 to 11 December, close to its normal day of about 4.6.\nThen it moved. The index rose to 6.28 on 12 December, peaked at 7.64 on 14 December, and was still 6.64 on 17 December. The seven day average is 6.66 against that 4.6 baseline, elevated six days in a row.\nSo if your rankings were calm in early December, that was not a verdict. In this sample the shake arrived ten days after the start date Google gives.\nThree checks before you call your site unaffected:\nDate your first real move. A change on 12 December or later sits in a different part of this rollout than a change on 3 December.\nCheck the pattern, not the total. In the same data one sector averaged 8.34 while another sat at 3.16, which is normal. Your pages may not be moving together.\nWait for the settled week. Google marked the rollout complete on 18 December, and its own guidance is to compare a week after completion against the week before the update started.\nOne limit, stated plainly. This is one agency sample of 63 sites, and it cannot show what caused the 12 December rise. It shows timing, not cause.\nDid your rankings move when this update started, or ten days later?\n#SEO #GoogleUpdates #SearchConsole #DubaiBusiness",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGsRNMA5uj18w/feedshare-shrink_800/B4EaKM5BTuHgAg-/0/1797660087832?e=2147483647&v=beta&t=fR1FoEtK0jZeGs5lNK5Ci6VKsp7CzLBimk9fl8GaPa8",
+  "ts": "2026-12-19T06:01:29.504000+00:00",
+  "col": "g",
+  "sum": "One agency's data on 63 sites shows almost no movement in the first ten days of the December core update, Muhammad Nazim reports. Its volatility index peaked at 7.64 on Dec. 14, against a normal level of about 4.6.",
+  "themes": [
+   "core"
   ]
  },
  {
@@ -2675,6 +3487,22 @@
   "sum": "Google now says a new or recently verified Google Business Profile can take up to 30 days to show consistently in Search, Barry Schwartz reports.",
   "themes": [
    "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/benkarlmoore_how-does-claude-code-select-the-brands-it-share-7539302180659421184-qrrl/",
+  "name": "Ben Moore",
+  "sub": "Co-founder and CTO, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEb0IT2oHSKAQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1712613816931?e=2147483647&v=beta&t=qy8X74iiMWCK7HkesUW4MwykodRitrMf12eVQQqQtfE",
+  "text": "How does Claude Code select the brands it recommends? \n\nWe ran 1,000+ trials across Claude Code and Codex to understand what influences their brand recommendations. In Claude Code, 4 moments are crucial:\n\n1// Web search\n\nClaude Code uses two distinct tools for retrieving information from the web: WebSearch and WebFetch.\n\n- WebSearch rewrites the user’s query and returns a synthesis of search results alongside titles and URLs. \n\n- WebFetch takes a specific URL and a question from the main model and extracts the relevant information.\n\nIf you're running B2A evals, I'd pay close attention to the search profile and the actual queries the agent generates. Both influence which brands enter the consideration set.\n\n2// Source retrieval\n\nVendor pages accounted for 22.2% of retrieved URLs in our captures. But technical documentation, independent reviews and community discussions were also important to the retrieval set.\n\nFor technical evaluation queries, prioritise comprehensive product documentation and reproducible benchmarks. For queries around real-world product performance, invest in independent reviews and build a presence in the community platforms like Reddit.\n\n3// Making it into the main model's context window\n\nWhen Claude Code uses WebFetch, it significantly reduces the amount of information reaching the main model.\n\nHow the process runs:\n\n• Downloads up to 10 MiB of content.\n• Converts the first 1 MiB of HTML to Markdown.\n• Caps the converted content at 100,000 characters.\n• Uses a separate model to extract information relevant to the query.\n\nIn one of our captures: 27,307 characters of Markdown → 1,357-character summary\n\nThe main model only received that summary, not the entire page.\n\n4// Making it into project memory\n\nWith Claude Code's auto memory system, it can retain references across sessions within a project.\n\nTo make your product worth keeping in memory, provide stable documentation URLs, read-only APIs or MCP tools that buyers can use to verify facts about your product over time.\n\nI'd ask Claude Code to remember one of these references, start a new session and see if it knows where to go to get the latest information about your product.\n\n–\n\nIf you're optimising for agents taking actions in your site (B2A), I'd simulate buying tasks with specific budget, security or integration requirements and inspect what the model retrieves, what makes it into the context and what into memory to understand where and why your brand drops out of the evaluation.\n\nThat should inform what you optimise, where you publish evidence and how you structure it.\n\nFull architecture and findings in the link below.",
+  "img": null,
+  "ts": "2026-12-17T12:15:13.330000+00:00",
+  "col": "t",
+  "sum": "Discovered Labs ran 1,000+ trials to see how Claude Code and Codex pick the brands they recommend, Ben Moore reports. Vendor pages made up 22.2% of the URLs they retrieved. Technical docs, reviews and community threads also mattered.",
+  "themes": [
+   "agents",
+   "content"
   ]
  },
  {

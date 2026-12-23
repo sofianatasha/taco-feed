@@ -2,27 +2,27 @@
  "items": [
   {
    "theme": "gsc-ai",
-   "text": "SEOs found an unannounced Google Search Console MCP server with AIO and AI Mode data by day and page ([Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-42834.html)). Christian Amling, who tested it, says AI data by search query returns an error."
-  },
-  {
-   "theme": "core",
-   "text": "Google's December core update finished on Dec. 18, and a January update will focus on freshness ([Barry Schwartz](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html)). [Marie Haynes](https://x.com/Marie_Haynes/status/2133344556733059271) says that focus aligns with the latest rater guidelines."
-  },
-  {
-   "theme": "tracking",
-   "text": "Google's sign-in wall limited rank trackers to the top 30, but DataForSEO and AccuRanker show deeper ranks again ([Amitabh Shukla](https://www.linkedin.com/posts/eamitabh_google-built-a-wall-at-result-30-dataforseo-share-7540635924292857857-za53/)). Shukla expects Google to block the workaround again."
+   "text": "Google's unannounced Search Console MCP server returns AI features data and up to 25,000 rows per request ([Brodie Clark](https://www.linkedin.com/posts/brodieclark_big-seo-news-google-now-has-its-own-mcp-ugcPost-7541457346242404352-N4iv/)). [Simone De Palma](https://www.linkedin.com/posts/simodepth96_its-cool-that-google-search-console-announced-share-7541575685052489729-AHG3/) calls it 'a chat window on a sample' because API limits still apply."
   },
   {
    "theme": "content",
-   "text": "Product pages are now ChatGPT's most cited page type with 39% of citations ([Kevin Indig](https://www.linkedin.com/posts/kevinindig_product-pages-are-now-chatgpts-most-cited-share-7540747466254516224-8NHG/)). [Lily Ray](https://x.com/lilyraynyc/status/2133040923982332194) finds that self-promoting vendor listicles fell from 37% to 2% of 'best software' AIO citations."
+   "text": "Publishers such as The Atlantic now sell AI visibility to advertisers ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_googles-next-spam-target-ai-visibility-share-7541480653565988864-82mN/)). [Glenn Gabe](https://www.linkedin.com/posts/glenngabe_this-totally-reminds-me-of-pre-penguin-days-share-7541484447574102016-Xtsd/) calls it '100% site reputation abuse' and expects manual actions from Google."
+  },
+  {
+   "theme": "core",
+   "text": "Community sites such as Yelp gained in the December core update while Reddit fell about 20% ([Lily Ray](https://www.linkedin.com/posts/lily-ray-44755615_there-was-an-interesting-pattern-stemming-ugcPost-7540847793238605826-oekZ/)). A January update will focus on freshness ([Barry Schwartz](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html))."
+  },
+  {
+   "theme": "tracking",
+   "text": "AI citations change much more than brand mentions. ChatGPT cited 55% fewer pages per answer in one week while mentions rose 4%, and [Kevin Indig](https://www.linkedin.com/posts/seo-geo-aisearch-share-7541566411974889472-kTce/) calls this citation churn."
   },
   {
    "theme": "agents",
-   "text": "Google Cloud deleted a post that told sites to serve llms.txt and Markdown to AI crawlers ([Elie Berreby](https://www.linkedin.com/posts/berreby_breaking-news-google-cloud-deleted-their-share-7540604683346669568--Lap/)). [Mark Williams-Cook](https://www.linkedin.com/posts/markseo_edit-google-cloud-appear-to-have-deleted-share-7540454922555924480-t_Hj/) says it contradicts what Google Search has said for months."
+   "text": "Google called its deleted llms.txt post an editorial lapse ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_a-response-from-google-bold-parts-from-me-share-7540884268391075840-phLV/)). [Danny Sullivan](https://www.linkedin.com/posts/marie-haynes_danny-sullivan-recommended-not-showing-an-share-7541137376790691840-z2Xk/) recommends against showing agents something different from what people see."
   },
   {
    "theme": "ads",
-   "text": "Google is testing ads within AI answers ([The Wall Street Journal, via Barry Schwartz](https://www.seroundtable.com/google-new-ad-formats-in-ai-search-42818.html)). [Łukasz Gawin](https://www.linkedin.com/posts/%C5%82ukasz-gawin-a738a8160_google-is-testing-ads-that-look-like-ai-answers-share-7538602929000357888-Y1Cd/) warns that a report that counts every brand in an AI Mode list as organic would credit an ad."
+   "text": "Google plans to test a Sponsored section inside AIOs and AI Mode ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_google-has-always-said-it-would-experiment-share-7541125695629025280-0kFG/)). [Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-ads-is-not-blocking-ai-agents-yet-share-7541485563946844160--38s/) clarifies that Google Ads itself is not blocking AI agents."
   }
  ]
 }
