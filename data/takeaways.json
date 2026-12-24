@@ -2,7 +2,7 @@
  "items": [
   {
    "theme": "gsc-ai",
-   "text": "Google's unannounced Search Console MCP server returns AI features data and up to 25,000 rows per request ([Brodie Clark](https://www.linkedin.com/posts/brodieclark_big-seo-news-google-now-has-its-own-mcp-ugcPost-7541457346242404352-N4iv/)). [Simone De Palma](https://www.linkedin.com/posts/simodepth96_its-cool-that-google-search-console-announced-share-7541575685052489729-AHG3/) calls it 'a chat window on a sample' because API limits still apply."
+   "text": "The Search Console MCP server that SEOs found will be taken down, [Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-42834.html) reports. John Mueller says it is not official yet and suggests the normal API for permanent integrations ([PPC Land](https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/))."
   },
   {
    "theme": "content",

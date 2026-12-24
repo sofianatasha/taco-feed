@@ -1,6 +1,34 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/uk-news-sites-tell-ai-bots-to-keep-out-google-gets-a-pass/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "UK news sites tell AI bots to keep out. Google gets a pass",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-24T21:47:03+00:00",
+  "col": "b",
+  "sum": "Only 15.6% of top UK news sites block Google-Extended, against 62.2% in the US, PPC Land reports from a HasData study of 186 sites. GPTBot is blocked by 65.6% of the UK sites. Google-Extended covers Gemini, so a block does not remove a site from AIOs or AI Mode.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google left a Search Console door open for AI. Mueller expects it to shut",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-24T21:16:13+00:00",
+  "col": "b",
+  "sum": "John Mueller says the Search Console MCP server is 'not an official MCP server yet' and suspects it will be taken down soon, PPC Land reports. The server still answered almost seven hours after the comment. Mueller suggests the normal API for permanent integrations.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
   "name": "Search Engine Roundtable",
   "sub": "seroundtable.com",
@@ -761,7 +789,7 @@
   "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
   "ts": "2026-12-22T13:40:00-05:00",
   "col": "b",
-  "sum": "SEOs found an official Google Search Console MCP server that Google has not announced, Barry Schwartz reports. Christian Amling tested it and got clicks, impressions, CTR and position, plus AIO and AI Mode data by day and page. Amling says AI data by search query returns an error.",
+  "sum": "SEOs found a Google Search Console MCP server that Google has not announced, Barry Schwartz reports. It returns clicks, impressions, CTR and position, plus AIO and AI Mode data by day and page. In an update, Schwartz says John Mueller confirmed it will be taken down.",
   "themes": [
    "gsc-ai",
    "security"
@@ -828,6 +856,21 @@
   "themes": [
    "core",
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/christianamling_breaking-google-hat-einen-eigenen-mcp-server-share-7541107357410545664-KFG-/",
+  "name": "Christian Amling",
+  "sub": "LinkedIn",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFKq2xqjpXUfQ/profile-displayphoto-scale_400_400/B4DZlyFtfOJIAg-/0/1758555724294?e=2147483647&v=beta&t=VKu-OqVavqM1rVEZUIMyiSgtyKt1xf5GLlOinTD6J2E",
+  "text": "BREAKING: Google hat einen eigenen MCP-Server für die Search Console und sagt es niemandem.\n\nsearchconsole. googleapis. com/ mcp (ohne Leerzeichen)\n\nIch habe ihn heute Vormittag getestet. Er liefert Klicks, Impressionen, CTR und Position direkt von Google, also das, wofür man bisher einen Server von Dritten brauchte. Und über den Parameter scope GENERATIVE_AI kommen sogar schon die Zahlen aus AI Overviews und AI Mode.\n\nWas fehlt: URL-Prüfung und Sitemaps. Und die KI-Daten gibt es nach Tag und nach Seite, aber nicht je Suchanfrage. Da antwortet der Server mit einem Fehler.\n\nIn Googles eigener Doku konnte ich dazu nichts finden. In Googles Liste der eigenen MCP-Server stehen 87 Dienste, die Search Console fehlt.\n\nOb Google ihn so lässt, ist derzeit ungewiss.\n\nMein Tipp: Probier ihn aus, aber bau noch keinen Kundenprozess darauf. Für den ersten Test brauchst du kein eigenes Google-Cloud-Projekt, ein Token aus Googles OAuth Playground reicht bereits.\n\nChristian Kunz, Hanns Kronenberg, Jörg Niethammer: Habt ihr den schon auf dem Schirm? | 54 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHE28uBxf2LpA/feedshare-shrink_1280/B4EaKdlLjdJcAI-/0/1797940099553?e=2147483647&v=beta&t=ZQkIzJLnO6cav46gk67VguABbGLVTIJ8Vj1246C434k",
+  "ts": "2026-12-22T11:48:21.006000+00:00",
+  "col": "g",
+  "sum": "Christian Amling tested the unannounced Search Console MCP server and got AIO and AI Mode data by day and page. AI data by search query returns an error. Amling suggests testing it without building a permanent process on it.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
