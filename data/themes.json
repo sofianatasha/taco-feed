@@ -66,7 +66,7 @@
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "The GBP API stopped serving new reviews for about 56 hours until Google fixed it on Dec. 19 ([Michel van Luijtelaar](https://www.linkedin.com/posts/michelvanluijtelaar_localseo-googlebusinessprofile-reviews-share-7540030872104660992-TIg4/)), and Google now says a new GBP can take up to 30 days to show consistently in Search ([Barry Schwartz](https://x.com/rustybrick/status/2133538019810382002)).",
+   "The GBP API stopped serving new reviews for about 56 hours until Google fixed it on Dec. 19 ([Michel van Luijtelaar](https://www.linkedin.com/posts/michelvanluijtelaar_localseo-googlebusinessprofile-reviews-share-7540030872104660992-TIg4/)), and GBP verification can now show a 'Faster' label next to a phone number or email address ([Barry Schwartz](https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html)).",
    "Of 958 New Jersey small businesses, 92% had a Bing listing but only 1 in 4 had claimed it ([Mike Forgie](https://www.linkedin.com/posts/michaelforgie_claiming-your-chatgpt-business-hub-doesnt-share-7541494948731465729-Qqrf/)), and Semrush saw AIOs on 99% of high-intent local searches in its last round ([Semrush](https://x.com/semrush/status/2132461361649127703)).",
    "[Joy Hawkins](https://www.linkedin.com/posts/joyhawkins_how-is-google-doing-battling-fake-reviews-share-7541507363393142784-6pm2/) shows a review seller with almost 300 unflagged Google reviews for Florida lawyers, and [Darren Shaw](https://www.linkedin.com/posts/darrenshawwhitespark_youre-probably-doing-your-ai-prompt-tracking-share-7539720916583325697-Pi0F/) says prompts from most AI tracking tools do not reflect what local customers ask."
   ]
@@ -77,7 +77,7 @@
   "lines": [
    "Google plans a test of Intentional Discovery, a Sponsored section inside AIOs and AI Mode ([The Wall Street Journal, via Glenn Gabe](https://www.linkedin.com/posts/glenngabe_google-has-always-said-it-would-experiment-share-7541125695629025280-0kFG/)), and its January 2027 ban on unauthorized AI agents covers Ad Manager, Search Ads 360 and other platforms, not Google Ads ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-ads-is-not-blocking-ai-agents-yet-share-7541485563946844160--38s/)).",
    "A ChatGPT ad visit returned $0.89 to US shops against $2.45 for a paid search visit in one working paper ([Hans van Gent](https://www.linkedin.com/posts/jcvangent_the-026-chatgpt-click-ugcPost-7540161367794667521-Zhb9/)), and Niche Pursuits spent $500 on ChatGPT ads in Black Friday week for 0 sales ([Spencer Haws](https://x.com/nichepursuits/status/2133684663386362234)).",
-   "[Adriaan Dekker](https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541591896737968128-SWBq/) notes that Google has no dedicated reporting for ads in AIOs or AI Mode today, and [Łukasz Gawin](https://www.linkedin.com/posts/%C5%82ukasz-gawin-a738a8160_google-is-testing-ads-that-look-like-ai-answers-share-7538602929000357888-Y1Cd/) warns that a report that counts every brand in an AI Mode list as organic would credit an ad."
+   "[Adriaan Dekker](https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541591896737968128-SWBq/) notes that Google has no dedicated reporting for ads in AIOs or AI Mode today, and [Barry Schwartz](https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html) says new AI-written bullet summaries above ads in AIOs may be part of the Intentional Discovery test."
   ]
  },
  {
@@ -120,7 +120,7 @@
   "id": "models",
   "label": "AI model and app news",
   "lines": [
-   "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same prices as the 5.5 models ([Anthropic](https://www.anthropic.com/news/claude-opus-5-6)), Google launched Gemini Helium ([Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)), and OpenAI launched ChatGPT for Marketing ([OpenAI](https://openai.com/index/market-beyond-your-means)).",
+   "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at the same prices as the 5.5 models ([Anthropic](https://www.anthropic.com/news/claude-opus-5-6)), and OpenAI published a document on how ChatGPT search ranks web results by relevance, recency and intent ([Barry Schwartz](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html)).",
    "News publishers estimate that ChatGPT copied their articles into search answers more than 48,000 times ([PPC Land](https://ppc.land/nyt-and-ziff-davis-say-chatgpt-copied-their-work-48-000-times/)), and US state attorneys general sued OpenAI, Anthropic, Google, Meta and four others to halt new advanced models ([The New York Times, via Glenn Gabe](https://x.com/glenngabe/status/2133184206205325712)).",
    "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_following-chatgpt-for-sales-now-openai-rolled-share-7540439709232087040-YXne/) quotes a report that ChatGPT for Marketing puts OpenAI in closer competition with martech platforms and ad agencies, and [Lily Ray](https://x.com/lilyraynyc/status/2132998811505021417) says fast 'AI SEO' strategies are very likely to burn down a site after a few months."
   ]

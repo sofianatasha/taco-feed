@@ -1,6 +1,79 @@
 [
  {
   "kind": "blog",
+  "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-24T07:51:00-05:00",
+  "col": "b",
+  "sum": "OpenAI published a help document on how ChatGPT search ranks web results, Barry Schwartz reports. It names relevance, recency and intent as factors. Memory can influence the search queries, and third-party search providers can influence the order of links in the Sources panel.",
+  "themes": [
+   "models",
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-24T07:31:00-05:00",
+  "col": "b",
+  "sum": "Google is testing an intro line and AI-written bullet summaries above the ads inside AIOs. Barry Schwartz replicated it for the search 'seo services' and says it may be part of the Intentional Discovery test. Sachin Patel spotted it first.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Business Profile Adds Faster Phone & Email Verification",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-24T07:21:00-05:00",
+  "col": "b",
+  "sum": "GBP verification can now show a 'Faster' label next to a phone number or email address, Barry Schwartz reports from an updated Google help document. Google says it may use contact details from a trusted source to speed up the process.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Merchant Center Image Size Update & Automatic Image Update Guide",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-24T07:11:00-05:00",
+  "col": "b",
+  "sum": "Merchant Center will enforce a minimum of 500 x 500 pixels for all product images from January 31, 2027, Barry Schwartz reports from a new Google FAQ. Google recommends 1500 x 1500 pixels or larger. Automatic upscaling of small images is rolling out gradually.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/meta-wanted-an-answer-machine-entrepreneur-says-its-books-paid-for-it/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Meta wanted an answer machine. Entrepreneur says its books paid for it",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-23T22:29:38+01:00",
+  "col": "b",
+  "sum": "Court files show Meta staff discussing how to keep Meta AI users away from publishers' websites, PPC Land reports. Entrepreneur Media wants a judge to rule that Meta infringed copyright in 597 books and magazine issues. Meta says its use was fair.",
+  "themes": [
+   "models",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/googles-easiest-ad-campaign-now-comes-with-a-forwarding-address/",
   "name": "PPC Land",
   "sub": "ppc.land",
