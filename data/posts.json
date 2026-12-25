@@ -1,6 +1,20 @@
 [
  {
   "kind": "blog",
+  "url": "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google Asking If The Discover Feed Is Too Salesy",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-25T07:41:00-05:00",
+  "col": "b",
+  "sum": "Google asks some Discover users if content feels 'too focused on selling products/services', Barry Schwartz reports. Schwartz says this is an older find and wonders if more ads will come to Discover.",
+  "themes": [
+   "creators"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/uk-news-sites-tell-ai-bots-to-keep-out-google-gets-a-pass/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -15,6 +29,20 @@
  },
  {
   "kind": "blog",
+  "url": "https://ppc.land/india-asks-who-pays-when-an-ai-agent-oversteps/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "India asks who pays when an AI agent oversteps",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-24T21:22:50+00:00",
+  "col": "b",
+  "sum": "India opened a public consultation on AI rules with 26 questions, PPC Land reports. It asks who is responsible when an AI agent goes beyond its permission. Comments close on January 31, 2027, and nothing is binding yet.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -23,6 +51,35 @@
   "ts": "2026-12-24T21:16:13+00:00",
   "col": "b",
   "sum": "John Mueller says the Search Console MCP server is 'not an official MCP server yet' and suspects it will be taken down soon, PPC Land reports. The server still answered almost seven hours after the comment. Mueller suggests the normal API for permanent integrations.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/meta-needs-websites-alive-it-would-rather-keep-the-visitors/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Meta needs websites alive. It would rather keep the visitors",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-24T20:43:30+00:00",
+  "col": "b",
+  "sum": "Only 0.24% of Meta AI answers cited an outside source in one internal Meta test, PPC Land reports from a publisher's lawsuit. The filing also says Meta trained Llama 4 on about 715,000 webpage records from that publisher's sites.",
+  "themes": [
+   "traffic",
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google: The Search Console MCP To Be Taken Down",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-24T17:43:00-05:00",
+  "col": "b",
+  "sum": "John Mueller confirmed on Bluesky that the Search Console MCP server 'will be taken down', Barry Schwartz reports. Mueller suggests the normal API for permanent integrations. Schwartz notes that Google just added click data to that API.",
   "themes": [
    "gsc-ai"
   ]
