@@ -1,5 +1,82 @@
 [
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7542271358026559488-ARKO/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Google Shopping ads now show a loading animation before product features appear.\n\nIt sits below the product title. Once the animation finishes, the feature list shows up.\n\nThese look like the same AI-generated product features Google tested earlier. Still a test, no word on a wider rollout.\n\nVia Search Engine Watch.\n\n#news",
+  "img": null,
+  "ts": "2026-12-25T16:53:40.379000+00:00",
+  "col": "g",
+  "sum": "Google Shopping ads now show a loading animation before a list of product features, Adriaan Dekker reports via Search Engine Watch. The features look like the AI-generated ones that Google tested earlier.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/maevaeverywhere_ai-can-mention-your-brand-and-still-tell-share-7542258161974525952-HJyx/",
+  "name": "Maeva Cifuentes",
+  "sub": "Founder, Flying Cat",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHHNTivYFGHLw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1692788402345?e=2147483647&v=beta&t=vRRCrItklGvl9fy09UrhhineyuwIu5z8ehAKJBcP18s",
+  "text": "AI can mention your brand and still tell buyers not to pick you.\n\nPicture an answer like this: \"[Your brand] is an option, but you probably shouldn't choose them.\"\n\nThat counts as a mention. It's just not one we want. (Ouch.)\n\nSo I track recommendation rate alongside mentions. It's the share of those mentions with positive sentiment, where the AI is actually saying, yes, work with them.\n\nThe two numbers don't always match. For one client, by the end of the quarter AI named them in 78% of answers, and recommended them in 69%.\n\nSo if your report only shows mentions, ask for recommendation rate too.\n\nYou need to be named, and named accurately.",
+  "img": null,
+  "ts": "2026-12-25T16:01:14.195000+00:00",
+  "col": "s",
+  "sum": "AI can mention a brand and still tell buyers not to pick it, Maeva Cifuentes says. Cifuentes tracks recommendation rate next to mentions: AI named one brand in 78% of answers and recommended it in 69%.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/chrisains_google-research-uses-tuples-to-evaluate-sources-share-7542254716647362560-JUbn/",
+  "name": "Chris Ainsworth",
+  "sub": "Technical Director, Footprint Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQERLaY-BI_NcQ/profile-displayphoto-shrink_400_400/B4DZSScaHfGcAk-/0/1737623708648?e=2147483647&v=beta&t=rEXTKP1BlrEXzU-Ql1pGC9ZvL6x_Ncq1ilNkXCwjtbU",
+  "text": "Google researchers have been exploring the use of data tuples to check website relationships and help assess whether sources are trustworthy for AI-generated search answers.\n\nThe research looks at how structured relational data can help determine whether source material is reliable enough to inform an answer. It shows how much work is going into testing connection-based quality signals behind the scenes, particularly as search systems try to stop weak or inaccurate sites feeding into generated summaries.\n\nhttps://lnkd.in/ek3CV8Nq\n\n#AISearch #AI",
+  "img": null,
+  "ts": "2026-12-25T15:47:32.765000+00:00",
+  "col": "g",
+  "sum": "Google researchers tested data tuples to judge if a source is reliable enough for an AI answer, Chris Ainsworth notes from Search Engine Journal. The method looks at structured relationships in the source material.",
+  "themes": [
+   "aimode",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/google-christmas-wish-list-2700330773-share-7542216353772994560-gQJv/",
+  "name": "Search Engine Journal",
+  "sub": "SEO news publisher",
+  "avatar": null,
+  "text": "At Thanksgiving, we asked Google for one thing: We wanted Search Console to separate AI clicks from the rest of our clicks. We gave them a year.\n\nIt took five days.\n\nPure coincidence, obviously. But just in case, Search Engine Journal has written Google a Christmas list.\n\nSix things this time:\n1. Tell us which AI clicks came from AI Mode and which came from AI Overviews. The report can tell you how many came from Canada. It can't tell you that.\n2. One ordinary week between core updates. November's finished on Nov. 24, right before Thanksgiving and Black Friday. December's started on Dec. 2, and Google confirmed it two weeks later. January's is already booked.\n3. \"Crawled - currently not indexed.\" Followed by the word \"because.\"\n4. A way for clients to send us the search results they saw. Not a cropped screenshot from the in-laws' house.\n5. A history of the titles Google has shown for a page. So we know when the rewrite was Google's and when it was ours.\n6. Page 4. Rank trackers lost it on Dec. 16 when Google put a sign-in page after result 30.\n\nGoogle has until next Christmas. We'll check back Wednesday.\n\nRead the full wish list from Matt G. Southern. Link in the comments 👇\n\nMerry Christmas from all of the team at Search Engine Journal 🎄",
+  "img": null,
+  "ts": "2026-12-25T13:15:06.343000+00:00",
+  "col": "g",
+  "sum": "Search Engine Journal's wish list for Google asks GSC to split AI clicks between AI Mode and AIOs, which the report does not do today. It also asks for a reason next to 'Crawled - currently not indexed'.",
+  "themes": [
+   "gsc-ai",
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-search-consoles-link-report-updated-share-7542172291653222401-qIUz/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google Search Console's link report updated on Christmas - I just keep a log of those updates in this old blog post - not sure why, but I do https://lnkd.in/ekDKpCxm",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGgzH7MFvJbdw/feedshare-shrink_800/B56aKstuyMKsAg-/0/1798193999589?e=2147483647&v=beta&t=A_FSPC-EhHqmdzxiN3TiBnylP_vbL67a4nYnPNBsqI4",
+  "ts": "2026-12-25T10:20:01.115000+00:00",
+  "col": "g",
+  "sum": "Google updated the links report in GSC on Christmas Day, Barry Schwartz notes. Schwartz keeps a public log of these updates.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
   "name": "Search Engine Roundtable",
@@ -11,6 +88,22 @@
   "sum": "Google asks some Discover users if content feels 'too focused on selling products/services', Barry Schwartz reports. Schwartz says this is an older find and wonders if more ads will come to Discover.",
   "themes": [
    "creators"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/tanay-ramnani-554582b9_googles-ai-search-results-look-very-different-share-7542091284195475456-w2CZ/",
+  "name": "Tanay Ramnani",
+  "sub": "AEO/SEO for tech startups",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHxuJjOziUoRA/profile-displayphoto-scale_400_400/B4DaKGGw7gGQAg-/0/1797546251801?e=2147483647&v=beta&t=7Jao5NMaqLlEJslUk6DopZlElFp4PAqKvW9G9FIicc0",
+  "text": "Google's AI search results look very different depending on the screen you're holding, Let me explain 👇🏻\n\n\nThe device that shows up less often is the one sending most of the clicks:\n\nMobile generates only one-third of Google's AI search impressions, yet it drives two-thirds of the clicks.\n\nAt the median website, Google's AI click-through rate on mobile is 3.8x higher than on desktop.\nIn regular Google search results, that mobile advantage is just 1.15x.\nEven on the exact same URLs ranking within one spot across devices, mobile AI CTR stayed 3.36x higher than desktop.\n\nA few more numbers from Google's Search Console AI data:\n\nAcross 9 tracked sites, estimated regular search clicks fell 16.7% while AI clicks grew 6.8%, leaving total clicks down 14.6%.\nExcluding homepages, login, pricing, and about pages, AI links got clicked 48% more often than regular search results on 8 of 9 sites.\n\nAre you still auditing your AI search visibility on a desktop screen?\n\nSource: Search Engine Land | 14 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-25T04:58:07.432000+00:00",
+  "col": "g",
+  "sum": "Mobile gets one-third of Google's AI search impressions but two-thirds of the clicks, Tanay Ramnani reports from Search Engine Land. At the median site, AI CTR on mobile is 3.8x the desktop rate.",
+  "themes": [
+   "gsc-ai",
+   "aimode"
   ]
  },
  {
@@ -82,6 +175,161 @@
   "sum": "John Mueller confirmed on Bluesky that the Search Console MCP server 'will be taken down', Barry Schwartz reports. Mueller suggests the normal API for permanent integrations. Schwartz notes that Google just added click data to that API.",
   "themes": [
    "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_whats-the-difference-between-the-site-and-share-7541901005441880064-_EQv/",
+  "name": "Marco Giordano",
+  "sub": "Independent web analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "What's the difference between the site and url tables in GSC BigQuery?  \n \nThe difference is simple:  \n \n👉 Site aggregates performance by PROPERTY\n 👉 Url aggregates performance by URL  \n \nThis implies that the url table will record 2 impressions if you have 2 of your pages ranking on the same SERP.  \n \nThis can inflate your impressions. 👀  \n \n(and the same may apply to clicks and position).  \n \nSo the url table is not the most reliable when doing CTR analysis or if you want an overview of your website.  \n \nUse the site table instead.  \n \nApart from that, you will always use the url table.  \n \nFor content audits and all the rest you need a URL field, of course.  \n \nAnd the url table contains data about SERP features 😎  \n \n📥 If you want to learn more about Web Analytics, subscribe to my newsletter in bio!",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFQKtFQqDA-1w/feedshare-shrink_800/B4EaKo2__lH4Ag-/0/1798129320289?e=2147483647&v=beta&t=X0Dyaf4YSdqIxQc4qBdLvq98fyEjgCa1oZNpryQn2yc",
+  "ts": "2026-12-24T16:22:01.442000+00:00",
+  "col": "g",
+  "sum": "The url table in the GSC BigQuery export counts 2 impressions when 2 pages of a site rank on one SERP, Marco Giordano explains. Giordano prefers the site table for CTR analysis.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/juan-gonzalez-villa_bueno-la-%C3%BAltima-noticia-y-ya-desconecto-share-7541897599763673090-QVKJ/",
+  "name": "Juan González Villa",
+  "sub": "Director and founder, USEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHxRwBI4qra9w/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1702054113199?e=2147483647&v=beta&t=-ki8fmdpDfRAMUk85DlrYSYZ1miPLXF23HtUs1NzSzI",
+  "text": "Bueno, la última noticia y ya desconecto: OpenAI explica cómo rankean los resultados de ChatGPT (a grandes rasgos) y cómo usan factores como la ubicación o la memoria. En España hay una peculiaridad a tener en cuenta:\n\n1. Nombran 3 factores: relevancia, frescura e intención\n\n2. Admiten que pueden extraer resultados web de otros proveedores, y que los rankings de estos proveedores pueden afectar al orden de los resultados en el panel de Fuentes (esto no implica que afecta a las páginas citadas directamente)\n\n3. Confirman que hacen query fan-out (\"puede convertir tu prompt en una o varias búsquedas web\")\n\n4. Aparte del prompt y el contexto, otros factores que ayudan a determinar las queries del fan-out son la ubicación y la memoria de ese perfil (si está activada)\n\n5. Si un usuario permite usar la memoria, ChatGPT puede usar datos que haya guardado previamente para construir queries relevantes.\n\nPor ejemplo, si preguntas \"ayúdame a decidir qué hacer para cenar\", y por la memoria sabe que eres vegetariano, podría usar la búsqueda \"recetas vegetarianas\". Sin la memoria activada, no haría esa búsqueda específica.\n\n6. La memoria está desactivada por defecto en el Espacio Económico Europeo, por tanto también en España.\n\nPor supuesto, cualquier usuario en España puede activar la memoria si lo prefiere, y de hecho me imagino que la mayoría de usuarios habituales la tendrán activada.\n\n7. Si tienes la memoria activada, pero por cualquier razón quieres hacer una búsqueda concreta con la memoria desactivada, sólo necesitas abrir un \"Chat temporal\", que sería más o menos como la búsqueda en incógnito en Google.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQH1ObTpVd2rHg/feedshare-image-high-res/B4EaKoz5sAH4AU-/0/1798128508041?e=2147483647&v=beta&t=IvDIGHSxSuSzsinO87wzrX4s38fRQbKT_a2CCjIqdxM",
+  "ts": "2026-12-24T16:08:29.465000+00:00",
+  "col": "c",
+  "sum": "OpenAI's document confirms that ChatGPT can turn one prompt into several web searches, Juan González Villa notes. Memory can shape those searches, but it is off by default in the European Economic Area.",
+  "themes": [
+   "models",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_metas-ai-agent-is-visiting-online-stores-share-7541889715960954880-yRBW/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO consultant for ecommerce brands",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "Meta's AI agent is visiting online stores, and it mostly checks if things are available\n\nMicrosoft Clarity looked at more than 10 million sessions from Muse, Meta's AI agent, across about 109,000 websites. Muse can open a browser, fill in forms and buy on someone's behalf.\n \nCompared with similar human sessions, Muse sessions had:\n \n→ 225% more availability checks\n→ 78% more appointment bookings\n→ 29% fewer checkouts\n→ 85% fewer purchases\n \nPeople are sending the agent to do the research, and some of them may come back to buy later, on their own.\n \nYou may already have this traffic without knowing it. \n \nAccording to Botify, most Muse visits land in \"Direct\" in your analytics and look like a normal person. \n \nSo if your direct traffic went up and its conversion rate went down after September 8, when Muse launched, the agent could be one of the reasons.\n \nMuse also reads your page differently from a shopper. \n \nIt uses the same structure a screen reader uses, so it can miss:\n \n- A price that's inside an image\n- Stock that appears only on hover\n- Color options without a name\n- An add to cart button that's only an icon\n \nNumber 2 is the one I'd fix first, since availability is what the agent checks more than people do.\n \nMicrosoft Clarity is free and now detects Muse when it identifies itself. If you have it installed, go to Dashboards > AI Visibility > Agent Activity and watch where the agent stops.\n \nOne limit to keep in mind: Clarity's data covers one week, and a person can take over during a session, so some of those actions are human.\n \nOpen your best-selling product page today and check that price, stock and options are written as text.\n \n🔔 Want to stay updated on ecommerce SEO news? Go to https://searchind(.)com/ecommerce-seo-news/ and turn on the bell to get notified. | 22 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFJUl0xw7Dftw/feedshare-shrink_800/B4DaKosu1kJEAg-/0/1798126628488?e=2147483647&v=beta&t=YfAJRllX301xtWhJuTuscmfSKhQEJtHMVgFV0znIAtE",
+  "ts": "2026-12-24T15:37:09.820000+00:00",
+  "col": "t",
+  "sum": "Meta's Muse agent made 225% more availability checks than similar human sessions and 85% fewer purchases, Simone Parodi reports from Microsoft Clarity data. Botify says most Muse visits land in Direct.",
+  "themes": [
+   "agents",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_quotes-from-metas-own-people-read-the-entire-ugcPost-7541880891321774081-jbpK/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI Search Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "Quotes from Meta's own people. Read the entire thread. It's insane. It's from the copyright lawsuit between Entrepreneur magazine and Meta (unredacted filing). Coverage via Jason Kint\n\n\"We are disintermediating websites,\" \"[w]e drive traffic away from publishers’ links\" and \"we’re benefitting from their content without sharing the benefits($$).\" The kicker: \"Value to users is in opposition to value to publishers.\"\n\nAlso: \"Meta AI data-science lead: “We are DOA if we get users to click through at a high rate to some non-monetized surface.” \n\nhttps://lnkd.in/gPErVhEh",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQF8Qtki79mrjA/feedshare-image-high-res/B56aKoktKpKAAU-/0/1798124524411?e=2147483647&v=beta&t=DLuy76jEcQbfSsyljEIupojTgGgH4OxqqiXhM_WKY84",
+  "ts": "2026-12-24T15:02:05.862000+00:00",
+  "col": "t",
+  "sum": "Glenn Gabe shares quotes from Meta staff in the Entrepreneur magazine copyright case, via Jason Kint. One reads 'We are disintermediating websites' and another says value to users is 'in opposition to value to publishers'.",
+  "themes": [
+   "traffic",
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/arthur-yuzbashev-ab5849255_chatgpt-read-my-saass-site-134-times-in-ugcPost-7541854184694894592-PD5E/",
+  "name": "Arthur Yuzbashev",
+  "sub": "Startup founder, Reddit marketing",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEvRlXu2kDxCA/profile-displayphoto-scale_400_400/B4DZ4G7LlBI8Ak-/0/1778232641698?e=2147483647&v=beta&t=-CdwFjBY0YNvLrK4iDo3Ul4g2V6qKSwJ7qmJN1V1nqc",
+  "text": "ChatGPT read my SaaS's site 134 times in December 2026 and recommended it in 0 of 39 buyer questions.\n\nGoogle ranks me fine, ChatGPT doesn't pick me. So I wrote up AEO vs GEO vs SEO with my real numbers: what each one is, how to measure it and which one to do first. | 30 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-24T13:15:58.506000+00:00",
+  "col": "c",
+  "sum": "ChatGPT read Arthur Yuzbashev's SaaS site 134 times in December and recommended it in 0 of 39 buyer questions. Yuzbashev says Google ranks the same site fine.",
+  "themes": [
+   "tracking",
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/missing-metric-share-7541853967018930176-l6Am/",
+  "name": "Search Engine Journal",
+  "sub": "SEO news publisher",
+  "avatar": null,
+  "text": "Two robot vacuum brands appear in AI answers at almost exactly the same rate. One is described far less favorably than the other.\n\nIn Josh Tulip's study of 46,621 brand assessments across ChatGPT, Gemini, Claude, and Perplexity, Dreame was evaluated in 31.09% of unbranded answers and iRobot in 31.61%.\n\nA visibility report would call that a tie.\n\nBut iRobot was associated with mixed or negative sentiment in 19.67% of mentions, against 4.17% for Dreame. iRobot's bankruptcy filing and acquisition are likely to have influenced that. Which is the point. Visibility alone doesn't show what is being said.\n\nMore from the research, which covered five U.K. ecommerce categories:\n\n→ Mentions often come with reservations. On average, 12.20% of evaluated brand mentions carried a caveat, a limitation, or mixed or negative sentiment. Robot vacuums were highest at 16.96%.\n\n→ Not all recommendations are equal. ASICS and HOKA had similar visibility in running footwear, but ASICS was explicitly recommended in 26.80% of mentions against 17.81% for HOKA. HOKA received more conditional recommendations.\n\n→ The AI engines don't agree. Perplexity recorded mixed or negative sentiment in 9.06% of evaluated mentions. Claude recorded 1.77%. The author notes that differences in response structure may influence this.\n\n→ One score hides all of it. The recommendation is to report visibility, recommendation, sentiment, caveats, and consistency separately, not as a single composite number.\n\nVisibility tells you whether your brand is in the conversation. It doesn't tell you whether it's the conversation you want.\n\nRead the full study on Search Engine Journal. Link in the comments 👇",
+  "img": null,
+  "ts": "2026-12-24T13:15:06.608000+00:00",
+  "col": "s",
+  "sum": "Dreame and iRobot show in about 31% of unbranded AI answers each, but iRobot gets mixed or negative sentiment in 19.67% of mentions against 4.17% for Dreame. Josh Tulip's study covers 46,621 brand assessments on four AI engines.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_simple-geo-hack-for-agencies-open-a-clients-share-7541850817696530433-7ziD/",
+  "name": "Neil Patel",
+  "sub": "Co-founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Simple GEO hack for agencies\n\nOpen a client's Google Search Console\nPerformance &gt; Search results\nAdd filter &gt; Query &gt; Custom (regex)\nPaste this: ^(\\S+\\s+){7,}\\S+$\nIt shows the long, prompt-like questions the client's site already appears for\n\nPick the ones with high impressions and low clicks. Add a direct answer to the page that already ranks for them.\n\nI'd run it on every client before the monthly call. You show up with a list of fixes that comes from the client's own search data.\n\nAnd if your client asks how ChatGPT answers those same questions, you can pull up the responses in Ubersuggest.\n\nhttps://lnkd.in/d-UiWcrx | 238 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-24T13:02:35.751000+00:00",
+  "col": "g",
+  "sum": "Neil Patel shares a GSC regex filter that finds queries of 8 or more words. Patel suggests a direct answer on the page that already ranks when impressions are high and clicks are low.",
+  "themes": [
+   "content",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_be-careful-when-isolating-ai-clicks-from-share-7541822214996815872-aMS_/",
+  "name": "Marco Giordano",
+  "sub": "Independent web analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "Be careful when isolating AI clicks from Web ones from GSC, 74% of my clicks disappeared 👀\n \nAll I did was split pages by country.\n \n👀 Google already counts AI clicks inside your Web clicks.\n \nSo the math looks easy: Web clicks - AI clicks gives you everything else.\n \nThese are the rows where AI had more clicks OR impressions than the total that contains them (mostly impressions by country, mostly clicks by device):\n \n✅ Page only: 0%\n❌ Page + country: 32%\n❌ Page + device: 31%\n \n👀 It's not an AI bug, the normal API did this before AI data existed.\n \nSplit pages by country or device and it drops every click from hidden (anonymized) queries, which left 26% of my Web clicks.\n \nThe AI data kept ALL of its clicks, so the 2 sides don't match anymore.\n \nThen I took the Web clicks from the BigQuery bulk export and the impossible rows went to 0% in every split.\n \n💡 So take AI clicks from the API (the export doesn't have them) and Web clicks from BigQuery.\n \n⚠ I'd only do this with clicks. One impression may be both AI and a normal result, so I wouldn't subtract those.\n \nMine is one small site, so run the check on yours before it lands in a client report.\n \n🔖 Save this post for later.\n \n📥 If you want to learn AI & Web Analytics, subscribe to my newsletter in bio! | 26 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGxo4Jr8j1DrQ/feedshare-shrink_1280/B4EaKnvVc2JMAM-/0/1798110534257?e=2147483647&v=beta&t=DBkXUo-99fAhxDpM6qAKlxx03emWSz99AzDgocCCNaE",
+  "ts": "2026-12-24T11:08:56.336000+00:00",
+  "col": "g",
+  "sum": "74% of Marco Giordano's web clicks disappeared when Giordano split GSC API data by page and country. The API drops clicks from anonymized queries there but keeps all AI clicks, so Giordano takes web clicks from the BigQuery export.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simodepth96_techseo-share-7541794250607206400-CVez/",
+  "name": "Simone De Palma",
+  "sub": "Technical SEO Manager",
+  "avatar": null,
+  "text": "Are HTTP 301 and 302 redirects treated identically by Google? Yes and no, the difference lies in signal consolidation.\n\n* HTTP 301 (Moved Permanently): Instructs search engines that the resource has permanently moved. PageRank, anchor equity, and historical ranking signals consolidate onto the target destination.\n* HTTP 302 (Found / Temporary): Instructs search engines that the move is temporary. PageRank remains consolidated on the original source URL. However, if a 302 redirect remains live for months, Google eventually treats it as a permanent 301 redirect!\n\nRules for server-side redirects:\n\n1. Server-Level Implementation: Implement redirects at the server level (Nginx rewrite, Apache .htaccess, or CDN Cloudflare Rules)—never on the client side via JavaScript or Meta Refresh.\n2. Eliminate Redirect Chains: Never chain redirects (A → B → C). Rewrite rules so that A → C directly in a single hop.\n3. Semantic Matching: Ensure destination pages match the source page's topic closely. Redirecting thousands of deleted URLs to the homepage triggers Soft 404 classifications!\n\nKeep redirects server-side, 1-to-1, and free of intermediate hops.\n\n📍 For more data-driven SEO insights, add seodepths(.)com to your preferred sources.  \n\n#TechSEO | 13 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-24T09:17:49.106000+00:00",
+  "col": "g",
+  "sum": "Google treats a 302 redirect as a permanent 301 when it stays live for months, Simone De Palma explains. De Palma warns that mass redirects of deleted URLs to the homepage trigger soft 404s.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_ecommerce-seo-selling-26-types-of-hats-share-7541778445756858368-X13G/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO consultant for ecommerce brands",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "Ecommerce SEO: Selling 26 types of hats? Google may see just one: \"Hats\"\n\nA snapback, a beanie and a sombrero walk into Google Shopping.\n \nAll three come out as \"Hats\".\n \nShopify has a separate category for each of them, and it publishes the file that translates its categories into Google's. \n \nIn the August 2026 version, 26 Shopify categories translate to the same Google category, Hats (ID 173). Fashion face masks are in there too.\n \nMore examples from the same file:\n \n→ 23 handbag categories, from clutches to school bags, become \"Handbags\"\n → 10 fragrance categories, from eau de parfum to body mist, become \"Perfume & Cologne\"\n → 9 mattress categories, from memory foam to water beds, become \"Mattresses\"\n \nSo if your Shopping campaigns are split by Google category, your snapbacks and sombreros share one group, one bid and one line in the report.\n \nThe field that separates them is product_type. It's optional and you write it yourself, so you can use your own store structure or keep the full Shopify path:\n \nApparel & Accessories > Clothing Accessories > Hats > Snapback Caps\nApparel & Accessories > Clothing Accessories > Hats > Beanies\nApparel & Accessories > Clothing Accessories > Hats > Sombreros\n \nTwo details from Google's documentation:\n \nIf you send several product_type values, Shopping campaigns use only the first one, so put the most specific path there.\n\nGoogle category works for organizing bids in 11 countries, including Italy, the UK and the US. In other countries, product_type is the one you can use.\n \nYou can check your own categories, all three files are public:\n \n📄 Shopify's full category list, with the attributes of each category\n https://lnkd.in/dsscKGMm\n \n📄 Shopify's mapping to Google, where the numbers in this post come from\n https://lnkd.in/dGpP3ScQ\n \n📄 Google's own category list, with IDs\n https://lnkd.in/dG5JChpS\n \nSearch for your category in the second file, note the Google ID, then search for that ID to see which other categories share it.\n \nOpen your feed today, take your best-selling category and read its product_type column. If it's empty, or just says \"Hats\", start there.\n \n📩 My services available for January:\n \n→ 1 retainer spot\n→ 3 audit spots\n→ 1 mentorship spot\n→ Consultancy\n \n📘 And my Ecommerce SEO course.\n \nSend me a DM and I'll get back to you. | 17 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFooT22N0CT8w/feedshare-shrink_800/B4DaKnHiD_HcAg-/0/1798100099617?e=2147483647&v=beta&t=1zMKjg8dxCyPmahoT3pJgQsG3gYaYulO9mTnDRAYUGA",
+  "ts": "2026-12-24T08:15:00.936000+00:00",
+  "col": "g",
+  "sum": "Shopify's category file maps 26 hat categories to one Google category, Simone Parodi finds. Parodi points to the optional product_type field as the one that separates them in Shopping campaigns.",
+  "themes": [
+   "ads"
   ]
  },
  {
@@ -198,6 +446,38 @@
   "sum": "GA4 misses attribution on 78.2% of likely human sessions referred by AI, Tyler Einberger finds after a month of work on server-side tracking for Einberger's own data.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/klausmschremser_last-message-before-christmas-stop-working-share-7541608930955931648-bjFA/",
+  "name": "Klaus-M. Schremser",
+  "sub": "Co-founder, OtterlyAI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQG__St-p6jV3g/profile-displayphoto-scale_400_400/B4DaB60KDjJYAk-/0/1788766891908?e=2147483647&v=beta&t=sfRZtuv3Gd2XgwF6ozBszEVIUh4D1DjpROYfA5OVTCQ",
+  "text": "Last message before Christmas. Stop working then, pinky promise.\n\nEveryone is obsessing over GEO formatting checklists. I think we're polishing the wrong thing.\n\nWe analyzed 685,062 AI citations across 7 engines and found that just 1% of URLs grab 44.3% of them. 🤯\n\nNot a typo. Out of 46,009 distinct URLs in our new OtterlyAI study, 460 pages took home 303,252 citations.\n\nSo we compared those top 1% winners against pages cited only once for the exact same prompts and engines.\n\nHere is what barely moved the needle:\n-> Structured data (schema): 93.7% vs. 91.1%\n-> Exactly one H1 tag: 91.4% vs. 90.2%\n-> Author markup: 41.5% vs. 40.8%\n-> Title length: 58 characters vs. 58 characters (literally identical)\n\nTurns out, basic technical SEO is just the entry ticket. Almost everyone already has it.\n\n𝗪𝗵𝗮𝘁 𝗮𝗰𝘁𝘂𝗮𝗹𝗹𝘆 𝘀𝗲𝗽𝗮𝗿𝗮𝘁𝗲𝗱 𝘁𝗵𝗲 𝘁𝗼𝗽 𝟭%: 📊\n1/ Page-level authority: 77.3% had at least one referring domain, vs. 48.7% for once-cited pages (and 37.2% had 10+ referring domains, vs. 13.9%).\n2/ Organic visibility: 54.8% had estimated Google organic traffic, vs. 30.8%.\n3/ Depth and freshness: top listicles were 34.2% longer (5,030 vs. 3,749 median words) and far more likely to have been updated (66.6% vs. 49.7%).\n\nWe love a tidy schema checklist as much as anyone at OtterlyAI. Even otters like a neat riverbank. 🦦\n\n𝗕𝘂𝘁 𝗳𝗼𝗿𝗺𝗮𝘁𝘁𝗶𝗻𝗴 𝗮 𝘄𝗲𝗮𝗸 𝗽𝗮𝗴𝗲 𝗱𝗼𝗲𝘀𝗻'𝘁 𝘁𝘂𝗿𝗻 𝗶𝘁 𝗶𝗻𝘁𝗼 𝗮 𝘁𝗼𝗽 𝟭% 𝘀𝗼𝘂𝗿𝗰𝗲.\n\nIf your page has no backlinks, no depth, and hasn't been touched since last year, adding another FAQ block won't save it.\n\nWhere are you putting more budget right now: technical GEO checklists or earning links and updating core pages? | 155 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGQtUmnGan-JA/feedshare-shrink_1280/B56aKktW66HMAI-/0/1798059683779?e=2147483647&v=beta&t=Ggf6gn0dfJb01lA7PrZ1sZ_p3wkS_PfWOf8QVCAWQL4",
+  "ts": "2026-12-23T21:01:25.458000+00:00",
+  "col": "s",
+  "sum": "1% of URLs get 44.3% of 685,062 AI citations in an OtterlyAI study, Klaus-M. Schremser reports. Schema use barely differs between top pages and pages cited once, but 77.3% of top pages have a referring domain against 48.7%.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/alexjuel_with-the-rise-of-ai-search-a-lot-of-people-share-7541604872639381504-G0mv/",
+  "name": "Alex Juel",
+  "sub": "Freelance SEO consultant",
+  "avatar": null,
+  "text": "With the rise of AI search, a lot of people think keyword research is dead. I still think it’s a critical part of SEO.\n\nAt the same time, tracking rankings for those keywords isn’t a reliable KPI, and it can even lead to poor decisions.\n\nI wrote about how to use keyword data without relying on rankings as the main scorecard in my latest piece for Search Engine Land\n\nhttps://lnkd.in/g6PsNcje",
+  "img": null,
+  "ts": "2026-12-23T20:45:17.880000+00:00",
+  "col": "s",
+  "sum": "Keyword research is still critical, but keyword rankings are not a reliable KPI, Alex Juel argues in Search Engine Land. Juel says rank tracking as the main scorecard can lead to poor decisions.",
+  "themes": [
+   "tracking",
+   "debate"
   ]
  },
  {
@@ -586,6 +866,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/jbobbink_i-have-never-seen-an-ai-agent-advise-to-leave-share-7541417230387965953-r2wv/",
+  "name": "Jan-Willem Bobbink",
+  "sub": "Enterprise and international SEO and GEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF_bu77PFv_1g/profile-displayphoto-shrink_400_400/B4EZVtCEyjGYAg-/0/1741291015723?e=2147483647&v=beta&t=mEjwx1TD7CjeRY5C0NxuOPH2k9BfBla7cO4T4xCkKmc",
+  "text": "I have never seen an AI agent advise to leave a site alone.\nI think that is the biggest flaw in daily SEO workflows.\n\nA lot of \"modern\" SEO setups now have an agent that rewrites titles, moves internal links and refreshes content every single day. It looks productive, but the search engine on the other side never gets a stable version of the site to evaluate.\n\nGary Illyes shared Google's own timelines at Search Central Live in Barcelona. A known URL typically gets refreshed in about 30 days, link annotations can take up to 3 weeks and a canonical change takes 1 to 3 weeks. The slow cases run into months.\n\nYour most important pages are crawled far more often, which makes it messier. Google sees today's version of your homepage next to a version of your deeper pages from weeks ago, so your link graph, your content alignment and your overall quality are judged on a mix of versions that never existed at the same time.\n\nAI makes this worse, because it always goes for more. Ask a model to review a page and it will find something to improve, and if you ask again tomorrow it will find something else, even in the text it wrote itself yesterday. You end up with more analysis, more rewrites and more noise, while nobody can tell which change did what.\n\nThe only things you can always use more of are links and brand mentions, and that is exactly what most of these workflows and skills do not offer you. They keep polishing the pages you already have, because that is the part they have access to, while getting other people to talk about your brand is still marketing work.\n\nThis year I have asked 4 clients to just pause for a month and stop changing their site, so Google could process what was already there.\n\nMy advice is to run one full analysis, update everything that needs it in one release, write down what you changed and then leave the site alone for at least 2 to 3 weeks. Large sites need longer, because Google says it can take several months to confirm that a whole site has improved. Broken pages, wrong prices and real news should still be fixed the same day.\n\nSpend those weeks on earning links and mentions, and block the AI from publishing until Google has had the time to catch up. | 33 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHotRIcRoTtaQ/feedshare-shrink_1280/B4EaKh_AMsGUAI-/0/1798013977672?e=2147483647&v=beta&t=cAl61E1zw-pMOVbKiS18XzPLTjpp_i2REFQQQmmb-NM",
+  "ts": "2026-12-23T08:19:40.481000+00:00",
+  "col": "s",
+  "sum": "AI agents that change a site every day never give Google a stable version to evaluate, Jan-Willem Bobbink says. Bobbink cites Gary Illyes: a known URL gets refreshed in about 30 days and a canonical change takes 1 to 3 weeks.",
+  "themes": [
+   "content",
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/alvaro-pena-de-luna_google-ha-abierto-search-console-a-la-ia-share-7541412374973648896-rl-X/",
   "name": "Álvaro Peña de Luna",
   "sub": "Co-CEO and Head of SEO and AI, iSocialWeb",
@@ -901,6 +1197,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/errioxa_la-ley-de-mercados-digitales-europea-dma-share-7541120724900429824-6X2C/",
+  "name": "Lino Uruñuela",
+  "sub": "Technical SEO consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHBweefUqK5EA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1707314744316?e=2147483647&v=beta&t=kIMSWldJr1MBhIVSDiAIcLuURj3wkRFnh_6I4E3UFJ0",
+  "text": "La Ley de Mercados Digitales europea, DMA, que obliga a Google a compartir los datos de consultas, clics, impresiones y rankings con otros buscadores, y también con los chatbots de IA que tengan búsqueda.\n\nEn julio la Comisión Europea publicó cómo se deben compartir esos datos y que datos hay que anonimizar: \n\n❌ Se elimina\n• user_id: 0x67ff892dd7733a → (nada)\n\n✂️ Menor precisión\n • session_id: sesión completa → grupos de 3 consultas como máximo\n • Hora: 2026-10-23 07:05:11 GMT → 2026-10-23\n • Ubicación: Baierbrunn, Alemania → DE21H (distrito de Múnich)\n • Tiempo de visualización: 3954 ms → 3219-4582 ms\n • Tiempo hasta el clic: 4047 ms → 3572-4992 ms\n • Vuelta a la SERP: 10944 ms → 5690-13024 ms\n\n👀 Se comparte\n • Consulta: \"leukemia treatment stage 2\"\n • Idioma: English\n • Dispositivo: MOBILE\n • Resultados: https://lnkd.in/eX7TyuFU y el resto de URLs\n • Pestañas visibles: \"Tutti\", \"Immagini\", \"Video\", \"Notizie\"\n\n\nPara que Google tenga que compartir un dato clasificados como personal debe cumplir que ese dato haya aparecido en las búsquedas de Google de, al menos, 50 usuarios registrados en los últimos 13 meses, parece sensato pero no lo es. \n \nGoogle ha demostrado, usando los datos anonimizados según dicta la Comisión que no están bien anonimizados y ha descifrando más de 13.000 bísquedas que comprometían la privacidad de los usuarios-\n\nY es que si de algo sabe Google, sobretodo si le van intereses en ello, es en anonimizr datos, lo hace constantemente, por ejemplo, es la causa de que desde Google Search Console no veamos datos de muchos clicks que se contabilizan pero no son asignados a ninguna dimensión (iurll , kw, etc).\n \nDato curioso, según comentan el 84,1% de los usuarios registrados activos hizo en 30 días click en una URL que nadie más visita desde Google ese mimo día...\n\nSaco dos cosas claras:\n1- El método no es el adecuado... ha sido demostrado.\n2- Google tiene muchos intereses en desincentivar que le obliguen a compartir datos de sus usuarios y productos.....\n\n Enlace al paper: https://lnkd.in/ejqi7zA3",
+  "img": null,
+  "ts": "2026-12-22T12:41:28.064000+00:00",
+  "col": "g",
+  "sum": "The EU's Digital Markets Act makes Google share query, click and ranking data with other search engines and AI chatbots that search. Lino Uruñuela notes that Google decoded more than 13,000 searches from data anonymized under the EU's rules.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/kevinindig_didnt-have-capital-one-buying-cars-dot-com-ugcPost-7541119105278603264-ih1z/",
   "name": "Kevin Indig",
   "sub": "Growth Advisor",
@@ -1090,6 +1401,22 @@
   "sum": "Google explains why Share of Voice in Merchant Center's AI performance insights does not total 100%, Barry Schwartz reports. The brand figure is its own share, but the competitor figure is an average across competitors.",
   "themes": [
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/lorealastiri_edition-6-of-ai-search-for-ecommerce-is-out-ugcPost-7540956618218242048-eIXJ/",
+  "name": "Lorea Lastiri",
+  "sub": "Independent Shopify SEO consultant",
+  "avatar": null,
+  "text": "Edition 6 of AI Search for Ecommerce is out.\n\nGoogle now shows an AI Overview on 59.8% of shopping queries, up from 14% in March (180 Marketing, 11.6M keywords).\n\nAnd on ecommerce sites, about 1 in 5 Google clicks now come from Google's AI answers (Siege Media, 20 ecommerce sites).\n\nPlus a holiday study: ask ChatGPT the same gift question twice, and only 13% of the products come back (Cognizo Research).\n\nHave you looked at your AI clicks in Search Console yet? | 72 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-22T01:49:21.982000+00:00",
+  "col": "g",
+  "sum": "AIOs show on 59.8% of shopping queries, up from 14% in March, Lorea Lastiri reports from 180 Marketing data on 11.6M keywords. About 1 in 5 Google clicks to 20 ecommerce sites come from AI answers, per Siege Media.",
+  "themes": [
+   "aimode",
+   "gsc-ai"
   ]
  },
  {
@@ -1295,6 +1622,21 @@
   "sum": "Ask Advisor in Google Analytics now pulls Search interest data from Google Trends into its chat. Google says users can ask if Search interest in their category fell while their organic traffic dropped. The feature is in beta for English-language properties.",
   "themes": [
    "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marcusaodell_ais-share-of-google-impressions-27-websites-ugcPost-7540819870607687682-hDag/",
+  "name": "Marcus O'Dell",
+  "sub": "Director of SEO and AI Search, Sentic",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHnJ52Myr88jw/profile-displayphoto-scale_400_400/B4EZ7LbTBEHwAg-/0/1781529392278?e=2147483647&v=beta&t=8HHoFFZ9VgppkInVxZNNXGt64WtDKn8IO5wfjIeeaQg",
+  "text": "About 1 in 8 Google impressions now happens inside an AI answer for the typical site we manage.\n \nThat's based on Google's Search Console data across 27 websites we manage at Sentic\n \nIn June, Google added a Generative AI report to Search Console. It counts impressions from AI Overviews and AI Mode, starting May 18.\n \nSo we pulled it for every client and divided it by each site's total Search impressions.\n \n◼ The median site got 12.4% of its impressions from AI (Nov 18 to Dec 18).\n◼ Not one site was under 5%. The highest hit 33%.\n◼ On the 24 sites with data back to May, the median went from 4.5% to 12.4%. 22 of 24 climbed.\n◼ B2B tech had the most exposure, at a 19.3% median.\n \nThe clicks didn't vanish either. AI had the higher click rate on 12 of 27 sites, and on 8 of 11 in senior living.\n \nA flat click line can hide a rising AI share.\n \nCheck yours in two minutes: Search Console → Performance → Search results → Generative AI. Divide by the Search results total.\n \nThen drop your number in the comments. I want to know if anyone's under 5%.\n \nFull method and charts on the Sentic blog. Link in the first comment.\n\nCorrected December 23: we recounted using Search Console's chart totals, which count a site once per AI answer. We first said 14.2%, or 1 in 7. The slides still show the original numbers.\n \n#AISearch #SEO #GoogleSearchConsole | 243 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D561FAQHwR-sDIdFIKA/feedshare-document-cover-images_480/B56aKZfRGzJsBE-/0/1797871441352?e=2147483647&v=beta&t=SumM_B45ZAzka1q9HyyWNRKID4aZoMXQW697A6DMeUE\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQHwR-sDIdFIKA/feedshare-document-cover-images_480/B56aKZfRGzJsBE-/1/1797871441352?e=2147483647&v=beta&t=c_oxwdf7oYN9rWN4y6IYrwFCn8dJMVA-U9R-deyoDyU\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQHwR-sDIdFIKA/feedshare-document-cover-images_480/B56aKZfRGzJsBE-/2/1797871441352?e=2147483647&v=beta&t=01QHda_xdYXFEcwyaoXStTE3fPKJqIORudD380zrkVw\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7540819870607687682\",\"height\":486,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-21T16:45:58.811000+00:00",
+  "col": "g",
+  "sum": "The median of 27 sites got 12.4% of its Google impressions from AI answers between Nov. 18 and Dec. 18, Marcus O'Dell finds in GSC. On the 24 sites with data since May, the median rose from 4.5%.",
+  "themes": [
+   "gsc-ai"
   ]
  },
  {
