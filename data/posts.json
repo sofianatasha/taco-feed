@@ -1,6 +1,20 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/youtube-ads-aimed-at-paris-can-now-reach-people-who-only-dream-of-it/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "YouTube ads aimed at Paris can now reach people who only dream of it",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-26T13:06:05+01:00",
+  "col": "b",
+  "sum": "Two YouTube campaign types can now target people who are interested in a place, not only people who are in it, PPC Land reports from a Google Ads help page. The setting is optional for Video view campaigns and Video reach campaigns with the Efficient Reach goal.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/can-keyword-level-ad-text-be-tested-googles-answer-depends-on-the-language/",
   "name": "PPC Land",
   "sub": "ppc.land",
@@ -114,6 +128,18 @@
   "ts": "2026-12-25T07:31:00-05:00",
   "col": "b",
   "sum": "Bing is testing dotted underlines on words in its search snippets, Barry Schwartz reports from a find by Khushal Bherwani. A click on the word opens a new search. Schwartz could not replicate the test and notes that it is an older find.",
+  "themes": []
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/bing-continue-exploring-42212.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Bing Home Page Continue Exploring Box With Previous Queries",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-25T07:21:00-05:00",
+  "col": "b",
+  "sum": "Bing is testing a 'Continue exploring' box on its home page that appears to show a searcher's previous queries, Barry Schwartz reports from an older find by Khushal Bherwani. Schwartz could not replicate it.",
   "themes": []
  },
  {
