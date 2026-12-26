@@ -1,5 +1,19 @@
 [
  {
+  "kind": "blog",
+  "url": "https://ppc.land/can-keyword-level-ad-text-be-tested-googles-answer-depends-on-the-language/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Can keyword-level ad text be tested? Google's answer depends on the language",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-26T13:03:52+01:00",
+  "col": "b",
+  "sum": "Google's US help page no longer lists keyword-level ad customizers as unsupported in custom experiments, PPC Land reports. 24 of the page's 45 language versions still showed the old restriction on December 26, and Google does not say outright that the feature now works.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7542271358026559488-ARKO/",
   "name": "Adriaan Dekker",
@@ -91,6 +105,18 @@
   ]
  },
  {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Bing Tests Dotted Underlines In Search Snippets",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-25T07:31:00-05:00",
+  "col": "b",
+  "sum": "Bing is testing dotted underlines on words in its search snippets, Barry Schwartz reports from a find by Khushal Bherwani. A click on the word opens a new search. Schwartz could not replicate the test and notes that it is an older find.",
+  "themes": []
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/tanay-ramnani-554582b9_googles-ai-search-results-look-very-different-share-7542091284195475456-w2CZ/",
   "name": "Tanay Ramnani",
@@ -104,6 +130,20 @@
   "themes": [
    "gsc-ai",
    "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/nvidia-sells-the-chips-four-senators-worry-about-it-owning-the-shop/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Nvidia sells the chips. Four senators worry about it owning the shop",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-24T23:00:01+01:00",
+  "col": "b",
+  "sum": "Four US senators asked the Justice Department to closely scrutinize Nvidia's $12.93 billion purchase of Hugging Face, PPC Land reports. They say Nvidia's promises do not stop it from influencing search rankings on the AI model platform in favor of its own products.",
+  "themes": [
+   "models"
   ]
  },
  {
