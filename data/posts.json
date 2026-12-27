@@ -1,6 +1,35 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Gemini can pause a Google Ads campaign. Work accounts need not apply",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T10:56:19+01:00",
+  "col": "b",
+  "sum": "Gemini can pause or resume a Google Ads campaign and change its daily budget in eligible accounts, PPC Land reports from a Google help page. The user must confirm each change, and the link works only with a personal Google Account.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-wants-1-000-of-ad-spend-before-a-headline-can-open-a-form/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google wants $1,000 of ad spend before a headline can open a form",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T10:54:41+01:00",
+  "col": "b",
+  "sum": "Google's setup page now says a lead form that opens from the ad headline needs a verified advertiser with more than $1,000 of spend in the account, or more than $15,000 across accounts. PPC Land notes that Google's policy page still lists $50,000.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/youtube-ads-aimed-at-paris-can-now-reach-people-who-only-dream-of-it/",
   "name": "PPC Land",
   "sub": "ppc.land",
