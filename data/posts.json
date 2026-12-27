@@ -1,6 +1,92 @@
 [
  {
   "kind": "blog",
+  "url": "https://ppc.land/google-ends-2026-with-more-ai-search-data-the-queries-stay-hidden/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google ends 2026 with more AI search data. The queries stay hidden",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T22:32:58+01:00",
+  "col": "b",
+  "sum": "AI searches are 'longer and more unique, so we can't show them all individually', John Mueller says in Google's last search news video of 2026. PPC Land notes that GSC shows groups of similar searches instead, with impression share in five bands of 20 points.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/shoppers-who-used-a-stores-ai-bought-more-they-already-did/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Shoppers who used a store's AI bought more. They already did",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T22:32:05+01:00",
+  "col": "b",
+  "sum": "Shoppers who used a store's AI assistant in Thanksgiving week bought at a rate of 6.4%, against 4.1% for similar shoppers, in Microsoft Clarity data from 19,962 stores. PPC Land notes that a similar gap existed before the sales. Microsoft says this is not proof that the assistant caused it.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/ai-had-a-hand-in-77-5bn-of-cyber-week-sales-how-big-a-hand/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "AI had a hand in $77.5bn of Cyber Week sales. How big a hand?",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T22:14:54+01:00",
+  "col": "b",
+  "sum": "Salesforce says AI influenced $77.5 billion of $352.4 billion in online Cyber Week sales, or 22%. PPC Land points out that Salesforce does not define 'influenced' and that the total is an estimate for the whole market.",
+  "themes": [
+   "traffic",
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/perplexity-beat-amazon-on-the-desktop-the-iphone-is-another-matter/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Perplexity beat Amazon on the desktop. The iPhone is another matter",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T22:05:19+01:00",
+  "col": "b",
+  "sum": "Perplexity asked a US judge for permission to appeal the ruling that kept Amazon's hacking claim over the Comet shopping assistant alive, PPC Land reports. The judge hears the request on February 12, 2027. The trial is set for January 2028.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://ppc.land/google-says-its-ai-guard-cuts-attacks-nearly-3x-its-own-paper-says-2-2x/",
+  "name": "PPC Land",
+  "sub": "ppc.land",
+  "title": "Google says its AI guard cuts attacks nearly 3x. Its own paper says 2.2x",
+  "logo": "https://www.google.com/s2/favicons?domain=ppc.land&sz=128",
+  "ts": "2026-12-27T21:59:00+01:00",
+  "col": "b",
+  "sum": "Google DeepMind built a guard that checks an AI agent's actions before they run. In one test of prompt injection, successful attacks fell from 0.999% with the existing safeguards to 0.445%. PPC Land notes that this is a 2.2x cut, not the 'nearly 3x' in Google's post.",
+  "themes": [
+   "agents",
+   "models"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Reports Of Spike In Google Business Profile Suspensions Over Christmas",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-27T13:24:00-05:00",
+  "col": "b",
+  "sum": "Barry Schwartz found about 200 posts on GBP suspensions in Google's forums since about December 23. Nick Meagher says seven managed profiles were suspended within four minutes, all with a street address at a coworking, virtual or shared office. Google has not confirmed a cause, and Steady Demand's index shows no significant spike.",
+  "themes": [
+   "local"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://ppc.land/gemini-can-pause-a-google-ads-campaign-work-accounts-need-not-apply/",
   "name": "PPC Land",
   "sub": "ppc.land",
