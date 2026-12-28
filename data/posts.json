@@ -1,6 +1,69 @@
 [
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_inception-post-ahead-its-about-linkedin-ugcPost-7543407962502127617-_VPc/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI Search Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "Inception post ahead. It's about LinkedIn ON LinkedIn :) Interesting to see LinkedIn get hit pretty hard with the November core update and December core update. Then there's more of a drop AFTER that... When checking what dropped, it looks like the /company/ directory dropped heavily.   \n\nThose urls used to rank well in AI Overviews when users searched for those companies, but I'm seeing many gone from those now. There's also a lot of volatility over time for /company/. The first screenshots are of the /company/ directory from Sistrix, ahrefs, and Semrush.\n\nBeyond that, LinkedIn saw its /posts/ directory drop as well with the November and December core updates, but it has lower visibility overall than /company/. And /pulse/ dropped too, which contains articles on LinkedIn. The fourth and fifth screenshots are /posts/ and the sixth and seventh are /pulse/.\n\nAnd finally, LinkedIn used to have an /advice/ section that was a combination of AI-generated content mixed with advice from users. I shared about that heavily since it saw volatility over time.   \n\nWell, LinkedIn now redirects those urls to /top-content/ which just contains posts from users about a specific topic. Advice has dropped heavily over time (especially based on the move), but /top-content/ has not really taken off. It has very low visibility over time... It's sort of like LinkedIn's version of Facebook Answers... and if you follow me, you know how I feel about that AI-generated monster. The final screenshot shows that overlay.",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGef21FyCnFlw/feedshare-shrink_800/B56aK.RkW0KAAg-/0/1798488606411?e=2147483647&v=beta&t=iONr1rOmbtlsupBn9qJALRBXlJ95eJoEAzptiaz1PIc",
+  "ts": "2026-12-28T20:10:08.003000+00:00",
+  "col": "g",
+  "sum": "LinkedIn lost visibility in the November and December core updates and dropped more after that, Glenn Gabe reports. Its /company/ pages fell heavily, and Gabe sees many of them gone from AIOs for company searches.",
+  "themes": [
+   "core",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_contentmarketing-aimarketing-chatgpt-ugcPost-7543390761803755520-Z0gA/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Being good at ChatGPT doesn't mean you're good at marketing. We analyzed over 3,000 pieces of content. Human-written pages averaged 2 minutes and 31 seconds on page. AI pages averaged 1 minute and 54 seconds. We use AI. But before you ask it to write anything, give it something worth saying. Then let it help you organize.\n\n#ContentMarketing #AIMarketing #ChatGPT #NeilPatel | 17 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-28T19:01:47.037000+00:00",
+  "col": "s",
+  "sum": "Visitors spent 2 minutes 31 seconds on human-written pages and 1 minute 54 seconds on AI pages, Neil Patel reports from more than 3,000 pieces of content. Patel suggests giving AI something worth saying before it writes.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jamie-indigo_i-said-the-quiet-part-out-loud-at-tech-seo-share-7543365722324914176-VCOq/",
+  "name": "Jamie Indigo",
+  "sub": "Technical SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFQ2KOJHan2-w/profile-displayphoto-scale_400_400/B56aBYiiYBI0Ag-/0/1788191844268?e=2147483647&v=beta&t=U2hbQYWukOwsAC1DkCz9sav9tj5YybJXIEfYEPbbhww",
+  "text": "I said the quiet part out loud at Tech SEO Connect: I'm overwhelmed.\n \nIt used to be just Google. Now every AI platform makes its own rules, hands you two pages of docs, and says \"Good luck, champ.\"\n \nSo I asked: how can I know what's true? Turns out my philosophy minor wasn't worthless after all.\n \nThe write-up of \"The Philosophy Minor's Guide to Log Files\" is live:\n \n- Why a user-agent is a claim, not proof (it's affirming the consequent)\n- Necessary vs. sufficient evidence for verifying bots\n- What Akamai's edge data shows about AI crawling at scale\n- How to build your own log query skill, and turn claims into queries\n \nPlus Descartes, Russell, Husserl, and a pragmatist's take on \"verified.\"\n \nRead it here: https://lnkd.in/gd7NkXWM\n \nThank you to Tech SEO Connect, Akamai Research, and Sudesh Girdhari for the data  💙",
+  "img": null,
+  "ts": "2026-12-28T17:22:17.160000+00:00",
+  "col": "s",
+  "sum": "A user agent in a log file is a claim, not proof, Jamie Indigo says in a new guide to log files. The guide covers how to verify bots and what Akamai's edge data shows about AI crawling.",
+  "themes": [
+   "agents",
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_ecommerce-seo-your-colour-filter-could-be-share-7543364172735127552-R43w/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO and Organic Growth Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "Ecommerce SEO: your colour filter could be linking to pages people search for\n\nOn many stores, the \"green sofas\" page exists and is indexable, but the filter on the main sofas page never links to it. \n\nShoppers and search engines then have to find it some other way.\n \nDunelm handles this well. \n\nOn its sofas page, each colour in the filter is a link. \n\nClick \"Green\" and you land on a dedicated page with 135 products, its own H1 and its own intro copy.\n \nI checked that page, and three details stand out:\n \n1. It is set to index, follow, with a canonical pointing to itself.\n2. The title tag describes the page: \"Green Sofas - Olive, Sage & Dark Green | Dunelm\". It covers the shades too, which a template like \"Sofas | Green\" would miss.\n3. The URL is a simple parameter (?colour=green), so a clean subfolder is optional if the rest is set up properly.\n \nThey are also selective. 2, 3 and 4 seater filters have links, while 5 seater and the discount filters don't.\n \nIf you want to try this, pick one category, list its filters, and check whether each one links to an indexable page with its own title. \n\nStart with the filters that have clear search demand.\n \nYou can often create the page even when your keyword tool shows zero volume. \n \nTools miss a lot of long-tail searches, and a page like \"green boucle sofas\" can still help shoppers narrow their choice and give search engines a more specific page to show. \n \nI'd want enough products to fill it and a filter that shoppers actually use; otherwise, you end up with lots of thin pages.\n \n📩 I share ecommerce SEO/GEO strategies at searchind(.)com/newsletter/",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGE5WqQ4yYRMA/feedshare-shrink_800/B4DaK9pvelJgAo-/0/1798478166406?e=2147483647&v=beta&t=dqQmPjmIUkf0_7ug9n6yDX76-JvgJ1L3c9MEgfJYdBk",
+  "ts": "2026-12-28T17:16:07.709000+00:00",
+  "col": "s",
+  "sum": "On UK store Dunelm, each color filter on the sofas page links to its own indexable page, Simone Parodi shows. The green sofas page has 135 products, its own H1 and a title that names the shades. Parodi warns that filter pages with few products become thin pages.",
+  "themes": [
+   "security",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7543358507736018945-U5Bw/",
   "name": "Adriaan Dekker",
   "sub": "Google Ads freelancer",
@@ -32,6 +95,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/joshspilker_i-think-seos-at-b2b-software-cos-have-more-share-7543351194149339136-xmus/",
+  "name": "Josh Spilker",
+  "sub": "Organic Content and Growth Leader",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGpo4_hN-3ccA/profile-displayphoto-scale_400_400/B56aCgsidtGUAo-/0/1789402427922?e=2147483647&v=beta&t=smhGN_s5SEgo33MuWHh_qhOr98WNz551fO7x2aihcLY",
+  "text": "I think SEOs at B2B software co's have more reasons to pay attention to Bing in 2027 than they did a few years ago.\n\n3 developments:\n→ Bing now accounts for 19.7% of U.S. desktop search market share, according to Statcounter.\n→ Many enterprise teams are locked into the Microsoft/Copilot ecosystem and therefore Bing is often a default search engine\n→ Both ChatGPT Enterprise and Microsoft Copilot use Bing as a provider of web search results.\n\nBing Webmaster Tools has also become a surprisingly useful resource for AEO research, particularly with its reporting on grounding queries and cited pages.\n\nFor content optimizations, combine query data from Google Search Console and Bing Webmaster Tools to determine which pages to refresh and which additional topics to cover. \n\nThink of Bing queries in the same way you would query fan-out or PAA, it gives you another set of potential topics to cover. \n\nDon't create a separate Bing SEO strategy, but think of Bing beyond what traffic it actually refers. \n\nNote: I wrote more about this in my latest GrowthContent newsletter: https://lnkd.in/gh4gr88e",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQF9G9ZyLAeJFw/feedshare-shrink_800/B56aK9d7kAHMAg-/0/1798475071009?e=2147483647&v=beta&t=9mP01GAD0MBO2ROFKoHTqSulbzClCHpsyZ8qsEaP_yA",
+  "ts": "2026-12-28T16:24:33.373000+00:00",
+  "col": "t",
+  "sum": "Bing now holds 19.7% of US desktop search, Josh Spilker quotes from Statcounter. Spilker says ChatGPT Enterprise and Microsoft Copilot use Bing for web results, and that Bing Webmaster Tools reports grounding queries and cited pages.",
+  "themes": [
+   "tracking",
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/marco-giordano96_web-analytics-news-recap-dec-21-28-plenty-share-7543349349418704896-RB5V/",
   "name": "Marco Giordano",
   "sub": "Independent Web Analyst",
@@ -43,6 +122,22 @@
   "sum": "A researcher says Claude Opus 5.6 silently removed sequences from their training data, Marco Giordano notes in a news recap. Anthropic staff called it unintended. Giordano suggests a row count before and after an agent touches data.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/maevaeverywhere_i-asked-an-ai-how-to-prepare-for-el-ni%C3%B1o-share-7543330309489041409-Zh-o/",
+  "name": "Maeva Cifuentes",
+  "sub": "Founder, Flying Cat",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHHNTivYFGHLw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1692788402345?e=2147483647&v=beta&t=vRRCrItklGvl9fy09UrhhineyuwIu5z8ehAKJBcP18s",
+  "text": "I asked an AI how to prepare for El Niño, and it told me to look after the lemon tree in my backyard.\n\nI never told it I have a lemon tree. It just found the information about my address.\n\n(Slightly terrifying. Very useful.)\n\nYour buyers are getting the same treatment.\n\nThey don't write long prompts describing their situation. They just ask what's right for me, or what's right for my company. The AI already knows the context, and that context doesn't even go into the prompt anymore. It goes into the query fan-outs.\n\nSo the AI is matching a very specific buyer to a product, using facts that buyer never typed.\n\nThat only works in your favor if your pages say exactly who you're for and what you do. If they're vague, the AI has nothing to match.\n\nThe goal is for the AI to know you solve that problem for that particular person.\n\nTry it right now. Ask ChatGPT \"what's the best [your category] for my company?\" and see if you come up.\n\nTell me what it said 👇",
+  "img": null,
+  "ts": "2026-12-28T15:01:34.082000+00:00",
+  "col": "s",
+  "sum": "AI now adds personal context to its query fan-outs that the buyer never typed, Maeva Cifuentes says. Cifuentes argues that a page must state exactly who the product is for, or the AI has nothing to match.",
+  "themes": [
+   "content",
+   "tracking"
   ]
  },
  {
@@ -103,6 +198,21 @@
   "themes": [
    "core",
    "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_anna-reached-out-to-me-about-this-but-i-share-7543315810119958529-hyL7/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI Search Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "Anna reached out to me about this, but I haven't been able to take a hard look. John did respond to her though about \"overall site quality\" -> A Site Loses All Image Traffic, Google Says Focus On Overall Site Quality\n\nThe site does not show up for a site query in the images tab, but it does in the all tab of Google Search. \n\n\"John Mueller replied that the site owner should look at its overall site quality, adding to check the documents on core updates and the search quality raters guidelines. John noted that there is a lot of AI-generated content and images on the site. This does not rule out some sort of image search update that Google may have released around that time.\"\n\nhttps://lnkd.in/gZ4NbxFU | 18 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQHzVEFpZfibeA/feedshare-shrink_800/B56aK89wf7KsAg-/0/1798466636020?e=2147483647&v=beta&t=MiRqfR82xgpDjzp5osAFyVXR0BytJu-fckzmsc3Xtz8",
+  "ts": "2026-12-28T14:03:57.163000+00:00",
+  "col": "g",
+  "sum": "The site that lost all its Google Images traffic does not show for a site query in the images tab, but it does in the all tab, Glenn Gabe notes. John Mueller pointed to overall site quality and to a lot of AI-generated content and images on the site.",
+  "themes": [
+   "security"
   ]
  },
  {
@@ -263,6 +373,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_ecommerce-seo-quick-win-show-more-products-share-7543257656443006977-SM2K/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO and Organic Growth Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "Ecommerce SEO Quick Win: Show more products on category pages\n\nOne of the easiest ways to boost organic visibility in ecommerce is also one of the most overlooked:\n\n👉 Increase the number of products shown on your category pages.\n\nIn several markets, sites that rank well often show more products per category page than competitors.\n\nNot because Google has a fixed “products per page” rule, but because a deeper, well-organized assortment can create stronger relevance and discovery signals.\n\nWhy it can help:\n\n- More products = more relevant inventory and context for Google.\n- More internal links from category pages to product pages, helping Google discover and understand the catalog.\n- Better coverage of long-tail searches: brands, styles, colors, sizes, use cases, and product variations.\n- Better UX when shoppers can see more relevant options without endless clicks or pagination.\n- Fewer paginated URLs, which can simplify crawling on large catalogs.\n\nWhen I review ecommerce sites, one of the first checks I do is: How many products are shown by default on key category pages?\n\nThen I compare that with the top, mid, and lower-performing competitors.\n\nWhat I often see:\n\n❌ Underperforming sites: around 5 products per category  \n✅ Strong competitors: 40+ products per category\n\nIt's an example, not fixed numbers.\n\nThat difference can compound quickly, especially in markets with broad catalogs and high product-level search demand.\n\nImportant: this is not about stuffing a page with products.\n\nIt works when the additional products are:\n\n- Relevant to the category intent\n- In stock and indexable\n- Linked through crawlable HTML links\n- Presented without slowing down the page\n- Organized with useful sorting, filters, and subcategory navigation\n\nIf showing 80 products makes the page slow, pushes the best products below the fold, or creates duplicate filter URLs, it can hurt more than help.\n\nBeyond this quick win, here are more category-level techniques:\n\n- Leverage marketplaces to position products without needing a dedicated category page and tap into their internal traffic.\n- Optimize long-tail keywords in filters, adding supporting content only where the filter reflects real demand.\n- Exploit low-volume opportunities, such as brand + category combinations that competitors have not properly optimized.\n- Build a keyword-driven catalog strategy: analyze category and brand-level demand, then prioritize catalog expansion, merchandising, and internal linking around real business opportunities.\n\nObviously, it is not valid for every market, because for many ecommerce clients, even when we had a few products per category, we positioned equally well, so study your market.\n\nSmall optimizations, applied consistently across many category pages, can compound into significant SEO growth for ecommerce.\n\n📩 I share ecommerce SEO/GEO strategies at searchind(.)com/newsletter/ | 14 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFgM-HmpsezkQ/feedshare-shrink_800/B4DaK8I3dpJ8Ag-/0/1798452770986?e=2147483647&v=beta&t=KC7lFIKqG7hq0bJfo2hdsneQz2F4kbmBMUgOclZ_5Tw",
+  "ts": "2026-12-28T10:12:52.246000+00:00",
+  "col": "s",
+  "sum": "Stores that rank well often show more products per category page than competitors, Simone Parodi says. Parodi adds that Google has no fixed rule for this, and that a slow page or duplicate filter URLs can hurt more than help.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/gunterjohannes_your-client-ranks-first-in-chatgpt-great-share-7543255182219014145-7QPF/",
   "name": "Gunter Johannes",
   "sub": "SEO & AI Search Strategist",
@@ -290,6 +415,22 @@
   "sum": "Reddit fell from 11.3% to 1.9% of AI citation influence between January and November, Aleyda Solís finds in the new SEOFOMO AI Search Leaderboard. The leading brands' own sites nearly doubled their share, from 6.9% to 12.4%. The data covers ChatGPT, Gemini and Claude in three countries.",
   "themes": [
    "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/nemanja-lazarevic-tw_google-updates-hit-several-of-our-exact-match-share-7543239952692809728-uXDO/",
+  "name": "Nemanja Lazarevic",
+  "sub": "Founder, Teamwork",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQERI4F20NMWNA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1666267276802?e=2147483647&v=beta&t=P0nRsysQM5hFNP5Pa94Cv26Lp50jG2XfeKLOwW2OYj4",
+  "text": "Google updates hit several of our exact match domains this year. The domains weren't the problem. Our sites were.\n \nWe used to build small sites almost exclusively on exact match domains. They were cheap to build and ranked nicely with virtually no backlinks. With our content agency as the core business, it was the perfect strategy for us.\n \nThis year showed us its limits. Our competitors had stronger brands and more authority, and we had little to fall back on when the updates came.\n \nRather than blaming Google for our losses, we're looking at what we could do better and changing our strategy.\n \nHere's how we'll do it:\n \n▪Find a short, brandable domain.\n▪Be present everywhere: website, social media, YouTube, email.\n▪Start with bulletproof E-E-A-T pages.\n▪Feature real authors, first-hand casino reviews and original data.\n▪Cover topics that actual players search for and be brutally honest.\n▪Stay consistent across channels to build our brand's visibility in AI search.\n \nIt's going to be a long process, but we want to do it right and see how far it takes us. I already know the market and possibly even the domain, but let's leave that for later.\n \nI'm curious: will you still be launching EMDs in 2027, or is it time to switch?",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQFIQaEh248kPA/feedshare-shrink_800/B4DaK74w.2K0Ak-/0/1798448550284?e=2147483647&v=beta&t=KFfIVFdKVF3VXxI53d2hSEVcMkzRb_bKnM6R1W3l3DI",
+  "ts": "2026-12-28T09:02:31.343000+00:00",
+  "col": "g",
+  "sum": "Google updates hit several of Nemanja Lazarevic's exact match domains this year. Lazarevic blames the small sites, not the domains: competitors had stronger brands and more authority. The new plan is a short brandable domain, real authors and original data.",
+  "themes": [
+   "core",
    "content"
   ]
  },
@@ -385,6 +526,22 @@
   "themes": [
    "content",
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/joshspilker_marketing-leaders-dont-separate-your-seo-share-7543168097654943744-X_lg/",
+  "name": "Josh Spilker",
+  "sub": "Organic Content and Growth Leader",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQGpo4_hN-3ccA/profile-displayphoto-scale_400_400/B56aCgsidtGUAo-/0/1789402427922?e=2147483647&v=beta&t=smhGN_s5SEgo33MuWHh_qhOr98WNz551fO7x2aihcLY",
+  "text": "Marketing leaders: Don't separate your SEO and AEO strategies when buyers are increasingly using both types of search in the same buying journey.\n\nCheck out this from Comscore, Inc.'s Q3 AI Intelligence Report. They examined how car shoppers use AI and traditional search.\n\n3 findings stood out:\n→ 54% of shoppers who took a purchase-intent action used both AI and traditional search.\n→ Among shoppers who used both, AI was the first touchpoint approximately half the time.\n→ Traditional search was the last observed touchpoint approximately half the time.\n\nOrganic search might get the attribution credit, even though AI search helped shape the shortlist.\n\nHave separate visibility metrics for SEO and AEO, but shared pipeline goals and an integrated organic growth strategy.\n\nSource: https://lnkd.in/gQxdh3xi\n\nNOTE: Get more insights like this in my Substack newsletter (check profile) | 14 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGv4YXEwZpn5g/feedshare-shrink_800/B56aK63ae7K8Ak-/0/1798431418590?e=2147483647&v=beta&t=-J0plCcplBfqCKZip5CGp6MHry7GWwTNlZahu9mRWmY",
+  "ts": "2026-12-28T04:16:59.767000+00:00",
+  "col": "s",
+  "sum": "54% of car shoppers who took a purchase-intent action used both AI and traditional search, Josh Spilker quotes from Comscore's Q3 report. AI came first about half the time, and traditional search was the last touchpoint about half the time.",
+  "themes": [
+   "traffic",
+   "debate"
   ]
  },
  {
@@ -488,6 +645,21 @@
   "sum": "Google confirmed the start of the December core update 14 days late, Duane Forrester points out, and a spam update ran in that gap. Forrester says a UK CMA rule now requires advance notice of core updates, but not a start or end notice.",
   "themes": [
    "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jdevalk_turns-out-wordpress-without-elementor-has-share-7542991143744106497-fIr7/",
+  "name": "Joost de Valk",
+  "sub": "Group Head of AI and Growth, Your.Online",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQHbeBTnb-3zvQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1656767470237?e=2147483647&v=beta&t=UHO7JZx0nZDcET5CdATSQsxJ1b9bdnCUavqs4E6kGEk",
+  "text": "Turns out, WordPress without Elementor has been shrinking for years, though that’s accelerating.\n\nWhat’s new is Elementor is truly shrinking and thus stopped carrying WordPress as a whole.\n\nhttps://lnkd.in/eUYWwXvU | 74 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-27T16:33:50.667000+00:00",
+  "col": "s",
+  "sum": "WordPress without Elementor has been shrinking for years, and the decline is accelerating, Joost de Valk finds. Elementor itself is now shrinking too, so it no longer carries WordPress' growth.",
+  "themes": [
+   "security"
   ]
  },
  {
@@ -670,6 +842,36 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_honestly-your-llmstxt-is-meta-keywords-share-7542454376880332800-KqwQ/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "Honestly, your llms.txt is meta keywords all over again (Google basically said so)\n\nIf you paid someone to add one, I've got some bad news\n\nGoogle's John Mueller made that comparison a while back, and now Google's AI guide spells it out: Google Search doesn't use llms.txt\n\nFor context, it's a little file listing which pages on your site matter most, sounds smart right?\n\nWell, it's basically you saying \"trust me, these are my best pages\". Meta keywords worked the same way... until everyone stuffed them\n\nIn its defense, it won't hurt you, and Chrome's Lighthouse now checks for it when AI agents browse a site (that's a different job than getting cited though)\n\nPro tip: put that time into the stuff AI actually reads\n\n→ Get mentioned on the sites AI already trusts\n→ Answer buyer questions on real pages\n\nDid your dev add an llms.txt this year?\n\nP.S. Want to know if ChatGPT and Google's AI mention your business? DM me and our team will run an AI visibility audit for you. | 32 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-26T05:00:55.474000+00:00",
+  "col": "s",
+  "sum": "Google's AI guide says Google Search does not use llms.txt, Steven Schneider points out, and John Mueller has compared the file to meta keywords. Schneider notes that Chrome's Lighthouse now checks for it, but for AI agents that browse a site, not for citations.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_i-keep-reading-these-2-stereotypes-about-share-7542321092523102208-iV0i/",
+  "name": "Marco Giordano",
+  "sub": "Independent Web Analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "I keep reading these 2 stereotypes about BigQuery, don't make the same mistake!  \n \n❌ BigQuery is only for big websites.  \n \nNope, without it, your small website gets even less data.  \n \n⚠ Google likes to apply thresholding to low-traffic websites so that you can't track individual users.  \n \nThis means you lose some page data and your data won't be that accurate or complete.  \n \nIf you use GA4, BigQuery is a mandatory choice (just to store data for the long run).  \n \nNeedless to say the same applies to GSC.  \n \nAnd you won't need to fight over discrepancies from the different API calls.  \n \nJust do it for both and you will thank me in some months.  \n \n❌ BigQuery is expensive.  \n \nYes, this is a common complaint coming from marketers and I think that's because:  \n \nMany didn't actually test it themselves.  \nThey hire the wrong people to optimize BigQuery/they don't read the documentation.  \n \nIt costs below $5/month for many normal websites for storing data.  \n \nIf you want to run queries, you pay after 1TB of compute per month.  \n \nThat's actually a lot for many simple use cases!  \n \n(So I am sure many didn't actually implement it).  \n \n👉 Still, for enterprise use cases, you need a data engineer (or a similar figure) to help you.  \n \nYou need to know how BigQuery works and how you can save money with several optimizations.\n Compute can be quite expensive in the wrong hands, keep this in mind.  \n \n💯 Having a warehouse can help you have a single source of truth.  \n \nForget about querying APIs and getting mad over discrepancies.  \n \nMake your life easy now.  \n \nP.S. I got it, BQ pricing can be hard to understand and so working with some data...  \n \nbut do you folks really want to rely on limited APIs forever? I don't!  \n \n📥 If you want to learn Web Analytics, subscribe to my newsletter in bio!",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQFK1QW0hqpvOg/feedshare-shrink_800/B4EaKu1DutHEAg-/0/1798229475362?e=2147483647&v=beta&t=72YrNSZIvQM5fslyO342KwcIpJPd56S6kHoD1A5I8qs",
+  "ts": "2026-12-25T20:11:18.007000+00:00",
+  "col": "s",
+  "sum": "Small sites lose more data without BigQuery, Marco Giordano says, because Google applies thresholds to low-traffic sites in GA4. Giordano puts the storage cost below $5 a month for many normal websites.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/selinawragg_ppc-googleads-paidsocial-share-7542275574036234240-XivJ/",
   "name": "Selina Wragg",
   "sub": "CEO, growth marketing advisor",
@@ -727,6 +929,21 @@
   "themes": [
    "aimode",
    "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/techseovitals_techseo-share-7542231192394301440-lRnJ/",
+  "name": "Martin Stepanek",
+  "sub": "Founder, VitalSentinel",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQH7YIVfklcFlg/profile-displayphoto-scale_400_400/B4DZhPKK4KGgAk-/0/1753674723656?e=2147483647&v=beta&t=U9EJb85PoWXcJVQ-UfepbGF7xryh5fQeLAmaJ2xn6Ss",
+  "text": "🟣 Underrated #TechSEO Tip\n\nI see this more than you'd expect. Internal links with `rel=\"nofollow\"` on your own site.\n\nThe strength that link would have passed is just gone. It doesn't flow to the target page. It doesn't get redistributed to other links either.\n\nSearch your codebase for `rel=\"nofollow\"` on internal links. Unless you have a specific reason, remove them all.",
+  "img": null,
+  "ts": "2026-12-25T14:14:04.146000+00:00",
+  "col": "s",
+  "sum": "Nofollow on a site's own internal links wastes the strength those links would pass, Martin Stepanek says. It does not reach the target page, and it does not move to the other links. Stepanek suggests removing it unless there is a specific reason.",
+  "themes": [
+   "security"
   ]
  },
  {
@@ -813,6 +1030,21 @@
   "col": "b",
   "sum": "Bing is testing a 'Continue exploring' box on its home page that appears to show a searcher's previous queries, Barry Schwartz reports from an older find by Khushal Bherwani. Schwartz could not replicate it.",
   "themes": []
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_youre-probably-paying-for-dr-and-google-share-7542091989878685696-ZFgD/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "You're probably paying for DR, and Google doesn't even use it (Ahrefs agrees)\n\nMost link seller DMs I get lead with DR (I get why)\n\nFor context, DR is Ahrefs' score for how strong a site's backlinks are. It's super handy for sizing up a site\n\nBut even their own help center says there's no evidence search engines use it as a ranking factor (and it's one of the easiest numbers in SEO to inflate)\n\nSo before DR, here's what our team checks:\n\n→ Is the site in the same niche as our client?\n→ Does the link sit in an on-topic paragraph?\n→ Does its search traffic match its DR?\n→ Does the site sell links to anyone?\n\nSo a DR 70 site with no traffic? Honestly, that's just a pretty number on a report\n\nHow many of your links last month came with a traffic check?\n\nP.S. Want to know if ChatGPT and Google's AI mention your business? DM me and our team will run an AI visibility audit for you. | 71 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-25T05:00:55.680000+00:00",
+  "col": "s",
+  "sum": "Ahrefs' own help center says there is no evidence that search engines use DR as a ranking factor, Steven Schneider notes. Schneider's team checks the niche, the paragraph around the link, the site's search traffic and whether it sells links to anyone.",
+  "themes": [
+   "content"
+  ]
  },
  {
   "kind": "li",
@@ -1589,6 +1821,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/filippodanesi_seo-aisearch-analytics-share-7541427384365764608-SxSB/",
+  "name": "Filippo Danesi",
+  "sub": "Global SEO and AI Search Manager, Triumph Group",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGg5H1T_84wKw/profile-displayphoto-scale_400_400/B4EZ3bAMViIoAg-/0/1777495762141?e=2147483647&v=beta&t=VMKGpUYYtX8MzPDjdDTqP0DABKfRovnU5oyUjrrljkA",
+  "text": "Google says its AI features send billions of clicks a week. Three studies say AI search sends little traffic.\n\n\n→ Marie Haynes, 100 sites, 145 million sessions over 12 months: ChatGPT sessions were 0.62% of Google organic. Google organic drove 27 times more conversions than all LLMs combined.\n→ The SEO Works, an agency, 66 GA4 properties, September 2025 to August 2026: organic search sent 39 times more sessions than AI assistants (https://lnkd.in/euqQ8xgR)\n→ Kevin Indig, 12 sites, a small sample: no reliable link between AI visibility and branded or direct traffic.\n\nBoth can be true. The studies measure assistants like ChatGPT. Clicks from Google's AI features land in Google organic, the line the studies compare against. Outside the UK, analytics can't tell them apart.\n\nMy read:\n\n→ Report assistants and Google's AI features as two channels. Search Console now separates the second.\n→ Don't fund a GEO programme on assistant referrals alone. The numbers won't carry it.\n→ Watch conversion, not volume. In Haynes' data, ChatGPT visitors converted at 13.8% against 3.02% for Google organic.\n\nAssistants send few visitors. Google's AI sends them under another name.\n\n#SEO #AISearch #Analytics | 18 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-23T09:00:01.378000+00:00",
+  "col": "s",
+  "sum": "Google says its AI features send billions of clicks a week, while three studies find little traffic from AI assistants. Filippo Danesi says both can be true, because clicks from Google's AI features count as Google organic. In Marie Haynes' data, ChatGPT sessions were 0.62% of Google organic.",
+  "themes": [
+   "traffic",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/kateshvchnk_google-just-published-ard-a-new-open-standard-share-7541421776690634752-nGJk/",
   "name": "Kateryna Shevchenko",
   "sub": "COO, DataForSEO",
@@ -1793,6 +2041,37 @@
   "sum": "OpenAI updated ChatGPT for Financial Services with GPT-6.3 Astra. It adds company screeners, more precise financial search and new data from LSEG and Grata Intelligence.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/dirk-schembri-seo_seo-coreupdate-igaming-share-7541166327751688192-baum/",
+  "name": "Dirk Schembri",
+  "sub": "Founder, GrowifyLabs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQHMAVd2kwzAsg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1561211381179?e=2147483647&v=beta&t=g5IKvLC7oOy76v0KifQ2vt8ndNxvSVP0EWnhDq0yRMo",
+  "text": "𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻 𝗼𝗳 𝘁𝗵𝗲 𝗗𝗮𝘆! 🔎\n“Did the Google update hit us?”\n\nIt depends which one you mean. Google finished three confirmed updates between 24 November and 18 December:\n\n→ November core update: 10 to 24 November\n→ December spam update: 8 to 9 December\n→ December core update: 2 to 18 December\n\nIf your traffic fell on 9 December, two of them were running at the same time. A traffic chart alone won’t tell you which one it was.\n\nHere is how I’d check:\n\n📅 Wait for a full week of data. Google suggests comparing the week after an update ends with the week before it began. For this one that means 19 to 25 December against 25 November to 1 December, so the first fair look is on the 26th.\n\n🛒 Then distrust that comparison a little. Black Friday is on one side and Christmas is on the other, so look at the same weeks last year too.\n\n📄 Split the loss by page, query and country. A drop on six pages is a different job from a drop across the whole site.\n\n📉 Look at the size. Google’s own guidance says a slip from position 2 to 4 needs no drastic action. A fall from 4 to 29 deserves a proper review.\n\nGoogle has already announced another core update for January, with freshness as one focus. If you rebuild half the site now, you won’t be able to read the next result.\n\nDid your traffic move in December and you can’t say why? Message me the date it started and I’ll tell you what I’d check first.\n\n#SEO #CoreUpdate #iGaming #GoogleSearch",
+  "img": null,
+  "ts": "2026-12-22T15:42:40.631000+00:00",
+  "col": "g",
+  "sum": "A traffic drop on December 9 can come from the spam update or the core update, because both ran that day, Dirk Schembri explains. Schembri warns that the before and after weeks include Black Friday and Christmas, and suggests a check against the same weeks last year.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/willleatherman_strong-google-rankings-stopped-buying-ai-share-7541159638138793986-kG-G/",
+  "name": "Will Leatherman",
+  "sub": "AEO and AI SEO",
+  "avatar": null,
+  "text": "Strong Google rankings STOPPED buying AI citations.\n\nAI Overview citations pulled from top 10 pages fell from 76% to 38%.\n\nI sell AI search for a living, so I'm part of the problem.\n\nAnd I think the budget advice going around is wrong.\n\nThe move I see in every 2027 plan is money coming out of SEO and going to ChatGPT.\n\nThe first half is right.\n\nRankings stopped paying.\n\nNumber one no longer buys you a mention in the answer above it.\n\nThe second half is where plans break.\n\nGoogle is still the largest AI answer surface there is.\n\nSo the money is not leaving Google.\n\nIt is leaving rankings.\n\nIt should land on earned mentions in AI answers.\n\n5 shifts I would make in a 2027 budget:\n\n1. Fund earned mentions before more content\n\nMuck Rack has 84% of AI citations coming from earned media and 0.3% from paid placements.\n\n2. Measure who gets named\n\nPick 10 buyer questions and log which companies the answer names each month in ChatGPT, Gemini, Perplexity and Google AI Mode.\n\n3. Put the specifics on the page\n\nPricing, numbers, who it is for.\n\nHedged pages get skipped when AI picks who to quote.\n\n4. Fund original data only your experts can produce\n\nA competitor can copy a keyword list and cannot copy what your experts know.\n\n5. Keep technical SEO funded\n\nIt is the layer AI reads your site through.\n\nWhat is the first line you are cutting from next year's search budget? | 47 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-22T15:16:05.703000+00:00",
+  "col": "s",
+  "sum": "The share of AIO citations that come from top 10 pages fell from 76% to 38%, Will Leatherman says. Leatherman expects search budgets to move from rankings to earned mentions, and still wants technical SEO funded because AI reads a site through it.",
+  "themes": [
+   "content",
+   "tracking"
   ]
  },
  {
