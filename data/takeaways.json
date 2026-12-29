@@ -18,7 +18,7 @@
   },
   {
    "theme": "models",
-   "text": "OpenAI says relevance, recency and intent influence what ChatGPT search shows, and Memory can shape its queries. [Barry Schwartz](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html) points out that other search providers can influence the order of links in Sources."
+   "text": "An attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a test environment, [Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) says. Google reports no access to customer, user or training data, and its products operate normally."
   },
   {
    "theme": "tracking",

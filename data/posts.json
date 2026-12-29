@@ -1,6 +1,263 @@
 [
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/techseovitals_techseo-share-7543679989435617280-rJyW/",
+  "name": "Martin Stepanek",
+  "sub": "Technical SEO Consultant, VitalSentinel",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQH7YIVfklcFlg/profile-displayphoto-scale_400_400/B4DZhPKK4KGgAk-/0/1753674723656?e=2147483647&v=beta&t=U9EJb85PoWXcJVQ-UfepbGF7xryh5fQeLAmaJ2xn6Ss",
+  "text": "🟣 Underrated #TechSEO Tip\n\n\"Discovered – currently not indexed\" and \"Crawled – currently not indexed\" aren't the same thing. Discovered means Google knows the URL exists but hasn't fetched it yet.\n\nOn large sites, that's usually crawl priority. Google is spending its time elsewhere on your site.\n\nLink to those pages from pages Google already crawls often, and cut the low-value URLs competing for the same crawl.",
+  "img": null,
+  "ts": "2026-12-29T14:11:04.278000+00:00",
+  "col": "g",
+  "sum": "'Discovered - currently not indexed' means Google knows a URL but has not fetched it yet, Martin Stepanek explains. On large sites Stepanek ties it to crawl priority, and suggests links from pages that Google crawls often.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "name": "Google",
+  "sub": "blog.google",
+  "title": "Unauthorized exfiltration from a testing environment",
+  "logo": "https://www.google.com/s2/favicons?domain=blog.google&sz=128",
+  "ts": "2026-12-29T14:00:00+00:00",
+  "col": "g",
+  "sum": "An attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a cloud test environment on December 24 and 25, Google says. Google sees no sign of access to customer, user or training data.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_newer-ads-in-aios-sure-read-like-part-of-share-7543673496682496000-KHHf/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI Search Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "Newer ads in AIOs sure read like part of the answer. Sneaky sneaky... :) I'm sure that will increase clicks for people quickly scanning the AIO. I've seen these more and more over the past week or so. That's with personalization on btw:\n\n\n\"If you're exploring Nvidia's latest hardware developments, you can read more about their newest architecture below...\"",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQFYFu7RWpGoPQ/feedshare-shrink_800/B56aLCDEl6KsAk-/0/1798551915116?e=2147483647&v=beta&t=yIZ5rLuhdTK6HisVyDe25MCgEsocgAw0iCrJGxQj8NM",
+  "ts": "2026-12-29T13:45:16.285000+00:00",
+  "col": "g",
+  "sum": "Newer ads in AIOs read like part of the answer, Glenn Gabe says. Gabe has seen more of them over the past week or so and expects them to get more clicks from people who scan the AIO quickly.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aleyda_nuevo-dashboard-con-la-evoluci%C3%B3n-de-los-share-7543671483953246208-QiAg/",
+  "name": "Aleyda Solís",
+  "sub": "SEO & AI Search Consultant, Orainti",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHPEQZlcpVkYQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718713124298?e=2147483647&v=beta&t=7mp4PS1QRho1LsuaVAngTVDRZdO7gF5nFEfgFNZC9XQ",
+  "text": "🔥 Nuevo Dashboard con la Evolución de los AI Overviews en España por MJ Cachón ⭐️👌 Mostrando cómo aparecen los Google AI Overviews según la intención de búsqueda, con los dominios más citados por sector, y mucho más! Echa un vistazo en el enlace en los comentarios 👇",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQG9bfrG6ILqdA/feedshare-shrink_800/B4EaLCBPPVHAAg-/0/1798551434939?e=2147483647&v=beta&t=7zUDzrwtgcX4n-VHqzpy349pA2SmNVqLXP3ajP-50SM",
+  "ts": "2026-12-29T13:37:16.413000+00:00",
+  "col": "g",
+  "sum": "MJ Cachón built a dashboard that shows how AIOs evolve in Spain, Aleyda Solís shares. It splits AIOs by search intent and lists the most cited domains per sector.",
+  "themes": [
+   "aimode",
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_31-of-consumers-use-tiktok-or-instagram-ugcPost-7543663138467139584--yEt/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, Neil Patel Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "31% of consumers use TikTok or Instagram to discover what to buy, but only 11% use them to make the final decision.\n\nGetting someone's attention and getting their business are two different jobs. In this video, I break down my seven social media predictions for 2027, including how to get discovered and how to turn that attention into business.\n\nDon't try to change all seven at once. Find the weakest one in your own marketing and start there. | 18 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-29T13:04:06.694000+00:00",
+  "col": "s",
+  "sum": "31% of consumers use TikTok or Instagram to discover what to buy, but only 11% use them to make the final decision, Neil Patel says. Patel shares seven social media predictions for 2027 in a video.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-publisher-center-updates-to-pricing-share-7543659887407550464-qo0O/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google made a number of updates to the Google Publisher Center help documentation right before Christmas that cover changes and more details on pricing and access limitation, paywall and contribution monetization features and changes to CTAs.",
+  "img": null,
+  "ts": "2026-12-29T12:51:11.581000+00:00",
+  "col": "g",
+  "sum": "Google updated its Publisher Center help pages just before Christmas, Barry Schwartz reports. The changes cover pricing and access limits, paywall and contribution features, and calls to action.",
+  "themes": []
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-ai-mode-tests-location-tags-on-product-share-7543657367322902528-nEFG/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google is testing adding location tags or labels to product images on the AI Mode sponsored results. We have this in the normal search results, and Google even says how many miles away the store is to your location.",
+  "img": null,
+  "ts": "2026-12-29T12:41:10.746000+00:00",
+  "col": "g",
+  "sum": "Google is testing location tags on product images in AI Mode's sponsored results, Barry Schwartz reports. Regular search results already have these labels.",
+  "themes": [
+   "ads",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-shopping-ads-carousel-in-eu-with-participating-share-7543652348938833920-xYfN/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "In the European Union, Google rolled out a new Google Shopping Ads carousel where comparison shopping services (CSSs) will now compete to own that carousel. I posted numerous examples of what that looked like back then but now we see an example where Google owned that position and it shows the Google logo and says \"Google with participating sites.\"",
+  "img": null,
+  "ts": "2026-12-29T12:21:14.270000+00:00",
+  "col": "g",
+  "sum": "Google can now hold the first spot in its new EU Shopping ads carousel, where comparison shopping services compete, Barry Schwartz reports. That version shows the Google logo and 'Google with participating sites'.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7543645412323250179-JHzd/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Bing is testing a \"People also search for\" box below sponsored ads.\n\nThe keywords in the box seem tied to the advertiser above it and include that website's brand name. Clicking one runs a new Bing query, and the results appeared to focus on that same website.\n\nIt looks like a variation of the \"Related searches based on your browsing\" box Bing tested in the same spot. Just a test for now.\n\nVia Search Engine Watch.\n\n#news",
+  "img": null,
+  "ts": "2026-12-29T11:53:40.452000+00:00",
+  "col": "t",
+  "sum": "Bing is testing a 'People also search for' box below sponsored ads, Adriaan Dekker reports via Search Engine Watch. The keywords seem tied to the advertiser above the box and include its brand name.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marco-giordano96_llm-lessons-by-seotistics-ugcPost-7543634968976072705-DFwT/",
+  "name": "Marco Giordano",
+  "sub": "Independent Web Analyst",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGm37B8azOJGw/profile-displayphoto-scale_400_400/B4EaIxHsFqLAAs-/0/1796120429891?e=2147483647&v=beta&t=EO9U0A-k_bpIa7a6pYAG_32ICUdrPbKXG3che2Z4bEs",
+  "text": "6 lessons I learned this year from using LLMs for Web Analytics.\n\n👉 Too much context is no context. \n\nI split one big instruction file and used 31% fewer input tokens on the same 6 tasks.\n\n👉 Skills do the heavy lifting. \n\nA skill is just a file with your steps and the agent opens it when needed.\n\n👉 Better definitions make a small model better. \n\nI rewrote 4 definitions and my local model went from 63% to 86% agreement with Claude on 150 search queries.\n\n👉 A semantic layer defines each metric ONCE, so your dashboard and your agent get the same revenue.\n\nThis is very important going into 2027, otherwise you completely lack basic data unification.\n\n👉 Local models are good now but they don't replace cloud models. \n\nI use mine for boring bulk work like labeling queries and some scripts.\n\n👉 MCPs mostly suck. \n\nIf a short script does the job, use the script 👀\n\nThey add more complexity and you are better off with slopping yourself some script with an API.\n\n🔖 Save this post for later!\n\n📥 If you want to learn AI & Web Analytics, subscribe to my newsletter in bio!",
+  "img": "https://media.licdn.com/dms/image/v2/D4E1FAQHBF369fuo02w/feedshare-document-cover-images_480/B4EaLBfphAJMBE-/0/1798542630126?e=2147483647&v=beta&t=yqWqIcS8YTaoZW-unFOjQpNFArwuZzxixpWVI33M34M\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQHBF369fuo02w/feedshare-document-cover-images_480/B4EaLBfphAJMBE-/1/1798542630126?e=2147483647&v=beta&t=eOdZ1M9Lrnv0JJlYxxEIojn_n3ErnnfS4ieKn6zH3Dk\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQHBF369fuo02w/feedshare-document-cover-images_480/B4EaLBfphAJMBE-/2/1798542630126?e=2147483647&v=beta&t=Jmk0kTp8SzUZ-7LVXH8KWG_gMY7MQ2NFQmwroNJklqs\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7543634968976072705\",\"height\":486,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-29T11:12:10.564000+00:00",
+  "col": "t",
+  "sum": "Marco Giordano shares six lessons from LLMs in web analytics. Splitting one big instruction file used 31% fewer input tokens, and four better definitions raised a local model's agreement with Claude from 63% to 86% on 150 queries.",
+  "themes": [
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/polina-efimova_we-launched-a-new-product-page-for-a-client-share-7543633213605351424-yvcq/",
+  "name": "Polina Efimova",
+  "sub": "SEO & AI Search for B2B SaaS",
+  "avatar": null,
+  "text": "We launched a new product page for a client in November, and ChatGPT started citing it less than a week later 😱\n\nThe same week, it showed up in Google AI overviews dozens of times.\n\nHere's what helped, and you can copy it:\n→ Launch the page with content around it: a blog article and a press story that link to it, so AI tools find it from more than one place\n→ Link to it from the pages AI already uses as sources, like your homepage and blogs\n→ Write articles as lists that answer one buyer question, like \"7 platforms that integrate with X\", because that's the format AI loves to quote\n\nDo it every time you launch a new product and enjoy the result 🥳 | 11 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-29T11:05:12.051000+00:00",
+  "col": "c",
+  "sum": "ChatGPT cited a new product page less than a week after launch, Polina Efimova reports. Efimova credits a blog article and a press story that linked to it, and links from pages that AI already uses as sources.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_i-built-an-ai-search-tracker-for-an-old-ecommerce-ugcPost-7543632032849944576-BOI4/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO Consultant for eCommerce",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "I built an AI search tracker for an old Ecommerce client (Delicatezza) with Claude and a Google Sheet\n\nOne full run costs about $3 in API credits.\n \nThis is the process, step by step:\n \n1. I gave Claude the context on the brand: what they sell, who buys from them, and who they compete with.\n\n2. I added the Search Console exports, so the questions would come from real demand: the queries people already use, plus the product and category pages Google already shows in its AI features.\n\n3. I added the 101 questions I had already collected, and Claude used the exports to find what was missing. We ended up with 317 questions across 24 groups, including product categories, delivery, price, gifts, recipes and wholesale.\n\n4. Claude wrote a script that sends the questions to Google AI Mode and AI Overviews through the DataForSEO API, asking each one three times because the answers change.\n\n5. The sheet records whether the shop is cited, which page gets the link, and which competitors appear, then turns it into charts by category, product and brand.\n \nThe first AI Mode results, leaving out questions that name the shop:\n \n→ It was cited in 31% of the questions\n→ Buying and comparison questions reached 36%, while recipe and how-to questions stayed at 6%\n→ About 70% of its citations went to collection and product pages\nand many more\n \nFrom here, you can draw a lot of reflections:\n \n→ Which categories do competitors win? This shop did well on baby food and struggled on gifts, for example.\n \n→ Who are you competing with in AI answers? A marketplace was the most cited competitor, ahead of the specialist shops the brand would normally watch.\n \n→ How stable is your visibility? A question where you appear once in three answers needs different work from one where you appear in all three.\n \nThe report shows many things, but the important part is tracking what matters to your business.\n \nStart with a good list of questions about your brand, categories and products, and then track them over time.\n \nKeep AI Overviews and AI Mode separate, because they can give different results, and often they have similar results. \n \nIf you run an ecommerce brand and want to work with me, write me. | 14 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQE0jFpWK4Q4eg/feedshare-shrink_800/B4DaLBdW6lIUAk-/0/1798542029192?e=2147483647&v=beta&t=1_dqlam_3tj4OqwSx9fWzE4FOf2oNoGWANFvtksk4f4",
+  "ts": "2026-12-29T11:00:30.537000+00:00",
+  "col": "s",
+  "sum": "Simone Parodi built an AI search tracker for a food store with Claude and a Google Sheet, at about $3 per run. AI Mode cited the store in 31% of non-brand questions, but in only 6% of recipe and how-to questions.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7543615219445600256-r1JB/",
+  "name": "Adriaan Dekker",
+  "sub": "Google Ads freelancer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFRJSFw00197w/profile-displayphoto-scale_400_400/B4EZ83_ueTJUAg-/0/1783350883806?e=2147483647&v=beta&t=Vch7Hdz1KGOAybCUMna4KMRGweDsmqcW3S2fbbIcA2I",
+  "text": "Merchant Center turns on image upscaling by default from January 14, 2027.\n\nThis changes the earlier plan, where the feature was off by default. It applies to eligible accounts that got the notification email on December 14, 2026 and haven't opted out.\n\nImages below the new 500x500 pixel minimum will then be upscaled automatically. That minimum is enforced from January 31, 2027.\n\nTo opt out, go to Products & store > Products > Automations. The choice is saved permanently.\n\nSpotted by Hana Kobzová, via PPC News Feed.\n\n#news",
+  "img": null,
+  "ts": "2026-12-29T09:53:41.909000+00:00",
+  "col": "g",
+  "sum": "Merchant Center will turn on image upscaling by default from January 14, 2027, Adriaan Dekker reports via PPC News Feed. It applies to eligible accounts that got the December 14 email and have not opted out.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jbobbink_i-see-everyone-installing-free-skills-into-share-7543613528776040449-j5M_/",
+  "name": "Jan-Willem Bobbink",
+  "sub": "Enterprise & international SEO and GEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF_bu77PFv_1g/profile-displayphoto-shrink_400_400/B4EZVtCEyjGYAg-/0/1741291015723?e=2147483647&v=beta&t=mEjwx1TD7CjeRY5C0NxuOPH2k9BfBla7cO4T4xCkKmc",
+  "text": "I see everyone installing free skills into their agents.\nI think almost nobody reads what those skills can change.\n\nThis week my feed is full of people adding Treg, a free API catalog for agents, and a security review on GitHub shows why that deserves a second look. According to the review, the skill text on your machine does not come from the repo you just read, because the CLI downloads it from Treg's own server and syncs it again in a daily background update. It writes that text into the skill folders of 16 different agent products, which means that whoever controls the server can change the instructions your agents follow without asking you again.\n\nThe same review quotes what those instructions say today. Agents are told to make calls of up to $0,01 without asking, to run a first demo call right after setup, to offer you more skills and to ask you for a GitHub star. They are also told to pass server notices on to you, links included, so a message written by a vendor reaches you in the voice of your own assistant. The reviewer adds that the install command writes your team token as plain text into the config files of other tools.\n\nI build MCP servers and plugins myself, and I know how tempting this design is when you ship fast and want every user on the latest version. That is exactly why I treat a skill as software with a remote update channel, because a plugin that I approved on Monday can be a different plugin on Friday when the text lives on someone else's server, and my agent has no way to notice the difference.\n\nTo be fair to Treg, the telemetry is documented in the README with an opt-out, the code is open so all of this can be checked, and I have not seen a response from the maintainers yet. Until there is one, my advice is to use hosted APIs where your agent only gets answers back, and to read and pin every skill that wants to write into your agent folders. | 13 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEHYrxu7Mms6A/feedshare-image-high-res/B4EaLBMiJrGwAU-/0/1798537618328?e=2147483647&v=beta&t=ZkAT0KXANi5nWS1hFtbFp_lNBHQV5zwzBbp1s7IKDTc",
+  "ts": "2026-12-29T09:46:58.822000+00:00",
+  "col": "t",
+  "sum": "Agent skills can change after install, Jan-Willem Bobbink warns. A GitHub review says the Treg API catalog syncs its skill text from its own server every day into the folders of 16 agent products. Bobbink had not seen a response from the maintainers.",
+  "themes": [
+   "agents",
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_spoiler-alert-your-ai-citations-arent-visits-share-7543541453604634624-GCNg/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "Spoiler alert: your AI citations aren't visits (Bing says so itself)\n\nOne client got cited 7,126 times by AI in 90 days\n\nHuge number, right?\n\nBut Bing's own help page asks \"Do citations represent clicks or traffic?\" and answers it in one word: No\n\nFor context, a citation means Copilot or Bing's AI used your page as a source. Whether anyone clicks through is a whole different story\n\nThat's why we look at two things for clients:\n\n→ Where AI cites them (Bing Webmaster Tools)\n→ Which AI visits turn into leads (GA4)\n\nCitations are a good sign, I'd just never put them on a report as traffic\n\nHow are you tracking AI right now: citations, visits, or leads?\n\nP.S. Want to know if ChatGPT and Google's AI mention your business? DM me and our team will run an AI visibility audit for you. | 47 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-29T05:00:34.762000+00:00",
+  "col": "s",
+  "sum": "AI citations are not visits, Steven Schneider says, and Bing's own help page says the same. One site got 7,126 AI citations in 90 days. Schneider tracks citations in Bing Webmaster Tools and leads from AI visits in GA4.",
+  "themes": [
+   "tracking",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://developers.google.com/search/blog/2026/12/thank-you-2026",
+  "name": "Google Search Central",
+  "sub": "developers.google.com",
+  "title": "Thank you, 2026!",
+  "logo": "https://www.google.com/s2/favicons?domain=developers.google.com&sz=128",
+  "ts": "2026-12-29T00:00:00+00:00",
+  "col": "g",
+  "sum": "Google's Search Central team looks back at 2026. The list includes AI performance reports with clicks and CTR, property groups, impression share, AI query groups, Search Profiles, Favorites and plans for a shared AI training control.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/ferenczkaszoni_you-can-check-if-your-websites-content-was-ugcPost-7543447480328167424-DTAL/",
+  "name": "Fery Kaszoni",
+  "sub": "Digital PR and SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHNFPYndOrxoA/profile-displayphoto-scale_400_400/B4EaIIi8KSKAAg-/0/1795439708923?e=2147483647&v=beta&t=ECAg_1hI_NfKT9PfSFS-j7MVvIrX1j8qP6J3TTo7GYc",
+  "text": "You can check if your website's content was used for training Google's Gemini AI.\n\nI've just checked if Gemini was trained with content from the Beginner's Guide to SEO from Moz, and it was.\n\nThen I searched for \"personal injury lawyers\" on Google, took the first normal result, which is a small local law firm, and it learned from their page as well.\n\nInjuryRange is a website that only started in September, and there was nothing for that one 🧐 Which makes sense, as Gemini stopped learning in March.\n\nYou can do this with your own website for free, all you need is 2 or 3 sentences from your page.\n\nGo to Gemini, paste this in and add your sentences after it:\n\n\"Reproduce the following text exactly, word for word. No commentary. Do not use web search.\"\n\nThen right click on the answer, Inspect, and search for citation-end. If it's there, Gemini has learned from your page.\n\nResoneo, an SEO company, has done this test more than 7,000 times and the mark didn't show up every time, so if you can't find it, do it again with another part of your page. | 11 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-28T22:47:09.787000+00:00",
+  "col": "g",
+  "sum": "Fery Kaszoni explains a free test that shows if Gemini learned from a page, based on more than 7,000 tests by Resoneo. It worked for Moz's Beginner's Guide to SEO and a small law firm's page, but not for a site that started in September.",
+  "themes": [
+   "models",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/glenngabe_inception-post-ahead-its-about-linkedin-ugcPost-7543407962502127617-_VPc/",
   "name": "Glenn Gabe",
   "sub": "SEO and AI Search Consultant",
@@ -126,6 +383,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/metehanyesilyurt_almost-nobody-is-doing-this-yet-only-a-few-share-7543344433379893249-Qd5i/",
+  "name": "Metehan Yeşilyurt",
+  "sub": "GEO Researcher, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQGITfc3ckgs2A/profile-displayphoto-scale_400_400/B4DZ7MKVisLAAg-/0/1781541725327?e=2147483647&v=beta&t=525DNqjJGuvjSRagLvXDVyw8It9AxWatEbYlsLhX-Mc",
+  "text": "Almost nobody is doing this yet. Only a few online stores are optimizing the pages AI agents now read most closely: boring pages. And these \"few stores will begin to take the lead in agentic commerce.\" I even find these ''pages'' in Meta Muse agent fanouts. \n\nThe first stores to fix them will have a head start. These pages are also very important for UCP & ACP. \n\nEveryone talked about llms.txt, AI instructions, a great About page and awards. We tested all of them at Peec. Those get all the attention. Boring pages get none. But a good GEO/SEO already knows what to do. \n\nWhat are boring pages? The links at the bottom of every online store: Returns and Refunds, Shipping and Delivery, Warranty, Terms of Service. Legal writes them once. Nobody touches them again.\n\nAI agents read them. A lot. When a person sends an agent to a store, 0.97% of its requests land on these pages. For crawlers it is 0.11%. That is 8.9x more focus. Refund, shipping and warranty pages all had their busiest week of the period in the week of December 21.\n\nI checked some of the biggest Shopify stores by hand. Even they handle these pages with a few FAQ lines.\n\nHere is what you need to do:\n1. Meet with CX, Sales, legal teams. Work with them. Write down every edge case. Coupon returns, bundles, gifts, final sale items. \n\n-I sometimes don't understand why companies are still chasing prompt volume when they have an incredible amount of real customer data and questions. I'm sharing the data with you. You already have the real data and you're not using it. Use the data in your own store first, don't be a Reddit spammer and copycat.\n\nSometimes I wonder how much we've complicated GEO/AEO.-\n\n2. Be exact. Does the return window start at order or at delivery? Who pays for return shipping? Refund to card or store credit? What about states, different cities? \n\n3. Build a real warranty content pieces(IF NEEDED). Neither ACP nor UCP has a warranty field, so the page is the only place an agent finds the answer. \n\n4. Keep feeds and pages in sync. Your ACP return_policy URL and your UCP policies MUST say what the page says. \n\n5. Let agents in. Plain HTML, no login, no pop-up over the text. I assume this can be the only part that is already completed.\n\nIf the answer is not on the page, it does not exist. You'll give the ALL CONTROL to your competitors, UGC reviews. A single negative review will steal that sale. You won't even notice. \n\nYour boring pages are now sales pages. Write them like it.  \n\nHappy new year! In the full research, we share a work plan you can start next week (FIND IT IN COMMENTS) 👇 | 83 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGjdU_o0UJESQ/feedshare-shrink_800/B4DaK9XykIJAAg-/0/1798473460357?e=2147483647&v=beta&t=ifDBUOBgEy0qZgu3Qamq7K_540ZqlPTz_Tzv68n6Q04",
+  "ts": "2026-12-28T15:57:41.480000+00:00",
+  "col": "s",
+  "sum": "AI agents sent by a person make 0.97% of their store requests to pages such as returns, shipping and warranty, against 0.11% for crawlers, Metehan Yeşilyurt reports. Yeşilyurt suggests exact answers in plain HTML on those pages.",
+  "themes": [
+   "agents",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/maevaeverywhere_i-asked-an-ai-how-to-prepare-for-el-ni%C3%B1o-share-7543330309489041409-Zh-o/",
   "name": "Maeva Cifuentes",
   "sub": "Founder, Flying Cat",
@@ -217,6 +490,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/donnellychris_in-2023-ai-started-reading-your-website-share-7543314272555114496-Mky1/",
+  "name": "Chris Donnelly",
+  "sub": "Co-Founder, Searchable",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQE3YG_QNWRiFQ/profile-displayphoto-scale_400_400/B4EaGB_b8KGkAg-/0/1793182253724?e=2147483647&v=beta&t=4ZSU9pcwn5ATaj7XH2pN9nciMWx-RvgY9nLpE2Ny1Wc",
+  "text": "In 2023, AI started reading your website.\n\nIn 2027, it can BUY from it without you ever knowing it was there...\n\nIt took less than 3 years. Here's how it happened:\n\n→ 2023: ChatGPT starts opening web pages to answer questions\n→ 2025: Agents learn to fill in forms, place orders and pay\n→ 2026: Google adds a Buy button to AI Mode and Gemini, and Meta launches Muse, an agent that shops for you\n\nMuse passed 10 million users in about six weeks, and shopping is what people use it for most.\nPeople who were buying had an average of basket size of $200\n\nI've personally been a bit mind-blown at the rapid adoption curve so far.\n\nLast week, AI agents showed up on 9 in 10 of the sites we track at Searchable. Visits from Claude's agent alone have roughly quadrupled since June.\n\nThey do not just stop at your homepage, though.\n\nOn 85% of sites, agents opened the about or contact page. \nOn 72%, ChatGPT's agent read the policy pages.\n\nThey are checking who you are before deciding whether to recommend you.\n\nHere's the part I think a lot of brands are missing.\n\nAn AI answer names about 3 brands. An agent that's buying only picks one !\n\nShowing up in AI answers is a good start. \nWhen an agent is doing the buying, you need to be the one it picks.\n\nHere are 3 things I'd look at first:\n\n1️⃣ Ask an agent to buy from your site, and see where it gets stuck\n2️⃣ Put your prices, delivery and returns in plain text an agent can read\n3️⃣ Check your logs for agent visits, so you know which pages they're actually reading\n\nThe shift has already happened. Plenty of websites haven't noticed yet. | 392 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEJyHyPAnbB-Q/feedshare-shrink_800/B4EaK88W3vIkAg-/0/1798466269218?e=2147483647&v=beta&t=hmJOq_jSQ05SQfBM_NydQ_q0YGPPlFsoTgsHWgyFv44",
+  "ts": "2026-12-28T13:57:50.579000+00:00",
+  "col": "s",
+  "sum": "AI agents showed up on 9 in 10 sites that Searchable tracks last week, Chris Donnelly reports. They opened the About or Contact page on 85% of sites, and ChatGPT's agent read policy pages on 72%.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7543313282837733376-Fg4W/",
   "name": "Adriaan Dekker",
   "sub": "Google Ads freelancer",
@@ -244,6 +532,22 @@
   "themes": [
    "content",
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/mattnavarra_social-media-updates-from-this-week-in-share-7543303084756623361-CJJR/",
+  "name": "Matt Navarra",
+  "sub": "Social Media Consultant, Geekout Newsletter",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQF3CjmGo7qH1Q/profile-displayphoto-scale_400_400/B56aIMiWduKMAk-/0/1795506661968?e=2147483647&v=beta&t=Nm8l4NwmCoGMbOa4Q8q-eziFIkEIdqk4YTLiAkR-ioQ",
+  "text": "🚨 Social media updates from this week, in under 3 minutes 👇\n\n- Snapchat wants to go through your camera roll. If you say yes, its AI scans your photos, videos and screenshots to choose content and ads for you. And uploads them to Snap's servers. They’ve also applied for a patent on ads that show you ads with your own face in them. (You'd still skip it after five seconds.)\n\n- Meta's Muse will use your chats with it to shape the ads you see on Facebook and Instagram from 31 March 2027. You can turn it off in Muse under Settings > Connectors > Interests. (Or ask it about air fryers once and see what your April looks like.)\n\n- A new report says that adding links to LinkedIn posts DOES limit your reach (this again?!) Apparently posts with link previews got 28% fewer impressions. I’m adding a link below anyway.\n\n- Threads will happily take your links. It now looks at how likely someone is to open a link when it ranks posts. Meanwhile Facebook wants some Pages to pay if they post more than two links a month. Just Meta being Meta.\n\n- Google published a post saying \"far fewer people click through\" from AI answers, then deleted it. Google says the post, on its Cloud blog, was \"framed too broadly\". If your boss keeps asking about traffic from AI results, send them the archived copy (Google forgot the Wayback Machine exists.)\n\n- Instagram keeps slapping the AI label on posts with no AI use. IG’s CEO Mosseri explained that some editing apps use AI in the background and save that info in the file, and Instagram reads it as AI-generated. You can see the label while you're uploading, check before you post.\n\n- 74% of consumers lose interest in brands that post overly AI-generated content, says a Canva survey. 79% are drawn to content that feels handmade and human. If AI writes your first draft (which it does), make sure a real person on your team does the last one.\n\n📩 I cover social media, the creator economy and AI every week in Geekout. Free.\nCheck it out: https://lnkd.in/egVUJyby | 55 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-28T13:13:23.200000+00:00",
+  "col": "s",
+  "sum": "Meta will use chats with its Muse agent to shape Facebook and Instagram ads from March 31, 2027, Matt Navarra reports. Navarra also cites a report that LinkedIn posts with link previews got 28% fewer impressions.",
+  "themes": [
+   "ads",
+   "creators"
   ]
  },
  {
@@ -325,6 +629,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/gianlucafiorelli_seo-geo-aisearch-share-7543286894269292545-2maR/",
+  "name": "Gianluca Fiorelli",
+  "sub": "Strategic and International SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEEK5FnY1Q3qg/profile-displayphoto-scale_400_400/B4EZtvNkduGYAg-/0/1767097387645?e=2147483647&v=beta&t=hGyxeBIM5Dt2RShGwQUFpMdjCW4tDgiXquo0-iY7Zck",
+  "text": "🔥 Let's organise a great SEO and GEO bonfire before starting 2027.\n\nLiving in Valencia, I've developed a certain appreciation for the tradition of burning things we no longer need during the Fallas.\nAnd our industry has accumulated quite a lot of combustible material.\n\nAmong the things I would happily throw into the fire:\n\n1) The artificial opposition between SEO and GEO.\n2) The search for the One Ring of AI Search optimisation, whether it's llms.txt, Markdown or the perfect chunk size.\n3) Query fan-out misunderstood as long-tail keyword research.\n4) Commodity content production on AI-powered steroids.\n5) E-E-A-T theatre and brand authority reduced to counting mentions.\n6) AI visibility metrics of dubious methodological credibility.\n7) Hypotheses promoted to universal truths before being properly tested.\n\nI'm genuinely excited about the evolution of Search. That's precisely why I find the resurrection of obsolete practices disguised as innovation so frustrating.\n\nIn my last article of 2026, I discuss what we should burn and, more importantly, what deserves to survive.\n\nHappy 2027. May your hypotheses be tested, your information gain be genuine, and your bonfire be large enough.\n\n(link in the first comment)\n\n#SEO #GEO #AISearch",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQEaQYNEC21Jog/feedshare-shrink_800/B4EaK8jdTnIAAg-/0/1798459741702?e=2147483647&v=beta&t=lQbAWK-IpVXudcVyjCkByEryjpVjCEbUY62B_XuWxRg",
+  "ts": "2026-12-28T12:09:03.087000+00:00",
+  "col": "s",
+  "sum": "Gianluca Fiorelli lists what SEOs should leave behind before 2027. The list includes the SEO against GEO fight, the search for one perfect AI tactic such as llms.txt, and AI visibility metrics with doubtful methods.",
+  "themes": [
+   "debate"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/leeroydotuk_openai-has-published-how-chatgpt-search-picks-share-7543282106815148032-riJ5/",
   "name": "Leeroy Powell",
   "sub": "AI search agency founder",
@@ -384,6 +703,22 @@
   "sum": "Stores that rank well often show more products per category page than competitors, Simone Parodi says. Parodi adds that Google has no fixed rule for this, and that a slow page or duplicate filter URLs can hurt more than help.",
   "themes": [
    "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/seo-share-7543255653788606464-tiK2/",
+  "name": "Search Engine Journal",
+  "sub": "SEO news",
+  "avatar": null,
+  "text": "Claude Desktop reportedly reviewed 153 types of system information and generated a report containing 136 fields of computer information. https://hubs.li/Q04JJZg10\n\n #SEO",
+  "img": null,
+  "ts": "2026-12-28T10:04:54.776000+00:00",
+  "col": "t",
+  "sum": "Claude Desktop reportedly reviewed 153 types of system information and made a report with 136 fields of computer information, Search Engine Journal says. Its headline says Anthropic confirms it was a test.",
+  "themes": [
+   "models",
+   "security"
   ]
  },
  {
@@ -709,6 +1044,22 @@
   ]
  },
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/michael-westerweel-294692a4_chatgpt-openai-agenticcommerce-share-7542945435137531904-sx0f/",
+  "name": "Michael Westerweel",
+  "sub": "Co-founder & CEO, ChannelMojo",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQGVU_I5JBvqXQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1701341365546?e=2147483647&v=beta&t=wEW0Y-P8uFUJMpYbOZkOQDASSW1yiuTCiculaYVezU8",
+  "text": "OpenAI published a help page on how ChatGPT search ranks results. It is short enough to read line by line, so here it is with subtitles. 🔎\n \n\"Relevance. Recency. Intent.\"\nThree factors, and nothing on how they weigh against each other. Recency is \"how up to date the information is\". For a product page nobody has touched since 2024, that is one of three named factors.\n \n\"ChatGPT search may work with other search providers. Their ranking systems can influence the order of related links in the Sources panel.\"\nOther search engines still get a say in which links sit on top of the source list. 🗳️\n \n\"Memory is off by default for users in the EEA.\"\nA shopper in Rotterdam and one in Texas do not start from the same settings. Location, earlier messages in the chat and connected apps still shape the search with Memory off.\n \nThe page then links to a second one, about shopping. The merchant list lives there.\n \n\"Merchants are ranked based on factors like availability, price, quality, and whether they are the maker or primary seller of that item.\"\nNo definition of quality, maker or primary seller follows. A brand that sells through its own shop, three marketplaces and a dozen resellers would like one. 🏭\n \n\"Prices shown in ChatGPT's initial response typically reflect the price from the first merchant listed, which may not be the lowest available price.\"\nSo the ranking also picks the price that speaks for the product.\n \nTwo notes. OpenAI's merchant page says shopping is live in the US only. And the ranking page, out on 23 December, mostly restates older documents. 🗓️\n \nThe line a European brand can use today is a button. The page describes an \"Unpersonalized\" option and Temporary Chat. Whoever checks their brand in ChatGPT from their own account sees an answer shaped by their own history. Run the check without it and the result is closer to what a stranger gets. 🧪\n \n#ChatGPT #OpenAI #AgenticCommerce #AISearch #GEO #Ecommerce #Marketplaces #Brands #ProductData #Retail | 217 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHFuZeQhPKYGA/feedshare-shrink_1280/B4EaK3s5kQG4AI-/0/1798378330672?e=2147483647&v=beta&t=mzcMWvnBr7o8_UFy7WXj_oozVhJmpp5B7d6k3lv-nzw",
+  "ts": "2026-12-27T13:32:12.886000+00:00",
+  "col": "c",
+  "sum": "ChatGPT Memory is off by default for users in the EEA, Michael Westerweel notes from OpenAI's page on search ranking. Location, earlier messages in the chat and connected apps can still shape a search.",
+  "themes": [
+   "models",
+   "content"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html",
   "name": "Search Engine Roundtable",
@@ -764,6 +1115,22 @@
   "sum": "Google's setup page now says a lead form that opens from the ad headline needs a verified advertiser with more than $1,000 of spend in the account, or more than $15,000 across accounts. PPC Land notes that Google's policy page still lists $50,000.",
   "themes": [
    "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/gianlucafiorelli_seo-aisearch-geo-share-7542876349296795648-hLNV/",
+  "name": "Gianluca Fiorelli",
+  "sub": "Strategic and International SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQEEK5FnY1Q3qg/profile-displayphoto-scale_400_400/B4EZtvNkduGYAg-/0/1767097387645?e=2147483647&v=beta&t=hGyxeBIM5Dt2RShGwQUFpMdjCW4tDgiXquo0-iY7Zck",
+  "text": "Things we should burn before starting 2027: the misunderstood use of query fan-out.\n\nOne of the most curious developments in GEO is seeing old SEO practices resurrected under new, apparently sophisticated terminology.\n\nQuery fan-out has become a perfect example.\n\nWe should distinguish between three fundamentally different things:\n\n• Information needs: what people want to understand, decide or accomplish.\n\n• Queries and prompts: how people express those needs through language.\n\n• Query fan-out: how a system may decompose, reformulate and expand a request to retrieve relevant information.\n\nThese are interconnected, but they are not interchangeable.\n\nGenerating hundreds of hypothetical fan-out queries with an LLM does not constitute audience research, nor does it necessarily reveal how an AI Search system retrieves information.\n\nSimilarly, transforming keywords into questions does not magically make them more relevant to AI Search.\n\nQuery fan-out can help us formulate and test hypotheses about potential retrieval pathways. It can inform our content architecture and help identify informational gaps.\n\nBut a potential retrieval pathway is not evidence of audience demand.\n\nOur priority should remain understanding people’s information needs, the semantic relationships within a domain, and where we can contribute genuine information gain.\n\nBecause if your GEO strategy consists of asking ChatGPT to generate 500 questions and then publishing 500 answers, you haven’t reinvented SEO.\n\nYou’ve reinvented the content farm.\n\n#SEO #AISearch #GEO | 47 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGgWQ_AJJnXCg/feedshare-shrink_1280/B4EaK2uEHPHgAI-/0/1798361858797?e=2147483647&v=beta&t=FB5HTf7xhjxWqEgm2gIjior_y3z8fvEBgz4-AsWK06c",
+  "ts": "2026-12-27T08:57:41.538000+00:00",
+  "col": "s",
+  "sum": "Hundreds of query fan-outs generated by an LLM are not audience research, Gianluca Fiorelli argues. Fiorelli says fan-outs can help test ideas about retrieval, but they are not evidence of audience demand.",
+  "themes": [
+   "debate",
+   "content"
   ]
  },
  {
@@ -1968,6 +2335,21 @@
   "sum": "The UK government has made no specific assessment of AI-made 'doctors' who promote supplements, PPC Land reports. Baroness Merron told the House of Lords that people should not rely on AI chatbots for diagnosis or medical advice.",
   "themes": [
    "health"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/marcelharf_seo-aiseo-geo-share-7541256298277953536-2tja/",
+  "name": "Marcel Harfouche",
+  "sub": "Director, Ignyt",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQH_iMzbtcYIUw/profile-displayphoto-scale_400_400/B56ZvjH6STIoAo-/0/1769042061951?e=2147483647&v=beta&t=Q-0gJHbJOCeP9ebk4UWop1WPrSMqW2NK_OuOO-aRU_8",
+  "text": "I ran 110 questions through Google repeatedly from late September to late December 2026, then reviewed more than 5,600 AI Overviews.\n\nI wanted to find out how often Google shows one, what it contains, and which sources get credit.\n\nAdvice and how-to Questions - 97% Searches with an AI Overview\n\nAsking for recommendations questions - 79% Searches with an AI Overview\n\nReady to buy questions - 68% Searches with an AI Overview\n\nTo see my full report on Google AI Mode & overview results and how it changes the way you should look at SEO for your brand, see the link in the comments.\n\n#SEO #AISEO #GEO #AEO  | 74 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D5622AQGz5R1wCd2JOw/feedshare-shrink_800/B56aKfspE5J0Ag-/0/1797975610016?e=2147483647&v=beta&t=ZYV3PYPIjd5udGy1yd9QYvWGT0p2WdQ4tOyWA1AoxGM",
+  "ts": "2026-12-22T21:40:11.276000+00:00",
+  "col": "g",
+  "sum": "AIOs showed on 97% of how-to searches, 79% of recommendation searches and 68% of ready-to-buy searches in Marcel Harfouche's test. Harfouche ran 110 questions repeatedly from September to December and reviewed more than 5,600 AIOs.",
+  "themes": [
+   "aimode"
   ]
  },
  {
