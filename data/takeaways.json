@@ -18,11 +18,11 @@
   },
   {
    "theme": "models",
-   "text": "An attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon out of a test environment, [Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) says. Google reports no access to customer, user or training data, and its products operate normally."
+   "text": "An attacker copied Gemini 4 Hydrogen and Carbon code from a test environment, [Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) says. [Roger Montti](https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/) notes Google also confirms anti-distillation sampling, which weakens models trained on Gemini's answers."
   },
   {
-   "theme": "tracking",
-   "text": "Reddit fell from 11.3% to 1.9% of AI citation influence this year, while leading brands' own sites nearly doubled to 12.4%. [Aleyda Solís](https://www.linkedin.com/posts/aleyda_seofomo-share-7543250289970110465-Rxej/) says Reddit still appeared in the most November lists of any third-party site."
+   "theme": "aimode",
+   "text": "Company 'best of' lists lost 33% of their AIO presence since June, not 82%, [Michał Suski](https://www.linkedin.com/posts/michal-suski_want-a-guaranteed-viral-ai-seo-study-on-linkedin-share-7543660472152223744-VXsX/) reports from 5,256 US searches. Suski says the viral chart rested on 64 searches."
   }
  ]
 }
