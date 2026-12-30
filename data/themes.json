@@ -39,8 +39,8 @@
   "id": "tracking",
   "label": "Rank and AI visibility tracking",
   "lines": [
-   "Google now requires a sign-in to see results past page 3 ([Barry Schwartz](https://www.seroundtable.com/google-search-login-30-results-42783.html)), and DataForSEO and AccuRanker had a workaround by Dec. 21 while Ahrefs stayed at the top 30 ([Amitabh Shukla](https://www.linkedin.com/posts/eamitabh_google-built-a-wall-at-result-30-dataforseo-share-7540635924292857857-za53/)).",
-   "Reddit fell from 11.3% to 1.9% of AI citation influence between January and November, while the leading brands' own sites rose from 6.9% to 12.4% ([Aleyda Solís](https://www.linkedin.com/posts/aleyda_seofomo-share-7543250289970110465-Rxej/)).",
+   "OpenAI seems to have changed how ChatGPT Business Hub counts mentions, and the same 15 days now show 12.6% more ([Jérôme Salomon](https://www.linkedin.com/posts/jeromesalomon_openai-changed-how-it-counts-mentions-share-7543996598251360256-ekmL/)).",
+   "YouTube is now the most cited domain in AI search at 11.8% of answers, while ChatGPT cited Reddit in 28.8% of answers in May and 0.3% in November ([Tomek Rudzki](https://www.linkedin.com/posts/tomekrudzki_youtube-is-now-the-most-cited-domain-in-ai-share-7544051689734176768-Oms0/)).",
    "[Victoria Olsina](https://www.linkedin.com/posts/victoriaolsina_media-attachment-share-7543601713333608448-8BCQ/) says one ChatGPT screenshot does not prove a ranking because Memory can change the search, and [Gianluca Fiorelli](https://www.linkedin.com/posts/gianlucafiorelli_seo-aisearch-personalisation-share-7543641466510700544-Figd/) calls controlled rank tracking a baseline, not a picture of what every user sees."
   ]
  },
@@ -75,9 +75,9 @@
   "id": "traffic",
   "label": "AI traffic and attribution",
   "lines": [
-   "ChatGPT answers now sometimes show buttons such as 'Book a consultation' that open the brand's site, in about 0.24% of the answers that Peec AI tracks ([David Konitzny](https://www.linkedin.com/posts/davidkonitzny_%F0%9D%97%96%F0%9D%97%B5%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%9A%F0%9D%97%A3%F0%9D%97%A7-%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%80%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%98%80-%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%80%F0%9D%98%81-ugcPost-7543280088113508352-4brl/)).",
-   "Organic clicks dropped 39.8% when AI summaries appeared in a randomized study that is not peer reviewed yet ([Rahul Marthak](https://www.linkedin.com/posts/rahulmarthak_google-says-fewer-organic-clicks-could-mean-share-7543227367939309568-iCXd/)), and GA4 missed attribution on 78.2% of likely human AI visits in one SEO's own data ([Tyler Einberger](https://www.linkedin.com/posts/tyler-einberger_ive-been-fine-tuning-my-server-side-tracking-share-7541609501184118784-uSMR/)).",
-   "[Darren Shaw](https://www.linkedin.com/posts/darrenshawwhitespark_have-you-heard-of-the-term-dark-traffic-share-7541523526294454272-Z6RM/) is bothered most that GA4 files Claude visits under direct traffic, and [Steven Schneider](https://www.linkedin.com/posts/schneis_spoiler-alert-your-ai-citations-arent-visits-share-7543541453604634624-GCNg/) says AI citations are not visits."
+   "Google's AI answers replaced only 3 of every 10 clicks that websites lost from traditional search in France, SE Ranking finds ([Aleyda Solís](https://www.linkedin.com/posts/aleyda_googles-ai-answers-make-up-for-just-3-share-7543952994908753921-lAfX/)).",
+   "ChatGPT's share of AI referral traffic fell from 66% to 37% in a year while AI Mode rose from 4% to 25% on 384 sites ([Margarita Loktionova](https://www.linkedin.com/posts/margarita-loktionova_i-checked-ai-referral-traffic-to-384-sites-share-7543987274431242240-9iF2/)), and AI now brings 1.18% of website traffic, up from 0.32% ([Andrii Shum](https://www.linkedin.com/posts/shum_at-the-end-of-2026-i-want-to-highlight-5-share-7543724675860934656-tuE-/)).",
+   "[Rahul Marthak](https://www.linkedin.com/posts/rahulmarthak_your-aeo-report-shows-100-roi-your-analytics-share-7543968230801850368-dfJb/) suggests leading with the lower ROI figure when analytics and customer surveys disagree, and [Steven Schneider](https://www.linkedin.com/posts/schneis_spoiler-alert-your-ai-citations-arent-visits-share-7543541453604634624-GCNg/) says AI citations are not visits."
   ]
  },
  {
@@ -93,9 +93,9 @@
   "id": "security",
   "label": "Technical SEO and site health",
   "lines": [
-   "John Mueller says a GitHub domain is probably not the best place to host content, because Google is 'a bit more cautious' there ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-a-lot-of-weird-questionable-stuff-share-7543738919574515712-JZ4L/)).",
+   "John Mueller says a move back to an old domain after a year breaks no Google policy but carries some risk ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-on-reverting-a-site-move-a-year-later-share-7544017242200485888-r94t/)).",
    "A site lost all its Google Images traffic on Feb. 24 and it has not come back ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_a-site-loses-all-image-traffic-google-says-share-7543289948909502464-MLSg/)), and AI crawlers often skip more than a quarter of the pages that Googlebot reads on the sites that one SEO monitors ([Martin Stepanek](https://www.linkedin.com/posts/techseovitals_for-years-technical-seo-had-one-reader-to-ugcPost-7543274938896478208-au-i/)).",
-   "[Jan-Willem Bobbink](https://www.linkedin.com/posts/jbobbink_i-have-never-seen-an-ai-agent-advise-to-leave-share-7541417230387965953-r2wv/) says AI agents that change a site every day never give Google a stable version to evaluate, and [Glenn Gabe](https://www.linkedin.com/posts/glenngabe_anna-reached-out-to-me-about-this-but-i-share-7543315810119958529-hyL7/) notes that Mueller pointed to overall quality and AI-generated content on the site that lost its image traffic."
+   "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_when-site-owners-call-me-about-helping-with-share-7544049308543750144-aG1H/) tells site owners not to change their domain name unless they absolutely have to, and [Jan-Willem Bobbink](https://www.linkedin.com/posts/jbobbink_i-have-never-seen-an-ai-agent-advise-to-leave-share-7541417230387965953-r2wv/) says AI agents that change a site every day never give Google a stable version to evaluate."
   ]
  },
  {

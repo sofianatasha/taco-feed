@@ -1,5 +1,331 @@
 [
  {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/tomekrudzki_youtube-is-now-the-most-cited-domain-in-ai-share-7544051689734176768-Oms0/",
+  "name": "Tomek Rudzki",
+  "sub": "GEO / AI Search optimization, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQG7wIxd2mHw4A/profile-displayphoto-scale_400_400/B4DZt7IiVqKQAk-/0/1767297395970?e=2147483647&v=beta&t=ypxLQquzd5a5dEGJy4wuNEjW9UcpQdBm4oEIAQwch3o",
+  "text": "YouTube is now the most-cited domain in AI search. It appears in 11.8% of AI answers, ahead of Reddit (8.6%) and Facebook (5.9%).\n\nThe data is Peec AI's, from 30 million+ US answers from ChatGPT, Google AI Mode, Google AI Overviews, Gemini and Perplexity in November 2026. Each platform counts equally.\n\n- Google AI Overviews cites YouTube in 38.0% of its answers. ChatGPT's most-cited source is NIH, the US medical research agency, in 3.7%.\n- Facebook doubled its share of AI answers since March, from 2.9% to 5.9%. Most of that is Google AI Overviews, where Facebook went from 3.8% to 20.0% of answers.\nChatGPT moved the other way. It cited Reddit in 28.8% of its answers in May and in 0.3% in November. Wikipedia fell from 16.7% in March to less than 0.1%.\nImportant note: ChatGPT may still use Reddit's and Wikipedia's content without listing it as a source, so this shows fewer citations, not necessarily less use.\n\nThis ranking covers all industries. Always check which sources AI platforms cite for your own prompts.\nFull ranking, all 10 domains and what changed since October and March: in the comments.",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHI3Rh5VX57gQ/feedshare-shrink_800/B4DaLHbCTRGYAk-/0/1798642083726?e=2147483647&v=beta&t=df2vLtfkZ1ecXySo1Z0RJLqpuggvk2QZryjckT37U5g",
+  "ts": "2026-12-30T14:48:04.535000+00:00",
+  "col": "s",
+  "sum": "YouTube is now the most cited domain in AI search at 11.8% of answers, ahead of Reddit at 8.6%, Tomek Rudzki reports from 30M+ US answers. ChatGPT cited Reddit in 28.8% of answers in May and 0.3% in November.",
+  "themes": [
+   "tracking",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/glenngabe_when-site-owners-call-me-about-helping-with-share-7544049308543750144-aG1H/",
+  "name": "Glenn Gabe",
+  "sub": "SEO and AI Search Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHlph8yA_nSEw/profile-displayphoto-scale_400_400/B4EZe7T6gpHwAg-/0/1751194249645?e=2147483647&v=beta&t=xaxuTnakq_GsjCET9okfrh_jm6cg_o95oN4f83ItmO0",
+  "text": "When site owners call me about helping with a domain name change, the first thing I say is \"unless you absolutely have to do this, DO NOT DO THIS\". They are often surprised with that, but then I explain why. There are times you can do everything perfectly and something can be wrong on Google's end. And if that's the case, you will be down for a long, long time. And then you will start to think about reverting, but it's too far down the line. And if you do revert, other strange things can happen. Beware. \n\nFrom John:\n\"That said, site moves (and migrations within the same domain) come with some amount of risk - temporarily at least, but sometimes that's quite a long \"temporarily\". My recommendation would be to not move domains on a whim, and to think about where you want your site to be in 5, 10 years and to move towards that.\"\n\n\"The other (mostly obvious in retrospect, when it goes wrong) is to make sure that you keep your old domain so that you can maintain the redirects, and ensure nobody grabs it and hosts something that you don't want to be associated with (turn it into a GEO blog, sell ground coffee, start a SAAS, promote foreign cheese, hotdog photos, etc).\"\n\nhttps://lnkd.in/gXU3sCcz",
+  "img": null,
+  "ts": "2026-12-30T14:38:36.815000+00:00",
+  "col": "g",
+  "sum": "Glenn Gabe tells site owners not to change their domain name unless they absolutely have to. Gabe says a perfect move can still go wrong on Google's end, and that a move back can cause other strange problems.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/liamdunne05_since-absolutely-nobody-asked-for-my-opinion-share-7544028275854077952-TJ2R/",
+  "name": "Liam Dunne",
+  "sub": "Co-founder, Discovered Labs",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4D03AQFeHQc14EX_sg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1650123730377?e=2147483647&v=beta&t=1vWsKNf-3iahRzqgltRzZTq9SubjJ5NpDjFOVVUTZJA",
+  "text": "Since absolutely nobody asked for my opinion on where AI search is heading and this is peak LinkedIn attention time (i’m sure people are here instead of enjoying their holidays), here are my predictions for 2027:\n\n1// Agent experience (or B2A, agent-led growth, whatever we’ve collectively decided on)\n\nEvery day i’m more convinced that agents will become a huge part of B2B SaaS buyers in 2027. FWIW, one of our clients is already generating 10,000s of conversions from agents\n\nThat has entirely different implications for how marketers think about the information on their websites and how they design their entire user journey. \n\nOptimisations that worked for humans don’t necessarily work on agents. So number one priority rn is understanding how agents reason, what paths they take, what tools they use, etc. \n\n(we recently published our first study on this, linking it in the comments)\n\n2// Cheap AEO tactic crackdown \n\nFor the past 12 months people have been chasing cheap AEO tactics (like publishing high volumes of thin content) without realizing they’re actively cannibalising their SEO performance\n\nLLMs and Google are only getting smarter at catching these cheap tactics, so it’s a matter of time before those websites get burned\n\n3// Off-page will matter more than ever\n\nConsensus and consistency are a cornerstone for LLMs. If everyone in the world wide web is saying Acme AI is the best company at X, then LLMs are going to believe that\n\nSo places like YouTube, Reddit, G2 will need dedicated strategies that work alongside blogs and other owned content if companies want to really have an impact in AI search  \n\nExcited for 2027 | 16 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-30T13:15:02.231000+00:00",
+  "col": "s",
+  "sum": "Liam Dunne predicts that AI agents will become a large part of B2B SaaS buyers in 2027. Dunne also expects a crackdown on thin AEO content and says YouTube, Reddit and G2 will matter more than ever.",
+  "themes": [
+   "agents",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/neilkpatel_before-you-spend-499-a-month-on-seo-tools-share-7544025007744507904-jJHi/",
+  "name": "Neil Patel",
+  "sub": "Co-Founder, NP Digital",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5103AQFihp1Vzz6oCQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516255378406?e=2147483647&v=beta&t=UTj0Kvde2cLI0xl9MLqYgSTChhYtp3fSKUM2jN-gCSc",
+  "text": "Before you spend $499 a month on SEO tools, read this.\n\nYou can do a lot before you pay anyone.\n\nA lot of teams pay for a big bundle of SEO tools right now, and I don't think every one of them needs to.\n\nGoogle and Microsoft already give away the data that sits closest to the source, and all of it is free.\n\nSearch Console has even started reporting impressions in AI Overviews and AI Mode.\n\nSo it makes sense to start at the source.\n\nHere are 9 free tools from the platforms themselves, plus one of ours:\n\n1. Google Search Console: clicks, rankings, and AI Overview and AI Mode impressions\n2. Bing Webmaster Tools: its AI Performance report lists the pages Copilot cites\n3. Google Keyword Planner: search volumes from Google's own ads data\n4. Google Trends: what people search more this month, and when demand peaks\n5. PageSpeed Insights: how fast any page loads (Google calls it Core Web Vitals)\n6. Rich Results Test: whether Google can show your page as a richer listing\n7. Google Business Profile: your listing in Maps and local results\n8. Microsoft Clarity: where visitors click, recordings of their visits, and which AI bots visit\n9. Google Analytics: which pages bring in leads\n10. Ubersuggest: keywords, site audit and AI visibility, inside ChatGPT and Claude\n\nStarting from zero, I'd set up Search Console and Bing Webmaster Tools first, then Clarity.\n\nAfter that I'd check page speed in PageSpeed Insights and set up Google Analytics, so you can see which pages bring in leads.\n\nThe free tools will get you a long way with your own site.\n\nThey don't show your competitors' keywords and links, or who ChatGPT names when it could have named you. Ubersuggest adds that part.\n\nAnd no, it doesn't cost $499 a month.\n\nIt all runs on a free account, inside ChatGPT, Claude or Claude Code.\n\nI've put all 10 on one page in the graphic below.\n\nFor the Rival Watcher, enter a competitor's domain in Ubersuggest to see their top keywords.\n\nhttps://lnkd.in/dv5qDmqp | 30 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-30T13:02:03.053000+00:00",
+  "col": "s",
+  "sum": "Neil Patel lists nine free Google and Microsoft tools that cover much of what paid SEO tools do. Patel would start with Search Console and Bing Webmaster Tools, then Microsoft Clarity, which shows the AI bots that visit a site.",
+  "themes": [
+   "tracking",
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-30T13:00:13+00:00",
+  "col": "b",
+  "sum": "43% of teams plan to prioritize GEO, but only 14% name it among their strongest result drivers, Greg Jarboe reports from SEJ's State of Search 2027 survey. In the same survey, 39% saw traffic fall or stay flat while leads held or improved.",
+  "themes": [
+   "debate",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-ads-ai-qualified-call-leads-in-the-share-7544022273452687360-gBee/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "In April, we covered a new Google Ads help document named About AI-qualified call leads. But I don't think we've actually seen them in the Google Ads console, until now. Natasha Kaurra posted a screenshot of \"AI-qualified call leads\" in the Google Ads interface.",
+  "img": null,
+  "ts": "2026-12-30T12:51:11.147000+00:00",
+  "col": "g",
+  "sum": "AI-qualified call leads now show in a live Google Ads account, Barry Schwartz reports via Natasha Kaurra. Google AI checks the call recordings for signs of intent, such as a request for a consultation.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_psa-gemini-was-able-to-connect-to-google-share-7544019761085665282-uN4T/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "You have been able to connect Gemini to Google Ads since at least October 2026, it is one of the many Gemini apps you can connect to Gemini for more personalized information. Google has had a help document on this in the Gemini help area for months but recently added a similar help document to the Google Ads help area.",
+  "img": null,
+  "ts": "2026-12-30T12:41:12.152000+00:00",
+  "col": "g",
+  "sum": "Gemini has been able to connect to Google Ads since at least October, Barry Schwartz points out. Google added a Google Ads help page about it last week. The connection also works for GBP and Google Analytics.",
+  "themes": [
+   "ads",
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-on-reverting-a-site-move-a-year-later-share-7544017242200485888-r94t/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google's John Mueller replied to a Reddit thread over the holiday weekend about a site move and how the site wants to move back to its old domain name after a year. He wanted to know whether it violates Google's policy, and it does not. But John Mueller said it comes with some risks.",
+  "img": null,
+  "ts": "2026-12-30T12:31:11.603000+00:00",
+  "col": "g",
+  "sum": "Google has no policy against moving a site back to its old domain after a year, John Mueller says, but each move carries some risk. Barry Schwartz reports Mueller's advice to keep the old domain so that the redirects stay in place.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_you-update-your-business-name-in-chatgpt-share-7544014728872804352-Bldr/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "OpenAI clarified in its help documentation that you can update your business name in the ChatGPT Business Hub once every 60 days. The name change also requires the name to be \"related to the original\" if you want to change it.",
+  "img": null,
+  "ts": "2026-12-30T12:21:12.379000+00:00",
+  "col": "c",
+  "sum": "A business can change its name in the ChatGPT Business Hub once every 60 days, Barry Schwartz reports from OpenAI's updated help page. The new name must be related to the original.",
+  "themes": [
+   "models",
+   "local"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_google-ads-gains-automated-bidding-at-ad-share-7544012706522124290-V2xY/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Google Ads now allows for automated bidding options at the ad group level. The option says \"Automated\" and \"Let Google optimize your bid based on real-time auction dynamics.\" via Arpan Banerjee",
+  "img": null,
+  "ts": "2026-12-30T12:13:10.213000+00:00",
+  "col": "g",
+  "sum": "Google Ads now offers automated bidding at the ad group level, Barry Schwartz reports via Arpan Banerjee. The option lets Google set the bid from real-time auction data.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rustybrick_labonnes-markets-how-about-them-apples-share-7544012215591456768-N-6k/",
+  "name": "Barry Schwartz",
+  "sub": "President, RustyBrick",
+  "avatar": "https://media.licdn.com/dms/image/v2/C4E03AQGEDxg3v7W4WA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1630496745425?e=2147483647&v=beta&t=aYVTuDp2nDnKq6JyVa9WIw1iP1VduBv3okWcDf3wbOs",
+  "text": "Almost two months ago, the President of LaBonne's Markets, Rob LaBonne, posted on X that he hired an SEO and that SEO got his supermarket's website to rank in the top of the Google search results for the search term [apples]. Well, two months later, it is still in the top of the Google search results.",
+  "img": null,
+  "ts": "2026-12-30T12:11:13.166000+00:00",
+  "col": "g",
+  "sum": "A blog post from LaBonne's Markets, a supermarket, still ranks at the top of Google for [apples] after two months, Barry Schwartz reports. The page looks heavily AI-generated to Schwartz, and the owner says it brought no extra business.",
+  "themes": [
+   "content",
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jeromesalomon_openai-changed-how-it-counts-mentions-share-7543996598251360256-ekmL/",
+  "name": "Jérôme Salomon",
+  "sub": "Product Lead, Oncrawl",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFq18wVL8MknA/profile-displayphoto-scale_400_400/B4EaHy9BIHGsAg-/0/1795077447810?e=2147483647&v=beta&t=HqKaug4DRs14QRrrBND4e63hSKuTt0MV0GrKJU8IHdM",
+  "text": "🙃 OpenAI changed how it counts mentions in ChatGPT Business Hub. Did you notice ?\n\nSince I have access to it, I export my Business Hub data regularly. When I compared my November and December exports, the same 15 days didn't have the same number of mentions anymore...\n\n+12.6% in total. All 15 days went up but not the clicks.\n\nMy first guess was late data. But I had also checked half of those days again on November 21, and they hadn't moved.\n\nThe explanation is in the data behind the report. The metric has a version number, and it's not the same one:\n- until mid-December: nonlocal_reference_source_day_v2\n- on December 28: nonlocal_reply_source_day_v3\n\nFrom \"reference\" to \"reply\". My guess is that OpenAI now counts at the level of the answer. I haven't found anything about it in the documentation, and I haven't seen anyone else report it.\n\nMy advice: export and save your data ! Business Hub only keeps 56 days.\n\nWhen it comes to On-page optimisation for ChatGPT, Mentions is the KPI I look at every day for my websites. \n\n🤖🏀 I just published a new article: what a mention really counts, how to export your data, and how to find the pages behind your mentions with your logs (link in comments).",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQF4zIPOlVK4QQ/feedshare-shrink_800/B4EaLGo7i6G4Ag-/0/1798628948398?e=2147483647&v=beta&t=FuR7dcVbuRwsizEnDJHWBRIt4EMHJHzZBcDRdaG9kNQ",
+  "ts": "2026-12-30T11:09:09.702000+00:00",
+  "col": "c",
+  "sum": "OpenAI seems to have changed how ChatGPT Business Hub counts mentions, Jérôme Salomon reports. The same 15 days showed 12.6% more mentions in a December export than in November, while clicks did not go up. Salomon found no OpenAI note about it.",
+  "themes": [
+   "tracking",
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/margarita-loktionova_i-checked-ai-referral-traffic-to-384-sites-share-7543987274431242240-9iF2/",
+  "name": "Margarita Loktionova",
+  "sub": "Organic Growth Strategist, RevenueCat",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFBYW9j1y7syQ/profile-displayphoto-scale_400_400/B4EaKICiWEJ4Ag-/0/1797578698063?e=2147483647&v=beta&t=Wm8cFUVk0_7o4-6-wbpCbZ89Yc9mTrTeGhtsSkBLGus",
+  "text": "I checked AI referral traffic to 384 sites, from GitHub to Netflix. ChatGPT’s share fell from 66% to 37% in a year, and Google’s AI Mode and Gemini together sent more visits. Here’s what stood out ↓\n\n1. Google’s AI Mode went from 4% to 25%.\nThat was the biggest gain in share among the assistants I looked at. Claude went from 2% to 12%, and ChatGPT still sent more visits than any other single source.\n\n2. AI visits jumped the week ChatGPT started linking brand names.\nI tracked 30 sites daily around the May 7 update. The median site got 27% more AI visits than the week before. The timing lines up, though I can’t tell how much of the increase came from those new links.\n\n3. Homepages got about 3× as many AI visits as articles.\nOn average, 30% of AI visits landed on the homepage, compared with 9% on articles and guides. I’d check which articles get cited, too. Someone can get what they need from your article without ever visiting it.\n\n4. Entertainment sites gained the most. Review sites gained the least.\nIn my sample, AI visits rose 118% at the median entertainment and streaming site and 30% at the median review, comparison, and affiliate site. \n\nSource: worldwide Semrush traffic estimates to compare November 2025 with November 2026.\n\n 😊 Full study is in the comments  👇",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGQfhO0k5CaJg/feedshare-shrink_800/B4EaLGgcz2IcAg-/0/1798626725524?e=2147483647&v=beta&t=ALY9GpDF5ziworU-lLaCG-EjlCRerTmf0LWdW-I6M2I",
+  "ts": "2026-12-30T10:32:06.730000+00:00",
+  "col": "s",
+  "sum": "ChatGPT's share of AI referral traffic fell from 66% to 37% in a year, Margarita Loktionova finds across 384 sites in Semrush estimates. Google's AI Mode rose from 4% to 25%. About 30% of AI visits landed on the homepage.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/davidkonitzny_chatgpt-is-copying-links-that-carry-googles-share-7543980726753366016-MEYx/",
+  "name": "David Konitzny",
+  "sub": "GEO Researcher, Peec AI",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFo48OP-Aa6_g/profile-displayphoto-scale_400_400/B4EZ9wE1jkH8Ak-/0/1784291745465?e=2147483647&v=beta&t=HEN65RKo23s63cE66-RBmfI_gaR7W9DscwJMN25YzmE",
+  "text": "ChatGPT is copying links that carry Google's AI tag ⁉️\n\nGoogle now adds a tag to links in AI Overviews and AI Mode for users in the UK: \n👉googsrc=ai-uk. \n\nIt helps website owners see which visits come from Google's AI features. I analyzed 149.9M links and sources in Peec AI and found the same tag on source URLs in ChatGPT.\n\n📈 In the UK, 3.8% of ChatGPT chats with sources include at least one URL with Google's tag. A month ago, it was below 0.1%.\n\nFor comparison, ChatGPT chats located outside the UK are at 0.3%. It's the same UK tag there, since Google has no version for other countries.\n\n👉 The timing fits Google's rollout. Within a few weeks, the tag went from under 1% of UK answers with links to:\n\n→ 99.9% in AI Mode\n→ 95.1% in AI Overviews\n\nChatGPT started to climb one to two weeks later. I don't know how the tagged URLs get there. It could be Google results, links people shared, or another search index.",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQHvXJBBfCO2YQ/feedshare-shrink_800/B4EaLGafUnIkAg-/0/1798625162823?e=2147483647&v=beta&t=cG9t_8oWhcYAQHZr6rxLWQDNyxu1yvCz48AoaMEr0oY",
+  "ts": "2026-12-30T10:06:05.642000+00:00",
+  "col": "c",
+  "sum": "ChatGPT now cites URLs that carry Google's UK AI tag, googsrc=ai-uk, David Konitzny finds in 149.9M links and sources. The tag shows in 3.8% of UK ChatGPT chats with sources, up from under 0.1% a month ago. Konitzny does not know how the URLs get there.",
+  "themes": [
+   "tracking",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/carlos-sanchez-donate_si-a%C3%B1ades-tbs1-al-final-de-una-b%C3%BAsqueda-share-7543979702055641089-3u9F/",
+  "name": "Carlos Sánchez Donate",
+  "sub": "Technical SEO Consultant",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHrtfWccsglwQ/profile-displayphoto-scale_400_400/B4EaDenm1rG0Ag-/0/1790441321710?e=2147483647&v=beta&t=hxnafPyGFKl5QNn33A_YHRZWo0y62aFHPe9m5Gci3ko",
+  "text": "Si añades &tbs=1 al final de una búsqueda en Google te quitas los rich snippets/ AI overview, obtienes solo los enlaces como en la vieja usanza.\n\nCon Bing si a alguien le sigue interesando leer este texto es &noAI=1 para conseguir lo mismo.\n\nhttps://lnkd.in/eACiwAtV",
+  "img": null,
+  "ts": "2026-12-30T10:02:01.335000+00:00",
+  "col": "g",
+  "sum": "Adding &tbs=1 to a Google search URL removes AIOs and rich results and leaves only the links, Carlos Sánchez Donate shares. On Bing, &noAI=1 does the same.",
+  "themes": [
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rahulmarthak_your-aeo-report-shows-100-roi-your-analytics-share-7543968230801850368-dfJb/",
+  "name": "Rahul Marthak",
+  "sub": "Fractional Head of SEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEpWK9b3TmnOg/profile-displayphoto-scale_400_400/B4DZwMq6HbGYAg-/0/1769739102393?e=2147483647&v=beta&t=eLJfXbGLYPK7ih8Feqdgv1R7pniW_i8UpQfH7WAPRK0",
+  "text": "Your AEO report shows 100% ROI. Your analytics shows 33%. \n\nWhich number should you trust?\n\nAhrefs shared an interesting method for measuring generative search ROI.\n\nConsider their example:\n- Quarterly spend: $27,000\n- Revenue tracked through analytics: $36,000\n- Revenue attributed through customer feedback: $54,000\n\nThat's two different ROI estimates: 33% and 100%.\n\nFor startup founders, this is an attribution problem.\n\nA customer might find your product through ChatGPT but later search for your brand on Google before converting.\n\nYour analytics may credit Google instead.\n\nHere's what I'd do:\n- Track referral traffic and conversions.\n- Ask customers how they first heard about your product.\n- Account for shared SEO and AEO expenses.\n- Report both ROI estimates without double-counting revenue.\n\nMy take? Lead with the more conservative figure.\n\nNeither estimate proves how much additional revenue AEO generated.\n\nFounders need reports that justify their marketing spend, not numbers that simply make their marketing team look good.",
+  "img": null,
+  "ts": "2026-12-30T09:16:26.375000+00:00",
+  "col": "s",
+  "sum": "The same AI search program can show 33% ROI in analytics and 100% in customer surveys, Rahul Marthak notes from an Ahrefs example. Marthak suggests leading with the lower figure, because neither one proves extra revenue.",
+  "themes": [
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/aleyda_googles-ai-answers-make-up-for-just-3-share-7543952994908753921-lAfX/",
+  "name": "Aleyda Solís",
+  "sub": "SEO & AI Search Consultant, Orainti",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHPEQZlcpVkYQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1718713124298?e=2147483647&v=beta&t=7mp4PS1QRho1LsuaVAngTVDRZdO7gF5nFEfgFNZC9XQ",
+  "text": "👀 Google’s AI answers make up for just 3 out of every 10 clicks lost from traditional search in France 👇  from SE Ranking latest research: \n\n* A typical website lost 23.6% of its Google clicks after the AI search rollout in France. By November, roughly one in seven Google clicks (14.6%) came from AI answers, but this new source of traffic wasn’t enough to make up for the losses in traditional search. \n\n* For every 10 clicks websites lost from traditional search, Google’s AI answers delivered just 3. Across all websites in their study, traditional search clicks fell by 23.7 million between June and November, while AI Overviews and AI Mode generated 7.2 million clicks in November.\n\n* Website size made little difference. Both small and large websites lost roughly a quarter of their Google clicks and received around 14–15% of their remaining clicks from AI answers.\n\nRead it all. Link in comments 👀 | 44 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQG5g-4ZL2_EWw/feedshare-shrink_800/B4EaLGBQ_6I8Ak-/0/1798618550568?e=2147483647&v=beta&t=K2ZdiKtW7KYXJ5PJAuG2vHmv28FDw5wgXzaUKkZXDuc",
+  "ts": "2026-12-30T08:15:53.855000+00:00",
+  "col": "g",
+  "sum": "Google's AI answers replaced only 3 of every 10 clicks that websites lost from traditional search in France, Aleyda Solís shares from SE Ranking research. A typical site lost 23.6% of its Google clicks after the rollout.",
+  "themes": [
+   "traffic",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/since-1-december-search-console-shows-clicks-share-7543949049784082432-i95Z/",
+  "name": "Ignite iGaming",
+  "sub": "iGaming SEO agency",
+  "avatar": null,
+  "text": "Since 1 December, Search Console shows clicks from AI Overviews and AI Mode separately.\n\nThat's the first clean number anyone outside Google has had for it. Here is what we'd do with it in the first month.\n\nPull the pages that get AI clicks. Then pull the pages you know are cited in AI answers (you need to be checking this, by hand or with a tool). The two lists won't match.\n\nPages cited but getting no clicks: the AI answer is complete without you. The citation is a brand mention, not a traffic source. Decide whether that's enough for that page.\n\nPages getting AI clicks but rarely cited: the engine is sending people to you for something it can't answer itself. Those are worth protecting and expanding.\n\nPages doing neither: that's most of the site, and it's fine. Not every page is meant to be an AI source.\n\nA month of data is enough to see which bucket matters for your site. Don't restructure anything before then.",
+  "img": null,
+  "ts": "2026-12-30T08:00:13.264000+00:00",
+  "col": "g",
+  "sum": "Ignite iGaming suggests comparing the pages that get AI clicks in Search Console with the pages that AI answers cite. A page that is cited but gets no clicks acts as a brand mention, the agency says, not as a traffic source.",
+  "themes": [
+   "gsc-ai"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/simone-parodi_google-just-explained-how-it-groups-shopping-share-7543945034648289280-CD5n/",
+  "name": "Simone Parodi",
+  "sub": "SEO/GEO Consultant for eCommerce",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQEVmzfKubH93Q/profile-displayphoto-scale_400_400/B4DaKOBFU0IgAg-/0/1797678979473?e=2147483647&v=beta&t=u60TiOIWCJ3IqzhPz2cbcQMlw3obPiUx9HKrY2LAaVk",
+  "text": "Google just explained how it groups shopping searches for merchants, and it sorts them by why people are shopping.\n \nLast week Google Research published how it builds the shopper intent categories behind AI insights in Merchant Center. An LLM reads search queries, extracts keywords and situations, then proposes a set of topics.\n \nThe instructions Google gave it are the interesting part for ecommerce brands:\n \n→ Categories describe a need or a life event, such as \"Dressing for a Wedding\" or \"Starting a Fitness Routine\"\n→ Product nouns like \"Sneakers\" or \"Boots\" are ruled out as category names\n→ Searches with only a product term and no context go into a bucket called \"Unknown\"\n \nGoogle also says its older reports filtered out a large share of search volume, because long queries rarely repeat word for word. The new system groups them by meaning, so merchants can see demand that was previously hidden.\n \nNow compare that with a typical product feed: brand, product type, colour, size. It describes the item well and says little about when or why someone would buy it.\n \nHere is how I would use this (my reading, Google doesn't present it as ranking advice):\n \n1. Open Analytics > Products > AI performance in Merchant Center and look at the top intents for your main category.\n2. Pick the 3 to 5 intents your products genuinely serve.\n3. Check whether your titles, descriptions and attributes mention those uses, starting with your best sellers.\n4. Where several products serve the same intent, consider a collection page or a buying guide for it.\n \nThe report covers the US, Canada, Australia, India and New Zealand, for searches in English. If you sell elsewhere, your customer reviews and support tickets are a good place to find the same \"why\".\n\nResource in the comment.\n\n📩 I share ecommerce SEO/GEO strategies at searchind(.)com/newsletter/ | 11 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQGB2jQkfux9Sw/feedshare-shrink_800/B4DaLF6CBcKgAg-/0/1798616654259?e=2147483647&v=beta&t=j5fbAqV-0Ie529RxAiuhy4NNYz5flSFdAcHM5OyCMQI",
+  "ts": "2026-12-30T07:44:15.981000+00:00",
+  "col": "g",
+  "sum": "Google Research explained how it builds the shopper intents in Merchant Center, Simone Parodi reports. The categories describe a need, such as 'Dressing for a Wedding', and product nouns are ruled out. Parodi suggests checking whether product data mentions those uses.",
+  "themes": [
+   "ads",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/schneis_pretty-wild-only-12-of-the-links-chatgpt-share-7543903877830492160-rGv_/",
+  "name": "Steven Schneider",
+  "sub": "CEO, TrioSEO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQF-Un8l8E3N6w/profile-displayphoto-scale_400_400/B4EaIzjPfQJMAg-/0/1796161207935?e=2147483647&v=beta&t=mhBMZzGFZ6VNpGR8xDgLj9DJ-JkOWCBmJ9eT8qeuRzY",
+  "text": "Pretty wild: only 12% of the links ChatGPT, Gemini, and Copilot cite rank in your Google top 10 (Ahrefs checked)\n\nBut #1 isn't enough\n\nAhrefs ran 15,000 prompts through those assistants and compared what they cited with what ranked on Google for the same question\n\nAbout 80% of what they cited didn't rank anywhere in Google for that query. Yikes\n\nImo, rankings still matter, you just can't stop there\n\nWhat I'd check this week:\n\n→ Ask ChatGPT the questions your buyers ask\n→ See who it names (and who it cites)\n→ Compare that to who ranks on Google\n\nHeads up: that data is from mid last year, so things may have shifted\n\nHave you checked who ChatGPT recommends in your category?\n\nP.S. Want to know if ChatGPT and Google's AI mention your business? DM me and our team will run an AI visibility audit for you. | 39 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-30T05:00:43.431000+00:00",
+  "col": "s",
+  "sum": "Only 12% of the links that ChatGPT, Gemini and Copilot cite rank in Google's top 10, Steven Schneider quotes from an Ahrefs check of 15,000 prompts. Schneider notes that the data is from mid last year.",
+  "themes": [
+   "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/destiny-flaherty_ecommerce-ai-search-trend-predictions-for-share-7543868539896717312-GdGB/",
+  "name": "Destiny Flaherty",
+  "sub": "Head of SEO, Princess Polly",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFxqRywUnw1Yw/profile-displayphoto-scale_400_400/B56aLFAVQ_IQAo-/0/1798601529740?e=2147483647&v=beta&t=gTyvkRRaMmtgU1WwXipD19bko1Nxg6O-pAvR2SeljEQ",
+  "text": "Ecommerce / AI Search Trend Predictions for 2027:\n\n- More agentic purchases for standard, low emotive purchases (travel, household items like toilet paper, cleaning supplies, some health & wellness categories, and reoccurring subscription like purchases). Complete agentic purchases will be difficult to take off for anything emotive, but will impact visibility and decision making greatly\n\n- As a result, agentic optimisations and proper tracking / log file analysis will become increasingly important to understand how bots interact with information and any roadblocks they face\n\n- Brands will be obligated to have less reliance on third party apps (if it can be built in-house it should be with the rise of security concerns. Think GWP apps, and shipping threshold calculator in cart, and equally software that can’t easily be replaced internally will be more highly sought after, like attribution and deeply understanding data)\n\n- Users who have disposable income will continue to spend with increased AOV, but overall general spending will decrease. Capturing and converting high intent users will be key for overall growth for 2027, so prioritising this journey discovery, conversion, and retention will be key.\n\n- We'll see increasing demand for stricter security legislation from users, and governments will attempt to implement (AI restrictions, tech security requirements, privacy declarations etc) however my gut feel is that this will not be prioritised in 2027...\n\n- Average agencies will disappear, high impact agencies & freelancers more sought after. Doing things in halves won't cut it anymore, a one-shot Claude prompt can do it better than most agencies.\n\n- On that, more brands will require Dev, and AEO / SEO / AI search support, after trying (and failing) to do it properly internally with a Claude strategy\n\n- General Digital PR & affiliates will continue to drive high visibility impact, and then Openai will implement a similar rel=sponsored limitation to devalue affiliate links for influence on citations & mentions\n\n- With the rise of AI creative slop, brands will give influencers and content creators more creative control for greater cut through and disrupting techniques (creators know best), however this may result in some riskier content and partnerships then we've seen from brands in the past. That excites me tbh.\n\nAnd in 2027 I'm predicting an international speaking spot for myself relating to Ecom, AI, AEO (open for bookings for 2027).\n\nLet's goooo! | 18 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-30T02:40:18.211000+00:00",
+  "col": "s",
+  "sum": "Destiny Flaherty expects AI agents to buy more routine items in 2027, such as household goods, but not emotive ones. Flaherty also predicts that OpenAI will limit how much affiliate links influence citations.",
+  "themes": [
+   "agents",
+   "content"
+  ]
+ },
+ {
   "kind": "blog",
   "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
   "name": "Search Engine Journal",
@@ -11,6 +337,22 @@
   "sum": "Google's note on the Gemini code theft may be the first time it admits to anti-distillation sampling, Roger Montti reports. The method makes models trained on Gemini's answers perform worse. A law enforcement investigation is under way.",
   "themes": [
    "models"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/rosssimmonds_everyone-said-ai-would-kill-seo-openai-just-share-7543773129773428736-T1tb/",
+  "name": "Ross Simmonds",
+  "sub": "CEO, Foundation",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQG9JlUglLSpyQ/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1672610622841?e=2147483647&v=beta&t=gMaZi-V7vBvsr1LvO-_KdyOEPqBMoyEtUcIy02v-Fl4",
+  "text": "Everyone said AI would kill SEO.\nOpenAI just proved them wrong.\nHere's what it means for your 2027 plan👇\n\nI read OpenAI's breakdown of how ChatGPT search ranks results. It all comes down to 3 things: relevance, recency, and intent. \n\nSounds familiar, right? That's been the SEO playbook for years.\n\nAnd here's the part many miss: \n\nChatGPT may pull results from other search engines, and their rankings can affect which links show up first in its sources.\n\nSo far, that all sounds like classic SEO. \n\nThe huge difference is how personal ChatGPT gets.\n\nYou and your buyer can type the exact same question into ChatGPT and get two different answers. \n\nBcs it can reshape searches around who's asking: their past chats, memory, connected apps, even where they are.\n\nSo your 2027 plan has to cover both the old rules and the new twist. Here's what I'd focus on:\n\n1. Content refreshes \nRecency is an official ranking factor now, so keeping your best pages current deserves its own budget line.\n\n2. Pages built for intent\nA buyer comparing tools wants a comparison page, so fund pages that match what buyers are trying to do.\n\n3. Classic SEO\nIf ChatGPT can pull from search rankings, cutting SEO could cost you AI visibility too.\n\n4. Cleaner tracking\nYour ChatGPT knows who you are, so it may favor your brand. Test in an unpersonalized Temporary Chat with the questions your buyers ask.\n\nAnd if anyone promises you the #1 spot in ChatGPT, walk away. Buyers get different answers, so there's no single #1 to win.\n\nSEO is still very much alive in 2027. It just got a lot more personal. | 92 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-29T20:21:10.665000+00:00",
+  "col": "c",
+  "sum": "ChatGPT search ranks by relevance, recency and intent, which sounds like classic SEO, Ross Simmonds argues from OpenAI's document. The big difference, Simmonds says, is that chats, memory and location change the results for each person.",
+  "themes": [
+   "models",
+   "debate"
   ]
  },
  {
@@ -76,6 +418,22 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/shum_at-the-end-of-2026-i-want-to-highlight-5-share-7543724675860934656-tuE-/",
+  "name": "Andrii Shum",
+  "sub": "Head of SEO, SeoProfy",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQFtvOrhyAnYBg/profile-displayphoto-scale_400_400/B4DZlmiVw0JYAg-/0/1758361902712?e=2147483647&v=beta&t=0zOyqoxlDmcfYleubZY-wZ_mJkxTlQ2b3AcraoLvexM",
+  "text": "At the end of 2026 I want to highlight 5 numbers.\n\nAI's share of website traffic grew 3.7x, and it's still only about 1%.\n\nWhere we were a year ago and where we are now:\n\n1. Google updates\n\n2025: 4\n2026: 10\n\nSpam updates grew the most, from 1 to 5. For me the good thing is that Google has started to warn us about core updates in advance.\n\n2. ChatGPT started to lose its share of the market\n\nDecember 2025: ChatGPT 66%, Gemini 20.5%, Claude 2%\nNovember 2026: ChatGPT 55.6%, Gemini 23.6%, Claude 13.2%\n\nThis is the share of visits to AI tools, and I'm in that 13% too.\n\n3. AI share of website traffic\n\nNovember 2025: 0.32%\nNovember 2026: 1.18%\n\nIn May ChatGPT started to add clickable brand links right in its answers. In June the AI share almost doubled.\n\n4. How AI traffic converts compared to other traffic (US retail)\n\nAugust 2025: 9% worse\nSeptember 2026: 90% better\n\nIt's still a small channel, but people who come from it already buy more often.\n\n5. Bots and people on websites\n\nHuman traffic in 2026: +27%\nBot traffic in 2026: +94%\n\n6 out of 10 requests for web pages now come from bots.\n\n\nLinks to all the research are in the first comment.\n\nHave a great holiday and see you in 2027! | 29 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQHvTRjao2mKGQ/feedshare-shrink_800/B4DaLCxnjzK0Ag-/0/1798564117047?e=2147483647&v=beta&t=tzzJ3VaobIyKTffppmvyBODL2qh1f1BE0nB7s5lYjoE",
+  "ts": "2026-12-29T17:08:38.352000+00:00",
+  "col": "s",
+  "sum": "AI's share of website traffic grew from 0.32% to 1.18% in a year, Andrii Shum notes in a 2026 recap. ChatGPT's share of visits to AI tools fell from 66% to 55.6%, while Claude rose from 2% to 13.2%.",
+  "themes": [
+   "traffic",
+   "models"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7543720891441037312-Hclu/",
   "name": "Adriaan Dekker",
   "sub": "Google Ads specialist",
@@ -133,6 +491,37 @@
   "sum": "Schema markup, Core Web Vitals polish, scaled content and low-quality links do not grow websites, Marco Giordano argues. Giordano names expert content, digital PR, CRO and brand building as growth work, with exceptions for huge sites with crawling problems.",
   "themes": [
    "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/robertmcgowan-seo_technicalseo-seoanalytics-googlesearch-share-7543704656774893568-66XM/",
+  "name": "Robert McGowan",
+  "sub": "Senior SEO Strategist",
+  "avatar": null,
+  "text": "The first full week after Google's December core update included Christmas.\n\nThat complicates any serious performance analysis.\n\nGoogle's core update ended on December 18, overlapping an earlier spam update. \n\nWe now have enough post-rollout data for an initial review, but holiday search behavior makes interpretation more difficult.\n\nBefore recommending changes to a client's website, I would:\n\n• Compare December 19–25 against November 25–December 1, accounting for holiday demand\n• Cross-check performance against the same holiday period last year\n• Separate branded searches from non-branded discovery\n• Segment service pages, location pages, and informational content\n• Investigate affected templates using Search Console, Screaming Frog, and deployment history\n\nA traffic decline across informational content requires a different response than a decline across revenue-generating service pages.\n\nThe quality of your diagnosis determines the quality of your recommendation.\n\nHow are you adjusting your post-core-update analysis to account for holiday seasonality?\n\n#TechnicalSEO #SEOAnalytics #GoogleSearch",
+  "img": "https://media.licdn.com/dms/image/v2/D4E22AQGMEtFrZHZrGQ/feedshare-shrink_1280/B4EaLCfaXJG4AI-/0/1798559344373?e=2147483647&v=beta&t=qWrLhJwRFgG_I79CLt75j3Ipk0TiWHoMBtG8HcX7C94",
+  "ts": "2026-12-29T15:49:05.430000+00:00",
+  "col": "g",
+  "sum": "Robert McGowan suggests comparing December 19-25 with November 25 to December 1 after the December core update, with an allowance for holiday demand. McGowan would also check the same holiday period last year.",
+  "themes": [
+   "core"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/prestonsboling_2026-recap-ugcPost-7543702328504225792-BxZM/",
+  "name": "Preston B.",
+  "sub": "AI Search + GTM Engineering, ex-Scrunch",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQFTZTLQ2F14qQ/profile-displayphoto-scale_400_400/B56aIeIhErH0Ag-/0/1795801879576?e=2147483647&v=beta&t=f4hzikkk6hgRfXkCGx6DZEdSxX8QVVeIfZL99Dcu6ZQ",
+  "text": "What 2026 taught us about Al search:\n\nTo not to get too attached to Reddit. It was in 42% of ChatGPT answers this spring and 5% by the fall (then it jumped again this month lol).\n\nThat there's less room. ChatGPT, Gemini, Perplexity, Al Mode and Al Overviews all name fewer brands per answer than they did in January.\n\nFirst place doesn't last. The brand ChatGPT named most in January was still on top in October only 31% of the time.\n\nChatGPT can use your page and still leave you out. That happened 39% of the time.\n\nKeep an eye on Direct. It went from 27% of visits to 33% on the typical site, and I honestly think a lot of that is people asking Al first and typing your name in later.\n\nAgents are already on your site. Claude Code went from about 2% of agent visits to about 67% in two months.\n\nThe slides have a chart and one thing to do for each. The last slide is the whole year on one page, so save that one or send it to whoever's building your 2027 plan.\n\nWhat did it teach you?  👀 | 16 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D561FAQFRr8xK8MsqCw/feedshare-document-cover-images_480/B56aLCdOpYHUBE-/0/1798558773102?e=2147483647&v=beta&t=NVPpUQHQPeIysJhvgroowu3CiMpg4yjPxd8ChN-dcb0\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQFRr8xK8MsqCw/feedshare-document-cover-images_480/B56aLCdOpYHUBE-/1/1798558773102?e=2147483647&v=beta&t=pn_MHjmxebqPADBjt8Sl570iUuEHeAVSBY9rM5xV5Jg\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D561FAQFRr8xK8MsqCw/feedshare-document-cover-images_480/B56aLCdOpYHUBE-/2/1798558773102?e=2147483647&v=beta&t=wlf_q9SiXGhBrg0PD-5TqfIims8BfxtreP3GyIJyVl0\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7543702328504225792\",\"height\":487,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-29T15:39:50.327000+00:00",
+  "col": "s",
+  "sum": "Reddit went from 42% of ChatGPT answers in spring to 5% by fall and then jumped again this month, Preston B. says in a 2026 recap. AI tools also name fewer brands per answer than in January.",
+  "themes": [
+   "tracking",
+   "agents"
   ]
  },
  {
@@ -209,6 +598,52 @@
   "themes": [
    "aimode",
    "tracking"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/mateusz-mokrogulski-b817b5172_seo-technicalseo-internallinking-share-7543669604011827200-M14v/",
+  "name": "Mateusz Mokrogulski",
+  "sub": "Education & Operations Specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQHqD9gK_OylGA/profile-displayphoto-shrink_400_400/B4DZXw.DvJHwAk-/0/1743504555470?e=2147483647&v=beta&t=p52y2yQdDd19Ap5lnPa_LbJzcsAtO2EHcyjJMUrxy1w",
+  "text": "📌 SEO Lesson #7: pages that almost nothing links to.\nOn one website I crawled recently, some of the most important category pages looked well connected. They were right there in the main menu. The crawl showed something else: almost no internal links pointed to them.\nThe reason was in the code. The menu was built by a script, so the links people clicked on didn't exist as normal links in the page code.\nWhy it matters:\n🔍 Google follows links that are real <a href> elements. It can render JavaScript, but if a menu creates links only after a click or through onclick, those links may not be seen at all.\nInternal links show Google which pages matter and pass value between them. A page with almost no links looks unimportant, even if it's the one you want to rank.\nWhat I check now:\nThe number of internal links (inlinks) to key pages in a crawl, not just what I see in the menu on screen.\nThe raw HTML next to the rendered page. If menu links appear only after rendering, or not at all, that's a red flag.\nLinks in the content too: from related categories, products and articles, with a descriptive anchor.\n🎯 A menu that works for people doesn't always work for crawlers. It's worth checking both.\n#SEO #TechnicalSEO #InternalLinking #LearningInPublic",
+  "img": null,
+  "ts": "2026-12-29T13:29:48.200000+00:00",
+  "col": "s",
+  "sum": "Key category pages can sit in the main menu and still have almost no internal links, Mateusz Mokrogulski shows from a crawl. A script built the menu, so the page code held no normal links for Google to follow.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/jakefinkelstein_if-youre-running-ai-agents-on-top-of-google-share-7543667008010158080-JV7o/",
+  "name": "Jake Finkelstein",
+  "sub": "Founder & CEO, 10cubed",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQHLBJp5-LSBsQ/profile-displayphoto-scale_400_400/B4EZ7NFYgjKUAk-/0/1781557203097?e=2147483647&v=beta&t=7HOb4qn1NOfQFRCmFWIRDF8GE96eHkxlvZeDI2f_ryE",
+  "text": "If you're running AI agents on top of Google Workspace, heads up. Some big changes are coming.\n\nGoogle updated its Workspace AI Tools Addendum (https://lnkd.in/e5UNb9bw), and starting February 1st:\n\n→ Your agents need to go through Google's MCP servers or CLI (note: your admin can exempt eligible internal ones from this rule, but not from the two below). External agents that keep hitting the APIs directly get held to the free limits of 5,000 requests a day.\n\n→ What your AI derives from your Workspace data (e.g. embeddings, memory indexes, user profiles) can't be kept longer than 30 days, and has to go if you disconnect the tool.\n\n→ You can't use any of it to train or fine-tune a model.\n\nTo be clear, Google isn't making you delete your emails or docs. But what bugs me is that this is YOUR data. Your team wrote the emails, built the docs and earned the client relationships inside them. Now Google gets to decide how your AI reaches it and how long it can remember what it learns from it. And if you've been building a \"second brain\" for your company on top of Workspace, parts of it may now have a 30-day memory.\n\nMy guess is Google wants to control server load, tighten security and give Gemini a home-field advantage. I get the first two, but I still think it's a bad deal for the businesses that trusted Google with all of this in the first place.\n\nWe don't have much time or much choice, so we're moving our agents over to MCP. We're also taking a serious look at leaving Google altogether. Before February hits, I'd find out what you've got plugged into Workspace and what breaks if its learnings expire after 30 days. | 30 comments on LinkedIn",
+  "img": null,
+  "ts": "2026-12-29T13:19:29.265000+00:00",
+  "col": "t",
+  "sum": "From February 1, AI agents that connect to Google Workspace must use Google's MCP servers or CLI, Jake Finkelstein reports. What the AI derives from Workspace data can stay for 30 days at most. Finkelstein calls it a bad deal for businesses.",
+  "themes": [
+   "agents"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/tracireuter_most-brands-still-measure-ai-visibility-by-share-7543666471923548160-wgUO/",
+  "name": "Traci Reuter",
+  "sub": "Fractional CMO",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4E03AQFnMwXNNguz5g/profile-displayphoto-scale_400_400/B4EZlKA4xBKsAg-/0/1757883371604?e=2147483647&v=beta&t=U6S3yU7vxrO4uocIeEhFJU8WndxSLfv9BdZt1MlcJhI",
+  "text": "Most brands still measure AI visibility by whether the model links to their site. That may be the wrong scoreboard.\nProofsource reported that only 0.8% of AI citations in about 1,500 buyer answers pointed to the brand's own website. ChatGPT, Claude, Perplexity and Google AI Overviews were in the mix. The sample was 14 brands, and Proofsource sells AI tracking, so keep the caveat next to the number.\nI have seen the same pattern in client research. The links AI points back to are videos and social posts. So many different things are being pulled in.\nTraditional SEO trained us to think about the site, the pages, the blogs. That still matters. Now AI also reads Instagram, LinkedIn, YouTube, the caption text and the captions sitting on top of the video.\nIf being found in AI matters to your business, look at the bigger picture of your marketing. Leverage all the things you can.\nThat is why I treat social publishing as an AI-search asset now, not a side channel. Same brand. Same facts. More places a model can cite.\nAudit one week of your posts the way a model would: clear claim, clear product, clear proof. Then publish like that on purpose.",
+  "img": null,
+  "ts": "2026-12-29T13:17:21.452000+00:00",
+  "col": "s",
+  "sum": "Only 0.8% of AI citations in about 1,500 buyer answers pointed to the brand's own website, Traci Reuter quotes from Proofsource. Reuter adds that the sample was 14 brands and that Proofsource sells AI tracking.",
+  "themes": [
+   "tracking",
+   "content"
   ]
  },
  {
@@ -442,6 +877,21 @@
  },
  {
   "kind": "li",
+  "url": "https://www.linkedin.com/posts/joy-jathinson_technical-tuesday-seo-ep-6-filter-and-utm-ugcPost-7543612540795379712-MQVI/",
+  "name": "Joy Jathinson",
+  "sub": "SEO & AI SEO Specialist",
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQEUuifXZCAYMA/profile-displayphoto-scale_400_400/B56Z08Rr5hK0Ag-/0/1774832765716?e=2147483647&v=beta&t=EmZiDEO8bkTQ7MlCVwKgCaYQYyDaKZAAqrDJI9mZqiM",
+  "text": "Technical Tuesday SEO - Episode 06\n\nHalf of Google's crawl problems come from one thing.\n\nFilter URLs.\n?colour=black&size=10&sort=price\n\nOne category page can turn into thousands of URLs. Same products, just shuffled. And Google can't tell they're useless until it crawls them.\n\nSo I opened the real robots.txt files of 5 big retailers this morning.\n5 retailers. 5 different strategies.\n\nOne lets in only the filters people actually search for.\nOne blocks filters for search, but lets Google's ads bot in.\n\nOne blocks nothing, and uses canonicals and 295 facet sitemaps instead.\nThe trap most people fall into: block a URL in robots.txt, and Google can't read your canonical on it.\n\nAnd blocking everything isn't the answer either. One retailer took a filter page from #14 to #2 just by letting Google crawl it.\n\nHow does your site handle filters? Block, canonical, or hope for the best? 👇\n\nReal tests. Real screenshots. Every Tuesday.\n\n#TechnicalTuesdayWithJoy #TechnicalSEO #EcommerceSEO #CrawlBudget #EnterpriseSEO #GEO",
+  "img": "https://media.licdn.com/dms/image/v2/D4E1FAQHB9jjtSBQ2mQ/feedshare-document-cover-images_480/B4EaLBKunvGUBA-/0/1798537156716?e=2147483647&v=beta&t=KFU8PKtgoV2dmBXVGz-NZKSSASjXDfy3wtzbmKfCKeg\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQHB9jjtSBQ2mQ/feedshare-document-cover-images_480/B4EaLBKunvGUBA-/1/1798537156716?e=2147483647&v=beta&t=vYO8_1euyC3YDJa9ktkORpvK5GiGGNR8IqwJAGz0Q2g\"}},{\"type\":\"image\",\"config\":{\"src\":\"https://media.licdn.com/dms/image/v2/D4E1FAQHB9jjtSBQ2mQ/feedshare-document-cover-images_480/B4EaLBKunvGUBA-/2/1798537156716?e=2147483647&v=beta&t=ZB33XWoc4zncSA3k76Z6d_mkdLeC-tJKqpZu5kg7AoE\"}}],\"enableTopbarAuthor\":false,\"inbugUrl\":\"https://www.linkedin.com/feed/update/urn:li:ugcPost:7543612540795379712\",\"height\":492,\"scanUnavailableOnAccessibilityModeTitle\":\"Sign",
+  "ts": "2026-12-29T09:43:03.269000+00:00",
+  "col": "s",
+  "sum": "Five big retailers use five different robots.txt strategies for filter URLs, Joy Jathinson finds. One retailer moved a filter page from #14 to #2 when it let Google crawl it. Jathinson notes that Google cannot read a canonical on a blocked URL.",
+  "themes": [
+   "security"
+  ]
+ },
+ {
+  "kind": "li",
   "url": "https://www.linkedin.com/posts/simodepth96_techseo-share-7543606190623199232-3q2J/",
   "name": "Simone De Palma",
   "sub": "Technical SEO Manager",
@@ -484,6 +934,38 @@
   "sum": "AI citations are not visits, Steven Schneider says, and Bing's own help page says the same. One site got 7,126 AI citations in 90 days. Schneider tracks citations in Bing Webmaster Tools and leads from AI visits in GA4.",
   "themes": [
    "tracking",
+   "traffic"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/eamitabh_yesterday-i-shared-two-search-console-charts-share-7543504034444308480-4xA_/",
+  "name": "Amitabh Shukla",
+  "sub": "SEO Consultant & Trainer",
+  "avatar": "https://media.licdn.com/dms/image/v2/D4D03AQF1C8FCnyH_vw/profile-displayphoto-scale_400_400/B4DZ_J8eqPKMAg-/0/1785799504095?e=2147483647&v=beta&t=-huP8lMunbZ37Vuae3ayBIKvhZhdblV-XMeoQiJz6pQ",
+  "text": "Yesterday I shared two Search Console charts and asked: What happened?\n\nI asked AI the same question, and it guessed wrong. Here's the short story behind it.\n\nBoth sites were hit by Google's Helpful Content Update in 2022.\nFor 4 years, traffic was close to zero.\n\nWhat did I change to recover them? \nNothing.\n\nNo articles rewritten. None deleted. Nothing new published. I didn't even delete the non-performing articles because nothing was performing.  😃 \n\nThe one thing both sites had in common: all content was unique and written by humans (pre AI era).\n\nSo why did they suddenly come back?\n\nMy theory - the content didn't get better. The competition disappeared.\n\nSite 1 is an affiliate review site.\nIn the last few years, hundreds of similar \"top 10\" review sites were hit hard by Google updates. Most gave up. Many let their domains expire.\n\nMy site just stayed. Never deleted, not sold, was never spammed.\n\nThere's less competition now. Content that Google once considered \"not helpful enough\" may suddenly look better by comparison. Google's own way of evaluating content may have changed too.\n\nA few takeaways from this:\n- Rankings are relative. You're always judged against your competition.\n- Don't give up on a site with genuine human-written content too quickly. Its moment may come back.\n- Sometimes, not giving up is an SEO strategy in itself.\n\nHave you seen an old site come back from the dead recently? | 79 comments on LinkedIn",
+  "img": "https://media.licdn.com/dms/image/v2/D4D22AQH1Ix1BLliMfg/feedshare-shrink_1280/B4DaK_o8evKwAI-/0/1798511511697?e=2147483647&v=beta&t=Bi9oq2gOwhm5pDApo_QOY3TG7B9OI-lCGV2v_5jAE1Q",
+  "ts": "2026-12-29T02:31:53.339000+00:00",
+  "col": "g",
+  "sum": "Two sites that the 2022 Helpful Content Update hit have recovered after four years with no changes, Amitabh Shukla reports. Shukla's theory is that hundreds of competing review sites disappeared, so the old human-written content looks better by comparison.",
+  "themes": [
+   "core",
+   "content"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/nicholas-cuccia_marketing-googleads-paidsearch-share-7543466190736838656-C_uJ/",
+  "name": "Nicholas Cuccia",
+  "sub": "Growth Marketer",
+  "avatar": "https://media.licdn.com/dms/image/v2/C5603AQHFbtgmMoxSWA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1626137596742?e=2147483647&v=beta&t=uqQnv1VBvvVml4YWD_6yE3vxi2acli9csG-DFAKvda8",
+  "text": "Your Google Ads report could look better in 2027 without your business doing any better.\n\nGoogle already runs ads inside AI Overviews and AI Mode. If you run Search, Shopping or Performance Max, your campaigns are eligible automatically, and the results get mixed into your normal reports. You can't break them out.\n\nNow Google is reportedly planning to test giving AI search ads credit for purchases where nobody clicked the ad. It hasn't said what attribution window it would use, or what it would count as proof.\n\nSome of this may turn out to be useful. But when a platform starts giving credit to its own new placements, somebody should be going through the numbers with you. Forwarding you the dashboard alone doesn't count. \n\nYou need to know why ROAS moved. That includes what changed in the account and what changed in the market.\n\nIt's important to look into these things:\n\n1. Did revenue in your own backend go up with your ROAS? (Shopify, CRM, booking system)\n\n2. Did you get more new customers, or just more attributed conversions?\n\n3. Look into any changes made in the account that week. (Conversion Tracking, Budgets, New Campaigns, Match Types, Auto Applied Recommendations, etc)\n\n#marketing #googleads #paidsearch #paidmedia #growthmarketing #SEM #google #mediabuying",
+  "img": null,
+  "ts": "2026-12-29T00:01:30.696000+00:00",
+  "col": "g",
+  "sum": "Google reportedly plans to test credit for AI search ads when nobody clicked the ad, Nicholas Cuccia notes. Cuccia warns that Google Ads reports could look better in 2027 without any gain for the business.",
+  "themes": [
+   "ads",
    "traffic"
   ]
  },
@@ -852,6 +1334,21 @@
   "ts": "2026-12-28T13:53:54.612000+00:00",
   "col": "t",
   "sum": "Bing is testing a 'Deal' label at the top of sponsored search ads, Adriaan Dekker reports via Search Engine Watch. It is not known yet how an ad qualifies for the label.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "li",
+  "url": "https://www.linkedin.com/posts/01b-12-28-think-with-google-ppc-fact-check-share-7543303517747208193-03cc/",
+  "name": "Search Engine Journal",
+  "sub": "SEO and marketing news",
+  "avatar": null,
+  "text": "Google's quality rater guidelines say trust is the most important part of E-E-A-T.\n\nSo Greg Jarboe held Google's own marketing publication to that standard.\n\nHe took six Think with Google articles from November and December and checked every number against their footnotes, Alphabet's Q3 results, and Google's own help pages.\n\nSome of it held up. The $116 billion creator economy figure is real, and the brand study's footnotes are more specific than most vendor research.\n\nSome of it got shakier the closer he looked. The claim that Demand Gen delivers 53% higher ROAS rests on 21 models, and it's measured against a \"total media\" average that includes YouTube. A 13X search uplift stat turns up in an earlier Think with Google article attached to a different claim. One statistic about CMOs has no source at all.\n\nAnd one thing was missing from all six. Each article is about AI changing how people discover and buy. None mentions that Google told investors in October that AI Mode is monetizing at a lower rate than regular search.\n\nHis conclusion is that you can believe Think with Google about where Google is taking advertisers. How well the products perform is something to test in your own account before you move budget.\n\nHe lists four checks to run in Google Ads first.\n\nRead Greg's full article on Search Engine Journal. Link in the comments 👇",
+  "img": null,
+  "ts": "2026-12-28T13:15:06.433000+00:00",
+  "col": "g",
+  "sum": "Greg Jarboe checked every number in six Think with Google articles for SEJ. The claim that Demand Gen delivers 53% higher ROAS rests on 21 models, and one CMO statistic has no source. None of the six says that AI Mode earns less than regular search.",
   "themes": [
    "ads"
   ]
