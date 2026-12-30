@@ -1,28 +1,28 @@
 {
  "items": [
   {
+   "theme": "core",
+   "text": "Google has been handing out more manual actions lately, [Marie Haynes](https://www.linkedin.com/posts/marie-haynes_google-has-been-handing-out-more-manual-actions-share-7543709276951707648-4aCL/) says. Haynes adds that recovery from scaled content usually needs most of the scaled pages removed or noindexed."
+  },
+  {
    "theme": "gsc-ai",
-   "text": "The Search Console MCP server that SEOs found will be taken down, [Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html) reports. John Mueller says it is not official yet and suggests the normal API for permanent integrations ([PPC Land](https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/))."
+   "text": "Google's AI links get clicked 17% less than regular results, but 48% more once homepage, login, pricing and about pages are removed ([Kevin Indig, via Qammar Javed](https://www.linkedin.com/posts/qammar-javed-b8b106279_seo-aisearch-searchconsole-share-7543628765898379265-XnGm/)). Javed says brand searches inflate the regular CTR."
   },
   {
    "theme": "content",
    "text": "Publishers such as The Atlantic now sell AI visibility to advertisers ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_googles-next-spam-target-ai-visibility-share-7541480653565988864-82mN/)). [Glenn Gabe](https://www.linkedin.com/posts/glenngabe_this-totally-reminds-me-of-pre-penguin-days-share-7541484447574102016-Xtsd/) calls it '100% site reputation abuse' and expects manual actions from Google."
   },
   {
-   "theme": "core",
-   "text": "LinkedIn lost visibility in the November and December core updates and kept dropping after that ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_inception-post-ahead-its-about-linkedin-ugcPost-7543407962502127617-_VPc/)), and Reddit fell about 20% ([Lily Ray](https://www.linkedin.com/posts/lily-ray-44755615_there-was-an-interesting-pattern-stemming-ugcPost-7540847793238605826-oekZ/)). A January update will focus on freshness ([Barry Schwartz](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html))."
-  },
-  {
    "theme": "local",
-   "text": "Businesses report a wave of GBP suspensions since about Dec. 23, but Google has not confirmed a cause ([Barry Schwartz](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html)). Nick Meagher says seven suspended profiles all showed a coworking, virtual or shared address."
+   "text": "Businesses report a wave of GBP suspensions since about Dec. 23, with no cause confirmed by Google ([Barry Schwartz](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html)). Nick Meagher says seven suspended profiles all used a coworking, virtual or shared office address."
   },
   {
    "theme": "models",
-   "text": "An attacker copied Gemini 4 Hydrogen and Carbon code from a test environment, [Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) says. [Roger Montti](https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/) notes Google also confirms anti-distillation sampling, which weakens models trained on Gemini's answers."
+   "text": "OpenAI says ChatGPT search ranks web results by relevance, recency and intent ([Barry Schwartz](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html)). [Victoria Olsina](https://www.linkedin.com/posts/victoriaolsina_media-attachment-share-7543601713333608448-8BCQ/) argues that one screenshot does not prove a ranking, because Memory can change what ChatGPT searches for."
   },
   {
    "theme": "aimode",
-   "text": "Company 'best of' lists lost 33% of their AIO presence since June, not 82%, [Michał Suski](https://www.linkedin.com/posts/michal-suski_want-a-guaranteed-viral-ai-seo-study-on-linkedin-share-7543660472152223744-VXsX/) reports from 5,256 US searches. Suski says the viral chart rested on 64 searches."
+   "text": "Company 'best of' lists fell 33% in AIOs between June and December, not 82%, [Michał Suski](https://www.linkedin.com/posts/michal-suski_want-a-guaranteed-viral-ai-seo-study-on-linkedin-share-7543660472152223744-VXsX/) reports from 5,256 US searches. Suski says the viral chart used only 64 searches."
   }
  ]
 }

@@ -3,27 +3,27 @@
   "id": "gsc-ai",
   "label": "GSC AI clicks report",
   "lines": [
-   "John Mueller says the Search Console MCP server that SEOs found is 'not an official MCP server yet' ([PPC Land](https://ppc.land/google-left-a-search-console-door-open-for-ai-mueller-expects-it-to-shut/)), and [Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html) reports that Mueller confirmed on Bluesky that it will be taken down.",
-   "The median site in three agency studies got 10.9% to 16.5% of its Google clicks from AIOs and AI Mode ([Ahmad Bukhari](https://x.com/Ahmadbukhari/status/2133555409776742910)), and mobile gets one-third of AI impressions but two-thirds of AI clicks ([Tanay Ramnani](https://www.linkedin.com/posts/tanay-ramnani-554582b9_googles-ai-search-results-look-very-different-share-7542091284195475456-w2CZ/)).",
-   "[John Mueller, via Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html) suggests the normal API for permanent integrations, and [Diona Kidd](https://www.linkedin.com/posts/dionakidd_do-googles-ai-answers-send-anyone-to-your-share-7543314814090113025-06qZ/) warns that AI clicks also sit in the regular search totals, so adding the two counts them twice."
+   "John Mueller confirmed that the unannounced Search Console MCP server will be taken down, and Mueller suggests the normal API for permanent integrations ([Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html)).",
+   "Google's AI links get clicked 17% less than regular results across a site, but 48% more once homepage, login, pricing and about pages are removed ([Kevin Indig, via Qammar Javed](https://www.linkedin.com/posts/qammar-javed-b8b106279_seo-aisearch-searchconsole-share-7543628765898379265-XnGm/)).",
+   "[Diona Kidd](https://www.linkedin.com/posts/dionakidd_do-googles-ai-answers-send-anyone-to-your-share-7543314814090113025-06qZ/) warns that AI clicks also sit in the regular search totals, and [Ivan Rud](https://www.linkedin.com/posts/ivanrud_100-clicks-from-google-ai-five-demo-requests-share-7543341460839079936-FClV/) says GA4 cannot give a conversion rate for them."
   ]
  },
  {
   "id": "core",
-  "label": "Core updates and rater guidelines",
+  "label": "Core updates and manual actions",
   "lines": [
-   "The December core update finished on Dec. 18 after 16 days ([Barry Schwartz](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html)), as the last of 10 confirmed Google updates in 2026 ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-algorithm-updates-2026-infographic-share-7543297504767905792-KZEq/)), and a January 2027 core update will focus on freshness for longer, more complex questions ([Barry Schwartz](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html)).",
-   "Reddit fell about 20% in SISTRIX visibility since Dec. 1 while Yelp rose 55% and YouTube 20% ([Lily Ray](https://www.linkedin.com/posts/lily-ray-44755615_there-was-an-interesting-pattern-stemming-ugcPost-7540847793238605826-oekZ/)), and LinkedIn's company pages dropped heavily in both the November and December updates ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_inception-post-ahead-its-about-linkedin-ugcPost-7543407962502127617-_VPc/)).",
-   "[Marie Haynes](https://www.linkedin.com/posts/marie-haynes_google-has-been-handing-out-more-manual-actions-share-7543709276951707648-4aCL/) says Google has been handing out more manual actions lately and that fixes for scaled content usually mean removing most of the pages, and [Steven Schneider](https://www.linkedin.com/posts/schneis_what-to-check-after-a-google-core-update-ugcPost-7543692572322619392-hRK2/) points out that holiday weeks distort any before-and-after check of the December update."
+   "The December core update finished on Dec. 18 after 16 days ([Barry Schwartz](https://www.seroundtable.com/google-december-2026-core-update-done-42784.html)), and Google preannounced a January 2027 core update that covers freshness for longer, more complex questions ([Barry Schwartz](https://www.seroundtable.com/google-preannounces-january-2027-core-update-42786.html)).",
+   "Reddit fell about 20% in SISTRIX data while Yelp rose 55% since Dec. 1 ([Lily Ray](https://www.linkedin.com/posts/lily-ray-44755615_there-was-an-interesting-pattern-stemming-ugcPost-7540847793238605826-oekZ/)), and LinkedIn's company pages fell heavily across the November and December updates ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_inception-post-ahead-its-about-linkedin-ugcPost-7543407962502127617-_VPc/)).",
+   "[Marie Haynes](https://www.linkedin.com/posts/marie-haynes_google-has-been-handing-out-more-manual-actions-share-7543709276951707648-4aCL/) says Google has been handing out more manual actions lately, and [Steven Schneider](https://www.linkedin.com/posts/schneis_what-to-check-after-a-google-core-update-ugcPost-7543692572322619392-hRK2/) says holiday weeks distort any before-and-after check of the December update."
   ]
  },
  {
-  "id": "tracking",
-  "label": "Rank and AI visibility tracking",
+  "id": "aimode",
+  "label": "AI Mode and AIOs",
   "lines": [
-   "Since Dec. 16, Google asks signed-out users to sign in to see results past page 3 ([Barry Schwartz](https://www.seroundtable.com/google-search-login-30-results-42783.html)), and Google dropped its lawsuit against SerpApi ([Barry Schwartz](https://x.com/rustybrick/status/2133903922800509150)).",
-   "ChatGPT cited 55% fewer pages per answer in one August week while brand mentions rose 4% ([Kevin Indig, via Search Engine Land](https://www.linkedin.com/posts/seo-geo-aisearch-share-7541566411974889472-kTce/)), and Reddit fell from 11.3% to 1.9% of AI citation influence between January and November ([Aleyda Solís](https://www.linkedin.com/posts/aleyda_seofomo-share-7543250289970110465-Rxej/)).",
-   "[Eli Schwartz](https://www.linkedin.com/posts/schwartze_google-now-blocks-rank-trackers-from-going-share-7539657158317985792-sNGq/) says position 44 is far from revenue, and [Victoria Olsina](https://www.linkedin.com/posts/victoriaolsina_media-attachment-share-7543601713333608448-8BCQ/) argues that one ChatGPT screenshot proves little because Memory can change what ChatGPT searches for."
+   "Google seems to have rolled out autocomplete in the follow-up box of AIOs and AI Mode from Dec. 25 ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-adds-autocomplete-to-ai-overviews-share-7543287435892551680-Rzok/)).",
+   "AIOs showed on 54.8% of US desktop Google searches in September, double the 27.4% of a year earlier ([Comscore, via PPC Land](https://ppc.land/google-ai-overviews-double-to-54-8-of-us-desktop-searches-comscore-finds/)), and AI Mode users now ask 8.1 follow-ups per session, up from 3.3 ([Similarweb, via Steve Toth](https://www.linkedin.com/posts/stevetothjr_81-follow-up-prompts-per-ai-mode-session-share-7543620312219897856-tbhJ/)).",
+   "[Michał Suski](https://www.linkedin.com/posts/michal-suski_want-a-guaranteed-viral-ai-seo-study-on-linkedin-share-7543660472152223744-VXsX/) says company 'best of' lists fell 33% in AIOs since June, not the 82% in a viral chart, and [Steve Toth](https://www.linkedin.com/posts/stevetothjr_81-follow-up-prompts-per-ai-mode-session-share-7543620312219897856-tbhJ/) says autocomplete lets Google steer the rest of the conversation."
   ]
  },
  {
@@ -31,98 +31,98 @@
   "label": "Content that earns visibility",
   "lines": [
    "The Atlantic now sells branded content built to surface in AI answers, and [Barry Schwartz](https://www.linkedin.com/posts/rustybrick_googles-next-spam-target-ai-visibility-share-7541480653565988864-82mN/) expects a new or updated Google site reputation abuse policy for such offers.",
-   "Company 'best of' lists fell 33% in AIOs from June to December in a check of 5,256 US searches ([Michał Suski](https://www.linkedin.com/posts/michal-suski_want-a-guaranteed-viral-ai-seo-study-on-linkedin-share-7543660472152223744-VXsX/)), and product pages are now ChatGPT's most cited page type with 39% of citations ([Kevin Indig](https://www.linkedin.com/posts/kevinindig_product-pages-are-now-chatgpts-most-cited-share-7540747466254516224-8NHG/)).",
-   "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_this-totally-reminds-me-of-pre-penguin-days-share-7541484447574102016-Xtsd/) calls the sale of AI visibility '100% site reputation abuse' and expects action from Google, and [John Mueller, via Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-content-marketing-in-competitive-share-7541483044185206785-_zcF/) says content marketing alone is not enough for a new site in a competitive niche."
+   "Product pages are now ChatGPT's most cited page type with 39% of citations ([Kevin Indig](https://www.linkedin.com/posts/kevinindig_product-pages-are-now-chatgpts-most-cited-share-7540747466254516224-8NHG/)), and listicles fell from 6% to 1% of ChatGPT citations in less than a year ([Liam Dunne](https://www.linkedin.com/posts/liamdunne05_listicles-were-arguably-the-lowest-hanging-share-7543303495811112960-2Y_l/)).",
+   "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_this-totally-reminds-me-of-pre-penguin-days-share-7541484447574102016-Xtsd/) calls the sale of AI visibility '100% site reputation abuse' and expects manual actions, and [Susanna Marsiglia](https://www.linkedin.com/posts/susannamarsiglia_seo-geo-aivisibility-share-7542923688401268736-XkdU/) expects an 'AI spam update'."
   ]
  },
  {
-  "id": "aimode",
-  "label": "AI Mode and AIOs",
+  "id": "tracking",
+  "label": "Rank and AI visibility tracking",
   "lines": [
-   "Google seems to have added autocomplete to the follow-up box of AIOs and AI Mode around Dec. 25 ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-adds-autocomplete-to-ai-overviews-share-7543287435892551680-Rzok/)), Connected Apps in AI Mode are rolling out in India ([Ramesh Singh](https://www.linkedin.com/posts/ramesh-s-bisht_now-this-is-where-google-search-is-getting-share-7541371820734783488-kMCj/)), and Reddit says its data deal with Google is about to enter a final 120-day period ([Glenn Gabe](https://x.com/glenngabe/status/2133915788478177759)).",
-   "Comscore finds AIOs on 54.8% of US desktop Google searches in September, up from 27.4% a year earlier ([PPC Land](https://ppc.land/google-ai-overviews-double-to-54-8-of-us-desktop-searches-comscore-finds/)), and AIOs show on 59.8% of shopping queries, up from 14% in March ([Lorea Lastiri](https://www.linkedin.com/posts/lorealastiri_edition-6-of-ai-search-for-ecommerce-is-out-ugcPost-7540956618218242048-eIXJ/)).",
-   "[Michał Suski](https://www.linkedin.com/posts/michal-suski_want-a-guaranteed-viral-ai-seo-study-on-linkedin-share-7543660472152223744-VXsX/) says a viral chart on the fall of listicles in AIOs used only 64 searches and overstates the drop, and [Steve Toth](https://www.linkedin.com/posts/stevetothjr_81-follow-up-prompts-per-ai-mode-session-share-7543620312219897856-tbhJ/) says the new autocomplete lets Google steer the whole AI Mode conversation."
-  ]
- },
- {
-  "id": "traffic",
-  "label": "AI traffic and attribution",
-  "lines": [
-   "Google called its deleted Cloud post on AI click loss an editorial lapse ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_a-response-from-google-bold-parts-from-me-share-7540884268391075840-phLV/)), and about 0.24% of tracked ChatGPT answers now carry a call-to-action button to a brand's site ([David Konitzny](https://www.linkedin.com/posts/davidkonitzny_%F0%9D%97%96%F0%9D%97%B5%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%9A%F0%9D%97%A3%F0%9D%97%A7-%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%80%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%98%80-%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%80%F0%9D%98%81-ugcPost-7543280088113508352-4brl/)).",
-   "GA4 could not identify the source of 21.3% of sessions in a SparkToro study ([Brodie Clark](https://www.linkedin.com/posts/brodieclark_new-research-ga4-couldnt-identify-the-source-share-7538890407762440192-Z91k/)), and it misses attribution on 78.2% of likely human sessions from AI in [Tyler Einberger](https://www.linkedin.com/posts/tyler-einberger_ive-been-fine-tuning-my-server-side-tracking-share-7541609501184118784-uSMR/)'s own data.",
-   "[Darren Shaw](https://www.linkedin.com/posts/darrenshawwhitespark_have-you-heard-of-the-term-dark-traffic-share-7541523526294454272-Z6RM/) is most bothered that GA4 does not show Claude visits, and [Marco Giordano](https://www.linkedin.com/posts/marco-giordano96_llm-measurement-ugcPost-7539784239949582336-xfMi/) says most AI visits do not show up as AI visits."
-  ]
- },
- {
-  "id": "agents",
-  "label": "AI agents and crawlers",
-  "lines": [
-   "Google co-wrote ARD, an open standard that lets AI agents find a company's tools from one file on its site ([Kateryna Shevchenko](https://www.linkedin.com/posts/kateshvchnk_google-just-published-ard-a-new-open-standard-share-7541421776690634752-nGJk/)), and Amazon is in talks to connect with OpenAI's and Meta's agents ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_the-pressure-is-growing-but-the-impact-ugcPost-7542600298171879424-Ttz3/)).",
-   "Agents sent by a person make 0.97% of their store requests to returns, shipping and similar pages, against 0.11% for crawlers ([Metehan Yeşilyurt](https://www.linkedin.com/posts/metehanyesilyurt_almost-nobody-is-doing-this-yet-only-a-few-share-7543344433379893249-Qd5i/)), and AI agents reached 9 in 10 sites that Searchable tracks last week ([Chris Donnelly](https://www.linkedin.com/posts/donnellychris_in-2023-ai-started-reading-your-website-share-7543314272555114496-Mky1/)).",
-   "[Danny Sullivan, via Marie Haynes](https://www.linkedin.com/posts/marie-haynes_danny-sullivan-recommended-not-showing-an-share-7541137376790691840-z2Xk/) recommends against showing an agent something different from what a person sees, and [Olivier de Segonzac](https://www.linkedin.com/posts/resoneo_we-went-looking-for-googles-llmstxt-we-share-7543745769523027968-qsgs/) found 957 llms.txt files on Google's own sites."
+   "Google now requires a sign-in to see results past page 3 ([Barry Schwartz](https://www.seroundtable.com/google-search-login-30-results-42783.html)), and DataForSEO and AccuRanker had a workaround by Dec. 21 while Ahrefs stayed at the top 30 ([Amitabh Shukla](https://www.linkedin.com/posts/eamitabh_google-built-a-wall-at-result-30-dataforseo-share-7540635924292857857-za53/)).",
+   "Reddit fell from 11.3% to 1.9% of AI citation influence between January and November, while the leading brands' own sites rose from 6.9% to 12.4% ([Aleyda Solís](https://www.linkedin.com/posts/aleyda_seofomo-share-7543250289970110465-Rxej/)).",
+   "[Victoria Olsina](https://www.linkedin.com/posts/victoriaolsina_media-attachment-share-7543601713333608448-8BCQ/) says one ChatGPT screenshot does not prove a ranking because Memory can change the search, and [Gianluca Fiorelli](https://www.linkedin.com/posts/gianlucafiorelli_seo-aisearch-personalisation-share-7543641466510700544-Figd/) calls controlled rank tracking a baseline, not a picture of what every user sees."
   ]
  },
  {
   "id": "local",
   "label": "Local SEO and AI",
   "lines": [
-   "Businesses report a wave of GBP suspensions since about Dec. 23, with about 200 posts in Google's forums ([Barry Schwartz](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html)), and the GBP API stopped serving new reviews for about 56 hours until Google fixed it on Dec. 19 ([Michel van Luijtelaar](https://www.linkedin.com/posts/michelvanluijtelaar_localseo-googlebusinessprofile-reviews-share-7540030872104660992-TIg4/)).",
-   "Of 958 New Jersey small businesses, 92% had a Bing listing but only 1 in 4 had claimed it ([Mike Forgie](https://www.linkedin.com/posts/michaelforgie_claiming-your-chatgpt-business-hub-doesnt-share-7541494948731465729-Qqrf/)), and Semrush saw AIOs on 99% of high-intent local searches in its last round ([Semrush](https://x.com/semrush/status/2132461361649127703)).",
-   "[Nick Meagher, via Barry Schwartz](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html) says all seven suspended profiles in one wave showed an address at a coworking, virtual or shared office, and [Joy Hawkins](https://www.linkedin.com/posts/joyhawkins_how-is-google-doing-battling-fake-reviews-share-7541507363393142784-6pm2/) shows a review seller with almost 300 unflagged Google reviews for Florida lawyers."
+   "Businesses report a wave of GBP suspensions since about Dec. 23, with about 200 posts in Google's forums, and Google has not confirmed a cause ([Barry Schwartz](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html)).",
+   "The GBP API stopped serving new reviews for about 56 hours from Dec. 16 ([Michel van Luijtelaar](https://www.linkedin.com/posts/michelvanluijtelaar_localseo-googlebusinessprofile-reviews-share-7540030872104660992-TIg4/)), and only 1 in 4 listed New Jersey small businesses had claimed their Bing listing ([Mike Forgie](https://www.linkedin.com/posts/michaelforgie_claiming-your-chatgpt-business-hub-doesnt-share-7541494948731465729-Qqrf/)).",
+   "[Nick Meagher, via Barry Schwartz](https://www.seroundtable.com/reports-google-business-profile-suspensions-42863.html) says seven suspended profiles all used a coworking, virtual or shared office address, and [Danny Sullivan, via Andras Pinter](https://www.linkedin.com/posts/pintande89_seo-geo-aisearch-share-7543226544832339968-cP-X/) says local businesses can skip llms.txt and AI-only schema for Google."
   ]
  },
  {
   "id": "ads",
   "label": "AI ads and paid search",
   "lines": [
-   "Google plans a test of Intentional Discovery, a Sponsored section inside AIOs and AI Mode ([The Wall Street Journal, via Glenn Gabe](https://www.linkedin.com/posts/glenngabe_google-has-always-said-it-would-experiment-share-7541125695629025280-0kFG/)), and its January 2027 ban on unauthorized AI agents covers Ad Manager, Search Ads 360 and other platforms, not Google Ads ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-ads-is-not-blocking-ai-agents-yet-share-7541485563946844160--38s/)).",
-   "About half of ChatGPT advertisers are gone the next month in Similarweb data ([Niraj Keshri](https://www.linkedin.com/posts/nirajkeshri_about-half-of-chatgpt-advertisers-are-gone-share-7542306387092066304-Ld71/)), and a ChatGPT ad visit returned $0.89 to US shops against $2.45 for a paid search visit in one working paper ([Hans van Gent](https://www.linkedin.com/posts/jcvangent_the-026-chatgpt-click-ugcPost-7540161367794667521-Zhb9/)).",
-   "[Adriaan Dekker](https://www.linkedin.com/posts/adriaan-dekker-google-ads-freelancer-rotterdam_news-share-7541591896737968128-SWBq/) notes that Google has no dedicated reporting for ads in AIOs or AI Mode today, and [Glenn Gabe](https://www.linkedin.com/posts/glenngabe_newer-ads-in-aios-sure-read-like-part-of-share-7543673496682496000-KHHf/) says newer ads in AIOs read like part of the answer and expects them to get more clicks."
+   "Google plans to test Intentional Discovery, a Sponsored section inside AIOs and AI Mode where Gemini explains why a product fits ([The Wall Street Journal, via Glenn Gabe](https://www.linkedin.com/posts/glenngabe_google-has-always-said-it-would-experiment-share-7541125695629025280-0kFG/)).",
+   "About half of ChatGPT advertisers are gone the next month in Similarweb data ([Niraj Keshri](https://www.linkedin.com/posts/nirajkeshri_about-half-of-chatgpt-advertisers-are-gone-share-7542306387092066304-Ld71/)), and Merchant Center will enforce a 500 x 500 pixel minimum for product images from Jan. 31, 2027 ([Barry Schwartz](https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html)).",
+   "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_newer-ads-in-aios-sure-read-like-part-of-share-7543673496682496000-KHHf/) says newer ads in AIOs read like part of the answer and expects them to get more clicks, and [Niraj Keshri](https://www.linkedin.com/posts/nirajkeshri_about-half-of-chatgpt-advertisers-are-gone-share-7542306387092066304-Ld71/) blames copied Google Search ads and homepage clicks for the ChatGPT ad losses."
   ]
  },
  {
-  "id": "health",
-  "label": "Health and YMYL SEO",
+  "id": "agents",
+  "label": "AI agents and crawlers",
   "lines": [
-   "OpenAI now says ChatGPT will not show ads next to sensitive health content, even when the question is general ([Barry Schwartz](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html)), and Google's policy page adds five Southeast Asian countries where drug makers can advertise over-the-counter medicines ([PPC Land](https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/)).",
-   "In AI Mode, nih.gov shows in 32.6% of health answers, ahead of samhsa.gov and mayoclinic.org ([LLM Pulse](https://llmpulse.ai/data-studies/top-us-health-sources/ai-mode)), and a labeled drug ad raised the choice of the advertised drug from 35.0% to 47.6% across 12 LLMs ([Andy, PhD](https://x.com/Andygirlbest/status/2133404878969962809)).",
-   "The Dec. 10 rater guidelines rate old medical advice shown as current consensus Low or Lowest ([Luis Rijo, via PPC Land](https://ppc.land/googles-rater-manual-forgives-old-pages-not-fake-dates/)), and [Nick Peplow](https://x.com/nickpeplow/status/2132329270643200328) says ChatGPT cites Peplow's medical site in 76% of answers on 225 key topics but sends patients straight to providers."
+   "Google deleted a Cloud post that told sites to serve llms.txt and Markdown to AI crawlers, and it called the post an editorial lapse ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_a-response-from-google-bold-parts-from-me-share-7540884268391075840-phLV/)).",
+   "Agents sent by a person make 0.97% of their store requests to pages such as returns and shipping, against 0.11% for crawlers ([Metehan Yeşilyurt](https://www.linkedin.com/posts/metehanyesilyurt_almost-nobody-is-doing-this-yet-only-a-few-share-7543344433379893249-Qd5i/)), and AI agents showed up on 9 in 10 sites that Searchable tracks ([Chris Donnelly](https://www.linkedin.com/posts/donnellychris_in-2023-ai-started-reading-your-website-share-7543314272555114496-Mky1/)).",
+   "[Simone De Palma](https://www.linkedin.com/posts/simodepth96_seo-depths-seo-research-python-scripts-share-7542561139252011008-VXLz/) does not recommend Markdown versions for AI yet after a one-month test, and [Danny Sullivan, via Marie Haynes](https://www.linkedin.com/posts/marie-haynes_danny-sullivan-recommended-not-showing-an-share-7541137376790691840-z2Xk/) recommends against showing an agent something different from what a person sees."
+  ]
+ },
+ {
+  "id": "traffic",
+  "label": "AI traffic and attribution",
+  "lines": [
+   "ChatGPT answers now sometimes show buttons such as 'Book a consultation' that open the brand's site, in about 0.24% of the answers that Peec AI tracks ([David Konitzny](https://www.linkedin.com/posts/davidkonitzny_%F0%9D%97%96%F0%9D%97%B5%F0%9D%97%AE%F0%9D%98%81%F0%9D%97%9A%F0%9D%97%A3%F0%9D%97%A7-%F0%9D%97%AE%F0%9D%97%BB%F0%9D%98%80%F0%9D%98%84%F0%9D%97%B2%F0%9D%97%BF%F0%9D%98%80-%F0%9D%97%AE%F0%9D%97%BF%F0%9D%97%B2-%F0%9D%98%80%F0%9D%98%81-ugcPost-7543280088113508352-4brl/)).",
+   "Organic clicks dropped 39.8% when AI summaries appeared in a randomized study that is not peer reviewed yet ([Rahul Marthak](https://www.linkedin.com/posts/rahulmarthak_google-says-fewer-organic-clicks-could-mean-share-7543227367939309568-iCXd/)), and GA4 missed attribution on 78.2% of likely human AI visits in one SEO's own data ([Tyler Einberger](https://www.linkedin.com/posts/tyler-einberger_ive-been-fine-tuning-my-server-side-tracking-share-7541609501184118784-uSMR/)).",
+   "[Darren Shaw](https://www.linkedin.com/posts/darrenshawwhitespark_have-you-heard-of-the-term-dark-traffic-share-7541523526294454272-Z6RM/) is bothered most that GA4 files Claude visits under direct traffic, and [Steven Schneider](https://www.linkedin.com/posts/schneis_spoiler-alert-your-ai-citations-arent-visits-share-7543541453604634624-GCNg/) says AI citations are not visits."
+  ]
+ },
+ {
+  "id": "models",
+  "label": "ChatGPT, Gemini and model news",
+  "lines": [
+   "OpenAI published how ChatGPT search ranks web results, and it names relevance, recency and intent ([Barry Schwartz](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html)).",
+   "An attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon on Dec. 24 and 25, and Google sees no sign of access to user data ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)).",
+   "[Leeroy Powell](https://www.linkedin.com/posts/leeroydotuk_openai-has-published-how-chatgpt-search-picks-share-7543282106815148032-riJ5/) notes that OpenAI's document does not list authority as a factor, and [Michael Westerweel](https://www.linkedin.com/posts/michael-westerweel-294692a4_chatgpt-openai-agenticcommerce-share-7542945435137531904-sx0f/) notes that ChatGPT Memory is off by default in the EEA."
   ]
  },
  {
   "id": "security",
   "label": "Technical SEO and site health",
   "lines": [
-   "John Mueller says a GitHub domain is probably not the best place to host content because Google is more cautious there ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-a-lot-of-weird-questionable-stuff-share-7543738919574515712-JZ4L/)), and a site lost all its Google Images traffic in February, which Mueller tied to overall site quality ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_a-site-loses-all-image-traffic-google-says-share-7543289948909502464-MLSg/)).",
-   "Only 18.8% of about 52,000 sites built with AI app builders such as Lovable passed all three Core Web Vitals on Android, against 52.1% of sites with similar traffic ([Alex Juel](https://www.linkedin.com/posts/alexjuel_an-interesting-study-by-annie-sullivan-a-share-7538984874314199040-CMgk/)), and AI audit tools flagged a false mobile problem on 2,910 pages ([Seer Interactive](https://www.seerinteractive.com/insights/technical-seo-mcp)).",
-   "[Jan-Willem Bobbink](https://www.linkedin.com/posts/jbobbink_i-have-never-seen-an-ai-agent-advise-to-leave-share-7541417230387965953-r2wv/) says AI agents that change a site every day never give Google a stable version to evaluate, and [Glenn Gabe](https://x.com/glenngabe/status/2133195289313919127) documents a legitimate company that Google deindexed algorithmically, from 352K indexed URLs to one."
-  ]
- },
- {
-  "id": "creators",
-  "label": "Favorites, Profiles and Discover",
-  "lines": [
-   "Search Profile Insights went live globally on Dec. 15 ([Robby Stein](https://x.com/rmstein/status/2132885088316821633)), and Samsung closed Samsung News on Dec. 21 and pointed its users to Google Discover ([PPC Land](https://ppc.land/samsung-kills-its-news-app-and-points-3-3m-uk-readers-to-google/)).",
-   "Websites fell from 73% of the English Discover feed in the US in January to 23% in November as YouTube grew ([Clara Soteras Acosta, via Aleyda Solís](https://www.linkedin.com/posts/aleyda_how-google-discover-changed-in-2026-youtube-share-7541053360070627328-Ij22/)), and Search Profile Insights cover profiles with at least 10K followers on one platform ([Aprilynne Alter](https://x.com/AprilynneAlter/status/2132955402396668137)).",
-   "[Ross Hudgens](https://x.com/RossHudgens/status/2132576530911932437) sees a strong correlation between X impressions and Google searches for the Hudgens name, and [Glenn Gabe](https://x.com/glenngabe/status/2133547998948782278) shares a report that Discover is broken on third-party Android launchers."
+   "John Mueller says a GitHub domain is probably not the best place to host content, because Google is 'a bit more cautious' there ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-a-lot-of-weird-questionable-stuff-share-7543738919574515712-JZ4L/)).",
+   "A site lost all its Google Images traffic on Feb. 24 and it has not come back ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_a-site-loses-all-image-traffic-google-says-share-7543289948909502464-MLSg/)), and AI crawlers often skip more than a quarter of the pages that Googlebot reads on the sites that one SEO monitors ([Martin Stepanek](https://www.linkedin.com/posts/techseovitals_for-years-technical-seo-had-one-reader-to-ugcPost-7543274938896478208-au-i/)).",
+   "[Jan-Willem Bobbink](https://www.linkedin.com/posts/jbobbink_i-have-never-seen-an-ai-agent-advise-to-leave-share-7541417230387965953-r2wv/) says AI agents that change a site every day never give Google a stable version to evaluate, and [Glenn Gabe](https://www.linkedin.com/posts/glenngabe_anna-reached-out-to-me-about-this-but-i-share-7543315810119958529-hyL7/) notes that Mueller pointed to overall quality and AI-generated content on the site that lost its image traffic."
   ]
  },
  {
   "id": "debate",
   "label": "SEO vs GEO debate",
   "lines": [
-   "Microsoft's guide to GEO in 2026 starts with SEO basics such as crawlability and internal links ([Chris Long](https://www.linkedin.com/posts/chris-long-marketing_must-know-seo-microsoft-just-released-a-share-7538974517403095040-5C-h/)), and [Kevin Indig](https://x.com/Kevin_Indig/status/2132449054575534249) predicts AI Mode as the default for opt-in users in 2027.",
-   "28% of US search job titles now mention AEO, GEO or generative search, up from 6% in 2025 ([Rahul Marthak](https://www.linkedin.com/posts/rahulmarthak_seo-isnt-dying-demand-for-aeo-and-geo-skills-share-7542795168882536448-qIgJ/)), and a Semrush analysis finds that 31% of senior SEO job listings mention AI ([Fernando Angulo](https://www.linkedin.com/posts/fernandoangulo_the-future-of-seo-ugcPost-7538915257386323969-F1Ee/)).",
-   "[Gianluca Fiorelli](https://www.linkedin.com/posts/gianlucafiorelli_seo-geo-aisearch-share-7543286894269292545-2maR/) wants the artificial opposition between SEO and GEO gone before 2027, and [Eli Schwartz](https://www.linkedin.com/posts/schwartze_is-the-aeo-hype-party-over-i-always-thought-share-7539318727524110336-snJL/) predicts the term AEO will stick while most of the work stays SEO."
+   "28% of US search job titles now mention AEO, GEO or generative search, up from 6% in 2025 ([Rahul Marthak](https://www.linkedin.com/posts/rahulmarthak_seo-isnt-dying-demand-for-aeo-and-geo-skills-share-7542795168882536448-qIgJ/)).",
+   "78% of those titles still mention SEO or organic search ([Rahul Marthak](https://www.linkedin.com/posts/rahulmarthak_seo-isnt-dying-demand-for-aeo-and-geo-skills-share-7542795168882536448-qIgJ/)), and Google's own deck says good SEO is good GEO ([Glenn Gabe](https://www.linkedin.com/posts/glenngabe_from-claudias-article-5-things-google-says-share-7541151838935625728-3Tap/)).",
+   "[Gianluca Fiorelli](https://www.linkedin.com/posts/gianlucafiorelli_seo-geo-aisearch-share-7543286894269292545-2maR/) wants SEOs to leave the SEO against GEO fight behind before 2027, while [Blanca Mercade](https://www.linkedin.com/posts/blancamercade_why-do-we-keep-saying-seo-is-the-same-as-share-7540323234727010305-2hMM/) argues that GEO is far more complex because AI must also state the right message."
   ]
  },
  {
-  "id": "models",
-  "label": "AI model and app news",
+  "id": "creators",
+  "label": "Favorites, Profiles and Discover",
   "lines": [
-   "Google says an attacker copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon on Dec. 24 and 25 ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)), and the same note confirms that Google uses anti-distillation sampling to protect its models ([Search Engine Journal](https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/)).",
-   "OpenAI says ChatGPT search ranks web results by relevance, recency and intent ([Barry Schwartz](https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html)), and Memory is off by default in the EEA ([Michael Westerweel](https://www.linkedin.com/posts/michael-westerweel-294692a4_chatgpt-openai-agenticcommerce-share-7542945435137531904-sx0f/)).",
-   "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_following-chatgpt-for-sales-now-openai-rolled-share-7540439709232087040-YXne/) quotes a report that ChatGPT for Marketing puts OpenAI in closer competition with martech platforms and ad agencies, and [Lily Ray](https://x.com/lilyraynyc/status/2132998811505021417) says fast 'AI SEO' strategies are very likely to burn down a site after a few months."
+   "Samsung closed its Samsung News app on Dec. 21 and told users to switch to Google Discover ([PPC Land](https://ppc.land/samsung-kills-its-news-app-and-points-3-3m-uk-readers-to-google/)).",
+   "Websites fell from 73% of the English US Discover feed in January to 23% in November as YouTube grew ([Clara Soteras Acosta, via Aleyda Solís](https://www.linkedin.com/posts/aleyda_how-google-discover-changed-in-2026-youtube-share-7541053360070627328-Ij22/)).",
+   "[Aleyda Solís](https://www.linkedin.com/posts/aleyda_how-google-discover-changed-in-2026-youtube-share-7541053360070627328-Ij22/) notes that websites still dominate Discover in Europe, and [Barry Schwartz](https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html) wonders if more ads will come to Discover after an older Google survey on content 'too focused on selling'."
+  ]
+ },
+ {
+  "id": "health",
+  "label": "Health and YMYL SEO",
+  "lines": [
+   "OpenAI now says ChatGPT will not show ads next to sensitive health content, even when the question is general ([Barry Schwartz](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html)).",
+   "Google's policy page now lets drug makers advertise over-the-counter medicines in 33 locations, up from 28 ([PPC Land](https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/)), and nih.gov showed in 32.6% of AI Mode health answers in mid-December ([LLM Pulse](https://llmpulse.ai/data-studies/top-us-health-sources/ai-mode)).",
+   "[Nick Peplow](https://x.com/nickpeplow/status/2132329270643200328) says ChatGPT cites Peplow's medical site in 76% of answers on 225 key topics but sends patients straight to providers."
   ]
  },
  {

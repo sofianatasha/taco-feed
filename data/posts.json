@@ -253,7 +253,9 @@
   "ts": "2026-12-29T12:51:11.581000+00:00",
   "col": "g",
   "sum": "Google updated its Publisher Center help pages just before Christmas, Barry Schwartz reports. The changes cover pricing and access limits, paywall and contribution features, and calls to action.",
-  "themes": []
+  "themes": [
+   "creators"
+  ]
  },
  {
   "kind": "li",
@@ -2003,7 +2005,7 @@
   "sum": "ChatGPT read Arthur Yuzbashev's SaaS site 134 times in December and recommended it in 0 of 39 buyer questions. Yuzbashev says Google ranks the same site fine.",
   "themes": [
    "tracking",
-   "debate"
+   "agents"
   ]
  },
  {
@@ -2658,8 +2660,8 @@
   "col": "s",
   "sum": "AI agents that change a site every day never give Google a stable version to evaluate, Jan-Willem Bobbink says. Bobbink cites Gary Illyes: a known URL gets refreshed in about 30 days and a canonical change takes 1 to 3 weeks.",
   "themes": [
-   "content",
-   "security"
+   "security",
+   "agents"
   ]
  },
  {
@@ -2837,7 +2839,7 @@
   "sum": "Google Research explains how Merchant Center groups long AI searches into topics while it protects privacy. Marie Haynes sees a clue to how Google may one day report conversational AI Mode queries. The system is not in GSC.",
   "themes": [
    "aimode",
-   "tracking"
+   "gsc-ai"
   ]
  },
  {
@@ -2881,7 +2883,7 @@
   "col": "s",
   "sum": "The share of AIO citations that come from top 10 pages fell from 76% to 38%, Will Leatherman says. Leatherman expects search budgets to move from rankings to earned mentions, and still wants technical SEO funded because AI reads a site through it.",
   "themes": [
-   "content",
+   "aimode",
    "tracking"
   ]
  },
@@ -2972,8 +2974,7 @@
   "col": "b",
   "sum": "SEOs found a Google Search Console MCP server that Google has not announced, Barry Schwartz reports. It returns clicks, impressions, CTR and position, plus AIO and AI Mode data by day and page. In an update, Schwartz says John Mueller confirmed it will be taken down.",
   "themes": [
-   "gsc-ai",
-   "security"
+   "gsc-ai"
   ]
  },
  {
