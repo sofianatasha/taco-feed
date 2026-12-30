@@ -1,5 +1,20 @@
 [
  {
+  "kind": "blog",
+  "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "Google Ads Expands Account Pauses For Missing Certification",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2026-12-30T18:36:23+00:00",
+  "col": "b",
+  "sum": "Google Ads will pause whole accounts that run restricted ads without the required certification, Brooke Osmundson reports. The rule covered only gambling before and now includes categories such as healthcare. Advertisers have until January 30, 2027, to apply or remove the ads.",
+  "themes": [
+   "ads",
+   "health"
+  ]
+ },
+ {
   "kind": "li",
   "url": "https://www.linkedin.com/posts/tomekrudzki_youtube-is-now-the-most-cited-domain-in-ai-share-7544051689734176768-Oms0/",
   "name": "Tomek Rudzki",

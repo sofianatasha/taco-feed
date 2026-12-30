@@ -120,8 +120,8 @@
   "id": "health",
   "label": "Health and YMYL SEO",
   "lines": [
-   "OpenAI now says ChatGPT will not show ads next to sensitive health content, even when the question is general ([Barry Schwartz](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html)).",
-   "Google's policy page now lets drug makers advertise over-the-counter medicines in 33 locations, up from 28 ([PPC Land](https://ppc.land/google-puts-five-southeast-asian-countries-on-its-medicine-ad-list/)), and nih.gov showed in 32.6% of AI Mode health answers in mid-December ([LLM Pulse](https://llmpulse.ai/data-studies/top-us-health-sources/ai-mode)).",
+   "Google Ads will pause accounts that run restricted ads, including some healthcare ads, without the required certification, and advertisers have until Jan. 30, 2027 ([Search Engine Journal](https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/)).",
+   "OpenAI says ChatGPT will not show ads next to sensitive health content ([Barry Schwartz](https://www.seroundtable.com/openai-ad-policy-no-ads-sensitive-health-legal-or-financial-issues-42817.html)), and nih.gov showed in 32.6% of AI Mode health answers in mid-December ([LLM Pulse](https://llmpulse.ai/data-studies/top-us-health-sources/ai-mode)).",
    "[Nick Peplow](https://x.com/nickpeplow/status/2132329270643200328) says ChatGPT cites Peplow's medical site in 76% of answers on 225 key topics but sends patients straight to providers."
   ]
  },
