@@ -1,6 +1,35 @@
 [
  {
   "kind": "blog",
+  "url": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google's John Mueller On Removing AI Content From Your Web Site",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-31T07:51:00-05:00",
+  "col": "b",
+  "sum": "Noindex and 404 both remove AI pages from Google's index, John Mueller tells a site owner who had published over 100,000 AI template pages. Mueller says some pages go months between recrawls, and suggests 'significant & very visible improvements' to the rest of the site.",
+  "themes": [
+   "security",
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/openai-prohibits-instagram-urls-chatgpt-ads-42876.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2026-12-31T07:41:00-05:00",
+  "col": "b",
+  "sum": "ChatGPT ads can no longer send people to Instagram, Barry Schwartz reports from OpenAI's updated ad policies. The ban also covers redirects to Instagram and direct links to messaging chats or groups.",
+  "themes": [
+   "ads"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://www.searchenginejournal.com/google-ads-expands-account-pausing-certification/603175/",
   "name": "Search Engine Journal",
   "sub": "searchenginejournal.com",

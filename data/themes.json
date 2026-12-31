@@ -93,7 +93,7 @@
   "id": "security",
   "label": "Technical SEO and site health",
   "lines": [
-   "John Mueller says a move back to an old domain after a year breaks no Google policy but carries some risk ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_google-on-reverting-a-site-move-a-year-later-share-7544017242200485888-r94t/)).",
+   "John Mueller says noindex and 404 both remove AI pages from Google's index, in reply to a site owner who had published over 100,000 of them ([Barry Schwartz](https://www.seroundtable.com/google-ai-content-removal-42875.html)).",
    "A site lost all its Google Images traffic on Feb. 24 and it has not come back ([Barry Schwartz](https://www.linkedin.com/posts/rustybrick_a-site-loses-all-image-traffic-google-says-share-7543289948909502464-MLSg/)), and AI crawlers often skip more than a quarter of the pages that Googlebot reads on the sites that one SEO monitors ([Martin Stepanek](https://www.linkedin.com/posts/techseovitals_for-years-technical-seo-had-one-reader-to-ugcPost-7543274938896478208-au-i/)).",
    "[Glenn Gabe](https://www.linkedin.com/posts/glenngabe_when-site-owners-call-me-about-helping-with-share-7544049308543750144-aG1H/) tells site owners not to change their domain name unless they absolutely have to, and [Jan-Willem Bobbink](https://www.linkedin.com/posts/jbobbink_i-have-never-seen-an-ai-agent-advise-to-leave-share-7541417230387965953-r2wv/) says AI agents that change a site every day never give Google a stable version to evaluate."
   ]
