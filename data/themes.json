@@ -4,7 +4,7 @@
   "label": "GSC AI clicks report",
   "lines": [
    "John Mueller confirmed that the unannounced Search Console MCP server will be taken down, and Mueller suggests the normal API for permanent integrations ([Barry Schwartz](https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html)).",
-   "Google's AI links get clicked 17% less than regular results across a site, but 48% more once homepage, login, pricing and about pages are removed ([Kevin Indig, via Qammar Javed](https://www.linkedin.com/posts/qammar-javed-b8b106279_seo-aisearch-searchconsole-share-7543628765898379265-XnGm/)).",
+   "Google's AI links get clicked 17% less than regular results across a site, but 48% more once homepage, login, pricing and about pages are removed ([Kevin Indig, via Qammar Javed](https://www.linkedin.com/posts/qammar-javed-b8b106279_seo-aisearch-searchconsole-share-7543628765898379265-XnGm/)), and two news stories on one site got AI CTRs of 0.07% and 3.3% ([Matt G. Southern](https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/)).",
    "[Diona Kidd](https://www.linkedin.com/posts/dionakidd_do-googles-ai-answers-send-anyone-to-your-share-7543314814090113025-06qZ/) warns that AI clicks also sit in the regular search totals, and [Ivan Rud](https://www.linkedin.com/posts/ivanrud_100-clicks-from-google-ai-five-demo-requests-share-7543341460839079936-FClV/) says GA4 cannot give a conversion rate for them."
   ]
  },

@@ -1,6 +1,35 @@
 [
  {
   "kind": "blog",
+  "url": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
+  "name": "Search Engine Journal",
+  "sub": "searchenginejournal.com",
+  "title": "5 SEO Highlights & 5 Lowlights To Remember From 2026",
+  "logo": "https://www.google.com/s2/favicons?domain=searchenginejournal.com&sz=128",
+  "ts": "2027-01-01T13:00:24+00:00",
+  "col": "b",
+  "sum": "Matt G. Southern's Gemini 4 Hydrogen story got a 0.07% CTR from AIOs and AI Mode between Nov. 12 and 29, while the November core update story got 3.3%. Southern shares the numbers in a list of five SEO highlights and five lowlights of 2026.",
+  "themes": [
+   "gsc-ai",
+   "aimode"
+  ]
+ },
+ {
+  "kind": "blog",
+  "url": "https://www.seroundtable.com/google-john-mueller-new-years-day-42883.html",
+  "name": "Search Engine Roundtable",
+  "sub": "seroundtable.com",
+  "title": "Google's John Mueller Working On New Year's Day 2027, Again",
+  "logo": "https://www.google.com/s2/favicons?domain=seroundtable.com&sz=128",
+  "ts": "2027-01-01T06:35:00-05:00",
+  "col": "b",
+  "sum": "Sites that mainly use AI to aggregate public data will find it hard to convince Google's systems that another version is worth the effort, John Mueller says on Bluesky. Barry Schwartz collected Mueller's New Year's Day replies.",
+  "themes": [
+   "content"
+  ]
+ },
+ {
+  "kind": "blog",
   "url": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
   "name": "Search Engine Roundtable",
   "sub": "seroundtable.com",
